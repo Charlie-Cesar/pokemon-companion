@@ -6,6 +6,7 @@ import os
 import subprocess
 import sys
 import threading
+import time
 import urllib.request
 import webbrowser
 from datetime import datetime
@@ -25,6 +26,11 @@ PORTA = int(os.environ.get("COMPANION_PORTA", 48213))
 ENDERECO = f"http://127.0.0.1:{PORTA}"
 VAZIO = {"app": "pokemon-companion", "versao": 1, "status": {}, "jogos": {}}
 MAX_BACKUPS = 20
+# Navegadores que abrem um site em janela própria. Sem nenhum deles, vale o navegador padrão (Firefox, por exemplo).
+JANELA_PROPRIA = ("Microsoft/Edge/Application/msedge.exe", "Google/Chrome/Application/chrome.exe", "BraveSoftware/Brave-Browser/Application/brave.exe")
+ESPERA_SEM_ABAS = 600  # segundos com todas as abas fechadas até o app desligar
+paginas = set()  # abas abertas agora
+encerrar = threading.Event()
 trava = threading.Lock()
 mimetypes.add_type("text/javascript", ".js")
 mimetypes.add_type("image/webp", ".webp")
@@ -124,6 +130,8 @@ class Pedido(BaseHTTPRequestHandler):
             return self.responder(200, {"app": VAZIO["app"]})
         if rota == "/api/atualizacao":
             return self.responder(200, atualizar.estado)
+        if rota == "/api/aberta":
+            return self.acompanhar_aba()
         if rota in ("/api/progresso", "/api/exportar"):
             try:
                 with trava:
@@ -141,6 +149,23 @@ class Pedido(BaseHTTPRequestHandler):
         tipo = mimetypes.guess_type(alvo.name)[0] or "application/octet-stream"
         self.responder(200, alvo.read_bytes(), tipo + ("; charset=utf-8" if tipo.startswith("text/") else ""))
 
+    def acompanhar_aba(self):
+        """Conexão que fica aberta junto com a aba: quando ela cai, a aba foi fechada."""
+        self.close_connection = True
+        self.send_response(200)
+        self.send_header("Content-Type", "text/event-stream")
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        paginas.add(self)
+        try:
+            while not encerrar.is_set():
+                self.wfile.write(b":\n\n")
+                time.sleep(1)
+        except OSError:
+            pass
+        finally:
+            paginas.discard(self)
+
     def do_POST(self):
         tam = int(self.headers.get("Content-Length") or 0)
         if tam > 5_000_000:
@@ -149,6 +174,15 @@ class Pedido(BaseHTTPRequestHandler):
         corpo = self.rfile.read(tam)
         if not self.permitido() or self.headers.get("Content-Type") != "application/json":
             return self.responder(403, {"erro": "acesso negado"})
+        if self.path == "/api/encerrar":  # pedido por Abrir.pyw para poder trocar os arquivos
+            if not paginas:
+                encerrar.set()
+            return self.responder(200, {"ok": not paginas})
+        if self.path == "/api/procurar":
+            if atualizar.estado["situacao"] == "erro":
+                atualizar.estado["situacao"] = "procurando"
+                atualizar.acordar.set()
+            return self.responder(200, atualizar.estado)
         try:
             pedido = json.loads(corpo)
             with trava:
@@ -176,18 +210,51 @@ def ja_aberto():
         return False
 
 
-def abrir_janela():
-    """Abre no Edge em janela própria e espera ela fechar. Devolve False se não houver Edge."""
-    for base in (os.environ.get("ProgramFiles(x86)"), os.environ.get("ProgramFiles")):
-        edge = Path(base or "") / "Microsoft/Edge/Application/msedge.exe"
-        if base and edge.exists():
-            processo = subprocess.Popen([str(edge), f"--app={ENDERECO}/", f"--user-data-dir={RAIZ / 'app' / '.janela'}", "--no-first-run",
-                            "--no-default-browser-check", "--disable-background-mode", "--disable-sync", "--window-size=1500,950"])
-            threading.Thread(target=janela.acompanhar, args=(processo,), daemon=True).start()
-            processo.wait()
+def pedir_para_encerrar():
+    """Desliga um app que ficou ligado sem nenhuma aba. Devolve False se ainda houver aba aberta."""
+    pedido = urllib.request.Request(ENDERECO + "/api/encerrar", data=b"{}", headers={"Content-Type": "application/json"})
+    for _ in range(5):  # uma aba recém-fechada leva um instante para ser notada
+        try:
+            with urllib.request.urlopen(pedido, timeout=2) as r:
+                json.load(r)
+        except (OSError, ValueError):
+            pass
+        time.sleep(1)
+        if not ja_aberto():
             return True
-    webbrowser.open(ENDERECO)
     return False
+
+
+def esperar_abas():
+    """No navegador comum não há janela para acompanhar: desliga quando as abas ficam fechadas por um tempo."""
+    ultima = time.monotonic()
+    while not encerrar.wait(1):
+        if paginas:
+            ultima = time.monotonic()
+        elif time.monotonic() - ultima > ESPERA_SEM_ABAS:
+            return
+
+
+def navegador():
+    for exe in JANELA_PROPRIA:
+        for base in ("ProgramFiles(x86)", "ProgramFiles", "LOCALAPPDATA"):
+            if os.environ.get(base) and (caminho := Path(os.environ[base]) / exe).exists():
+                return caminho
+    return None
+
+
+def abrir_janela():
+    """Abre em janela própria e espera ela fechar. Devolve False se abriu em uma aba do navegador padrão."""
+    exe = navegador()
+    if not exe:
+        webbrowser.open(ENDERECO)
+        return False
+    perfil = RAIZ / "app" / (".janela" if exe.name == "msedge.exe" else f".janela-{exe.stem}")
+    processo = subprocess.Popen([str(exe), f"--app={ENDERECO}/", f"--user-data-dir={perfil}", "--no-first-run",
+                                 "--no-default-browser-check", "--disable-background-mode", "--disable-sync", "--window-size=1500,950"])
+    threading.Thread(target=janela.acompanhar, args=(processo,), daemon=True).start()
+    processo.wait()
+    return True
 
 
 def main():
@@ -196,13 +263,13 @@ def main():
     servidor = ThreadingHTTPServer(("127.0.0.1", PORTA), Pedido)
     servidor.daemon_threads = True
     fazer_backup("ao-abrir")
-    threading.Thread(target=atualizar.procurar, daemon=True).start()
+    threading.Thread(target=atualizar.acompanhar, daemon=True).start()
     if "--sem-janela" in sys.argv:
         return servidor.serve_forever()
     linha = threading.Thread(target=servidor.serve_forever, daemon=True)
     linha.start()
     if not abrir_janela():
-        linha.join()
+        esperar_abas()
     servidor.shutdown()
 
 

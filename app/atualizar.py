@@ -7,6 +7,10 @@ import json
 import os
 import re
 import shutil
+import subprocess
+import tempfile
+import threading
+import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -19,6 +23,8 @@ NOVA, ANTIGA = AREA / "nova", AREA / "antiga"
 PERMITIDOS = re.compile(r"(Abrir\.pyw|LEIA-ME\.txt|app/[\w-]+\.(py|json|ico)|app/web/.+|dados/.+)")
 TAMANHO_MAXIMO = 1_000_000_000
 estado = {"versao": None, "nova": None, "situacao": "em dia"}
+acordar = threading.Event()  # o botão "Procurar de novo"
+CURL = Path(os.environ.get("SystemRoot", r"C:\Windows")) / "System32" / "curl.exe"
 
 
 def versao_em(pasta):
@@ -34,7 +40,23 @@ def apagar(caminho):
 
 
 def pedir(url, tipo):
-    return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "pokemon-companion", "Accept": tipo}), timeout=20)
+    try:
+        return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "pokemon-companion", "Accept": tipo}), timeout=20)
+    except urllib.error.HTTPError:
+        raise
+    except urllib.error.URLError as erro:
+        # O Windows só instala alguns certificados raiz quando um programa dele pede, e o Python não pede.
+        # O curl do Windows pede, e confere o certificado do mesmo jeito.
+        if not CURL.exists():
+            raise
+        saida = tempfile.TemporaryFile()
+        r = subprocess.run([str(CURL), "-fsSL", "--proto", "=https", "--connect-timeout", "20", "--max-time", "900", "-A", "pokemon-companion", "-H", f"Accept: {tipo}", url],
+                           stdin=subprocess.DEVNULL, stdout=saida, stderr=subprocess.PIPE, creationflags=subprocess.CREATE_NO_WINDOW)
+        if r.returncode:
+            saida.close()
+            raise OSError(f"{erro.reason}; curl {r.returncode}: {r.stderr.decode(errors='replace').strip()}") from erro
+        saida.seek(0)
+        return saida
 
 
 def baixar(anexo):
@@ -68,9 +90,20 @@ def preparar(arquivo, versao):
     arquivo.unlink()
 
 
+def acompanhar():
+    """Roda em segundo plano enquanto o app está aberto: procura ao abrir e de tempos em tempos."""
+    while True:
+        procurar()
+        if estado["situacao"] in ("pronta", "desenvolvimento"):
+            return
+        acordar.wait(300 if estado["situacao"] == "erro" else 1800)
+        acordar.clear()
+
+
 def procurar():
-    """Roda em segundo plano. Sem internet ou com qualquer erro, o app continua na versão atual."""
+    """Sem internet ou com qualquer erro, o app continua na versão atual."""
     try:
+        estado.pop("erro", None)
         estado["versao"] = versao_em(RAIZ)
         if (RAIZ / ".git").exists():
             estado["situacao"] = "desenvolvimento"
@@ -86,8 +119,8 @@ def procurar():
         if not (NOVA.exists() and versao_em(NOVA) == versao):
             preparar(baixar(next(a for a in ultima["assets"] if a["name"] == PACOTE)), versao)
         estado["situacao"] = "pronta"
-    except (OSError, ValueError, KeyError, StopIteration, zipfile.BadZipFile) as erro:
-        estado.update(situacao="erro", erro=str(erro))
+    except Exception as erro:  # nada daqui pode atrapalhar o app; a tela mostra que não deu
+        estado.update(situacao="erro", erro=str(erro) or type(erro).__name__)
 
 
 def pecas(pasta):

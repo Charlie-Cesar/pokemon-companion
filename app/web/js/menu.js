@@ -9,13 +9,24 @@ const GERACOES = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"];
 let filtro = null;
 
 /** Mostra a versão e acompanha o download da próxima, que entra quando o app for reaberto. */
+let espera = 0;
 async function acompanharVersao(el) {
   const a = await buscarJson("/api/atualizacao").catch(() => null);
   if (!a || !el.isConnected) return;
   el.classList.toggle("nova", a.situacao === "pronta");
-  el.textContent = a.situacao === "pronta" ? `Versão ${a.nova} pronta. Feche e abra o app para usar.`
-    : a.situacao === "baixando" ? `Versão ${a.versao}. Baixando a ${a.nova}…` : a.versao ? `Versão ${a.versao}` : "";
-  if (!a.versao || ["procurando", "baixando"].includes(a.situacao)) setTimeout(() => acompanharVersao(el), 2000);
+  const texto = a.situacao === "pronta" ? `Versão ${a.nova} pronta. Feche e abra o app para usar.`
+    : a.situacao === "baixando" ? `Versão ${a.versao}. Baixando a ${a.nova}…` : a.situacao === "erro" ? `Versão ${a.versao}. Não consegui procurar atualização.`
+    : a.versao ? `Versão ${a.versao}` : "";
+  if (el.firstChild?.data !== texto) {
+    const denovo = h("button", { class: "botao pequeno", type: "button", title: a.erro ?? "", onclick: async () => {
+      denovo.disabled = true;
+      await fetch("/api/procurar", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" }).catch(() => {});
+      acompanharVersao(el);
+    } }, "Tentar de novo");
+    el.replaceChildren(texto, ...(a.situacao === "erro" ? [" ", denovo] : []));
+  }
+  clearTimeout(espera);
+  if (!["pronta", "desenvolvimento"].includes(a.situacao)) espera = setTimeout(() => acompanharVersao(el), !a.versao || ["procurando", "baixando"].includes(a.situacao) ? 2000 : 30000);
 }
 
 function cartao(jogo, redesenhar) {

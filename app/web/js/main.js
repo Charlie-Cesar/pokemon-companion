@@ -55,7 +55,8 @@ async function navegar() {
     else if (id && !veio?.id) viaja(document.querySelector(`.capa[href="#/${id}/mapa"] img`), "capa");
     else viaja(null);
     document.documentElement.dataset.indo = !id || (tela !== "pokemon" && veio?.tela === "pokemon") ? "volta" : "vai";
-    await transicao(() => {
+    const trocar = veio ? transicao : (f) => f(); // na abertura não há de onde vir
+    await trocar(() => {
       if (minhaVez !== vez) return;
       montar(jogo, tela, alvo, extra);
       if (tela === "pokedex" && veio?.tela === "pokemon" && veio.id === id) viaja(document.querySelector(`.poke a[href="#/${id}/pokemon/${veio.alvo}"] img`), "sprite");
@@ -94,6 +95,7 @@ function montar(jogo, tela, alvo, extra) {
 
 try {
   await carregar();
+  new EventSource("/api/aberta"); // avisa o servidor enquanto esta aba existir
   window.addEventListener("hashchange", navegar);
   await navegar();
 } catch (e) {

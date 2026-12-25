@@ -11,7 +11,7 @@ import atualizar  # noqa: E402
 
 if atualizar.NOVA.exists():
     import servidor
-    if not servidor.ja_aberto():
+    if not servidor.ja_aberto() or servidor.pedir_para_encerrar():
         atualizar.aplicar()
     for nome in ("servidor", "atualizar", "janela"):  # recarrega o que acabou de ser trocado
         sys.modules.pop(nome, None)
