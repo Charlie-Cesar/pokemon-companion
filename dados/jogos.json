@@ -1,0 +1,338 @@
+[
+ {
+  "grupo": "Red / Blue / Yellow",
+  "geracao": 1,
+  "jogos": [
+   {
+    "id": "red",
+    "nome": "Pokémon Red",
+    "capa": "red.webp",
+    "pronto": false
+   },
+   {
+    "id": "blue",
+    "nome": "Pokémon Blue",
+    "capa": "blue.webp",
+    "pronto": false
+   },
+   {
+    "id": "yellow",
+    "nome": "Pokémon Yellow",
+    "capa": "yellow.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Gold / Silver / Crystal",
+  "geracao": 2,
+  "jogos": [
+   {
+    "id": "gold",
+    "nome": "Pokémon Gold",
+    "capa": "gold.webp",
+    "pronto": false
+   },
+   {
+    "id": "silver",
+    "nome": "Pokémon Silver",
+    "capa": "silver.webp",
+    "pronto": false
+   },
+   {
+    "id": "crystal",
+    "nome": "Pokémon Crystal",
+    "capa": "crystal.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Ruby / Sapphire / Emerald",
+  "geracao": 3,
+  "jogos": [
+   {
+    "id": "ruby",
+    "nome": "Pokémon Ruby",
+    "capa": "ruby.webp",
+    "pronto": false
+   },
+   {
+    "id": "sapphire",
+    "nome": "Pokémon Sapphire",
+    "capa": "sapphire.webp",
+    "pronto": false
+   },
+   {
+    "id": "emerald",
+    "nome": "Pokémon Emerald",
+    "capa": "emerald.webp",
+    "pronto": true
+   }
+  ]
+ },
+ {
+  "grupo": "FireRed / LeafGreen",
+  "geracao": 3,
+  "jogos": [
+   {
+    "id": "firered",
+    "nome": "Pokémon FireRed",
+    "capa": "firered.webp",
+    "pronto": true
+   },
+   {
+    "id": "leafgreen",
+    "nome": "Pokémon LeafGreen",
+    "capa": "leafgreen.webp",
+    "pronto": true
+   }
+  ]
+ },
+ {
+  "grupo": "Diamond / Pearl / Platinum",
+  "geracao": 4,
+  "jogos": [
+   {
+    "id": "diamond",
+    "nome": "Pokémon Diamond",
+    "capa": "diamond.webp",
+    "pronto": false
+   },
+   {
+    "id": "pearl",
+    "nome": "Pokémon Pearl",
+    "capa": "pearl.webp",
+    "pronto": false
+   },
+   {
+    "id": "platinum",
+    "nome": "Pokémon Platinum",
+    "capa": "platinum.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "HeartGold / SoulSilver",
+  "geracao": 4,
+  "jogos": [
+   {
+    "id": "heartgold",
+    "nome": "Pokémon HeartGold",
+    "capa": "heartgold.webp",
+    "pronto": false
+   },
+   {
+    "id": "soulsilver",
+    "nome": "Pokémon SoulSilver",
+    "capa": "soulsilver.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Black / White",
+  "geracao": 5,
+  "jogos": [
+   {
+    "id": "black",
+    "nome": "Pokémon Black",
+    "capa": "black.webp",
+    "pronto": false
+   },
+   {
+    "id": "white",
+    "nome": "Pokémon White",
+    "capa": "white.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Black 2 / White 2",
+  "geracao": 5,
+  "jogos": [
+   {
+    "id": "black-2",
+    "nome": "Pokémon Black 2",
+    "capa": "black-2.webp",
+    "pronto": false
+   },
+   {
+    "id": "white-2",
+    "nome": "Pokémon White 2",
+    "capa": "white-2.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "X / Y",
+  "geracao": 6,
+  "jogos": [
+   {
+    "id": "x",
+    "nome": "Pokémon X",
+    "capa": "x.webp",
+    "pronto": false
+   },
+   {
+    "id": "y",
+    "nome": "Pokémon Y",
+    "capa": "y.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Omega Ruby / Alpha Sapphire",
+  "geracao": 6,
+  "jogos": [
+   {
+    "id": "omega-ruby",
+    "nome": "Pokémon Omega Ruby",
+    "capa": "omega-ruby.webp",
+    "pronto": false
+   },
+   {
+    "id": "alpha-sapphire",
+    "nome": "Pokémon Alpha Sapphire",
+    "capa": "alpha-sapphire.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Sun / Moon",
+  "geracao": 7,
+  "jogos": [
+   {
+    "id": "sun",
+    "nome": "Pokémon Sun",
+    "capa": "sun.webp",
+    "pronto": false
+   },
+   {
+    "id": "moon",
+    "nome": "Pokémon Moon",
+    "capa": "moon.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Ultra Sun / Ultra Moon",
+  "geracao": 7,
+  "jogos": [
+   {
+    "id": "ultra-sun",
+    "nome": "Pokémon Ultra Sun",
+    "capa": "ultra-sun.webp",
+    "pronto": false
+   },
+   {
+    "id": "ultra-moon",
+    "nome": "Pokémon Ultra Moon",
+    "capa": "ultra-moon.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Let's Go",
+  "geracao": 7,
+  "jogos": [
+   {
+    "id": "lets-go-pikachu",
+    "nome": "Pokémon Let's Go, Pikachu!",
+    "capa": "lets-go-pikachu.webp",
+    "pronto": false
+   },
+   {
+    "id": "lets-go-eevee",
+    "nome": "Pokémon Let's Go, Eevee!",
+    "capa": "lets-go-eevee.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Sword / Shield",
+  "geracao": 8,
+  "jogos": [
+   {
+    "id": "sword",
+    "nome": "Pokémon Sword",
+    "capa": "sword.webp",
+    "pronto": false
+   },
+   {
+    "id": "shield",
+    "nome": "Pokémon Shield",
+    "capa": "shield.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Brilliant Diamond / Shining Pearl",
+  "geracao": 8,
+  "jogos": [
+   {
+    "id": "brilliant-diamond",
+    "nome": "Pokémon Brilliant Diamond",
+    "capa": "brilliant-diamond.webp",
+    "pronto": false
+   },
+   {
+    "id": "shining-pearl",
+    "nome": "Pokémon Shining Pearl",
+    "capa": "shining-pearl.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Legends: Arceus",
+  "geracao": 8,
+  "jogos": [
+   {
+    "id": "legends-arceus",
+    "nome": "Pokémon Legends: Arceus",
+    "capa": "legends-arceus.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Scarlet / Violet",
+  "geracao": 9,
+  "jogos": [
+   {
+    "id": "scarlet",
+    "nome": "Pokémon Scarlet",
+    "capa": "scarlet.webp",
+    "pronto": false
+   },
+   {
+    "id": "violet",
+    "nome": "Pokémon Violet",
+    "capa": "violet.webp",
+    "pronto": false
+   }
+  ]
+ },
+ {
+  "grupo": "Legends: Z-A",
+  "geracao": 9,
+  "jogos": [
+   {
+    "id": "legends-z-a",
+    "nome": "Pokémon Legends: Z-A",
+    "capa": "legends-z-a.webp",
+    "pronto": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,775 @@
+{
+ "marcadores": {
+  "NPC_PALLET_TOWN_PROFESSOR_OAKS_LAB_POKE_BALL": "Professor Oak dá 5 Poké Balls junto com a Pokédex, depois que você entrega a Oak's Parcel, que vem do Poké Mart de Viridian City.",
+  "NPC_PALLET_TOWN_RIVALS_HOUSE_TOWN_MAP": "Daisy, irmã do seu rival, entrega depois que você recebe a Pokédex.",
+  "NPC_VIRIDIAN_CITY_TEACHY_TV": "O senhor que mostra como capturar entrega depois da demonstração.",
+  "NPC_VIRIDIAN_CITY_GYM_TM26": "Giovanni entrega ao ser derrotado. O ginásio só abre com as outras 7 insígnias.",
+  "NPC_MT_MOON_B2F_DOME_FOSSIL": "Vença o Miguel e escolha um dos dois fósseis. Ele leva o outro.",
+  "NPC_MT_MOON_B2F_HELIX_FOSSIL": "Vença o Miguel e escolha um dos dois fósseis. Ele leva o outro.",
+  "NPC_ROUTE4_POKEMON_CENTER_1F_MAGIKARP": "O vendedor cobra 500 de dinheiro. Vende uma vez só.",
+  "NPC_CERULEAN_CITY_FAME_CHECKER": "Seu rival deixa com você depois da batalha no norte da cidade.",
+  "NPC_CERULEAN_CITY_TM28": "Vença o Rocket atrás da casa assaltada. Ele entrega a TM.",
+  "NPC_CERULEAN_CITY_BIKE_SHOP_BICYCLE": "Troque pelo Bike Voucher, que o presidente do Pokémon Fan Club de Vermilion City dá.",
+  "NPC_CERULEAN_CITY_HOUSE5_POWDER_JAR": "Ele só entrega se você já tiver a Berry Pouch. O Berry Powder vem do Berry Crush, que é jogado com outros jogadores.",
+  "NPC_ROUTE24_NUGGET": "Vença os cinco treinadores da ponte. O homem no fim entrega o Nugget e depois luta com você.",
+  "NPC_ROUTE25_SEA_COTTAGE_SS_TICKET": "Fale com o Bill, que virou Pokémon, e use o computador para ajudá-lo a voltar ao normal.",
+  "NPC_VERMILION_CITY_POKEMON_FAN_CLUB_BIKE_VOUCHER": "Ouça até o fim a história do presidente do clube. Troque o voucher pela Bicycle em Cerulean City.",
+  "NPC_SSANNE_CAPTAINS_OFFICE_HM01": "Ajude o capitão enjoado. Depois disso, ao sair, o S.S. Anne vai embora e não volta: pegue antes todos os itens do navio.",
+  "NPC_ROUTE2_EAST_BUILDING_HM05": "O ajudante do Professor Oak entrega quando a sua Pokédex tem 10 Pokémon capturados.",
+  "NPC_ROUTE10_POKEMON_CENTER_1F_EVERSTONE": "O ajudante do Professor Oak entrega quando a sua Pokédex tem 20 Pokémon capturados.",
+  "NPC_ROUTE11_EAST_ENTRANCE_2F_ITEMFINDER": "O ajudante do Professor Oak entrega quando a sua Pokédex tem 30 Pokémon capturados.",
+  "NPC_ROUTE16_NORTH_ENTRANCE_2F_AMULET_COIN": "O ajudante do Professor Oak entrega quando a sua Pokédex tem 40 Pokémon capturados.",
+  "NPC_ROUTE15_WEST_ENTRANCE_2F_EXP_SHARE": "O ajudante do Professor Oak entrega quando a sua Pokédex tem 50 Pokémon capturados.",
+  "NPC_CELADON_CITY_CONDOMINIUMS_1F_TEA": "A senhora entrega de graça. Com o Tea, os guardas dos portões de Saffron City deixam você passar.",
+  "NPC_CELADON_CITY_CONDOMINIUMS_ROOF_ROOM_EEVEE": "Entre pelos fundos do prédio e suba até o topo. O Eevee está na Poké Ball da mesa. É um só.",
+  "NPC_CELADON_CITY_DEPARTMENT_STORE_ROOF_TM16": "Dê uma Fresh Water à menina com sede. As bebidas saem da máquina ao lado.",
+  "NPC_CELADON_CITY_DEPARTMENT_STORE_ROOF_TM20": "Dê uma Soda Pop à menina com sede. As bebidas saem da máquina ao lado.",
+  "NPC_CELADON_CITY_DEPARTMENT_STORE_ROOF_TM33": "Dê uma Lemonade à menina com sede. As bebidas saem da máquina ao lado.",
+  "NPC_ROCKET_HIDEOUT_B4F_LIFT_KEY": "Vença o Rocket que guarda a chave e fale com ele de novo. Ele deixa a chave cair.",
+  "NPC_ROCKET_HIDEOUT_B4F_SILPH_SCOPE": "Giovanni deixa ao ser derrotado. Serve para ver os fantasmas da Pokémon Tower.",
+  "NPC_LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE_POKE_FLUTE": "Salve Mr. Fuji no topo da Pokémon Tower. Para subir até lá, você precisa do Silph Scope, do Rocket Hideout.",
+  "NPC_ROUTE12_SNORLAX": "Use a Poké Flute para acordá-lo. Ele some depois da batalha, mesmo se você fugir. Salve antes.",
+  "NPC_ROUTE16_SNORLAX": "Use a Poké Flute para acordá-lo. Ele some depois da batalha, mesmo se você fugir. Salve antes.",
+  "NPC_ROUTE12_FISHING_HOUSE_NET_BALL": "Mostre um Magikarp maior que o recorde da casa. O primeiro que você mostrar já vale.",
+  "NPC_ROUTE16_HOUSE_HM02": "A moça entrega de graça. A casa fica atrás de uma árvore que pede Cut.",
+  "NPC_FUCHSIA_CITY_WARDENS_HOUSE_HM04": "Devolva ao Warden os Gold Teeth, que ficam na parte oeste da Safari Zone.",
+  "NPC_SAFARI_ZONE_SECRET_HOUSE_HM03": "Chegue à casa no fundo da Safari Zone antes de acabarem os 600 passos.",
+  "NPC_SAFFRON_CITY_DOJO_HITMONLEE": "Vença o Karate Master e escolha um dos dois. O outro fica no dojo.",
+  "NPC_SAFFRON_CITY_DOJO_HITMONCHAN": "Vença o Karate Master e escolha um dos dois. O outro fica no dojo.",
+  "NPC_SILPH_CO_7F_LAPRAS": "O funcionário entrega depois da batalha com seu rival neste andar. É um só.",
+  "NPC_SILPH_CO_11F_MASTER_BALL": "O presidente entrega depois que você vence Giovanni. É a única garantida do jogo.",
+  "NPC_CINNABAR_ISLAND_GYM_TM38": "Blaine entrega ao ser derrotado. A porta do ginásio pede a Secret Key, da Pokémon Mansion.",
+  "NPC_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_OMANYTE": "Entregue o Helix Fossil ao cientista, saia do prédio e volte.",
+  "NPC_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_KABUTO": "Entregue o Dome Fossil ao cientista, saia do prédio e volte.",
+  "NPC_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_AERODACTYL": "Entregue o Old Amber ao cientista, saia do prédio e volte.",
+  "NPC_PEWTER_CITY_MUSEUM_1F_OLD_AMBER": "Entre pela porta dos fundos do museu, atrás de uma árvore que pede Cut. O cientista entrega.",
+  "NPC_ONE_ISLAND_POKEMON_CENTER_1F_TRI_PASS": "Celio entrega quando Bill traz você às Sevii Islands, depois da vitória sobre Blaine.",
+  "NPC_ONE_ISLAND_POKEMON_CENTER_1F_METEORITE": "Bill pede que você entregue ao dono do Joyful Game Corner, na Two Island.",
+  "NPC_ONE_ISLAND_POKEMON_CENTER_1F_RAINBOW_PASS": "Celio entrega em troca do Ruby, do fundo de Mt. Ember. Antes, você precisa do National Dex.",
+  "NPC_ONE_ISLAND_KINDLE_ROAD_EMBER_SPA_HM06": "O homem na fonte termal entrega de graça.",
+  "NPC_TWO_ISLAND_JOYFUL_GAME_CORNER_MOON_STONE": "Salve Lostelle na Berry Forest e entregue a Meteorite ao pai dela.",
+  "NPC_THREE_ISLAND_FULL_RESTORE": "Expulse os motoqueiros de Three Island e fale com o rapaz que os enfrentava.",
+  "NPC_THREE_ISLAND_BERRY_FOREST_HYPNO": "Fale com Lostelle no fundo da floresta e o Hypno ataca. A batalha acontece uma vez só. Salve antes.",
+  "NPC_THREE_ISLAND_BERRY_FOREST_IAPAPA_BERRY": "Lostelle entrega depois da batalha com o Hypno.",
+  "NPC_THREE_ISLAND_DUNSPARCE_TUNNEL_NUGGET": "O garimpeiro só acha ouro depois que você tem o National Dex. Volte lá no pós-game.",
+  "NPC_FIVE_ISLAND_MEMORIAL_PILLAR_TM42": "Deixe uma Lemonade no túmulo de Tectonix. As Lemonades saem da máquina no terraço da loja de Celadon City.",
+  "NPC_FIVE_ISLAND_RESORT_GORGEOUS_HOUSE_SORTEIO": "Selphy pede para ver um Pokémon que você já viu. Leve na equipe antes que ela se canse. O prêmio é uma Luxury Ball em 70% das vezes; nas outras, Big Pearl, Pearl, Stardust, Star Piece, Nugget ou Rare Candy.",
+  "NPC_FIVE_ISLAND_WATER_LABYRINTH_TOGEPI": "Fale com o senhor tendo na frente da equipe um Pokémon com amizade no máximo (255) e uma vaga livre na equipe.",
+  "NPC_FIVE_ISLAND_ROCKET_WAREHOUSE_SAPPHIRE": "Vença o cientista Gideon, no fundo do depósito. Leve o Sapphire ao Celio.",
+  "NPC_MT_EMBER_RUBY_PATH_B5F_RUBY": "Celio pede o Ruby depois que você tem o National Dex. A entrada abre quando você vence os dois Rockets em Mt. Ember.",
+  "NPC_SIX_ISLAND_WATER_PATH_HOUSE1_NEST_BALL": "Mostre um Heracross maior que o recorde da casa. O primeiro que você mostrar já vale.",
+  "NPC_SEAFOAM_ISLANDS_B4F_ARTICUNO": "Empurre as pedras pelos buracos, andar por andar, para parar a correnteza e chegar até ele. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_POWER_PLANT_ZAPDOS": "Está no fundo da usina. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_POWER_PLANT_ELECTRODE": "Parece um item no chão. Some depois da batalha, mesmo se você fugir.",
+  "NPC_POWER_PLANT_ELECTRODE_2": "Parece um item no chão. Some depois da batalha, mesmo se você fugir.",
+  "NPC_MT_EMBER_SUMMIT_MOLTRES": "No alto da montanha. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_CERULEAN_CAVE_B1F_MEWTWO": "No fundo da caverna. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_BIRTH_ISLAND_EXTERIOR_DEOXYS": "Toque no triângulo e siga até a nova posição pelo caminho mais curto, 10 vezes seguidas. Se der passos demais, ele volta ao começo.",
+  "NPC_PEWTER_CITY_GYM_TM39": "Brock entrega ao ser derrotado.",
+  "NPC_CERULEAN_CITY_GYM_TM03": "Misty entrega ao ser derrotada.",
+  "NPC_VERMILION_CITY_GYM_TM34": "Lt. Surge entrega ao ser derrotado.",
+  "NPC_CELADON_CITY_GYM_TM19": "Erika entrega ao ser derrotada.",
+  "NPC_FUCHSIA_CITY_GYM_TM06": "Koga entrega ao ser derrotado.",
+  "NPC_SAFFRON_CITY_GYM_TM04": "Sabrina entrega ao ser derrotada.",
+  "NPC_VIRIDIAN_CITY_MART_OAKS_PARCEL": "O vendedor entrega na sua primeira visita. Leve ao Professor Oak, em Pallet Town.",
+  "NPC_UNDERGROUND_PATH_NORTH_ENTRANCE_NIDORAN_M": "Entregue um Nidoran♀. A troca acontece uma vez só.",
+  "NPC_ROUTE11_EAST_ENTRANCE_2F_NIDORINO": "Entregue um Nidorina. A troca acontece uma vez só.",
+  "NPC_VERMILION_CITY_HOUSE2_FARFETCHD": "Entregue um Spearow. A troca acontece uma vez só.",
+  "NPC_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_SEEL": "Entregue um Ponyta. A troca acontece uma vez só.",
+  "NPC_CINNABAR_ISLAND_POKEMON_LAB_LOUNGE_ELECTRODE": "Entregue um Raichu. A troca acontece uma vez só.",
+  "NPC_ROUTE18_EAST_ENTRANCE_2F_LICKITUNG": "Entregue um Slowbro. A troca acontece uma vez só.",
+  "NPC_CINNABAR_ISLAND_POKEMON_LAB_LOUNGE_TANGELA": "Entregue um Venonat. A troca acontece uma vez só.",
+  "NPC_ROUTE2_HOUSE_MR_MIME": "Entregue um Abra. A troca acontece uma vez só.",
+  "NPC_CERULEAN_CITY_HOUSE3_JYNX": "Entregue um Poliwhirl. A troca acontece uma vez só.",
+  "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_ABRA": "Custa 120 fichas. Leve a Coin Case. Dá para comprar mais de um.",
+  "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_CLEFAIRY": "Custa 750 fichas. Leve a Coin Case. Dá para comprar mais de um.",
+  "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_PINSIR": "Custa 2500 fichas. Leve a Coin Case. Dá para comprar mais de um.",
+  "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_DRATINI": "Custa 4600 fichas. Leve a Coin Case. Dá para comprar mais de um.",
+  "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_PORYGON": "Custa 6500 fichas. Leve a Coin Case. Dá para comprar mais de um.",
+  "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_TM13": "Custa 4000 fichas. Leve a Coin Case. Dá para comprar mais de uma.",
+  "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_TM23": "Custa 3500 fichas. Leve a Coin Case. Dá para comprar mais de uma.",
+  "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_TM24": "Custa 4000 fichas. Leve a Coin Case. Dá para comprar mais de uma.",
+  "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_TM30": "Custa 4500 fichas. Leve a Coin Case. Dá para comprar mais de uma.",
+  "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_TM35": "Custa 4000 fichas. Leve a Coin Case. Dá para comprar mais de uma.",
+  "NPC_PALLET_TOWN_PROFESSOR_OAKS_LAB_BULBASAUR": "Escolha um dos três na mesa do Professor Oak.",
+  "NPC_PALLET_TOWN_PROFESSOR_OAKS_LAB_CHARMANDER": "Escolha um dos três na mesa do Professor Oak.",
+  "NPC_PALLET_TOWN_PROFESSOR_OAKS_LAB_SQUIRTLE": "Escolha um dos três na mesa do Professor Oak."
+ },
+ "pokemon": {
+  "SPECIES_BULBASAUR": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: você leva um dos três iniciais. Os outros dois só vêm por troca."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Quem começa com Bulbasaur encontra Entei no pós-game. Os outros dois lendários de Johto não aparecem nesse jogo salvo."
+    },
+    {
+     "tipo": "info",
+     "texto": "Para ter mais de um, cruze o seu com um Ditto no Day Care de Four Island, no pós-game."
+    }
+   ]
+  },
+  "SPECIES_CHARMANDER": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: você leva um dos três iniciais. Os outros dois só vêm por troca."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Quem começa com Charmander encontra Suicune no pós-game. Os outros dois lendários de Johto não aparecem nesse jogo salvo."
+    },
+    {
+     "tipo": "info",
+     "texto": "Para ter mais de um, cruze o seu com um Ditto no Day Care de Four Island, no pós-game."
+    }
+   ]
+  },
+  "SPECIES_SQUIRTLE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: você leva um dos três iniciais. Os outros dois só vêm por troca."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Quem começa com Squirtle encontra Raikou no pós-game. Os outros dois lendários de Johto não aparecem nesse jogo salvo."
+    },
+    {
+     "tipo": "info",
+     "texto": "Para ter mais de um, cruze o seu com um Ditto no Day Care de Four Island, no pós-game."
+    }
+   ]
+  },
+  "SPECIES_ENTEI": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Só aparece se o seu inicial foi Bulbasaur. Os outros dois lendários vêm só por troca."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Começa a vagar por Kanto depois que você entrega o Ruby e o Sapphire ao Celio, na One Island. Ele muda de rota sempre que você muda, e foge no primeiro turno. O dano e o status que você causa continuam no próximo encontro."
+    },
+    {
+     "tipo": "atencao",
+     "texto": "Cuidado com Roar: na versão original do jogo há um erro, e se ele usar Roar para encerrar a batalha, some para sempre. Salve antes de cada encontro."
+    },
+    {
+     "tipo": "atencao",
+     "texto": "Se você derrotar, ele some de vez."
+    }
+   ]
+  },
+  "SPECIES_SUICUNE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Só aparece se o seu inicial foi Charmander. Os outros dois lendários vêm só por troca."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Começa a vagar por Kanto depois que você entrega o Ruby e o Sapphire ao Celio, na One Island. Ele muda de rota sempre que você muda, e foge no primeiro turno. O dano e o status que você causa continuam no próximo encontro."
+    },
+    {
+     "tipo": "atencao",
+     "texto": "Se você derrotar, ele some de vez."
+    }
+   ]
+  },
+  "SPECIES_RAIKOU": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Só aparece se o seu inicial foi Squirtle. Os outros dois lendários vêm só por troca."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Começa a vagar por Kanto depois que você entrega o Ruby e o Sapphire ao Celio, na One Island. Ele muda de rota sempre que você muda, e foge no primeiro turno. O dano e o status que você causa continuam no próximo encontro."
+    },
+    {
+     "tipo": "atencao",
+     "texto": "Cuidado com Roar: na versão original do jogo há um erro, e se ele usar Roar para encerrar a batalha, some para sempre. Salve antes de cada encontro."
+    },
+    {
+     "tipo": "atencao",
+     "texto": "Se você derrotar, ele some de vez."
+    }
+   ]
+  },
+  "SPECIES_OMANYTE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: em Mt. Moon você leva o Helix Fossil (Omanyte) ou o Dome Fossil (Kabuto). O outro só vem por troca."
+    }
+   ],
+   "itens": [
+    "ITEM_HELIX_FOSSIL"
+   ]
+  },
+  "SPECIES_OMASTAR": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: em Mt. Moon você leva o Helix Fossil (Omanyte) ou o Dome Fossil (Kabuto). O outro só vem por troca."
+    }
+   ]
+  },
+  "SPECIES_KABUTO": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: em Mt. Moon você leva o Dome Fossil (Kabuto) ou o Helix Fossil (Omanyte). O outro só vem por troca."
+    }
+   ],
+   "itens": [
+    "ITEM_DOME_FOSSIL"
+   ]
+  },
+  "SPECIES_KABUTOPS": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: em Mt. Moon você leva o Dome Fossil (Kabuto) ou o Helix Fossil (Omanyte). O outro só vem por troca."
+    }
+   ]
+  },
+  "SPECIES_AERODACTYL": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "O Old Amber é um só. Para ter outro, use o Day Care com um Ditto, no pós-game."
+    },
+    {
+     "tipo": "info",
+     "texto": "Não depende da escolha dos fósseis de Mt. Moon."
+    }
+   ],
+   "itens": [
+    "ITEM_OLD_AMBER"
+   ]
+  },
+  "SPECIES_HITMONLEE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: o dojo dá Hitmonlee ou Hitmonchan."
+    },
+    {
+     "tipo": "info",
+     "texto": "No pós-game dá para ter o outro: cruze o seu com um Ditto em Four Island. Nasce um Tyrogue, que vira Hitmonlee no Nv. 20 com Attack maior que Defense."
+    }
+   ]
+  },
+  "SPECIES_HITMONCHAN": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: o dojo dá Hitmonlee ou Hitmonchan."
+    },
+    {
+     "tipo": "info",
+     "texto": "No pós-game dá para ter o outro: cruze o seu com um Ditto em Four Island. Nasce um Tyrogue, que vira Hitmonchan no Nv. 20 com Defense maior que Attack."
+    }
+   ]
+  },
+  "SPECIES_EEVEE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "O Eevee de Celadon City é um só. Pense bem na pedra: ele vira Vaporeon, Jolteon ou Flareon, sem volta."
+    },
+    {
+     "tipo": "info",
+     "texto": "Para ter outros, cruze o seu com um Ditto no Day Care de Four Island, no pós-game."
+    },
+    {
+     "tipo": "especial",
+     "texto": "No LeafGreen ele não vira Espeon nem Umbreon: o jogo não tem relógio de dia e noite. Isso só acontece depois de mandar para Ruby, Sapphire ou Emerald."
+    }
+   ]
+  },
+  "SPECIES_VAPOREON": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Você recebe um só Eevee na história. Para ter as três evoluções, cruze o seu com um Ditto em Four Island, no pós-game."
+    }
+   ]
+  },
+  "SPECIES_JOLTEON": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Você recebe um só Eevee na história. Para ter as três evoluções, cruze o seu com um Ditto em Four Island, no pós-game."
+    }
+   ]
+  },
+  "SPECIES_FLAREON": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Você recebe um só Eevee na história. Para ter as três evoluções, cruze o seu com um Ditto em Four Island, no pós-game."
+    }
+   ]
+  },
+  "SPECIES_LAPRAS": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "O da Silph Co. é um só."
+    },
+    {
+     "tipo": "info",
+     "texto": "No pós-game ele também aparece na Icefall Cave, com 1% de chance."
+    }
+   ]
+  },
+  "SPECIES_SNORLAX": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Só existem dois, na Route 12 e na Route 16. Cada um some depois da batalha, mesmo se você fugir. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Precisa da Poké Flute para acordar."
+    }
+   ],
+   "itens": [
+    "ITEM_POKE_FLUTE"
+   ]
+  },
+  "SPECIES_PORYGON": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só como prêmio do Game Corner de Celadon City, por 6500 fichas."
+    },
+    {
+     "tipo": "info",
+     "texto": "O homem no balcão vende fichas, então não é preciso ganhar nas máquinas."
+    }
+   ]
+  },
+  "SPECIES_ARTICUNO": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Precisa de Surf, e de Strength para empurrar as pedras das Seafoam Islands."
+    }
+   ]
+  },
+  "SPECIES_ZAPDOS": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Precisa de Surf: a entrada da Power Plant fica no rio da Route 10."
+    }
+   ]
+  },
+  "SPECIES_MOLTRES": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Fica nas Sevii Islands, em Mt. Ember. Bill leva você até lá depois da vitória sobre Blaine. Precisa de Surf e Strength."
+    }
+   ]
+  },
+  "SPECIES_MEWTWO": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "A Cerulean Cave só abre depois que você entrega o Ruby e o Sapphire ao Celio, na One Island. Isso pede a Elite Four e o National Dex."
+    }
+   ]
+  },
+  "SPECIES_LUGIA": {
+   "avisos": [
+    {
+     "tipo": "evento",
+     "texto": "Só por evento: precisa do MysticTicket, distribuído fora do jogo. Não dá para pegar jogando normalmente."
+    },
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes."
+    }
+   ]
+  },
+  "SPECIES_HO_OH": {
+   "avisos": [
+    {
+     "tipo": "evento",
+     "texto": "Só por evento: precisa do MysticTicket, distribuído fora do jogo. Não dá para pegar jogando normalmente."
+    },
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes."
+    }
+   ]
+  },
+  "SPECIES_DEOXYS": {
+   "avisos": [
+    {
+     "tipo": "evento",
+     "texto": "Só por evento: precisa do AuroraTicket, distribuído fora do jogo. Não dá para pegar jogando normalmente."
+    },
+    {
+     "tipo": "info",
+     "texto": "No LeafGreen ele aparece sempre na Defense Forme."
+    }
+   ]
+  },
+  "SPECIES_TOGEPI": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "O ovo é um só. Para ter outro, use o Day Care."
+    },
+    {
+     "tipo": "especial",
+     "texto": "O homem do Water Labyrinth só entrega se o primeiro Pokémon da sua equipe tiver amizade no máximo."
+    }
+   ]
+  },
+  "SPECIES_UNOWN": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só aparece nas sete câmaras de Tanoby Ruins, e só depois que você resolve Tanoby Key: empurre as sete pedras com Strength para cima dos sete botões."
+    },
+    {
+     "tipo": "info",
+     "texto": "São 28 letras, e cada câmara tem as suas. Veja a lista no mapa, em cada câmara."
+    }
+   ]
+  },
+  "SPECIES_FARFETCHD": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "A troca acontece uma vez só, e ele não aparece selvagem. Para ter mais, cruze o seu com um Ditto, no pós-game."
+    }
+   ]
+  },
+  "SPECIES_MR_MIME": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "A troca acontece uma vez só, e ele não aparece selvagem. Para ter mais, cruze o seu com um Ditto, no pós-game."
+    }
+   ]
+  },
+  "SPECIES_LICKITUNG": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "A troca acontece uma vez só, e ele não aparece selvagem. O NPC pede um Slowbro. Para ter mais, cruze o seu com um Ditto, no pós-game."
+    }
+   ]
+  },
+  "SPECIES_JYNX": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "A troca acontece uma vez só, e ele não aparece selvagem. Para ter mais, cruze o seu com um Ditto, no pós-game."
+    }
+   ]
+  },
+  "SPECIES_MAGIKARP": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "O do Pokémon Center da Route 4 custa 500 e serve só para quem quer um Gyarados cedo. Com qualquer vara ele é comum."
+    }
+   ]
+  },
+  "SPECIES_DUNSPARCE": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "É o único Pokémon de outra região que dá para capturar antes da Elite Four. Fica em Three Isle Port, com o Tri-Pass."
+    }
+   ]
+  },
+  "SPECIES_DITTO": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "É o par que serve para quase todos no Day Care de Four Island."
+    }
+   ]
+  },
+  "SPECIES_NIDORINA": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só na Safari Zone. Lá não há batalha: você usa Safari Balls, isca e pedras, e ele pode fugir a cada turno. A entrada custa 500 e dá 30 bolas e 600 passos."
+    }
+   ]
+  },
+  "SPECIES_NIDORINO": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só na Safari Zone. Lá não há batalha: você usa Safari Balls, isca e pedras, e ele pode fugir a cada turno. A entrada custa 500 e dá 30 bolas e 600 passos."
+    }
+   ]
+  },
+  "SPECIES_RHYHORN": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só na Safari Zone. Lá não há batalha: você usa Safari Balls, isca e pedras, e ele pode fugir a cada turno. A entrada custa 500 e dá 30 bolas e 600 passos."
+    }
+   ]
+  },
+  "SPECIES_CHANSEY": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só na Safari Zone. Lá não há batalha: você usa Safari Balls, isca e pedras, e ele pode fugir a cada turno. A entrada custa 500 e dá 30 bolas e 600 passos."
+    }
+   ]
+  },
+  "SPECIES_KANGASKHAN": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só na Safari Zone. Lá não há batalha: você usa Safari Balls, isca e pedras, e ele pode fugir a cada turno. A entrada custa 500 e dá 30 bolas e 600 passos."
+    }
+   ]
+  },
+  "SPECIES_TAUROS": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só na Safari Zone. Lá não há batalha: você usa Safari Balls, isca e pedras, e ele pode fugir a cada turno. A entrada custa 500 e dá 30 bolas e 600 passos."
+    }
+   ]
+  },
+  "SPECIES_DRATINI": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só na Safari Zone. Lá não há batalha: você usa Safari Balls, isca e pedras, e ele pode fugir a cada turno. A entrada custa 500 e dá 30 bolas e 600 passos."
+    }
+   ]
+  },
+  "SPECIES_DRAGONAIR": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só na Safari Zone. Lá não há batalha: você usa Safari Balls, isca e pedras, e ele pode fugir a cada turno. A entrada custa 500 e dá 30 bolas e 600 passos."
+    }
+   ]
+  },
+  "SPECIES_PINSIR": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só na Safari Zone. Lá não há batalha: você usa Safari Balls, isca e pedras, e ele pode fugir a cada turno. A entrada custa 500 e dá 30 bolas e 600 passos."
+    }
+   ]
+  },
+  "SPECIES_TYROGUE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só nasce de ovo. Hitmonlee e Hitmonchan são sempre machos, então o par precisa ser um Ditto."
+    }
+   ],
+   "passos": [
+    "Deixe no Day Care de Four Island o seu Hitmonlee ou Hitmonchan com um Ditto.",
+    "Pegue o ovo com o homem do Day Care e ande até chocar."
+   ]
+  },
+  "SPECIES_HITMONTOP": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "O Tyrogue vira Hitmontop se tiver Attack e Defense iguais ao chegar no Nv. 20."
+    }
+   ]
+  },
+  "SPECIES_WYNAUT": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só nasce de ovo, e um dos pais precisa segurar Lax Incense. Sem o item, o ovo vira Wobbuffet."
+    }
+   ],
+   "passos": [
+    "Pegue a Lax Incense.",
+    "Deixe no Day Care de Four Island uma fêmea de Wobbuffet com um par compatível, ou Wobbuffet com um Ditto. Um dos dois precisa segurar a Lax Incense.",
+    "Pegue o ovo com o homem do Day Care e ande até chocar."
+   ],
+   "itens": [
+    "ITEM_LAX_INCENSE"
+   ]
+  },
+  "SPECIES_SMOOCHUM": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só nasce de ovo. Jynx é sempre fêmea."
+    }
+   ]
+  },
+  "SPECIES_AZURILL": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só nasce de ovo, e um dos pais precisa segurar Sea Incense. Sem o item, o ovo vira Marill."
+    }
+   ],
+   "passos": [
+    "Pegue a Sea Incense.",
+    "Deixe no Day Care de Four Island uma fêmea de Marill ou Azumarill com um par compatível, ou um deles com um Ditto. Um dos dois precisa segurar a Sea Incense.",
+    "Pegue o ovo com o homem do Day Care e ande até chocar."
+   ],
+   "itens": [
+    "ITEM_SEA_INCENSE"
+   ]
+  }
+ },
+ "itens": {},
+ "secoes": {
+  "regional": {
+   "titulo": "Pokédex de Kanto",
+   "texto": "Os da Pokédex de Kanto que dá para ter no LeafGreen. Os que não saem na história levam uma etiqueta."
+  },
+  "historia": {
+   "titulo": "Outras regiões, durante a história",
+   "texto": "Dá para capturar antes da Elite Four."
+  },
+  "posgame": {
+   "titulo": "Pós-game",
+   "texto": "Só dá para ter depois da Elite Four. Quase todos pedem o National Dex: tenha 60 Pokémon capturados, já tenha ido à One Island e fale com o Professor Oak."
+  }
+ },
+ "areas": [
+  [
+   "^MAP_SSANNE",
+   "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
+  ],
+  [
+   "^MAP_CERULEAN_CAVE",
+   "Só no pós-game: o guarda sai depois que você entrega o Ruby e o Sapphire ao Celio, na One Island."
+  ],
+  [
+   "^MAP_POKEMON_TOWER_[3-7]F",
+   "Sem o Silph Scope, os Pokémon selvagens aparecem como fantasmas e não dá para capturar. Ele está no Rocket Hideout, em Celadon City."
+  ],
+  [
+   "^MAP_POKEMON_MANSION",
+   "Os interruptores nas estátuas abrem e fecham as portas."
+  ],
+  [
+   "^MAP_ROCKET_HIDEOUT",
+   "A entrada fica atrás do pôster do Game Corner de Celadon City. O elevador pede a Lift Key."
+  ],
+  [
+   "^MAP_SILPH_CO",
+   "As portas pedem a Card Key, que fica no 5F. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
+  ],
+  [
+   "^MAP_SAFARI_ZONE",
+   "A entrada custa 500 e dá 30 Safari Balls e 600 passos. Acabou um dos dois, a visita termina."
+  ],
+  [
+   "^MAP_SEAFOAM_ISLANDS_B[34]F",
+   "A correnteza só para quando você empurra as pedras certas pelos buracos dos andares de cima."
+  ],
+  [
+   "^MAP_VIRIDIAN_CITY_GYM",
+   "Só abre com as outras 7 insígnias."
+  ],
+  [
+   "^MAP_CINNABAR_ISLAND_GYM",
+   "A porta pede a Secret Key, do B1F da Pokémon Mansion. Acerte as perguntas ou vença os treinadores para abrir o caminho."
+  ],
+  [
+   "^MAP_MT_EMBER_RUBY_PATH",
+   "Só no pós-game: Celio pede o Ruby depois que você tem o National Dex."
+  ],
+  [
+   "^MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+   "A porta pede duas senhas: a primeira você ouve dos Rockets no Mt. Ember, a segunda o ladrão da Sapphire conta na Dotted Hole. Com a segunda aprendida, a porta abre."
+  ],
+  [
+   "^MAP_SIX_ISLAND_DOTTED_HOLE",
+   "Use Cut na porta da ruína. O buraco errado leva de volta ao 1F. O certo é o de cima no B1F, o da esquerda no B2F, o da direita no B3F e o de baixo no B4F."
+  ],
+  [
+   "^MAP_FIVE_ISLAND_LOST_CAVE",
+   "A saída errada leva de volta ao Room 1. Caminho certo a partir dele: direita, cima, baixo, baixo, direita, esquerda, baixo, direita, cima. Desvios para os itens: no Room 2, baixo; no Room 4, cima; no Room 6, direita; no Room 8, esquerda."
+  ],
+  [
+   "^MAP_SEVEN_ISLAND_SEVAULT_CANYON_TANOBY_KEY",
+   "Empurre as sete pedras para cima dos sete botões. Isso faz os Unown aparecerem em Tanoby Ruins."
+  ],
+  [
+   "^MAP_SIX_ISLAND_ALTERING_CAVE",
+   "Na prática só aparece Zubat. Os outros Pokémon dependiam de uma distribuição por evento."
+  ],
+  [
+   "^MAP_BIRTH_ISLAND",
+   "Só com o AuroraTicket, item de evento."
+  ],
+  [
+   "^MAP_NAVEL_ROCK",
+   "Só com o MysticTicket, item de evento."
+  ],
+  [
+   "^MAP_(FOUR|FIVE|SIX|SEVEN)_ISLAND|^MAP_TRAINER_TOWER",
+   "Só no pós-game, com o Rainbow Pass, que o Celio dá em troca do Ruby."
+  ],
+  [
+   "^MAP_(ONE|TWO|THREE)_ISLAND|^MAP_MT_EMBER",
+   "Bill leva você às Sevii Islands depois da vitória sobre Blaine, em Cinnabar Island."
+  ]
+ ],
+ "requisitos": {
+  "Flash": "HM05, com a 1ª insígnia",
+  "Cut": "HM01, com a 2ª insígnia",
+  "Fly": "HM02, com a 3ª insígnia",
+  "Strength": "HM04, com a 4ª insígnia",
+  "Surf": "HM03, com a 5ª insígnia",
+  "Rock Smash": "HM06, com a 6ª insígnia",
+  "Waterfall": "HM07, com a 7ª insígnia",
+  "Poké Flute": "com Mr. Fuji, em Lavender Town",
+  "Tea": "com a senhora do prédio de Celadon City",
+  "Card Key": "no 5F da Silph Co.",
+  "Lift Key": "no B4F do Rocket Hideout",
+  "Silph Scope": "com Giovanni, no Rocket Hideout",
+  "Secret Key": "no B1F da Pokémon Mansion",
+  "Bicycle": "na Bike Shop de Cerulean City, com o Bike Voucher",
+  "Tri-Pass": "com Celio, depois de vencer Blaine",
+  "Rainbow Pass": "com Celio, em troca do Ruby, no pós-game",
+  "Volcano Badge": "vença Blaine, em Cinnabar Island",
+  "AuroraTicket": "item de evento",
+  "MysticTicket": "item de evento",
+  "Interruptores": "aperte os das estátuas da Pokémon Mansion"
+ }
+}

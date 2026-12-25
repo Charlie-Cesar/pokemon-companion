@@ -1,0 +1,707 @@
+{
+ "marcadores": {
+  "FLAG_ITEM_ROUTE_102_POTION": "Fica no canto inferior esquerdo da rota. Vindo de Petalburg City, siga para a direita e desça pela abertura à esquerda dos degraus. A Potion está no fundo dessa área, encostada nas árvores da direita.",
+  "BERRY_TREE_ROUTE_102_ORAN": "No alto da rota, quase no meio, no canteiro de terra. É o pé da esquerda. Suba pela passagem entre os degraus.",
+  "BERRY_TREE_ROUTE_102_PECHA": "No alto da rota, quase no meio, no canteiro de terra. É o pé da direita, ao lado do de Oran Berry.",
+  "NPC_PETALBURG_CITY_WALLYS_HOUSE_HM_SURF": "O pai do Wally entrega depois que você vence Norman, o líder de Petalburg City.",
+  "NPC_PETALBURG_CITY_GYM_ENIGMA_BERRY": "Norman só entrega se o jogo tiver uma Enigma Berry de evento (e-Reader). Sem isso, não dá para pegar.",
+  "NPC_ROUTE101_TREECKO": "Escolha um dos três na bolsa do Professor Birch, no começo do jogo.",
+  "NPC_ROUTE101_TORCHIC": "Escolha um dos três na bolsa do Professor Birch, no começo do jogo.",
+  "NPC_ROUTE101_MUDKIP": "Escolha um dos três na bolsa do Professor Birch, no começo do jogo.",
+  "NPC_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB_POKE_BALL": "Seu rival entrega as Poké Balls depois que você recebe a Pokédex.",
+  "NPC_ROUTE104_WHITE_HERB": "A florista só aparece depois que você conhece a dona da Pretty Petal Flower Shop e tem a 3ª insígnia.",
+  "NPC_ROUTE116_REPEAT_BALL": "Quem entrega é um funcionário da Devon, depois do resgate dos Devon Goods.",
+  "NPC_ROUTE109_SEASHORE_HOUSE_SODA_POP": "Vença os treinadores da Seashore House. O dono entrega 6 Soda Pops.",
+  "NPC_RUSTBORO_CITY_DEVON_CORP_3F_LETTER": "Mr. Stone entrega depois que você recupera os Devon Goods.",
+  "NPC_RUSTBORO_CITY_DEVON_CORP_3F_EXP_SHARE": "Entregue a Letter ao Steven, na Granite Cave, e volte para falar com Mr. Stone.",
+  "NPC_RUSTURF_TUNNEL_HM_STRENGTH": "Quebre as pedras do túnel com Rock Smash para abrir a passagem até a Wanda. O namorado dela entrega a HM.",
+  "NPC_MAUVILLE_CITY_BASEMENT_KEY": "Wattson entrega depois que você vence Norman em Petalburg City.",
+  "NPC_MAUVILLE_CITY_TM_THUNDERBOLT": "Pegue a Basement Key com Wattson, desligue o gerador de New Mauville e volte para falar com ele.",
+  "NPC_MAUVILLE_CITY_HOUSE2_COIN_CASE": "Troque por uma Harbor Mail. A Harbor Mail é vendida no Poké Mart de Slateport City.",
+  "NPC_MAUVILLE_CITY_BIKE_SHOP_MACH_BIKE": "Rydel dá uma das duas bicicletas. Você pode voltar e trocar quando quiser.",
+  "NPC_MAUVILLE_CITY_BIKE_SHOP_ACRO_BIKE": "Rydel dá uma das duas bicicletas. Você pode voltar e trocar quando quiser.",
+  "NPC_ROUTE111_WINSTRATE_FAMILYS_HOUSE_MACHO_BRACE": "Vença os quatro Winstrate, um atrás do outro.",
+  "NPC_LAVARIDGE_TOWN_GO_GOGGLES": "Seu rival entrega na saída do ginásio, depois que você vence Flannery.",
+  "NPC_FALLARBOR_TOWN_COZMOS_HOUSE_TM_RETURN": "Troque pela Meteorite, que fica em Mt. Chimney depois que você vence o Team Magma lá.",
+  "NPC_MT_CHIMNEY_METEORITE": "Examine a máquina depois de vencer o Team Magma no alto da montanha.",
+  "NPC_FORTREE_CITY_HOUSE4_MENTAL_HERB": "Fale com o menino do Wingull. Encontre o Wingull em Mossdeep City (House 2) e volte aqui.",
+  "NPC_ROUTE119_HM_FLY": "Seu rival entrega depois que você o vence nesta rota.",
+  "NPC_ROUTE119_WEATHER_INSTITUTE_2F_CASTFORM": "Expulse o Team Aqua do instituto. O Castform vem no Nv. 25, segurando Mystic Water. Deixe uma vaga na equipe ou no PC.",
+  "NPC_ROUTE120_DEVON_SCOPE": "Steven espera na ponte. Aceite ajudar com o Kecleon invisível e ele entrega o Devon Scope.",
+  "NPC_ROUTE120_KECLEON_6": "É o Kecleon invisível da ponte. Fale com Steven para começar a batalha.",
+  "NPC_ROUTE120_SORTEIO": "Uma vez por dia. A berry depende do último número do seu Trainer ID: 0 ou 5 dá Figy; 1 ou 6, Wiki; 2 ou 7, Mago; 3 ou 8, Aguav; 4 ou 9, Iapapa.",
+  "NPC_ROUTE114_SORTEIO": "Uma berry sorteada por dia.",
+  "NPC_LILYCOVE_CITY_SORTEIO": "Uma berry sorteada por dia.",
+  "NPC_ROUTE104_PRETTY_PETAL_FLOWER_SHOP_SORTEIO": "Uma berry sorteada por dia.",
+  "NPC_ROUTE111_RAZZ_BERRY": "Dá uma por dia.",
+  "NPC_SOOTOPOLIS_CITY_SORTEIO": "Kiri dá duas berries sorteadas por dia.",
+  "NPC_ROUTE123_BERRY_MASTERS_HOUSE_SORTEIO": "O Berry Master dá duas berries sorteadas por dia.",
+  "NPC_LILYCOVE_CITY_DEPARTMENT_STORE_1F_SORTEIO": "Loteria, uma vez por dia. O número sorteado é comparado com o Trainer ID dos seus Pokémon: 2 finais iguais dão PP Up; 3, Exp. Share; 4, Max Revive; todos os 5, Master Ball.",
+  "NPC_LILYCOVE_CITY_POKEMON_CENTER_1F_SORTEIO": "Quem fica aqui muda de um jogo salvo para outro: Quiz Lady, Favor Lady ou Contest Lady. O prêmio depende dela.",
+  "NPC_LILYCOVE_CITY_CONTEST_LOBBY_LUXURY_BALL": "Vença um concurso Master Rank com um Pokémon que já tenha a fita dessa categoria.",
+  "NPC_LILYCOVE_CITY_CONTEST_LOBBY_PECHA_BERRY": "Quem cuida do Berry Blender dá uma por dia, se você chegar sem nenhuma berry.",
+  "NPC_LILYCOVE_CITY_CONTEST_LOBBY_PECHA_BERRY_2": "É a mesma berry diária, em outro Berry Blender: vale uma por dia no total.",
+  "NPC_MOSSDEEP_CITY_STEVENS_HOUSE_HM_DIVE": "Steven entrega depois que vocês dois expulsam o Team Magma do Space Center.",
+  "NPC_MOSSDEEP_CITY_STEVENS_HOUSE_BELDUM": "Depois da Elite Four, vá à casa do Steven. A Poké Ball na mesa traz o Beldum no Nv. 5.",
+  "NPC_MT_PYRE_SUMMIT_MAGMA_EMBLEM": "O casal de idosos entrega depois que você enfrenta o Team Aqua aqui em cima. O emblema abre o Magma Hideout, na Jagged Pass.",
+  "NPC_SOOTOPOLIS_CITY_HM_WATERFALL": "Wallace entrega depois que Rayquaza acalma Groudon e Kyogre.",
+  "NPC_SOOTOPOLIS_CITY_LOTAD_AND_SEEDOT_HOUSE_ELIXIR": "Mostre um Lotad maior que o recorde do irmão.",
+  "NPC_SOOTOPOLIS_CITY_LOTAD_AND_SEEDOT_HOUSE_ELIXIR_2": "Mostre um Seedot maior que o recorde do irmão.",
+  "NPC_SLATEPORT_CITY_HARBOR_DEEP_SEA_TOOTH": "Entregue o Scanner do Abandoned Ship ao Captain Stern e escolha entre Deep Sea Tooth e Deep Sea Scale. Só dá para ficar com um.",
+  "NPC_SLATEPORT_CITY_HARBOR_DEEP_SEA_SCALE": "Entregue o Scanner do Abandoned Ship ao Captain Stern e escolha entre Deep Sea Tooth e Deep Sea Scale. Só dá para ficar com um.",
+  "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_SOOTHE_BELL": "Fale com ela tendo na frente da equipe um Pokémon com amizade 150 ou mais.",
+  "NPC_PACIFIDLOG_TOWN_HOUSE2_TM_RETURN": "Uma vez por semana, com um Pokémon de amizade 150 ou mais na frente da equipe.",
+  "NPC_PACIFIDLOG_TOWN_HOUSE2_TM_FRUSTRATION": "Uma vez por semana, com um Pokémon de amizade menor que 50 na frente da equipe.",
+  "NPC_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM_SHELL_BELL": "Leve 4 Shoal Salt e 4 Shoal Shell. Ele monta quantas você quiser.",
+  "NPC_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F_AMULET_COIN": "Fale com sua mãe depois de vencer Norman. Vale se você joga com o Brendan.",
+  "NPC_LITTLEROOT_TOWN_MAYS_HOUSE_1F_AMULET_COIN": "Fale com sua mãe depois de vencer Norman. Vale se você joga com a May.",
+  "NPC_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F_SS_TICKET": "Norman entrega em casa depois da Elite Four. Se você joga com a May, é na casa dela.",
+  "NPC_BATTLE_FRONTIER_SCOTTS_HOUSE_LANSAT_BERRY": "Scott entrega quando você tem todos os símbolos de prata da Battle Frontier.",
+  "NPC_BATTLE_FRONTIER_SCOTTS_HOUSE_STARF_BERRY": "Scott entrega quando você tem todos os símbolos de ouro da Battle Frontier.",
+  "NPC_BATTLE_FRONTIER_OUTSIDE_EAST_SUDOWOODO": "Parece uma árvore. Use o Wailmer Pail nele para começar a batalha. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_RUSTBORO_CITY_DEVON_CORP_2F_LILEEP": "Entregue a Root Fossil ao cientista, saia do andar e volte.",
+  "NPC_RUSTBORO_CITY_DEVON_CORP_2F_ANORITH": "Entregue a Claw Fossil ao cientista, saia do andar e volte.",
+  "NPC_MIRAGE_TOWER_4F_ROOT_FOSSIL": "No topo da torre você escolhe um dos dois fósseis e a torre desmorona. O outro fica para o pós-game, no Desert Underpass.",
+  "NPC_MIRAGE_TOWER_4F_CLAW_FOSSIL": "No topo da torre você escolhe um dos dois fósseis e a torre desmorona. O outro fica para o pós-game, no Desert Underpass.",
+  "NPC_DESERT_UNDERPASS_ROOT_FOSSIL": "Aqui aparece o fóssil que você não escolheu na Mirage Tower.",
+  "NPC_DESERT_UNDERPASS_CLAW_FOSSIL": "Aqui aparece o fóssil que você não escolheu na Mirage Tower.",
+  "NPC_DESERT_RUINS_REGIROCK": "Abra antes as três ruínas na Sealed Chamber. Leia o braille do fundo, ande 2 para a esquerda e 2 para baixo e use Rock Smash. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_ISLAND_CAVE_REGICE": "Abra antes as três ruínas na Sealed Chamber. Leia o braille do fundo e dê uma volta inteira na sala, colado na parede, até voltar à mensagem. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_ANCIENT_TOMB_REGISTEEL": "Abra antes as três ruínas na Sealed Chamber. Leia o braille do fundo, vá para o meio da sala e use Flash. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_SKY_PILLAR_TOP_RAYQUAZA": "Na primeira subida, durante a crise de Sootopolis City, Rayquaza só acorda e vai embora. Volte depois para enfrentá-lo no topo, no Nv. 70. Nessa volta o piso rachado exige a Mach Bike. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_MARINE_CAVE_END_KYOGRE": "Depois da Elite Four, fale com o cientista no 2º andar do Weather Institute (Route 119). Quando ele falar de chuva forte, vá à rota indicada (105, 125, 127 ou 129), ache o trecho escuro da água e use Dive. A caverna muda de lugar.",
+  "NPC_TERRA_CAVE_END_GROUDON": "Depois da Elite Four, fale com o cientista no 2º andar do Weather Institute (Route 119). Quando ele falar de sol forte, procure a entrada da caverna na rota indicada (114, 115, 116 ou 118). Ela muda de lugar.",
+  "NPC_SOUTHERN_ISLAND_INTERIOR_LATIAS": "Só com o Eon Ticket. Aparece aqui a espécie que você não escolheu na TV, no Nv. 50, segurando Soul Dew.",
+  "NPC_SOUTHERN_ISLAND_INTERIOR_LATIOS": "Só com o Eon Ticket. Aparece aqui a espécie que você não escolheu na TV, no Nv. 50, segurando Soul Dew.",
+  "NPC_FARAWAY_ISLAND_INTERIOR_MEW": "Só com o Old Sea Map. Siga a grama que se mexe até encurralar o Mew.",
+  "NPC_BIRTH_ISLAND_EXTERIOR_DEOXYS": "Só com o Aurora Ticket. Chegue ao triângulo pelo caminho mais curto a cada vez que ele muda de lugar.",
+  "NPC_NAVEL_ROCK_TOP_HO_OH": "Só com o Mystic Ticket. No alto da ilha.",
+  "NPC_NAVEL_ROCK_BOTTOM_LUGIA": "Só com o Mystic Ticket. No fundo da ilha.",
+  "NPC_FORTREE_CITY_HOUSE1_PLUSLE": "Entregue um Volbeat e receba um Plusle.",
+  "NPC_RUSTBORO_CITY_HOUSE1_SEEDOT": "Entregue um Ralts e receba um Seedot.",
+  "NPC_PACIFIDLOG_TOWN_HOUSE3_HORSEA": "Entregue um Bagon e receba um Horsea.",
+  "NPC_BATTLE_FRONTIER_LOUNGE6_MEOWTH": "Entregue um Skitty e receba um Meowth.",
+  "FLAG_ITEM_ABANDONED_SHIP_CAPTAINS_OFFICE_STORAGE_KEY": "No chão do Captain's Office. Abre o depósito do B1F, onde está a TM Ice Beam.",
+  "FLAG_ITEM_ABANDONED_SHIP_ROOMS_B1F_TM_ICE_BEAM": "A porta só abre com a Storage Key, que fica no Captain's Office.",
+  "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_1_TM_RAIN_DANCE": "No Room 1, que abre com a Room 1 Key.",
+  "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_2_SCANNER": "No Room 2, que abre com a Room 2 Key. Leve ao Captain Stern, em Slateport City, para trocar por um item.",
+  "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_3_WATER_STONE": "No Room 3, que já está aberto.",
+  "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_6_LUXURY_BALL": "No Room 6, que abre com a Room 6 Key.",
+  "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_1_KEY": "Escondida no Room 3, que já está aberto.",
+  "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_2_KEY": "Escondida no Room 5, que já está aberto.",
+  "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_4_KEY": "Escondida no Room 1. Abra antes com a Room 1 Key.",
+  "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_6_KEY": "Escondida no Room 4. Abra antes com a Room 4 Key.",
+  "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_RED_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Cool em 200 ou mais. Pokéblocks aumentam esse valor.",
+  "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_BLUE_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Beauty em 200 ou mais. Pokéblocks aumentam esse valor.",
+  "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_PINK_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Cute em 200 ou mais. Pokéblocks aumentam esse valor.",
+  "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_GREEN_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Smart em 200 ou mais. Pokéblocks aumentam esse valor.",
+  "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_YELLOW_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Tough em 200 ou mais. Pokéblocks aumentam esse valor.",
+  "NPC_ROUTE110_TRICK_HOUSE_END_RARE_CANDY": "Prêmio do 1º labirinto da Trick House.",
+  "NPC_ROUTE110_TRICK_HOUSE_END_TIMER_BALL": "Prêmio do 2º labirinto da Trick House. Ele abre com a 3ª insígnia.",
+  "NPC_ROUTE110_TRICK_HOUSE_END_HARD_STONE": "Prêmio do 3º labirinto da Trick House. Ele abre com a 4ª insígnia.",
+  "NPC_ROUTE110_TRICK_HOUSE_END_SMOKE_BALL": "Prêmio do 4º labirinto da Trick House. Ele abre com a 5ª insígnia.",
+  "NPC_ROUTE110_TRICK_HOUSE_END_TM_TAUNT": "Prêmio do 5º labirinto da Trick House. Ele abre com a 6ª insígnia.",
+  "NPC_ROUTE110_TRICK_HOUSE_END_MAGNET": "Prêmio do 6º labirinto da Trick House. Ele abre com a 7ª insígnia.",
+  "NPC_ROUTE110_TRICK_HOUSE_END_PP_MAX": "Prêmio do 7º labirinto da Trick House. Ele abre com a 8ª insígnia.",
+  "NPC_ROUTE113_GLASS_WORKSHOP_BLUE_FLUTE": "Troque por 250 passos de cinza, juntados na grama da Route 113 com a Soot Sack.",
+  "NPC_ROUTE113_GLASS_WORKSHOP_YELLOW_FLUTE": "Troque por 500 passos de cinza, juntados na grama da Route 113 com a Soot Sack.",
+  "NPC_ROUTE113_GLASS_WORKSHOP_RED_FLUTE": "Troque por 500 passos de cinza, juntados na grama da Route 113 com a Soot Sack.",
+  "NPC_ROUTE113_GLASS_WORKSHOP_WHITE_FLUTE": "Troque por 1000 passos de cinza, juntados na grama da Route 113 com a Soot Sack.",
+  "NPC_ROUTE113_GLASS_WORKSHOP_BLACK_FLUTE": "Troque por 1000 passos de cinza, juntados na grama da Route 113 com a Soot Sack.",
+  "NPC_ROUTE113_GLASS_WORKSHOP_SOOT_SACK": "Fale com o dono. Com ela, andar na grama da Route 113 junta cinza para trocar por flautas.",
+  "NPC_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE_FIRE_STONE": "Troque por um Red Shard. Pode repetir.",
+  "NPC_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE_THUNDER_STONE": "Troque por um Yellow Shard. Pode repetir.",
+  "NPC_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE_WATER_STONE": "Troque por um Blue Shard. Pode repetir.",
+  "NPC_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE_LEAF_STONE": "Troque por um Green Shard. Pode repetir.",
+  "NPC_MAUVILLE_CITY_GAME_CORNER_TM_DOUBLE_TEAM": "Prêmio de 1500 moedas. Pode repetir.",
+  "NPC_MAUVILLE_CITY_GAME_CORNER_TM_PSYCHIC": "Prêmio de 3500 moedas. Pode repetir.",
+  "NPC_MAUVILLE_CITY_GAME_CORNER_TM_FLAMETHROWER": "Prêmio de 4000 moedas. Pode repetir.",
+  "NPC_MAUVILLE_CITY_GAME_CORNER_TM_THUNDERBOLT": "Prêmio de 4000 moedas. Pode repetir.",
+  "NPC_MAUVILLE_CITY_GAME_CORNER_TM_ICE_BEAM": "Prêmio de 4000 moedas. Pode repetir.",
+  "NPC_ROUTE123_BERRY_MASTERS_HOUSE_SPELON_BERRY": "Diga \"GREAT BATTLE\" para a esposa do Berry Master. Só uma frase por dia.",
+  "NPC_ROUTE123_BERRY_MASTERS_HOUSE_PAMTRE_BERRY": "Diga \"CHALLENGE CONTEST\" para a esposa do Berry Master. Só uma frase por dia.",
+  "NPC_ROUTE123_BERRY_MASTERS_HOUSE_WATMEL_BERRY": "Diga \"OVERWHELMING LATIAS\" para a esposa do Berry Master. Só uma frase por dia.",
+  "NPC_ROUTE123_BERRY_MASTERS_HOUSE_DURIN_BERRY": "Diga \"COOL LATIOS\" para a esposa do Berry Master. Só uma frase por dia.",
+  "NPC_ROUTE123_BERRY_MASTERS_HOUSE_BELUE_BERRY": "Diga \"SUPER HUSTLE\" para a esposa do Berry Master. Só uma frase por dia.",
+  "NPC_ROUTE123_BERRY_MASTERS_HOUSE_SORTEIO_2": "A esposa do Berry Master dá uma berry sorteada por dia, se você disser uma frase comum.",
+  "NPC_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB_CHIKORITA": "Escolha um dos três. Só aparece depois da Elite Four, quando você registra como capturados os 200 primeiros da Pokédex de Hoenn (Jirachi e Deoxys não contam).",
+  "NPC_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB_CYNDAQUIL": "Escolha um dos três. Só aparece depois da Elite Four, quando você registra como capturados os 200 primeiros da Pokédex de Hoenn (Jirachi e Deoxys não contam).",
+  "NPC_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB_TOTODILE": "Escolha um dos três. Só aparece depois da Elite Four, quando você registra como capturados os 200 primeiros da Pokédex de Hoenn (Jirachi e Deoxys não contam).",
+  "NPC_NEW_MAUVILLE_INSIDE_VOLTORB": "Parece um item no chão, mas é um Voltorb. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_NEW_MAUVILLE_INSIDE_VOLTORB_2": "Parece um item no chão, mas é um Voltorb. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_NEW_MAUVILLE_INSIDE_VOLTORB_3": "Parece um item no chão, mas é um Voltorb. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_AQUA_HIDEOUT_B1F_ELECTRODE": "Parece um item no chão, mas é um Electrode. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_AQUA_HIDEOUT_B1F_ELECTRODE_2": "Parece um item no chão, mas é um Electrode. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes.",
+  "NPC_ROUTE119_KECLEON": "Está invisível. Chegue perto e use o Devon Scope.",
+  "NPC_ROUTE119_KECLEON_2": "Está invisível. Chegue perto e use o Devon Scope.",
+  "NPC_ROUTE120_KECLEON": "Está invisível. Chegue perto e use o Devon Scope.",
+  "NPC_ROUTE120_KECLEON_2": "Está invisível. Chegue perto e use o Devon Scope.",
+  "NPC_ROUTE120_KECLEON_3": "Está invisível. Chegue perto e use o Devon Scope.",
+  "NPC_ROUTE120_KECLEON_4": "Está invisível. Chegue perto e use o Devon Scope.",
+  "NPC_ROUTE120_KECLEON_5": "Está invisível. Chegue perto e use o Devon Scope."
+ },
+ "pokemon": {
+  "SPECIES_WURMPLE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Você não escolhe a evolução: cada Wurmple já nasce destinado a virar Silcoon ou Cascoon, com 50% para cada. Capture mais de um."
+    }
+   ]
+  },
+  "SPECIES_SILCOON": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só metade dos Wurmple vira Silcoon, e não dá para ver qual será antes de evoluir."
+    }
+   ]
+  },
+  "SPECIES_CASCOON": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só metade dos Wurmple vira Cascoon, e não dá para ver qual será antes de evoluir."
+    }
+   ]
+  },
+  "SPECIES_RALTS": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "É raro (4%) e não aparece em nenhuma outra área do Emerald. Vale insistir na grama da Route 102."
+    }
+   ]
+  },
+  "SPECIES_SEEDOT": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "Selvagem é muito raro: 1% em todas as áreas onde aparece. A troca com o NPC de Rustboro City costuma ser o caminho mais prático."
+    },
+    {
+     "tipo": "atencao",
+     "texto": "A troca dentro do jogo pede um Ralts. Se você quer ficar com o seu, capture outro antes."
+    },
+    {
+     "tipo": "info",
+     "texto": "Depois da Elite Four, a TV pode anunciar um surto: ele passa a aparecer em grande quantidade por alguns dias em Route 102, Route 117 ou Route 120. É raro (0,5% de chance cada vez que a programação muda)."
+    }
+   ]
+  },
+  "SPECIES_AZURILL": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não aparece selvagem no Emerald. Só nasce de ovo, e um dos pais precisa segurar Sea Incense. Sem o item, o ovo vira Marill."
+    }
+   ],
+   "passos": [
+    "Pegue a Sea Incense.",
+    "Deixe no Day Care um casal compatível com uma fêmea de Marill ou Azumarill, com um dos dois segurando a Sea Incense. Um Ditto também serve de par, mas no Emerald ele só aparece no pós-game.",
+    "Pegue o ovo com o homem do Day Care e ande até chocar."
+   ],
+   "itens": [
+    "ITEM_SEA_INCENSE"
+   ]
+  },
+  "SPECIES_TREECKO": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: você leva um dos três iniciais de Hoenn. Os outros dois só vêm por troca."
+    },
+    {
+     "tipo": "info",
+     "texto": "Para ter mais de um, cruze o seu com um Ditto no Day Care. Ditto só aparece no pós-game."
+    }
+   ]
+  },
+  "SPECIES_TORCHIC": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: você leva um dos três iniciais de Hoenn. Os outros dois só vêm por troca."
+    },
+    {
+     "tipo": "info",
+     "texto": "Para ter mais de um, cruze o seu com um Ditto no Day Care. Ditto só aparece no pós-game."
+    }
+   ]
+  },
+  "SPECIES_MUDKIP": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: você leva um dos três iniciais de Hoenn. Os outros dois só vêm por troca."
+    },
+    {
+     "tipo": "info",
+     "texto": "Para ter mais de um, cruze o seu com um Ditto no Day Care. Ditto só aparece no pós-game."
+    }
+   ]
+  },
+  "SPECIES_CHIKORITA": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: o Professor Birch dá um dos três iniciais de Johto. Os outros dois só vêm por troca."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Só libera com os 200 primeiros da Pokédex de Hoenn registrados como capturados. Como oito deles não existem no Emerald, você vai precisar de troca."
+    }
+   ]
+  },
+  "SPECIES_CYNDAQUIL": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: o Professor Birch dá um dos três iniciais de Johto. Os outros dois só vêm por troca."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Só libera com os 200 primeiros da Pokédex de Hoenn registrados como capturados. Como oito deles não existem no Emerald, você vai precisar de troca."
+    }
+   ]
+  },
+  "SPECIES_TOTODILE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: o Professor Birch dá um dos três iniciais de Johto. Os outros dois só vêm por troca."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Só libera com os 200 primeiros da Pokédex de Hoenn registrados como capturados. Como oito deles não existem no Emerald, você vai precisar de troca."
+    }
+   ]
+  },
+  "SPECIES_LILEEP": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única na história: na Mirage Tower você pega um fóssil e perde o acesso à torre. O outro aparece no Desert Underpass, no pós-game."
+    }
+   ],
+   "itens": [
+    "ITEM_ROOT_FOSSIL"
+   ]
+  },
+  "SPECIES_ANORITH": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única na história: na Mirage Tower você pega um fóssil e perde o acesso à torre. O outro aparece no Desert Underpass, no pós-game."
+    }
+   ],
+   "itens": [
+    "ITEM_CLAW_FOSSIL"
+   ]
+  },
+  "SPECIES_CASTFORM": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Você recebe um só. Para ter outro, use o Day Care com Ditto, no pós-game."
+    }
+   ]
+  },
+  "SPECIES_KECLEON": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Os que ficam no caminho são invisíveis: use o Devon Scope. Também aparece na grama, mas é raro (1%)."
+    },
+    {
+     "tipo": "info",
+     "texto": "O Kecleon que tampa o ginásio de Fortree City foge quando você usa o Devon Scope. Esse não dá para capturar."
+    }
+   ]
+  },
+  "SPECIES_FEEBAS": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só morde em 6 casas de água da Route 119. Elas são sorteadas e mudam quando muda a frase da moda em Dewford Town. Na casa certa, a chance é de 50% com qualquer vara."
+    }
+   ],
+   "passos": [
+    "Pesque três ou quatro vezes em cada casa de água da Route 119. Quando um Feebas morder, fique nela: todos os outros saem dali.",
+    "Não mude a frase da moda em Dewford Town enquanto procura."
+   ]
+  },
+  "SPECIES_MILOTIC": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Feebas só evolui com Beauty em 170 ou mais. Dê Pokéblocks azuis (sabor seco) de boa qualidade e depois suba um nível."
+    },
+    {
+     "tipo": "atencao",
+     "texto": "Cada Pokémon tem um limite de Pokéblocks. Se você encher Feebas com blocos fracos, ele pode não chegar a 170."
+    }
+   ]
+  },
+  "SPECIES_NINCADA": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "Ao evoluir no Nv. 20, deixe uma vaga na equipe para ganhar também um Shedinja."
+    }
+   ]
+  },
+  "SPECIES_SHEDINJA": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Aparece quando Nincada evolui para Ninjask e há uma vaga na equipe."
+    }
+   ]
+  },
+  "SPECIES_WYNAUT": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "O ovo de Lavaridge Town é um só. Deixe uma vaga na equipe para recebê-lo."
+    }
+   ]
+  },
+  "SPECIES_VOLTORB": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "Os três de New Mauville no chão são encontros únicos, mas ele também aparece selvagem lá."
+    }
+   ]
+  },
+  "SPECIES_ELECTRODE": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "Os dois do Aqua Hideout são encontros únicos."
+    }
+   ]
+  },
+  "SPECIES_REGIROCK": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Antes, resolva a Sealed Chamber: Dive na Route 134, Dig na primeira sala e, na segunda, Wailord na frente da equipe e Relicanth por último."
+    }
+   ]
+  },
+  "SPECIES_REGICE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Antes, resolva a Sealed Chamber: Dive na Route 134, Dig na primeira sala e, na segunda, Wailord na frente da equipe e Relicanth por último."
+    }
+   ]
+  },
+  "SPECIES_REGISTEEL": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Antes, resolva a Sealed Chamber: Dive na Route 134, Dig na primeira sala e, na segunda, Wailord na frente da equipe e Relicanth por último."
+    }
+   ]
+  },
+  "SPECIES_RAYQUAZA": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes."
+    },
+    {
+     "tipo": "info",
+     "texto": "Está no Nv. 70 e disponível antes da Elite Four."
+    }
+   ]
+  },
+  "SPECIES_KYOGRE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes. Se ele escapar, pergunte de novo ao cientista do Weather Institute."
+    }
+   ]
+  },
+  "SPECIES_GROUDON": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes. Se ele escapar, pergunte de novo ao cientista do Weather Institute."
+    }
+   ]
+  },
+  "SPECIES_LATIAS": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: depois da Elite Four, a TV da sua casa mostra um Pokémon e sua mãe pergunta a cor. Vermelho solta Latias; azul solta Latios. O outro só vem com o Eon Ticket ou por troca."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Vaga pelas rotas e foge no primeiro turno. Depois do primeiro encontro, a Pokédex mostra onde ele está. Se você derrotar, ele some de vez."
+    }
+   ]
+  },
+  "SPECIES_LATIOS": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: depois da Elite Four, a TV da sua casa mostra um Pokémon e sua mãe pergunta a cor. Vermelho solta Latias; azul solta Latios. O outro só vem com o Eon Ticket ou por troca."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Vaga pelas rotas e foge no primeiro turno. Depois do primeiro encontro, a Pokédex mostra onde ele está. Se você derrotar, ele some de vez."
+    }
+   ]
+  },
+  "SPECIES_BELDUM": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Você recebe um só, na casa do Steven. Para ter outro, use o Day Care com Ditto."
+    }
+   ]
+  },
+  "SPECIES_DEOXYS": {
+   "avisos": [
+    {
+     "tipo": "evento",
+     "texto": "Só por evento: precisa do Aurora Ticket, distribuído fora do jogo. Não dá para pegar jogando normalmente."
+    },
+    {
+     "tipo": "info",
+     "texto": "Se você derrotar sem capturar, ele volta depois que você vence a Elite Four de novo."
+    },
+    {
+     "tipo": "info",
+     "texto": "No Emerald ele aparece sempre na Speed Forme."
+    }
+   ]
+  },
+  "SPECIES_MEW": {
+   "avisos": [
+    {
+     "tipo": "evento",
+     "texto": "Só por evento: precisa do Old Sea Map, distribuído fora do jogo. Não dá para pegar jogando normalmente."
+    },
+    {
+     "tipo": "info",
+     "texto": "Se você derrotar sem capturar, ele volta depois que você vence a Elite Four de novo."
+    }
+   ]
+  },
+  "SPECIES_LUGIA": {
+   "avisos": [
+    {
+     "tipo": "evento",
+     "texto": "Só por evento: precisa do Mystic Ticket, distribuído fora do jogo. Não dá para pegar jogando normalmente."
+    },
+    {
+     "tipo": "info",
+     "texto": "Se você derrotar sem capturar, ele volta depois que você vence a Elite Four de novo."
+    }
+   ]
+  },
+  "SPECIES_HO_OH": {
+   "avisos": [
+    {
+     "tipo": "evento",
+     "texto": "Só por evento: precisa do Mystic Ticket, distribuído fora do jogo. Não dá para pegar jogando normalmente."
+    },
+    {
+     "tipo": "info",
+     "texto": "Se você derrotar sem capturar, ele volta depois que você vence a Elite Four de novo."
+    }
+   ]
+  },
+  "SPECIES_JIRACHI": {
+   "avisos": [
+    {
+     "tipo": "evento",
+     "texto": "Não está em nenhuma das três versões. Só vem por evento ou pelo disco bônus de Pokémon Colosseum, que o entrega para Ruby e Sapphire. Depois, passe para o Emerald por troca."
+    }
+   ]
+  },
+  "SPECIES_SUDOWOODO": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único. Se você derrotar, ele não volta. Se fugir da batalha, saia e entre de novo para tentar outra vez. Salve antes."
+    },
+    {
+     "tipo": "info",
+     "texto": "Use o Wailmer Pail na árvore que se mexe."
+    }
+   ]
+  },
+  "SPECIES_MEOWTH": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "A troca acontece uma vez só. Para ter mais, use o Day Care."
+    }
+   ]
+  },
+  "SPECIES_HORSEA": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "Além da troca, também aparece na pesca com a Super Rod."
+    }
+   ]
+  },
+  "SPECIES_SKITTY": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "Depois da Elite Four, a TV pode anunciar um surto: ele passa a aparecer em grande quantidade por alguns dias em Route 116. É raro."
+    }
+   ]
+  },
+  "SPECIES_NUZLEAF": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "Depois da Elite Four, a TV pode anunciar um surto: ele passa a aparecer em grande quantidade por alguns dias em Route 114. É raro."
+    }
+   ]
+  },
+  "SPECIES_SURSKIT": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "Exceção rara: se você fizer record mixing com alguém que joga Ruby ou Sapphire e estiver com um surto de Surskit na TV, ele pode passar para o seu jogo. O Emerald nunca cria esse surto sozinho."
+    }
+   ]
+  }
+ },
+ "itens": {
+  "ITEM_SCANNER": "Troque com o Captain Stern por Deep Sea Tooth ou Deep Sea Scale."
+ },
+ "secoes": {
+  "regional": {
+   "titulo": "Pokédex de Hoenn",
+   "texto": "Os 202 da Pokédex regional. Os que não dá para pegar na história do Emerald levam uma etiqueta."
+  },
+  "historia": {
+   "titulo": "Outras regiões, durante a história",
+   "vazia": "Nenhum. Tudo o que o Emerald tem de outras regiões só abre depois da Elite Four: a expansão da Safari Zone, a Battle Frontier e os iniciais de Johto, por exemplo."
+  },
+  "posgame": {
+   "titulo": "Pós-game",
+   "texto": "Só dá para ter depois da Elite Four."
+  }
+ },
+ "areas": [
+  [
+   "^MAP_MAGMA_HIDEOUT",
+   "A entrada, na Jagged Pass, só abre com o Magma Emblem, do alto de Mt. Pyre."
+  ],
+  [
+   "^MAP_AQUA_HIDEOUT",
+   "Os guardas só saem da frente depois que o Team Aqua rouba o submarino em Slateport City."
+  ],
+  [
+   "^MAP_NEW_MAUVILLE",
+   "Precisa da Basement Key, que Wattson dá em Mauville City depois da 5ª insígnia. Lá dentro, os interruptores no chão abrem e fecham as portas."
+  ],
+  [
+   "^MAP_SKY_PILLAR",
+   "A porta só abre durante a crise de Sootopolis City, quando Wallace chama você."
+  ],
+  [
+   "^MAP_MIRAGE_TOWER",
+   "A torre não está sempre visível: a cada visita ao deserto há 50% de chance. Ela some de vez depois que você pega um fóssil."
+  ],
+  [
+   "^MAP_SAFARI_ZONE_(NORTHEAST|SOUTHEAST)",
+   "Esta parte abre depois da Elite Four."
+  ],
+  [
+   "^MAP_(DESERT_UNDERPASS|ALTERING_CAVE|ARTISAN_CAVE|BATTLE_FRONTIER|TRAINER_HILL|SS_TIDAL|METEOR_FALLS_STEVENS_CAVE)",
+   "Só no pós-game."
+  ],
+  [
+   "^MAP_(MARINE|UNDERWATER_MARINE)_CAVE",
+   "Só no pós-game. A caverna muda de rota: pergunte ao cientista do Weather Institute."
+  ],
+  [
+   "^MAP_TERRA_CAVE",
+   "Só no pós-game. A caverna muda de rota: pergunte ao cientista do Weather Institute."
+  ],
+  [
+   "^MAP_SOUTHERN_ISLAND",
+   "Só com o Eon Ticket, item de evento."
+  ],
+  [
+   "^MAP_BIRTH_ISLAND",
+   "Só com o Aurora Ticket, item de evento."
+  ],
+  [
+   "^MAP_FARAWAY_ISLAND",
+   "Só com o Old Sea Map, item de evento."
+  ],
+  [
+   "^MAP_NAVEL_ROCK",
+   "Só com o Mystic Ticket, item de evento."
+  ],
+  [
+   "^MAP_SHOAL_CAVE",
+   "A maré muda pelo relógio do jogo. Baixa das 3h às 8h59 e das 15h às 20h59; alta no resto do dia. O sal e as conchas voltam todo dia."
+  ],
+  [
+   "^MAP_ROUTE130$",
+   "Mirage Island só aparece em alguns dias: depende de um número sorteado bater com o de um Pokémon da sua equipe. Nela há Wynaut e um pé de Liechi Berry."
+  ],
+  [
+   "^MAP_(DESERT_RUINS|ISLAND_CAVE|ANCIENT_TOMB)$",
+   "A entrada só aparece depois que você resolve a Sealed Chamber, no fundo da Route 134."
+  ],
+  [
+   "^MAP_SEALED_CHAMBER_OUTER",
+   "Leia o braille da parede do fundo e use Dig diante dela para abrir a próxima sala."
+  ],
+  [
+   "^MAP_SEALED_CHAMBER_INNER",
+   "Coloque Wailord na frente da equipe e Relicanth por último, e leia o braille do fundo. Isso abre as três ruínas dos Regis."
+  ],
+  [
+   "^MAP_ROUTE110_TRICK_HOUSE",
+   "Cada labirinto só abre quando você tem a insígnia que o Trick Master pede e termina o anterior."
+  ],
+  [
+   "^MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+   "Os Rooms 3 e 5 estão abertos. Os outros pedem a chave com o mesmo número."
+  ]
+ ],
+ "requisitos": {
+  "Cut": "HM01, com a 1ª insígnia",
+  "Flash": "HM05, com a 2ª insígnia",
+  "Rock Smash": "HM06, com a 3ª insígnia",
+  "Strength": "HM04, com a 4ª insígnia",
+  "Surf": "HM03, com a 5ª insígnia",
+  "Dive": "HM08, com a 7ª insígnia",
+  "Waterfall": "HM07, com a 8ª insígnia",
+  "Mach Bike": "bicicleta de Mauville City",
+  "Acro Bike": "bicicleta de Mauville City",
+  "Go-Goggles": "com seu rival, depois de Flannery",
+  "Devon Scope": "com Steven, na Route 120"
+ }
+}

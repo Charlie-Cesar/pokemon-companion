@@ -1,0 +1,4880 @@
+{
+ "ITEM_AMULET_COIN": {
+  "nome": "Amulet Coin",
+  "descricao": "An item to be held by a Pokémon. It doubles the battle money if the holding Pokémon takes part.",
+  "onde": [
+   {
+    "local": "Route 16 (North Entrance 2F)",
+    "mapa": "MAP_ROUTE16_NORTH_ENTRANCE_2F",
+    "marcador": "NPC_ROUTE16_NORTH_ENTRANCE_2F_AMULET_COIN",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "amulet_coin"
+ },
+ "ITEM_ANTIDOTE": {
+  "nome": "Antidote",
+  "descricao": "A spray-type medicine. It heals one Pokémon from a poisoning.",
+  "onde": [
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "FLAG_HIDE_MT_MOON_B2F_ANTIDOTE",
+    "como": ""
+   },
+   {
+    "local": "Underground Path (East West Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_EAST_WEST_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_EAST_WEST_TUNNEL_ANTIDOTE",
+    "como": "escondido"
+   },
+   {
+    "local": "Underground Path (North South Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL_ANTIDOTE",
+    "como": "escondido"
+   },
+   {
+    "local": "Viridian Forest",
+    "mapa": "MAP_VIRIDIAN_FOREST",
+    "marcador": "FLAG_HIDE_VIRIDIAN_FOREST_ANTIDOTE",
+    "como": ""
+   },
+   {
+    "local": "Viridian Forest",
+    "mapa": "MAP_VIRIDIAN_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_VIRIDIAN_FOREST_ANTIDOTE",
+    "como": "escondido"
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "antidote"
+ },
+ "ITEM_ASPEAR_BERRY": {
+  "nome": "Aspear Berry",
+  "descricao": "When held by a Pokémon, it will be used in battle for defrosting.",
+  "onde": [
+   {
+    "local": "Route 23",
+    "mapa": "MAP_ROUTE23",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE23_ASPEAR_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Water Path",
+    "mapa": "MAP_SIX_ISLAND_WATER_PATH",
+    "marcador": "FLAG_HIDDEN_ITEM_SIX_ISLAND_WATER_PATH_ASPEAR_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_ASPEAR_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Seel",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SEEL",
+    "como": "segurado, 50% dos selvagens"
+   },
+   {
+    "local": "Dewgong",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_DEWGONG",
+    "como": "segurado, 50% dos selvagens"
+   },
+   {
+    "local": "Swinub",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SWINUB",
+    "como": "segurado, 50% dos selvagens"
+   }
+  ],
+  "img": "aspear_berry"
+ },
+ "ITEM_AWAKENING": {
+  "nome": "Awakening",
+  "descricao": "A spray-type medicine. It awakens a sleeping Pokémon.",
+  "onde": [
+   {
+    "local": "Pokémon Tower (4F)",
+    "mapa": "MAP_POKEMON_TOWER_4F",
+    "marcador": "FLAG_HIDE_POKEMON_TOWER_4F_AWAKENING",
+    "como": ""
+   },
+   {
+    "local": "Route 11",
+    "mapa": "MAP_ROUTE11",
+    "marcador": "FLAG_HIDE_ROUTE11_AWAKENING",
+    "como": ""
+   },
+   {
+    "local": "Underground Path (East West Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_EAST_WEST_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_EAST_WEST_TUNNEL_AWAKENING",
+    "como": "escondido"
+   },
+   {
+    "local": "Underground Path (North South Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL_AWAKENING",
+    "como": "escondido"
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "awakening"
+ },
+ "ITEM_BICYCLE": {
+  "nome": "Bicycle",
+  "descricao": "A folding bicycle that allows faster movement than the RUNNING SHOES.",
+  "onde": [
+   {
+    "local": "Cerulean City (Bike Shop)",
+    "mapa": "MAP_CERULEAN_CITY_BIKE_SHOP",
+    "marcador": "NPC_CERULEAN_CITY_BIKE_SHOP_BICYCLE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "bicycle"
+ },
+ "ITEM_BIG_MUSHROOM": {
+  "nome": "Big Mushroom",
+  "descricao": "A large and rare mushroom. It is very popular among certain people.",
+  "onde": [
+   {
+    "local": "Mt. Moon (B1F)",
+    "mapa": "MAP_MT_MOON_B1F",
+    "marcador": "FLAG_HIDDEN_ITEM_MT_MOON_B1F_BIG_MUSHROOM",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Moon (B1F)",
+    "mapa": "MAP_MT_MOON_B1F",
+    "marcador": "FLAG_HIDDEN_ITEM_MT_MOON_B1F_BIG_MUSHROOM_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Moon (B1F)",
+    "mapa": "MAP_MT_MOON_B1F",
+    "marcador": "FLAG_HIDDEN_ITEM_MT_MOON_B1F_BIG_MUSHROOM_3",
+    "como": "escondido"
+   },
+   {
+    "local": "Pokémon Tower (5F)",
+    "mapa": "MAP_POKEMON_TOWER_5F",
+    "marcador": "FLAG_HIDDEN_ITEM_POKEMON_TOWER_5F_BIG_MUSHROOM",
+    "como": "escondido"
+   },
+   {
+    "local": "Paras",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_PARAS",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Parasect",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_PARASECT",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "big_mushroom"
+ },
+ "ITEM_BIG_PEARL": {
+  "nome": "Big Pearl",
+  "descricao": "A quite-large pearl that sparkles in a pretty silver color. It can be sold at a high price.",
+  "onde": [
+   {
+    "local": "Memorial Pillar",
+    "mapa": "MAP_FIVE_ISLAND_MEMORIAL_PILLAR",
+    "marcador": "FLAG_HIDDEN_ITEM_FIVE_ISLAND_MEMORIAL_PILLAR_BIG_PEARL",
+    "como": "escondido"
+   },
+   {
+    "local": "Rocket Warehouse",
+    "mapa": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_ROCKET_WAREHOUSE_BIG_PEARL",
+    "como": ""
+   },
+   {
+    "local": "Treasure Beach",
+    "mapa": "MAP_ONE_ISLAND_TREASURE_BEACH",
+    "marcador": "FLAG_HIDDEN_ITEM_ONE_ISLAND_TREASURE_BEACH_BIG_PEARL",
+    "como": "escondido"
+   },
+   {
+    "local": "Seafoam Islands (B2F)",
+    "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
+    "marcador": "FLAG_HIDE_SEAFOAM_ISLANDS_B2F_BIG_PEARL",
+    "como": ""
+   },
+   {
+    "local": "Trainer Tower",
+    "mapa": "MAP_SEVEN_ISLAND_TRAINER_TOWER",
+    "marcador": "FLAG_HIDDEN_ITEM_SEVEN_ISLAND_TRAINER_TOWER_BIG_PEARL",
+    "como": "escondido"
+   },
+   {
+    "local": "Shellder",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SHELLDER",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "big_pearl"
+ },
+ "ITEM_BIKE_VOUCHER": {
+  "nome": "Bike Voucher",
+  "descricao": "Take this voucher to the BIKE SHOP in CERULEAN CITY and exchange it for a bicycle.",
+  "onde": [
+   {
+    "local": "Vermilion City (Pokémon Fan Club)",
+    "mapa": "MAP_VERMILION_CITY_POKEMON_FAN_CLUB",
+    "marcador": "NPC_VERMILION_CITY_POKEMON_FAN_CLUB_BIKE_VOUCHER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "bike_voucher"
+ },
+ "ITEM_BLACK_GLASSES": {
+  "nome": "Blackglasses",
+  "descricao": "An item to be held by a Pokémon. A shady-looking pair of glasses that boosts DARK-type moves.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B3F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B3F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B3F_BLACK_GLASSES",
+    "como": ""
+   }
+  ],
+  "img": "black_glasses"
+ },
+ "ITEM_BLUK_BERRY": {
+  "nome": "Bluk Berry",
+  "descricao": "Can be ground up into a powder as an ingredient for medicine.",
+  "onde": [
+   {
+    "local": "Memorial Pillar",
+    "mapa": "MAP_FIVE_ISLAND_MEMORIAL_PILLAR",
+    "marcador": "FLAG_HIDDEN_ITEM_FIVE_ISLAND_MEMORIAL_PILLAR_BLUK_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 25",
+    "mapa": "MAP_ROUTE25",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE25_BLUK_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_BLUK_BERRY",
+    "como": "escondido"
+   }
+  ],
+  "img": "bluk_berry"
+ },
+ "ITEM_BURN_HEAL": {
+  "nome": "Burn Heal",
+  "descricao": "A spray-type medicine. It heals one Pokémon of a burn.",
+  "onde": [
+   {
+    "local": "Route 9",
+    "mapa": "MAP_ROUTE9",
+    "marcador": "FLAG_HIDE_ROUTE9_BURN_HEAL",
+    "como": ""
+   },
+   {
+    "local": "Underground Path (East West Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_EAST_WEST_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_EAST_WEST_TUNNEL_BURN_HEAL",
+    "como": "escondido"
+   },
+   {
+    "local": "Underground Path (North South Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL_BURN_HEAL",
+    "como": "escondido"
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "burn_heal"
+ },
+ "ITEM_CALCIUM": {
+  "nome": "Calcium",
+  "descricao": "A nutritious drink for Pokémon. It raises the base SP. ATK stat of one Pokémon.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (2F)",
+    "mapa": "MAP_POKEMON_MANSION_2F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_2F_CALCIUM",
+    "como": ""
+   },
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B4F_CALCIUM",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (7F)",
+    "mapa": "MAP_SILPH_CO_7F",
+    "marcador": "FLAG_HIDE_SILPH_CO_7F_CALCIUM",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (9F)",
+    "mapa": "MAP_SILPH_CO_9F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_9F_CALCIUM",
+    "como": "escondido"
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (House 5)",
+    "mapa": "MAP_CERULEAN_CITY_HOUSE5",
+    "marcador": null,
+    "como": "à venda por Berry Powder"
+   }
+  ],
+  "img": "calcium"
+ },
+ "ITEM_CARBOS": {
+  "nome": "Carbos",
+  "descricao": "A nutritious drink for Pokémon. It raises the base SPEED stat of one Pokémon.",
+  "onde": [
+   {
+    "local": "Kindle Road",
+    "mapa": "MAP_ONE_ISLAND_KINDLE_ROAD",
+    "marcador": "FLAG_HIDE_ONE_ISLAND_KINDLE_ROAD_CARBOS",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (1F)",
+    "mapa": "MAP_POKEMON_MANSION_1F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_1F_CARBOS",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (10F)",
+    "mapa": "MAP_SILPH_CO_10F",
+    "marcador": "FLAG_HIDE_SILPH_CO_10F_CARBOS",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (6F)",
+    "mapa": "MAP_SILPH_CO_6F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_6F_CARBOS",
+    "como": "escondido"
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (House 5)",
+    "mapa": "MAP_CERULEAN_CITY_HOUSE5",
+    "marcador": null,
+    "como": "à venda por Berry Powder"
+   }
+  ],
+  "img": "carbos"
+ },
+ "ITEM_CARD_KEY": {
+  "nome": "Card Key",
+  "descricao": "A card-type key that unlocks doors in SILPH CO.'s HEAD OFFICE in SAFFRON CITY.",
+  "onde": [
+   {
+    "local": "Silph Co. (5F)",
+    "mapa": "MAP_SILPH_CO_5F",
+    "marcador": "FLAG_HIDE_SILPH_CO_5F_CARD_KEY",
+    "como": ""
+   }
+  ],
+  "img": "card_key"
+ },
+ "ITEM_CHERI_BERRY": {
+  "nome": "Cheri Berry",
+  "descricao": "When held by a Pokémon, it will be used in battle to heal paralysis.",
+  "onde": [
+   {
+    "local": "Route 10",
+    "mapa": "MAP_ROUTE10",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE10_CHERI_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Sevault Canyon",
+    "mapa": "MAP_SEVEN_ISLAND_SEVAULT_CANYON",
+    "marcador": "FLAG_HIDDEN_ITEM_SEVEN_ISLAND_SEVAULT_CANYON_CHERI_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "S.S. Anne (Kitchen)",
+    "mapa": "MAP_SSANNE_KITCHEN",
+    "marcador": "FLAG_HIDDEN_ITEM_SSANNE_KITCHEN_CHERI_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_CHERI_BERRY",
+    "como": "escondido"
+   }
+  ],
+  "img": "cheri_berry"
+ },
+ "ITEM_CHESTO_BERRY": {
+  "nome": "Chesto Berry",
+  "descricao": "When held by a Pokémon, it will be used in battle to wake up.",
+  "onde": [
+   {
+    "local": "Route 9",
+    "mapa": "MAP_ROUTE9",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE9_CHESTO_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "S.S. Anne (Kitchen)",
+    "mapa": "MAP_SSANNE_KITCHEN",
+    "marcador": "FLAG_HIDDEN_ITEM_SSANNE_KITCHEN_CHESTO_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_CHESTO_BERRY",
+    "como": "escondido"
+   }
+  ],
+  "img": "chesto_berry"
+ },
+ "ITEM_CLEANSE_TAG": {
+  "nome": "Cleanse Tag",
+  "descricao": "An item to be held by a Pokémon. It repels wild Pokémon if the holder is first in the party.",
+  "onde": [
+   {
+    "local": "Pokémon Tower (5F)",
+    "mapa": "MAP_POKEMON_TOWER_5F",
+    "marcador": "FLAG_HIDE_POKEMON_TOWER_5F_CLEANSE_TAG",
+    "como": ""
+   }
+  ],
+  "img": "cleanse_tag"
+ },
+ "ITEM_COIN_CASE": {
+  "nome": "Coin Case",
+  "descricao": "A case for holding COINS obtained at the GAME CORNER. It holds up to 9,999 COINS.",
+  "onde": [
+   {
+    "local": "Celadon City (Restaurant)",
+    "mapa": "MAP_CELADON_CITY_RESTAURANT",
+    "marcador": "NPC_CELADON_CITY_RESTAURANT_COIN_CASE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "coin_case"
+ },
+ "ITEM_DIRE_HIT": {
+  "nome": "Dire Hit",
+  "descricao": "Raises the critical-hit ratio of Pokémon in battle. Wears off if the Pokémon is withdrawn.",
+  "onde": [
+   {
+    "local": "Mt. Ember (Exterior)",
+    "mapa": "MAP_MT_EMBER_EXTERIOR",
+    "marcador": "FLAG_HIDE_MT_EMBER_EXTERIOR_DIRE_HIT",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "dire_hit"
+ },
+ "ITEM_DOME_FOSSIL": {
+  "nome": "Dome Fossil",
+  "descricao": "A fossil of an ancient, seafloor-dwelling Pokémon. It appears to be part of a shell.",
+  "onde": [
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "NPC_MT_MOON_B2F_DOME_FOSSIL",
+    "como": ""
+   }
+  ],
+  "img": "dome_fossil"
+ },
+ "ITEM_DRAGON_FANG": {
+  "nome": "Dragon Fang",
+  "descricao": "An item to be held by a Pokémon. A hard and sharp fang that boosts the power of DRAGON-type moves.",
+  "onde": [
+   {
+    "local": "Dragonair",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_DRAGONAIR",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "dragon_fang"
+ },
+ "ITEM_DRAGON_SCALE": {
+  "nome": "Dragon Scale",
+  "descricao": "A thick and tough scale. A DRAGON-type Pokémon may be holding it.",
+  "onde": [
+   {
+    "local": "Water Path",
+    "mapa": "MAP_SIX_ISLAND_WATER_PATH",
+    "marcador": "FLAG_HIDE_SIX_ISLAND_WATER_PATH_DRAGON_SCALE",
+    "como": ""
+   }
+  ],
+  "img": "dragon_scale"
+ },
+ "ITEM_ELIXIR": {
+  "nome": "Elixir",
+  "descricao": "Restores the PP of all moves for one Pokémon by 10 points each.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (B1F)",
+    "mapa": "MAP_POKEMON_MANSION_B1F",
+    "marcador": "FLAG_HIDDEN_ITEM_POKEMON_MANSION_B1F_ELIXIR",
+    "como": "escondido"
+   },
+   {
+    "local": "Pokémon Tower (4F)",
+    "mapa": "MAP_POKEMON_TOWER_4F",
+    "marcador": "FLAG_HIDE_POKEMON_TOWER_4F_ELIXIR",
+    "como": ""
+   },
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "FLAG_HIDE_POWER_PLANT_ELIXIR",
+    "como": ""
+   },
+   {
+    "local": "Route 25",
+    "mapa": "MAP_ROUTE25",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE25_ELIXIR",
+    "como": "escondido"
+   },
+   {
+    "local": "Silph Co. (5F)",
+    "mapa": "MAP_SILPH_CO_5F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_5F_ELIXIR",
+    "como": "escondido"
+   },
+   {
+    "local": "Water Path",
+    "mapa": "MAP_SIX_ISLAND_WATER_PATH",
+    "marcador": "FLAG_HIDE_SIX_ISLAND_WATER_PATH_ELIXIR",
+    "como": ""
+   }
+  ],
+  "img": "elixir"
+ },
+ "ITEM_ESCAPE_ROPE": {
+  "nome": "Escape Rope",
+  "descricao": "A long, durable rope. Use it to escape instantly from a cave or a dungeon.",
+  "onde": [
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "FLAG_HIDE_MT_MOON_1F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (1F)",
+    "mapa": "MAP_POKEMON_MANSION_1F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_1F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Tower (3F)",
+    "mapa": "MAP_POKEMON_TOWER_3F",
+    "marcador": "FLAG_HIDE_POKEMON_TOWER_3F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Rocket Hideout (B1F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B1F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B1F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Rock Tunnel (1F)",
+    "mapa": "MAP_ROCK_TUNNEL_1F",
+    "marcador": "FLAG_HIDE_ROCK_TUNNEL_1F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Route 11",
+    "mapa": "MAP_ROUTE11",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE11_ESCAPE_ROPE",
+    "como": "escondido"
+   },
+   {
+    "local": "Silph Co. (4F)",
+    "mapa": "MAP_SILPH_CO_4F",
+    "marcador": "FLAG_HIDE_SILPH_CO_4F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Four Island (Mart)",
+    "mapa": "MAP_FOUR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Seven Island (Mart)",
+    "mapa": "MAP_SEVEN_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Six Island (Mart)",
+    "mapa": "MAP_SIX_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Three Island (Mart)",
+    "mapa": "MAP_THREE_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Trainer Tower (Lobby)",
+    "mapa": "MAP_TRAINER_TOWER_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "escape_rope"
+ },
+ "ITEM_ETHER": {
+  "nome": "Ether",
+  "descricao": "Restores a selected move's PP by 10 points for one Pokémon.",
+  "onde": [
+   {
+    "local": "Celadon City",
+    "mapa": "MAP_CELADON_CITY",
+    "marcador": "FLAG_HIDE_CELADON_CITY_ETHER",
+    "como": ""
+   },
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "FLAG_HIDDEN_ITEM_MT_MOON_B2F_ETHER",
+    "como": "escondido"
+   },
+   {
+    "local": "Kindle Road",
+    "mapa": "MAP_ONE_ISLAND_KINDLE_ROAD",
+    "marcador": "FLAG_HIDE_ONE_ISLAND_KINDLE_ROAD_ETHER",
+    "como": ""
+   },
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE2",
+    "marcador": "FLAG_HIDE_ROUTE2_ETHER",
+    "como": ""
+   },
+   {
+    "local": "Route 25",
+    "mapa": "MAP_ROUTE25",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE25_ETHER",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 9",
+    "mapa": "MAP_ROUTE9",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE9_ETHER",
+    "como": "escondido"
+   },
+   {
+    "local": "S.S. Anne (B1F Room 3)",
+    "mapa": "MAP_SSANNE_B1F_ROOM3",
+    "marcador": "FLAG_HIDE_SSANNE_B1F_ROOM3_ETHER",
+    "como": ""
+   },
+   {
+    "local": "Underground Path (East West Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_EAST_WEST_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_EAST_WEST_TUNNEL_ETHER",
+    "como": "escondido"
+   },
+   {
+    "local": "Underground Path (North South Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL_ETHER",
+    "como": "escondido"
+   }
+  ],
+  "img": "ether"
+ },
+ "ITEM_EVERSTONE": {
+  "nome": "Everstone",
+  "descricao": "An item to be held by a Pokémon. The holding Pokémon is prevented from evolving.",
+  "onde": [
+   {
+    "local": "Route 10 (Pokémon Center 1F)",
+    "mapa": "MAP_ROUTE10_POKEMON_CENTER_1F",
+    "marcador": "NPC_ROUTE10_POKEMON_CENTER_1F_EVERSTONE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "everstone"
+ },
+ "ITEM_EXP_SHARE": {
+  "nome": "EXP. Share",
+  "descricao": "An item to be held by a Pokémon. The holder gets a share of EXP. points without having to battle.",
+  "onde": [
+   {
+    "local": "Route 15 (West Entrance 2F)",
+    "mapa": "MAP_ROUTE15_WEST_ENTRANCE_2F",
+    "marcador": "NPC_ROUTE15_WEST_ENTRANCE_2F_EXP_SHARE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "exp_share"
+ },
+ "ITEM_FAME_CHECKER": {
+  "nome": "Fame Checker",
+  "descricao": "A device that enables you to recall what you've heard and seen about famous people.",
+  "onde": [
+   {
+    "local": "Cerulean City",
+    "mapa": "MAP_CERULEAN_CITY",
+    "marcador": "NPC_CERULEAN_CITY_FAME_CHECKER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "fame_checker"
+ },
+ "ITEM_FIRE_STONE": {
+  "nome": "Fire Stone",
+  "descricao": "A peculiar stone that makes certain species of Pokémon evolve. It is colored orange.",
+  "onde": [
+   {
+    "local": "Mt. Ember (Exterior)",
+    "mapa": "MAP_MT_EMBER_EXTERIOR",
+    "marcador": "FLAG_HIDE_MT_EMBER_EXTERIOR_FIRE_STONE",
+    "como": ""
+   },
+   {
+    "local": "Mt. Ember (Exterior)",
+    "mapa": "MAP_MT_EMBER_EXTERIOR",
+    "marcador": "FLAG_HIDDEN_ITEM_MT_EMBER_EXTERIOR_FIRE_STONE",
+    "como": "escondido"
+   },
+   {
+    "local": "Celadon City (Department Store 4F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "fire_stone"
+ },
+ "ITEM_FOCUS_BAND": {
+  "nome": "Focus Band",
+  "descricao": "An item to be held by a Pokémon. The holding Pokémon may endure an attack, leaving just 1 HP.",
+  "onde": [
+   {
+    "local": "Machoke",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MACHOKE",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "focus_band"
+ },
+ "ITEM_FULL_HEAL": {
+  "nome": "Full Heal",
+  "descricao": "A spray-type medicine. It heals all the status problems of one Pokémon.",
+  "onde": [
+   {
+    "local": "Silph Co. (4F)",
+    "mapa": "MAP_SILPH_CO_4F",
+    "marcador": "FLAG_HIDE_SILPH_CO_4F_FULL_HEAL",
+    "como": ""
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDE_THREE_ISLAND_BERRY_FOREST_FULL_HEAL",
+    "como": ""
+   },
+   {
+    "local": "Victory Road (2F)",
+    "mapa": "MAP_VICTORY_ROAD_2F",
+    "marcador": "FLAG_HIDE_VICTORY_ROAD_2F_FULL_HEAL",
+    "como": ""
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Four Island (Mart)",
+    "mapa": "MAP_FOUR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Seven Island (Mart)",
+    "mapa": "MAP_SEVEN_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Six Island (Mart)",
+    "mapa": "MAP_SIX_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Three Island (Mart)",
+    "mapa": "MAP_THREE_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Trainer Tower (Lobby)",
+    "mapa": "MAP_TRAINER_TOWER_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "full_heal"
+ },
+ "ITEM_FULL_RESTORE": {
+  "nome": "Full Restore",
+  "descricao": "A medicine that fully restores the HP and heals any status problems of one Pokémon.",
+  "onde": [
+   {
+    "local": "Cerulean Cave (1F)",
+    "mapa": "MAP_CERULEAN_CAVE_1F",
+    "marcador": "FLAG_HIDE_CERULEAN_CAVE_1F_FULL_RESTORE",
+    "como": ""
+   },
+   {
+    "local": "Cerulean Cave (2F)",
+    "mapa": "MAP_CERULEAN_CAVE_2F",
+    "marcador": "FLAG_HIDE_CERULEAN_CAVE_2F_FULL_RESTORE",
+    "como": ""
+   },
+   {
+    "local": "Icefall Cave (B1F)",
+    "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
+    "marcador": "FLAG_HIDE_FOUR_ISLAND_ICEFALL_CAVE_B1F_FULL_RESTORE",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (B1F)",
+    "mapa": "MAP_POKEMON_MANSION_B1F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_B1F_FULL_RESTORE",
+    "como": ""
+   },
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE17",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE17_FULL_RESTORE",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 23",
+    "mapa": "MAP_ROUTE23",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE23_FULL_RESTORE",
+    "como": "escondido"
+   },
+   {
+    "local": "Safari Zone (East)",
+    "mapa": "MAP_SAFARI_ZONE_EAST",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_EAST_FULL_RESTORE",
+    "como": ""
+   },
+   {
+    "local": "Ruin Valley",
+    "mapa": "MAP_SIX_ISLAND_RUIN_VALLEY",
+    "marcador": "FLAG_HIDE_SIX_ISLAND_RUIN_VALLEY_FULL_RESTORE",
+    "como": ""
+   },
+   {
+    "local": "Three Island",
+    "mapa": "MAP_THREE_ISLAND",
+    "marcador": "NPC_THREE_ISLAND_FULL_RESTORE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Victory Road (1F)",
+    "mapa": "MAP_VICTORY_ROAD_1F",
+    "marcador": "FLAG_HIDDEN_ITEM_VICTORY_ROAD_1F_FULL_RESTORE",
+    "como": "escondido"
+   },
+   {
+    "local": "Four Island (Mart)",
+    "mapa": "MAP_FOUR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Seven Island (Mart)",
+    "mapa": "MAP_SEVEN_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Six Island (Mart)",
+    "mapa": "MAP_SIX_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Trainer Tower (Lobby)",
+    "mapa": "MAP_TRAINER_TOWER_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "full_restore"
+ },
+ "ITEM_GOLD_TEETH": {
+  "nome": "Gold Teeth",
+  "descricao": "A set of false teeth lost by the SAFARI ZONE'S WARDEN. It makes his smile sparkle.",
+  "onde": [
+   {
+    "local": "Safari Zone (West)",
+    "mapa": "MAP_SAFARI_ZONE_WEST",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_WEST_GOLD_TEETH",
+    "como": ""
+   }
+  ],
+  "img": "gold_teeth"
+ },
+ "ITEM_GOOD_ROD": {
+  "nome": "Good Rod",
+  "descricao": "A new, good-quality fishing rod. Use it by any body of water to  fish for wild Pokémon.",
+  "onde": [
+   {
+    "local": "Fuchsia City (House 2)",
+    "mapa": "MAP_FUCHSIA_CITY_HOUSE2",
+    "marcador": "NPC_FUCHSIA_CITY_HOUSE2_GOOD_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "good_rod"
+ },
+ "ITEM_GREAT_BALL": {
+  "nome": "Great Ball",
+  "descricao": "A good, quality BALL that offers a higher Pokémon catch rate than a standard POKé BALL.",
+  "onde": [
+   {
+    "local": "Pokémon Tower (4F)",
+    "mapa": "MAP_POKEMON_TOWER_4F",
+    "marcador": "FLAG_HIDE_POKEMON_TOWER_4F_GREAT_BALL",
+    "como": ""
+   },
+   {
+    "local": "Route 11",
+    "mapa": "MAP_ROUTE11",
+    "marcador": "FLAG_HIDE_ROUTE11_GREAT_BALL",
+    "como": ""
+   },
+   {
+    "local": "Route 4",
+    "mapa": "MAP_ROUTE4",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE4_GREAT_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "S.S. Anne (Kitchen)",
+    "mapa": "MAP_SSANNE_KITCHEN",
+    "marcador": "FLAG_HIDE_SSANNE_KITCHEN_GREAT_BALL",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Seven Island (Mart)",
+    "mapa": "MAP_SEVEN_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Trainer Tower (Lobby)",
+    "mapa": "MAP_TRAINER_TOWER_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Two Island",
+    "mapa": "MAP_TWO_ISLAND",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "great_ball"
+ },
+ "ITEM_GUARD_SPEC": {
+  "nome": "Guard Spec.",
+  "descricao": "An item that prevents stat reduction among party Pokémon for five turns after use.",
+  "onde": [
+   {
+    "local": "Victory Road (2F)",
+    "mapa": "MAP_VICTORY_ROAD_2F",
+    "marcador": "FLAG_HIDE_VICTORY_ROAD_2F_GUARD_SPEC",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "guard_spec"
+ },
+ "ITEM_HARD_STONE": {
+  "nome": "Hard Stone",
+  "descricao": "An item to be held by a Pokémon. An unbreakable stone that boosts the power of ROCK-type moves.",
+  "onde": [
+   {
+    "local": "Graveler",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_GRAVELER",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Onix",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_ONIX",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "hard_stone"
+ },
+ "ITEM_HEART_SCALE": {
+  "nome": "Heart Scale",
+  "descricao": "A pretty, heart-shaped scale that is extremely rare. It glows faintly in the colors of a rainbow.",
+  "onde": [
+   {
+    "local": "Tanoby Ruins",
+    "mapa": "MAP_SEVEN_ISLAND_TANOBY_RUINS",
+    "marcador": "FLAG_HIDDEN_ITEM_SEVEN_ISLAND_TANOBY_RUINS_HEART_SCALE",
+    "como": "escondido"
+   },
+   {
+    "local": "Tanoby Ruins",
+    "mapa": "MAP_SEVEN_ISLAND_TANOBY_RUINS",
+    "marcador": "FLAG_HIDDEN_ITEM_SEVEN_ISLAND_TANOBY_RUINS_HEART_SCALE_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Tanoby Ruins",
+    "mapa": "MAP_SEVEN_ISLAND_TANOBY_RUINS",
+    "marcador": "FLAG_HIDDEN_ITEM_SEVEN_ISLAND_TANOBY_RUINS_HEART_SCALE_3",
+    "como": "escondido"
+   },
+   {
+    "local": "Tanoby Ruins",
+    "mapa": "MAP_SEVEN_ISLAND_TANOBY_RUINS",
+    "marcador": "FLAG_HIDDEN_ITEM_SEVEN_ISLAND_TANOBY_RUINS_HEART_SCALE_4",
+    "como": "escondido"
+   }
+  ],
+  "img": "heart_scale"
+ },
+ "ITEM_HELIX_FOSSIL": {
+  "nome": "Helix Fossil",
+  "descricao": "A fossil of an ancient, seafloor-dwelling Pokémon. It appears to be part of a seashell.",
+  "onde": [
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "NPC_MT_MOON_B2F_HELIX_FOSSIL",
+    "como": ""
+   }
+  ],
+  "img": "helix_fossil"
+ },
+ "ITEM_HM01": {
+  "nome": "HM01 Cut",
+  "descricao": "Attacks the foe with sharp blades or claws. It can also cut down thin trees and grass outside of battle.",
+  "onde": [
+   {
+    "local": "S.S. Anne (Captain's Office)",
+    "mapa": "MAP_SSANNE_CAPTAINS_OFFICE",
+    "marcador": "NPC_SSANNE_CAPTAINS_OFFICE_HM01",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm01"
+ },
+ "ITEM_HM02": {
+  "nome": "HM02 Fly",
+  "descricao": "The user flies up on the first turn, then attacks next turn. It can be used to fly to any known town.",
+  "onde": [
+   {
+    "local": "Route 16 (House)",
+    "mapa": "MAP_ROUTE16_HOUSE",
+    "marcador": "NPC_ROUTE16_HOUSE_HM02",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm02"
+ },
+ "ITEM_HM03": {
+  "nome": "HM03 Surf",
+  "descricao": "Creates a huge wave, then crashes it down on the foe. It can be used for traveling on water.",
+  "onde": [
+   {
+    "local": "Safari Zone (Secret House)",
+    "mapa": "MAP_SAFARI_ZONE_SECRET_HOUSE",
+    "marcador": "NPC_SAFARI_ZONE_SECRET_HOUSE_HM03",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm03"
+ },
+ "ITEM_HM04": {
+  "nome": "HM04 Strength",
+  "descricao": "The user builds enormous power, then slams the foe. It can be used for moving large, round boulders.",
+  "onde": [
+   {
+    "local": "Fuchsia City (Warden's House)",
+    "mapa": "MAP_FUCHSIA_CITY_WARDENS_HOUSE",
+    "marcador": "NPC_FUCHSIA_CITY_WARDENS_HOUSE_HM04",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm04"
+ },
+ "ITEM_HM05": {
+  "nome": "HM05 Flash",
+  "descricao": "Looses a powerful blast of light that reduces the foe's accuracy. It also lights up dark caves.",
+  "onde": [
+   {
+    "local": "Route 2 (East Building)",
+    "mapa": "MAP_ROUTE2_EAST_BUILDING",
+    "marcador": "NPC_ROUTE2_EAST_BUILDING_HM05",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm05"
+ },
+ "ITEM_HM06": {
+  "nome": "HM06 Rock Smash",
+  "descricao": "Hits the foe with a rock-crushingly tough attack. It can smash cracked boulders.",
+  "onde": [
+   {
+    "local": "Ember Spa",
+    "mapa": "MAP_ONE_ISLAND_KINDLE_ROAD_EMBER_SPA",
+    "marcador": "NPC_ONE_ISLAND_KINDLE_ROAD_EMBER_SPA_HM06",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm06"
+ },
+ "ITEM_HM07": {
+  "nome": "HM07 Waterfall",
+  "descricao": "A powerful charge attack. It can be used for climbing a torrential waterfall.",
+  "onde": [
+   {
+    "local": "Icefall Cave (1F)",
+    "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_1F",
+    "marcador": "FLAG_HIDE_FOUR_ISLAND_ICEFALL_CAVE_1F_HM07",
+    "como": ""
+   }
+  ],
+  "img": "hm07"
+ },
+ "ITEM_HP_UP": {
+  "nome": "HP Up",
+  "descricao": "A nutritious drink for Pokémon. It raises the base HP of one Pokémon.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (2F)",
+    "mapa": "MAP_POKEMON_MANSION_2F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_2F_HP_UP",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (10F)",
+    "mapa": "MAP_SILPH_CO_10F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_10F_HP_UP",
+    "como": "escondido"
+   },
+   {
+    "local": "Silph Co. (6F)",
+    "mapa": "MAP_SILPH_CO_6F",
+    "marcador": "FLAG_HIDE_SILPH_CO_6F_HP_UP",
+    "como": ""
+   },
+   {
+    "local": "Ruin Valley",
+    "mapa": "MAP_SIX_ISLAND_RUIN_VALLEY",
+    "marcador": "FLAG_HIDE_SIX_ISLAND_RUIN_VALLEY_HP_UP",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (House 5)",
+    "mapa": "MAP_CERULEAN_CITY_HOUSE5",
+    "marcador": null,
+    "como": "à venda por Berry Powder"
+   }
+  ],
+  "img": "hp_up"
+ },
+ "ITEM_HYPER_POTION": {
+  "nome": "Hyper Potion",
+  "descricao": "A spray-type wound medicine. It restores the HP of one Pokémon by 200 points.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B1F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B1F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B1F_HYPER_POTION",
+    "como": ""
+   },
+   {
+    "local": "Route 12",
+    "mapa": "MAP_ROUTE12",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE12_HYPER_POTION",
+    "como": "escondido"
+   },
+   {
+    "local": "Silph Co. (3F)",
+    "mapa": "MAP_SILPH_CO_3F",
+    "marcador": "FLAG_HIDE_SILPH_CO_3F_HYPER_POTION",
+    "como": ""
+   },
+   {
+    "local": "S.S. Anne (B1F Corridor)",
+    "mapa": "MAP_SSANNE_B1F_CORRIDOR",
+    "marcador": "FLAG_HIDDEN_ITEM_SSANNE_B1F_CORRIDOR_HYPER_POTION",
+    "como": "escondido"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Seven Island (Mart)",
+    "mapa": "MAP_SEVEN_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Three Island (Mart)",
+    "mapa": "MAP_THREE_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Trainer Tower (Lobby)",
+    "mapa": "MAP_TRAINER_TOWER_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "hyper_potion"
+ },
+ "ITEM_IAPAPA_BERRY": {
+  "nome": "Iapapa Berry",
+  "descricao": "A hold item that restores HP but may cause confusion when used.",
+  "onde": [
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "NPC_THREE_ISLAND_BERRY_FOREST_IAPAPA_BERRY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "iapapa_berry"
+ },
+ "ITEM_ICE_HEAL": {
+  "nome": "Ice Heal",
+  "descricao": "A spray-type medicine. It defrosts a frozen Pokémon.",
+  "onde": [
+   {
+    "local": "Seafoam Islands (1F)",
+    "mapa": "MAP_SEAFOAM_ISLANDS_1F",
+    "marcador": "FLAG_HIDE_SEAFOAM_ISLANDS_1F_ICE_HEAL",
+    "como": ""
+   },
+   {
+    "local": "Underground Path (East West Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_EAST_WEST_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_EAST_WEST_TUNNEL_ICE_HEAL",
+    "como": "escondido"
+   },
+   {
+    "local": "Underground Path (North South Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL_ICE_HEAL",
+    "como": "escondido"
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Four Island (Mart)",
+    "mapa": "MAP_FOUR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "ice_heal"
+ },
+ "ITEM_IRON": {
+  "nome": "Iron",
+  "descricao": "A nutritious drink for Pokémon. It raises the base DEFENSE stat of one Pokémon.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (3F)",
+    "mapa": "MAP_POKEMON_MANSION_3F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_3F_IRON",
+    "como": ""
+   },
+   {
+    "local": "Route 12",
+    "mapa": "MAP_ROUTE12",
+    "marcador": "FLAG_HIDE_ROUTE12_IRON",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (4F)",
+    "mapa": "MAP_SILPH_CO_4F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_4F_IRON",
+    "como": "escondido"
+   },
+   {
+    "local": "Silph Co. (8F)",
+    "mapa": "MAP_SILPH_CO_8F",
+    "marcador": "FLAG_HIDE_SILPH_CO_8F_IRON",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (House 5)",
+    "mapa": "MAP_CERULEAN_CITY_HOUSE5",
+    "marcador": null,
+    "como": "à venda por Berry Powder"
+   }
+  ],
+  "img": "iron"
+ },
+ "ITEM_ITEMFINDER": {
+  "nome": "Itemfinder",
+  "descricao": "A device used for finding items. If there is a hidden item nearby when it is used, it emits a signal.",
+  "onde": [
+   {
+    "local": "Route 11 (East Entrance 2F)",
+    "mapa": "MAP_ROUTE11_EAST_ENTRANCE_2F",
+    "marcador": "NPC_ROUTE11_EAST_ENTRANCE_2F_ITEMFINDER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "itemfinder"
+ },
+ "ITEM_KINGS_ROCK": {
+  "nome": "King's Rock",
+  "descricao": "An item to be held by a Pokémon. It may cause the foe to flinch upon taking damage.",
+  "onde": [
+   {
+    "local": "Sevault Canyon",
+    "mapa": "MAP_SEVEN_ISLAND_SEVAULT_CANYON",
+    "marcador": "FLAG_HIDE_SEVEN_ISLAND_SEVAULT_CANYON_KINGS_ROCK",
+    "como": ""
+   }
+  ],
+  "img": "kings_rock"
+ },
+ "ITEM_LAVA_COOKIE": {
+  "nome": "Lava Cookie",
+  "descricao": "LAVARIDGE TOWN's local specialty. It heals all the status problems of one Pokémon.",
+  "onde": [
+   {
+    "local": "S.S. Anne (Exterior)",
+    "mapa": "MAP_SSANNE_EXTERIOR",
+    "marcador": "FLAG_HIDDEN_ITEM_SSANNE_EXTERIOR_LAVA_COOKIE",
+    "como": "escondido"
+   },
+   {
+    "local": "Two Island",
+    "mapa": "MAP_TWO_ISLAND",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "lava_cookie"
+ },
+ "ITEM_LAX_INCENSE": {
+  "nome": "Lax Incense",
+  "descricao": "An item to be held by a Pokémon. Its tricky aroma slightly reduces the foe's accuracy.",
+  "onde": [
+   {
+    "local": "Lost Cave (Room 11)",
+    "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM11",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_LOST_CAVE_ROOM11_LAX_INCENSE",
+    "como": ""
+   }
+  ],
+  "img": "lax_incense"
+ },
+ "ITEM_LEAF_STONE": {
+  "nome": "Leaf Stone",
+  "descricao": "A peculiar stone that makes certain species of Pokémon evolve. It has a leaf pattern.",
+  "onde": [
+   {
+    "local": "Safari Zone (Center)",
+    "mapa": "MAP_SAFARI_ZONE_CENTER",
+    "marcador": "FLAG_HIDDEN_ITEM_SAFARI_ZONE_CENTER_LEAF_STONE",
+    "como": "escondido"
+   },
+   {
+    "local": "Safari Zone (East)",
+    "mapa": "MAP_SAFARI_ZONE_EAST",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_EAST_LEAF_STONE",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 4F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "leaf_stone"
+ },
+ "ITEM_LEFTOVERS": {
+  "nome": "Leftovers",
+  "descricao": "An item to be held by a Pokémon. The holding Pokémon gradually regains HP during battle.",
+  "onde": [
+   {
+    "local": "Route 12",
+    "mapa": "MAP_ROUTE12",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE12_LEFTOVERS",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 16",
+    "mapa": "MAP_ROUTE16",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE16_LEFTOVERS",
+    "como": "escondido"
+   }
+  ],
+  "img": "leftovers"
+ },
+ "ITEM_LEPPA_BERRY": {
+  "nome": "Leppa Berry",
+  "descricao": "When held by a Pokémon, it will be used in battle to restore 10 PP.",
+  "onde": [
+   {
+    "local": "Route 23",
+    "mapa": "MAP_ROUTE23",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE23_LEPPA_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 8",
+    "mapa": "MAP_ROUTE8",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE8_LEPPA_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Six Island",
+    "mapa": "MAP_SIX_ISLAND",
+    "marcador": "FLAG_HIDDEN_ITEM_SIX_ISLAND_LEPPA_BERRY",
+    "como": "escondido"
+   }
+  ],
+  "img": "leppa_berry"
+ },
+ "ITEM_LIFT_KEY": {
+  "nome": "Lift Key",
+  "descricao": "A key that operates the elevator in TEAM ROCKET's HIDEOUT. It bears the TEAM ROCKET logo.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "NPC_ROCKET_HIDEOUT_B4F_LIFT_KEY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "lift_key"
+ },
+ "ITEM_LUCKY_EGG": {
+  "nome": "Lucky Egg",
+  "descricao": "An item to be held by a Pokémon. An egg filled with happiness that earns extra EXP. points in battle.",
+  "onde": [
+   {
+    "local": "Chansey",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_CHANSEY",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "lucky_egg"
+ },
+ "ITEM_LUCKY_PUNCH": {
+  "nome": "Lucky Punch",
+  "descricao": "A glove to be held by a CHANSEY. It raises CHANSEY's critical-hit ratio.",
+  "onde": [
+   {
+    "local": "Sevault Canyon (House)",
+    "mapa": "MAP_SEVEN_ISLAND_SEVAULT_CANYON_HOUSE",
+    "marcador": "FLAG_HIDE_SEVEN_ISLAND_SEVAULT_CANYON_HOUSE_LUCKY_PUNCH",
+    "como": ""
+   }
+  ],
+  "img": "lucky_punch"
+ },
+ "ITEM_LUM_BERRY": {
+  "nome": "Lum Berry",
+  "descricao": "When held by a Pokémon, it will be used in battle to heal any problem.",
+  "onde": [
+   {
+    "local": "Route 23",
+    "mapa": "MAP_ROUTE23",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE23_LUM_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 8",
+    "mapa": "MAP_ROUTE8",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE8_LUM_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_LUM_BERRY",
+    "como": "escondido"
+   }
+  ],
+  "img": "lum_berry"
+ },
+ "ITEM_MACHO_BRACE": {
+  "nome": "Macho Brace",
+  "descricao": "An item to be held by a Pokémon. It promotes strong growth but lowers SPEED while it is held.",
+  "onde": [
+   {
+    "local": "Viridian City (Gym)",
+    "mapa": "MAP_VIRIDIAN_CITY_GYM",
+    "marcador": "FLAG_HIDDEN_ITEM_VIRIDIAN_CITY_GYM_MACHO_BRACE",
+    "como": "escondido"
+   }
+  ],
+  "img": "macho_brace"
+ },
+ "ITEM_MAGNET": {
+  "nome": "Magnet",
+  "descricao": "An item to be held by a Pokémon. A powerful magnet that boosts the power of ELECTRIC-type moves.",
+  "onde": [
+   {
+    "local": "Magneton",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MAGNETON",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "magnet"
+ },
+ "ITEM_MASTER_BALL": {
+  "nome": "Master Ball",
+  "descricao": "The best BALL with the ultimate performance. It will catch any wild Pokémon without fail.",
+  "onde": [
+   {
+    "local": "Silph Co. (11F)",
+    "mapa": "MAP_SILPH_CO_11F",
+    "marcador": "NPC_SILPH_CO_11F_MASTER_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "master_ball"
+ },
+ "ITEM_MAX_ELIXIR": {
+  "nome": "Max Elixir",
+  "descricao": "Fully restores the PP of all moves for one Pokémon.",
+  "onde": [
+   {
+    "local": "Cerulean Cave (1F)",
+    "mapa": "MAP_CERULEAN_CAVE_1F",
+    "marcador": "FLAG_HIDE_CERULEAN_CAVE_1F_MAX_ELIXIR",
+    "como": ""
+   },
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "FLAG_HIDDEN_ITEM_POWER_PLANT_MAX_ELIXIR",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE17",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE17_MAX_ELIXIR",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 23",
+    "mapa": "MAP_ROUTE23",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE23_MAX_ELIXIR",
+    "como": "escondido"
+   },
+   {
+    "local": "Sevault Canyon",
+    "mapa": "MAP_SEVEN_ISLAND_SEVAULT_CANYON",
+    "marcador": "FLAG_HIDE_SEVEN_ISLAND_SEVAULT_CANYON_MAX_ELIXIR",
+    "como": ""
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDE_THREE_ISLAND_BERRY_FOREST_MAX_ELIXIR",
+    "como": ""
+   }
+  ],
+  "img": "max_elixir"
+ },
+ "ITEM_MAX_ETHER": {
+  "nome": "Max Ether",
+  "descricao": "Fully restores a selected move's PP for one Pokémon.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B4F_MAX_ETHER",
+    "como": ""
+   },
+   {
+    "local": "Rock Tunnel (B1F)",
+    "mapa": "MAP_ROCK_TUNNEL_B1F",
+    "marcador": "FLAG_HIDE_ROCK_TUNNEL_B1F_MAX_ETHER",
+    "como": ""
+   },
+   {
+    "local": "Route 10",
+    "mapa": "MAP_ROUTE10",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE10_MAX_ETHER",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 23",
+    "mapa": "MAP_ROUTE23",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE23_MAX_ETHER",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDE_THREE_ISLAND_BERRY_FOREST_MAX_ETHER",
+    "como": ""
+   },
+   {
+    "local": "Vermilion City",
+    "mapa": "MAP_VERMILION_CITY",
+    "marcador": "FLAG_HIDDEN_ITEM_VERMILION_CITY_MAX_ETHER",
+    "como": "escondido"
+   }
+  ],
+  "img": "max_ether"
+ },
+ "ITEM_MAX_POTION": {
+  "nome": "Max Potion",
+  "descricao": "A spray-type wound medicine. It fully restores the HP of one Pokémon.",
+  "onde": [
+   {
+    "local": "Five Isle Meadow",
+    "mapa": "MAP_FIVE_ISLAND_MEADOW",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_MEADOW_MAX_POTION",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (3F)",
+    "mapa": "MAP_POKEMON_MANSION_3F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_3F_MAX_POTION",
+    "como": ""
+   },
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "FLAG_HIDE_POWER_PLANT_MAX_POTION",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (East)",
+    "mapa": "MAP_SAFARI_ZONE_EAST",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_EAST_MAX_POTION",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (West)",
+    "mapa": "MAP_SAFARI_ZONE_WEST",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_WEST_MAX_POTION",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (9F)",
+    "mapa": "MAP_SILPH_CO_9F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_9F_MAX_POTION",
+    "como": "escondido"
+   },
+   {
+    "local": "Four Island (Mart)",
+    "mapa": "MAP_FOUR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Seven Island (Mart)",
+    "mapa": "MAP_SEVEN_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Six Island (Mart)",
+    "mapa": "MAP_SIX_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Trainer Tower (Lobby)",
+    "mapa": "MAP_TRAINER_TOWER_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "max_potion"
+ },
+ "ITEM_MAX_REPEL": {
+  "nome": "Max Repel",
+  "descricao": "Prevents weak wild Pokémon from appearing for 250 steps.",
+  "onde": [
+   {
+    "local": "Kindle Road",
+    "mapa": "MAP_ONE_ISLAND_KINDLE_ROAD",
+    "marcador": "FLAG_HIDE_ONE_ISLAND_KINDLE_ROAD_MAX_REPEL",
+    "como": ""
+   },
+   {
+    "local": "Bond Bridge",
+    "mapa": "MAP_THREE_ISLAND_BOND_BRIDGE",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BOND_BRIDGE_MAX_REPEL",
+    "como": "escondido"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Four Island (Mart)",
+    "mapa": "MAP_FOUR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Seven Island (Mart)",
+    "mapa": "MAP_SEVEN_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Six Island (Mart)",
+    "mapa": "MAP_SIX_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Three Island (Mart)",
+    "mapa": "MAP_THREE_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Trainer Tower (Lobby)",
+    "mapa": "MAP_TRAINER_TOWER_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "max_repel"
+ },
+ "ITEM_MAX_REVIVE": {
+  "nome": "Max Revive",
+  "descricao": "A medicine that revives a fainted Pokémon, restoring HP fully.",
+  "onde": [
+   {
+    "local": "Cerulean Cave (B1F)",
+    "mapa": "MAP_CERULEAN_CAVE_B1F",
+    "marcador": "FLAG_HIDE_CERULEAN_CAVE_B1F_MAX_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Lost Cave (Room 13)",
+    "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM13",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_LOST_CAVE_ROOM13_MAX_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Fuchsia City",
+    "mapa": "MAP_FUCHSIA_CITY",
+    "marcador": "FLAG_HIDDEN_ITEM_FUCHSIA_CITY_MAX_REVIVE",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE17",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE17_MAX_REVIVE",
+    "como": "escondido"
+   },
+   {
+    "local": "Safari Zone (West)",
+    "mapa": "MAP_SAFARI_ZONE_WEST",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_WEST_MAX_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (4F)",
+    "mapa": "MAP_SILPH_CO_4F",
+    "marcador": "FLAG_HIDE_SILPH_CO_4F_MAX_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Victory Road (3F)",
+    "mapa": "MAP_VICTORY_ROAD_3F",
+    "marcador": "FLAG_HIDE_VICTORY_ROAD_3F_MAX_REVIVE",
+    "como": ""
+   }
+  ],
+  "img": "max_revive"
+ },
+ "ITEM_METAL_COAT": {
+  "nome": "Metal Coat",
+  "descricao": "An item to be held by a Pokémon. A special metallic film that boosts the power of STEEL-type moves.",
+  "onde": [
+   {
+    "local": "Memorial Pillar",
+    "mapa": "MAP_FIVE_ISLAND_MEMORIAL_PILLAR",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_MEMORIAL_PILLAR_METAL_COAT",
+    "como": ""
+   }
+  ],
+  "img": "metal_coat"
+ },
+ "ITEM_METAL_POWDER": {
+  "nome": "Metal Powder",
+  "descricao": "A fine, hard powder to be held by a DITTO. It raises DITTO's DEFENSE stat.",
+  "onde": [
+   {
+    "local": "Ditto",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_DITTO",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "metal_powder"
+ },
+ "ITEM_METEORITE": {
+  "nome": "Meteorite",
+  "descricao": "A meteorite that fell from space onto MT. MOON long ago. It is very lumpy and hard.",
+  "onde": [
+   {
+    "local": "One Island (Pokémon Center 1F)",
+    "mapa": "MAP_ONE_ISLAND_POKEMON_CENTER_1F",
+    "marcador": "NPC_ONE_ISLAND_POKEMON_CENTER_1F_METEORITE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "meteorite"
+ },
+ "ITEM_MOON_STONE": {
+  "nome": "Moon Stone",
+  "descricao": "A peculiar stone that makes certain species of Pokémon evolve. It is as black as the night sky.",
+  "onde": [
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "FLAG_HIDE_MT_MOON_1F_MOON_STONE",
+    "como": ""
+   },
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "FLAG_HIDDEN_ITEM_MT_MOON_B2F_MOON_STONE",
+    "como": "escondido"
+   },
+   {
+    "local": "Pokémon Mansion (1F)",
+    "mapa": "MAP_POKEMON_MANSION_1F",
+    "marcador": "FLAG_HIDDEN_ITEM_POKEMON_MANSION_1F_MOON_STONE",
+    "como": "escondido"
+   },
+   {
+    "local": "Rocket Hideout (B2F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B2F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B2F_MOON_STONE",
+    "como": ""
+   },
+   {
+    "local": "Two Island (Joyful Game Corner)",
+    "mapa": "MAP_TWO_ISLAND_JOYFUL_GAME_CORNER",
+    "marcador": "NPC_TWO_ISLAND_JOYFUL_GAME_CORNER_MOON_STONE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Clefairy",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_CLEFAIRY",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "moon_stone"
+ },
+ "ITEM_NANAB_BERRY": {
+  "nome": "Nanab Berry",
+  "descricao": "Can be ground up into a powder as an ingredient for medicine.",
+  "onde": [
+   {
+    "local": "Route 10",
+    "mapa": "MAP_ROUTE10",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE10_NANAB_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Trainer Tower",
+    "mapa": "MAP_SEVEN_ISLAND_TRAINER_TOWER",
+    "marcador": "FLAG_HIDDEN_ITEM_SEVEN_ISLAND_TRAINER_TOWER_NANAB_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_NANAB_BERRY",
+    "como": "escondido"
+   }
+  ],
+  "img": "nanab_berry"
+ },
+ "ITEM_NEST_BALL": {
+  "nome": "Nest Ball",
+  "descricao": "A somewhat different BALL that works especially well on weaker Pokémon.",
+  "onde": [
+   {
+    "local": "Resort Gorgeous",
+    "mapa": "MAP_FIVE_ISLAND_RESORT_GORGEOUS",
+    "marcador": "FLAG_HIDDEN_ITEM_FIVE_ISLAND_RESORT_GORGEOUS_NEST_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Rocket Warehouse",
+    "mapa": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+    "marcador": "FLAG_HIDDEN_ITEM_FIVE_ISLAND_ROCKET_WAREHOUSE_NEST_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "FLAG_HIDDEN_ITEM_ROCKET_HIDEOUT_B4F_NEST_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Water Path (House 1)",
+    "mapa": "MAP_SIX_ISLAND_WATER_PATH_HOUSE1",
+    "marcador": "NPC_SIX_ISLAND_WATER_PATH_HOUSE1_NEST_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "nest_ball"
+ },
+ "ITEM_NET_BALL": {
+  "nome": "Net Ball",
+  "descricao": "A somewhat different BALL that works especially well on WATER- and BUG-type Pokémon.",
+  "onde": [
+   {
+    "local": "Rocket Warehouse",
+    "mapa": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+    "marcador": "FLAG_HIDDEN_ITEM_FIVE_ISLAND_ROCKET_WAREHOUSE_NET_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "FLAG_HIDDEN_ITEM_ROCKET_HIDEOUT_B4F_NET_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 12 (Fishing House)",
+    "mapa": "MAP_ROUTE12_FISHING_HOUSE",
+    "marcador": "NPC_ROUTE12_FISHING_HOUSE_NET_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Outcast Island",
+    "mapa": "MAP_SIX_ISLAND_OUTCAST_ISLAND",
+    "marcador": "FLAG_HIDDEN_ITEM_SIX_ISLAND_OUTCAST_ISLAND_NET_BALL",
+    "como": "escondido"
+   }
+  ],
+  "img": "net_ball"
+ },
+ "ITEM_NEVER_MELT_ICE": {
+  "nome": "Nevermeltice",
+  "descricao": "An item to be held by a Pokémon. A piece of ice that repels heat and boosts ICE-type moves.",
+  "onde": [
+   {
+    "local": "Icefall Cave (B1F)",
+    "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
+    "marcador": "FLAG_HIDE_FOUR_ISLAND_ICEFALL_CAVE_B1F_NEVER_MELT_ICE",
+    "como": ""
+   },
+   {
+    "local": "Dewgong",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_DEWGONG",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "never_melt_ice"
+ },
+ "ITEM_NUGGET": {
+  "nome": "Nugget",
+  "descricao": "A nugget of pure gold that gives off a lustrous gleam. It can be sold at a high price.",
+  "onde": [
+   {
+    "local": "Cerulean Cave (1F)",
+    "mapa": "MAP_CERULEAN_CAVE_1F",
+    "marcador": "FLAG_HIDE_CERULEAN_CAVE_1F_NUGGET",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Tower (5F)",
+    "mapa": "MAP_POKEMON_TOWER_5F",
+    "marcador": "FLAG_HIDE_POKEMON_TOWER_5F_NUGGET",
+    "como": ""
+   },
+   {
+    "local": "Rocket Hideout (B3F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B3F",
+    "marcador": "FLAG_HIDDEN_ITEM_ROCKET_HIDEOUT_B3F_NUGGET",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 24",
+    "mapa": "MAP_ROUTE24",
+    "marcador": "NPC_ROUTE24_NUGGET",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Safari Zone (Center)",
+    "mapa": "MAP_SAFARI_ZONE_CENTER",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_CENTER_NUGGET",
+    "como": ""
+   },
+   {
+    "local": "Saffron City (Copycat's House 2F)",
+    "mapa": "MAP_SAFFRON_CITY_COPYCATS_HOUSE_2F",
+    "marcador": "FLAG_HIDDEN_ITEM_SAFFRON_CITY_COPYCATS_HOUSE_2F_NUGGET",
+    "como": "escondido"
+   },
+   {
+    "local": "Seafoam Islands (B3F)",
+    "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
+    "marcador": "FLAG_HIDDEN_ITEM_SEAFOAM_ISLANDS_B3F_NUGGET",
+    "como": "escondido"
+   },
+   {
+    "local": "Sevault Canyon",
+    "mapa": "MAP_SEVEN_ISLAND_SEVAULT_CANYON",
+    "marcador": "FLAG_HIDE_SEVEN_ISLAND_SEVAULT_CANYON_NUGGET",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (8F)",
+    "mapa": "MAP_SILPH_CO_8F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_8F_NUGGET",
+    "como": "escondido"
+   },
+   {
+    "local": "Three Isle Path (Dunsparce Tunnel)",
+    "mapa": "MAP_THREE_ISLAND_DUNSPARCE_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_DUNSPARCE_TUNNEL_NUGGET",
+    "como": "escondido"
+   },
+   {
+    "local": "Three Isle Path (Dunsparce Tunnel)",
+    "mapa": "MAP_THREE_ISLAND_DUNSPARCE_TUNNEL",
+    "marcador": "NPC_THREE_ISLAND_DUNSPARCE_TUNNEL_NUGGET",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Meowth",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MEOWTH",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "nugget"
+ },
+ "ITEM_OAKS_PARCEL": {
+  "nome": "Oak's Parcel",
+  "descricao": "A parcel to be delivered to PROF. OAK from VIRIDIAN CITY's Pokémon MART.",
+  "onde": [
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_CITY_MART",
+    "marcador": "NPC_VIRIDIAN_CITY_MART_OAKS_PARCEL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "oaks_parcel"
+ },
+ "ITEM_OLD_AMBER": {
+  "nome": "Old Amber",
+  "descricao": "A piece of amber that contains the genes of an ancient Pokémon. It is clear with a reddish tint.",
+  "onde": [
+   {
+    "local": "Pewter City (Museum 1F)",
+    "mapa": "MAP_PEWTER_CITY_MUSEUM_1F",
+    "marcador": "NPC_PEWTER_CITY_MUSEUM_1F_OLD_AMBER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "old_amber"
+ },
+ "ITEM_OLD_ROD": {
+  "nome": "Old Rod",
+  "descricao": "An old and beat-up fishing rod. Use it by any body of water to  fish for wild Pokémon.",
+  "onde": [
+   {
+    "local": "Vermilion City (House 1)",
+    "mapa": "MAP_VERMILION_CITY_HOUSE1",
+    "marcador": "NPC_VERMILION_CITY_HOUSE1_OLD_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "old_rod"
+ },
+ "ITEM_ORAN_BERRY": {
+  "nome": "Oran Berry",
+  "descricao": "When held by a Pokémon, it will be used in battle to restore 10 HP.",
+  "onde": [
+   {
+    "local": "Route 25",
+    "mapa": "MAP_ROUTE25",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE25_ORAN_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 3",
+    "mapa": "MAP_ROUTE3",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE3_ORAN_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Water Path",
+    "mapa": "MAP_SIX_ISLAND_WATER_PATH",
+    "marcador": "FLAG_HIDDEN_ITEM_SIX_ISLAND_WATER_PATH_ORAN_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_ORAN_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Raticate",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_RATICATE",
+    "como": "segurado, 50% dos selvagens"
+   },
+   {
+    "local": "Jigglypuff",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_JIGGLYPUFF",
+    "como": "segurado, 50% dos selvagens"
+   },
+   {
+    "local": "Sentret",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SENTRET",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "oran_berry"
+ },
+ "ITEM_PARALYZE_HEAL": {
+  "nome": "Parlyz Heal",
+  "descricao": "A spray-type medicine. It heals one Pokémon from paralysis.",
+  "onde": [
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "FLAG_HIDE_MT_MOON_1F_PARALYZE_HEAL",
+    "como": ""
+   },
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE2",
+    "marcador": "FLAG_HIDE_ROUTE2_PARALYZE_HEAL",
+    "como": ""
+   },
+   {
+    "local": "Underground Path (East West Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_EAST_WEST_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_EAST_WEST_TUNNEL_PARALYZE_HEAL",
+    "como": "escondido"
+   },
+   {
+    "local": "Underground Path (North South Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL_PARALYZE_HEAL",
+    "como": "escondido"
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "paralyze_heal"
+ },
+ "ITEM_PEARL": {
+  "nome": "Pearl",
+  "descricao": "A relatively small pearl that sparkles in a pretty silver color. It can be sold cheaply.",
+  "onde": [
+   {
+    "local": "Rocket Warehouse",
+    "mapa": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_ROCKET_WAREHOUSE_PEARL",
+    "como": ""
+   },
+   {
+    "local": "Four Island",
+    "mapa": "MAP_FOUR_ISLAND",
+    "marcador": "FLAG_HIDDEN_ITEM_FOUR_ISLAND_PEARL",
+    "como": "escondido"
+   },
+   {
+    "local": "Treasure Beach",
+    "mapa": "MAP_ONE_ISLAND_TREASURE_BEACH",
+    "marcador": "FLAG_HIDDEN_ITEM_ONE_ISLAND_TREASURE_BEACH_PEARL",
+    "como": "escondido"
+   },
+   {
+    "local": "Treasure Beach",
+    "mapa": "MAP_ONE_ISLAND_TREASURE_BEACH",
+    "marcador": "FLAG_HIDDEN_ITEM_ONE_ISLAND_TREASURE_BEACH_PEARL_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Rock Tunnel (1F)",
+    "mapa": "MAP_ROCK_TUNNEL_1F",
+    "marcador": "FLAG_HIDE_ROCK_TUNNEL_1F_PEARL",
+    "como": ""
+   },
+   {
+    "local": "Route 21 (North)",
+    "mapa": "MAP_ROUTE21_NORTH",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE21_NORTH_PEARL",
+    "como": "escondido"
+   },
+   {
+    "local": "Trainer Tower",
+    "mapa": "MAP_SEVEN_ISLAND_TRAINER_TOWER",
+    "marcador": "FLAG_HIDDEN_ITEM_SEVEN_ISLAND_TRAINER_TOWER_PEARL",
+    "como": "escondido"
+   },
+   {
+    "local": "Bond Bridge",
+    "mapa": "MAP_THREE_ISLAND_BOND_BRIDGE",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BOND_BRIDGE_PEARL",
+    "como": "escondido"
+   },
+   {
+    "local": "Shellder",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SHELLDER",
+    "como": "segurado, 50% dos selvagens"
+   }
+  ],
+  "img": "pearl"
+ },
+ "ITEM_PECHA_BERRY": {
+  "nome": "Pecha Berry",
+  "descricao": "When held by a Pokémon, it will be used in battle to cure poison.",
+  "onde": [
+   {
+    "local": "Route 24",
+    "mapa": "MAP_ROUTE24",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE24_PECHA_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "S.S. Anne (Kitchen)",
+    "mapa": "MAP_SSANNE_KITCHEN",
+    "marcador": "FLAG_HIDDEN_ITEM_SSANNE_KITCHEN_PECHA_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_PECHA_BERRY",
+    "como": "escondido"
+   }
+  ],
+  "img": "pecha_berry"
+ },
+ "ITEM_PERSIM_BERRY": {
+  "nome": "Persim Berry",
+  "descricao": "When held by a Pokémon, it will be used in battle to lift confusion.",
+  "onde": [
+   {
+    "local": "Route 10",
+    "mapa": "MAP_ROUTE10",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE10_PERSIM_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 4",
+    "mapa": "MAP_ROUTE4",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE4_PERSIM_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_PERSIM_BERRY",
+    "como": "escondido"
+   }
+  ],
+  "img": "persim_berry"
+ },
+ "ITEM_PINAP_BERRY": {
+  "nome": "Pinap Berry",
+  "descricao": "Can be ground up into a powder as an ingredient for medicine.",
+  "onde": [
+   {
+    "local": "Route 14",
+    "mapa": "MAP_ROUTE14",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE14_PINAP_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Water Path",
+    "mapa": "MAP_SIX_ISLAND_WATER_PATH",
+    "marcador": "FLAG_HIDDEN_ITEM_SIX_ISLAND_WATER_PATH_PINAP_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_PINAP_BERRY",
+    "como": "escondido"
+   }
+  ],
+  "img": "pinap_berry"
+ },
+ "ITEM_POISON_BARB": {
+  "nome": "Poison Barb",
+  "descricao": "An item to be held by a Pokémon. A small, poisonous barb that boosts the power of POISON-type moves.",
+  "onde": [
+   {
+    "local": "Arbok",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_ARBOK",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "poison_barb"
+ },
+ "ITEM_POKE_BALL": {
+  "nome": "Poké Ball",
+  "descricao": "A BALL thrown to catch a wild Pokémon. It is designed in a capsule style.",
+  "onde": [
+   {
+    "local": "Pallet Town (Professor Oak's Lab)",
+    "mapa": "MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB",
+    "marcador": "NPC_PALLET_TOWN_PROFESSOR_OAKS_LAB_POKE_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Pewter City",
+    "mapa": "MAP_PEWTER_CITY",
+    "marcador": "FLAG_HIDDEN_ITEM_PEWTER_CITY_POKE_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Viridian Forest",
+    "mapa": "MAP_VIRIDIAN_FOREST",
+    "marcador": "FLAG_HIDE_VIRIDIAN_FOREST_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "poke_ball"
+ },
+ "ITEM_POKE_FLUTE": {
+  "nome": "Poké Flute",
+  "descricao": "A flute that is said to instantly awaken any Pokémon. It has a lovely tone.",
+  "onde": [
+   {
+    "local": "Lavender Town (Volunteer Pokémon House)",
+    "mapa": "MAP_LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE",
+    "marcador": "NPC_LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE_POKE_FLUTE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "poke_flute"
+ },
+ "ITEM_POTION": {
+  "nome": "Potion",
+  "descricao": "A spray-type wound medicine. It restores the HP of one Pokémon by 20 points.",
+  "onde": [
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "FLAG_HIDE_MT_MOON_1F_POTION",
+    "como": ""
+   },
+   {
+    "local": "Route 1",
+    "mapa": "MAP_ROUTE1",
+    "marcador": "NPC_ROUTE1_POTION",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Underground Path (East West Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_EAST_WEST_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_EAST_WEST_TUNNEL_POTION",
+    "como": "escondido"
+   },
+   {
+    "local": "Underground Path (North South Tunnel)",
+    "mapa": "MAP_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+    "marcador": "FLAG_HIDDEN_ITEM_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL_POTION",
+    "como": "escondido"
+   },
+   {
+    "local": "Viridian City",
+    "mapa": "MAP_VIRIDIAN_CITY",
+    "marcador": "FLAG_HIDE_VIRIDIAN_CITY_POTION",
+    "como": ""
+   },
+   {
+    "local": "Viridian Forest",
+    "mapa": "MAP_VIRIDIAN_FOREST",
+    "marcador": "FLAG_HIDE_VIRIDIAN_FOREST_POTION",
+    "como": ""
+   },
+   {
+    "local": "Viridian Forest",
+    "mapa": "MAP_VIRIDIAN_FOREST",
+    "marcador": "FLAG_HIDE_VIRIDIAN_FOREST_POTION_2",
+    "como": ""
+   },
+   {
+    "local": "Viridian Forest",
+    "mapa": "MAP_VIRIDIAN_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_VIRIDIAN_FOREST_POTION",
+    "como": "escondido"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "potion"
+ },
+ "ITEM_POWDER_JAR": {
+  "nome": "Powder Jar",
+  "descricao": "A jar for storing BERRY POWDER made using a BERRY CRUSHER.",
+  "onde": [
+   {
+    "local": "Cerulean City (House 5)",
+    "mapa": "MAP_CERULEAN_CITY_HOUSE5",
+    "marcador": "NPC_CERULEAN_CITY_HOUSE5_POWDER_JAR",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "powder_jar"
+ },
+ "ITEM_PP_MAX": {
+  "nome": "PP Max",
+  "descricao": "Raises the PP of a selected move to its maximum level for one Pokémon.",
+  "onde": [
+   {
+    "local": "Cape Brink",
+    "mapa": "MAP_TWO_ISLAND_CAPE_BRINK",
+    "marcador": "FLAG_HIDDEN_ITEM_TWO_ISLAND_CAPE_BRINK_PP_MAX",
+    "como": "escondido"
+   }
+  ],
+  "img": "pp_max"
+ },
+ "ITEM_PP_UP": {
+  "nome": "PP Up",
+  "descricao": "Slightly raises the maximum PP of a selected move for one Pokémon.",
+  "onde": [
+   {
+    "local": "Celadon City",
+    "mapa": "MAP_CELADON_CITY",
+    "marcador": "FLAG_HIDDEN_ITEM_CELADON_CITY_PP_UP",
+    "como": "escondido"
+   },
+   {
+    "local": "Cerulean Cave (2F)",
+    "mapa": "MAP_CERULEAN_CAVE_2F",
+    "marcador": "FLAG_HIDE_CERULEAN_CAVE_2F_PP_UP",
+    "como": ""
+   },
+   {
+    "local": "Five Isle Meadow",
+    "mapa": "MAP_FIVE_ISLAND_MEADOW",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_MEADOW_PP_UP",
+    "como": ""
+   },
+   {
+    "local": "Rocket Hideout (B1F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B1F",
+    "marcador": "FLAG_HIDDEN_ITEM_ROCKET_HIDEOUT_B1F_PP_UP",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 13",
+    "mapa": "MAP_ROUTE13",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE13_PP_UP",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE17",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE17_PP_UP",
+    "como": "escondido"
+   },
+   {
+    "local": "Silph Co. (5F)",
+    "mapa": "MAP_SILPH_CO_5F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_5F_PP_UP",
+    "como": "escondido"
+   },
+   {
+    "local": "Outcast Island",
+    "mapa": "MAP_SIX_ISLAND_OUTCAST_ISLAND",
+    "marcador": "FLAG_HIDE_SIX_ISLAND_OUTCAST_ISLAND_PP_UP",
+    "como": ""
+   },
+   {
+    "local": "Three Island",
+    "mapa": "MAP_THREE_ISLAND",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_PP_UP",
+    "como": "escondido"
+   },
+   {
+    "local": "Cerulean City (House 5)",
+    "mapa": "MAP_CERULEAN_CITY_HOUSE5",
+    "marcador": null,
+    "como": "à venda por Berry Powder"
+   }
+  ],
+  "img": "pp_up"
+ },
+ "ITEM_PROTEIN": {
+  "nome": "Protein",
+  "descricao": "A nutritious drink for Pokémon. It raises the base ATTACK stat of one Pokémon.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (1F)",
+    "mapa": "MAP_POKEMON_MANSION_1F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_1F_PROTEIN",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (North)",
+    "mapa": "MAP_SAFARI_ZONE_NORTH",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_NORTH_PROTEIN",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (3F)",
+    "mapa": "MAP_SILPH_CO_3F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_3F_PROTEIN",
+    "como": "escondido"
+   },
+   {
+    "local": "Silph Co. (5F)",
+    "mapa": "MAP_SILPH_CO_5F",
+    "marcador": "FLAG_HIDE_SILPH_CO_5F_PROTEIN",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (House 5)",
+    "mapa": "MAP_CERULEAN_CITY_HOUSE5",
+    "marcador": null,
+    "como": "à venda por Berry Powder"
+   }
+  ],
+  "img": "protein"
+ },
+ "ITEM_QUICK_CLAW": {
+  "nome": "Quick Claw",
+  "descricao": "An item to be held by a Pokémon. A light and sharp claw. The holder may be able to strike first.",
+  "onde": [
+   {
+    "local": "Safari Zone (North)",
+    "mapa": "MAP_SAFARI_ZONE_NORTH",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_NORTH_QUICK_CLAW",
+    "como": ""
+   }
+  ],
+  "img": "quick_claw"
+ },
+ "ITEM_RAINBOW_PASS": {
+  "nome": "Rainbow Pass",
+  "descricao": "A pass for ferries between VERMILION and the SEVII ISLANDS. It features a drawing of a rainbow.",
+  "onde": [
+   {
+    "local": "One Island (Pokémon Center 1F)",
+    "mapa": "MAP_ONE_ISLAND_POKEMON_CENTER_1F",
+    "marcador": "NPC_ONE_ISLAND_POKEMON_CENTER_1F_RAINBOW_PASS",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "rainbow_pass"
+ },
+ "ITEM_RARE_CANDY": {
+  "nome": "Rare Candy",
+  "descricao": "A candy that is packed with energy. It raises the level of a Pokémon by one.",
+  "onde": [
+   {
+    "local": "Cerulean City",
+    "mapa": "MAP_CERULEAN_CITY",
+    "marcador": "FLAG_HIDDEN_ITEM_CERULEAN_CITY_RARE_CANDY",
+    "como": "escondido"
+   },
+   {
+    "local": "Lost Cave (Room 14)",
+    "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM14",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_LOST_CAVE_ROOM14_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Fuchsia City (Warden's House)",
+    "mapa": "MAP_FUCHSIA_CITY_WARDENS_HOUSE",
+    "marcador": "FLAG_HIDE_FUCHSIA_CITY_WARDENS_HOUSE_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "FLAG_HIDE_MT_MOON_1F_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (3F)",
+    "mapa": "MAP_POKEMON_MANSION_3F",
+    "marcador": "FLAG_HIDDEN_ITEM_POKEMON_MANSION_3F_RARE_CANDY",
+    "como": "escondido"
+   },
+   {
+    "local": "Pokémon Tower (6F)",
+    "mapa": "MAP_POKEMON_TOWER_6F",
+    "marcador": "FLAG_HIDE_POKEMON_TOWER_6F_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Rocket Hideout (B3F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B3F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B3F_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Route 12",
+    "mapa": "MAP_ROUTE12",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE12_RARE_CANDY",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE17",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE17_RARE_CANDY",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 6",
+    "mapa": "MAP_ROUTE6",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE6_RARE_CANDY",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 9",
+    "mapa": "MAP_ROUTE9",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE9_RARE_CANDY",
+    "como": "escondido"
+   },
+   {
+    "local": "Silph Co. (10F)",
+    "mapa": "MAP_SILPH_CO_10F",
+    "marcador": "FLAG_HIDE_SILPH_CO_10F_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Cape Brink",
+    "mapa": "MAP_TWO_ISLAND_CAPE_BRINK",
+    "marcador": "FLAG_HIDDEN_ITEM_TWO_ISLAND_CAPE_BRINK_RARE_CANDY",
+    "como": "escondido"
+   },
+   {
+    "local": "Victory Road (1F)",
+    "mapa": "MAP_VICTORY_ROAD_1F",
+    "marcador": "FLAG_HIDE_VICTORY_ROAD_1F_RARE_CANDY",
+    "como": ""
+   }
+  ],
+  "img": "rare_candy"
+ },
+ "ITEM_RAWST_BERRY": {
+  "nome": "Rawst Berry",
+  "descricao": "When held by a Pokémon, it will be used in battle to heal a burn.",
+  "onde": [
+   {
+    "local": "Route 8",
+    "mapa": "MAP_ROUTE8",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE8_RAWST_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Canyon Entrance",
+    "mapa": "MAP_SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE",
+    "marcador": "FLAG_HIDDEN_ITEM_SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE_RAWST_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_RAWST_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Growlithe",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_GROWLITHE",
+    "como": "segurado, 50% dos selvagens"
+   }
+  ],
+  "img": "rawst_berry"
+ },
+ "ITEM_RAZZ_BERRY": {
+  "nome": "Razz Berry",
+  "descricao": "Can be ground up into a powder as an ingredient for medicine.",
+  "onde": [
+   {
+    "local": "Memorial Pillar",
+    "mapa": "MAP_FIVE_ISLAND_MEMORIAL_PILLAR",
+    "marcador": "FLAG_HIDDEN_ITEM_FIVE_ISLAND_MEMORIAL_PILLAR_RAZZ_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 4",
+    "mapa": "MAP_ROUTE4",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE4_RAZZ_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_RAZZ_BERRY",
+    "como": "escondido"
+   }
+  ],
+  "img": "razz_berry"
+ },
+ "ITEM_REPEL": {
+  "nome": "Repel",
+  "descricao": "Prevents weak wild Pokémon from appearing for 100 steps.",
+  "onde": [
+   {
+    "local": "Rock Tunnel (1F)",
+    "mapa": "MAP_ROCK_TUNNEL_1F",
+    "marcador": "FLAG_HIDE_ROCK_TUNNEL_1F_REPEL",
+    "como": ""
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "repel"
+ },
+ "ITEM_REVIVE": {
+  "nome": "Revive",
+  "descricao": "A medicine that revives a fainted Pokémon, restoring HP by half the maximum amount.",
+  "onde": [
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "FLAG_HIDE_MT_MOON_B2F_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Rock Tunnel (B1F)",
+    "mapa": "MAP_ROCK_TUNNEL_B1F",
+    "marcador": "FLAG_HIDE_ROCK_TUNNEL_B1F_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (West)",
+    "mapa": "MAP_SAFARI_ZONE_WEST",
+    "marcador": "FLAG_HIDDEN_ITEM_SAFARI_ZONE_WEST_REVIVE",
+    "como": "escondido"
+   },
+   {
+    "local": "Seafoam Islands (B1F)",
+    "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
+    "marcador": "FLAG_HIDE_SEAFOAM_ISLANDS_B1F_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (11F)",
+    "mapa": "MAP_SILPH_CO_11F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_11F_REVIVE",
+    "como": "escondido"
+   },
+   {
+    "local": "Two Island",
+    "mapa": "MAP_TWO_ISLAND",
+    "marcador": "FLAG_HIDE_TWO_ISLAND_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Four Island (Mart)",
+    "mapa": "MAP_FOUR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Seven Island (Mart)",
+    "mapa": "MAP_SEVEN_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Six Island (Mart)",
+    "mapa": "MAP_SIX_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Three Island (Mart)",
+    "mapa": "MAP_THREE_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Trainer Tower (Lobby)",
+    "mapa": "MAP_TRAINER_TOWER_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "revive"
+ },
+ "ITEM_RUBY": {
+  "nome": "Ruby",
+  "descricao": "An exquisitely beautiful gem that has a red glow. It symbolizes passion.",
+  "onde": [
+   {
+    "local": "Mt. Ember (Ruby Path B5F)",
+    "mapa": "MAP_MT_EMBER_RUBY_PATH_B5F",
+    "marcador": "NPC_MT_EMBER_RUBY_PATH_B5F_RUBY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "ruby"
+ },
+ "ITEM_SACRED_ASH": {
+  "nome": "Sacred Ash",
+  "descricao": "Revives all fainted Pokémon, restoring HP fully.",
+  "onde": [
+   {
+    "local": "Navel Rock (Summit)",
+    "mapa": "MAP_NAVEL_ROCK_SUMMIT",
+    "marcador": "FLAG_HIDDEN_ITEM_NAVEL_ROCK_SUMMIT_SACRED_ASH",
+    "como": "escondido"
+   }
+  ],
+  "img": "sacred_ash"
+ },
+ "ITEM_SAPPHIRE": {
+  "nome": "Sapphire",
+  "descricao": "An exquisitely beautiful gem that has a blue glow. It symbolizes honesty.",
+  "onde": [
+   {
+    "local": "Rocket Warehouse",
+    "mapa": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+    "marcador": "NPC_FIVE_ISLAND_ROCKET_WAREHOUSE_SAPPHIRE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "sapphire"
+ },
+ "ITEM_SEA_INCENSE": {
+  "nome": "Sea Incense",
+  "descricao": "An item to be held by a Pokémon. It slightly boosts the power of WATER-type moves.",
+  "onde": [
+   {
+    "local": "Lost Cave (Room 12)",
+    "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM12",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_LOST_CAVE_ROOM12_SEA_INCENSE",
+    "como": ""
+   }
+  ],
+  "img": "sea_incense"
+ },
+ "ITEM_SECRET_KEY": {
+  "nome": "Secret Key",
+  "descricao": "The key to CINNABAR ISLAND GYM's front door. It is colored red and decorated.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (B1F)",
+    "mapa": "MAP_POKEMON_MANSION_B1F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_B1F_SECRET_KEY",
+    "como": ""
+   }
+  ],
+  "img": "secret_key"
+ },
+ "ITEM_SHARP_BEAK": {
+  "nome": "Sharp Beak",
+  "descricao": "An item to be held by a Pokémon. A long, sharp beak that boosts the power of FLYING-type moves.",
+  "onde": [
+   {
+    "local": "Fearow",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_FEAROW",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Skarmory",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SKARMORY",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "sharp_beak"
+ },
+ "ITEM_SILK_SCARF": {
+  "nome": "Silk Scarf",
+  "descricao": "An item to be held by a Pokémon. A sumptuous scarf that boosts the power of NORMAL-type moves.",
+  "onde": [
+   {
+    "local": "Lost Cave (Room 10)",
+    "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM10",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_LOST_CAVE_ROOM10_SILK_SCARF",
+    "como": ""
+   }
+  ],
+  "img": "silk_scarf"
+ },
+ "ITEM_SILPH_SCOPE": {
+  "nome": "Silph Scope",
+  "descricao": "A scope that makes unseeable Pokémon visible. It is made by SILPH CO.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "NPC_ROCKET_HIDEOUT_B4F_SILPH_SCOPE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "silph_scope"
+ },
+ "ITEM_SILVER_POWDER": {
+  "nome": "Silverpowder",
+  "descricao": "An item to be held by a Pokémon. A shiny silver powder that boosts the power of BUG-type moves.",
+  "onde": [
+   {
+    "local": "Venomoth",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_VENOMOTH",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "silver_powder"
+ },
+ "ITEM_SITRUS_BERRY": {
+  "nome": "Sitrus Berry",
+  "descricao": "When held by a Pokémon, it will be used in battle to restore 30 HP.",
+  "onde": [
+   {
+    "local": "Memorial Pillar",
+    "mapa": "MAP_FIVE_ISLAND_MEMORIAL_PILLAR",
+    "marcador": "FLAG_HIDDEN_ITEM_FIVE_ISLAND_MEMORIAL_PILLAR_SITRUS_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 23",
+    "mapa": "MAP_ROUTE23",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE23_SITRUS_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 6",
+    "mapa": "MAP_ROUTE6",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE6_SITRUS_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Raticate",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_RATICATE",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "sitrus_berry"
+ },
+ "ITEM_SOFT_SAND": {
+  "nome": "Soft Sand",
+  "descricao": "An item to be held by a Pokémon. A loose, silky sand that boosts the power of GROUND-type moves.",
+  "onde": [],
+  "img": "soft_sand"
+ },
+ "ITEM_SOOTHE_BELL": {
+  "nome": "Soothe Bell",
+  "descricao": "An item to be held by a Pokémon. A bell with a comforting chime that makes the holder calm and friendly.",
+  "onde": [
+   {
+    "local": "Pokémon Tower (7F)",
+    "mapa": "MAP_POKEMON_TOWER_7F",
+    "marcador": "FLAG_HIDDEN_ITEM_POKEMON_TOWER_7F_SOOTHE_BELL",
+    "como": "escondido"
+   }
+  ],
+  "img": "soothe_bell"
+ },
+ "ITEM_SPELL_TAG": {
+  "nome": "Spell Tag",
+  "descricao": "An item to be held by a Pokémon. A sinister, eerie tag that boosts GHOST-type moves.",
+  "onde": [
+   {
+    "local": "Haunter",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_HAUNTER",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "spell_tag"
+ },
+ "ITEM_SS_TICKET": {
+  "nome": "S.S. Ticket",
+  "descricao": "The ticket required for sailing on the ferry S.S. ANNE. It has a drawing of a ship on it.",
+  "onde": [
+   {
+    "local": "Route 25 (Sea Cottage)",
+    "mapa": "MAP_ROUTE25_SEA_COTTAGE",
+    "marcador": "NPC_ROUTE25_SEA_COTTAGE_SS_TICKET",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "ss_ticket"
+ },
+ "ITEM_STARDUST": {
+  "nome": "Stardust",
+  "descricao": "A pretty red sand with a loose, silky feel. It can be sold at a high price.",
+  "onde": [
+   {
+    "local": "Resort Gorgeous",
+    "mapa": "MAP_FIVE_ISLAND_RESORT_GORGEOUS",
+    "marcador": "FLAG_HIDDEN_ITEM_FIVE_ISLAND_RESORT_GORGEOUS_STARDUST",
+    "como": "escondido"
+   },
+   {
+    "local": "Resort Gorgeous",
+    "mapa": "MAP_FIVE_ISLAND_RESORT_GORGEOUS",
+    "marcador": "FLAG_HIDDEN_ITEM_FIVE_ISLAND_RESORT_GORGEOUS_STARDUST_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Four Island",
+    "mapa": "MAP_FOUR_ISLAND",
+    "marcador": "FLAG_HIDE_FOUR_ISLAND_STARDUST",
+    "como": ""
+   },
+   {
+    "local": "Treasure Beach",
+    "mapa": "MAP_ONE_ISLAND_TREASURE_BEACH",
+    "marcador": "FLAG_HIDDEN_ITEM_ONE_ISLAND_TREASURE_BEACH_STARDUST",
+    "como": "escondido"
+   },
+   {
+    "local": "Treasure Beach",
+    "mapa": "MAP_ONE_ISLAND_TREASURE_BEACH",
+    "marcador": "FLAG_HIDDEN_ITEM_ONE_ISLAND_TREASURE_BEACH_STARDUST_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 20",
+    "mapa": "MAP_ROUTE20",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE20_STARDUST",
+    "como": "escondido"
+   },
+   {
+    "local": "S.S. Anne (2F Room 2)",
+    "mapa": "MAP_SSANNE_2F_ROOM2",
+    "marcador": "FLAG_HIDE_SSANNE_2F_ROOM2_STARDUST",
+    "como": ""
+   },
+   {
+    "local": "Bond Bridge",
+    "mapa": "MAP_THREE_ISLAND_BOND_BRIDGE",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BOND_BRIDGE_STARDUST",
+    "como": "escondido"
+   }
+  ],
+  "img": "stardust"
+ },
+ "ITEM_STAR_PIECE": {
+  "nome": "Star Piece",
+  "descricao": "A shard of a pretty gem that sparkles in a red color. It can be sold at a high price.",
+  "onde": [
+   {
+    "local": "Resort Gorgeous",
+    "mapa": "MAP_FIVE_ISLAND_RESORT_GORGEOUS",
+    "marcador": "FLAG_HIDDEN_ITEM_FIVE_ISLAND_RESORT_GORGEOUS_STAR_PIECE",
+    "como": "escondido"
+   },
+   {
+    "local": "Four Island",
+    "mapa": "MAP_FOUR_ISLAND",
+    "marcador": "FLAG_HIDE_FOUR_ISLAND_STAR_PIECE",
+    "como": ""
+   },
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "FLAG_HIDE_MT_MOON_B2F_STAR_PIECE",
+    "como": ""
+   },
+   {
+    "local": "Treasure Beach",
+    "mapa": "MAP_ONE_ISLAND_TREASURE_BEACH",
+    "marcador": "FLAG_HIDDEN_ITEM_ONE_ISLAND_TREASURE_BEACH_STAR_PIECE",
+    "como": "escondido"
+   },
+   {
+    "local": "Outcast Island",
+    "mapa": "MAP_SIX_ISLAND_OUTCAST_ISLAND",
+    "marcador": "FLAG_HIDDEN_ITEM_SIX_ISLAND_OUTCAST_ISLAND_STAR_PIECE",
+    "como": "escondido"
+   }
+  ],
+  "img": "star_piece"
+ },
+ "ITEM_STICK": {
+  "nome": "Stick",
+  "descricao": "A stick of leek to be held by a FARFETCH'D. It raises FARFETCH'D's critical-hit ratio.",
+  "onde": [],
+  "img": "stick"
+ },
+ "ITEM_SUN_STONE": {
+  "nome": "Sun Stone",
+  "descricao": "A peculiar stone that makes certain species of Pokémon evolve. It is as red as the sun.",
+  "onde": [
+   {
+    "local": "Ruin Valley",
+    "mapa": "MAP_SIX_ISLAND_RUIN_VALLEY",
+    "marcador": "FLAG_HIDE_SIX_ISLAND_RUIN_VALLEY_SUN_STONE",
+    "como": ""
+   }
+  ],
+  "img": "sun_stone"
+ },
+ "ITEM_SUPER_POTION": {
+  "nome": "Super Potion",
+  "descricao": "A spray-type wound medicine. It restores the HP of one Pokémon by 50 points.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B2F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B2F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B2F_SUPER_POTION",
+    "como": ""
+   },
+   {
+    "local": "Route 10",
+    "mapa": "MAP_ROUTE10",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE10_SUPER_POTION",
+    "como": "escondido"
+   },
+   {
+    "local": "S.S. Anne (B1F Room 5)",
+    "mapa": "MAP_SSANNE_B1F_ROOM5",
+    "marcador": "FLAG_HIDE_SSANNE_B1F_ROOM5_SUPER_POTION",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "super_potion"
+ },
+ "ITEM_SUPER_ROD": {
+  "nome": "Super Rod",
+  "descricao": "An awesome, high-tech fishing rod. Use it by any body of water to fish for wild Pokémon.",
+  "onde": [
+   {
+    "local": "Route 12 (Fishing House)",
+    "mapa": "MAP_ROUTE12_FISHING_HOUSE",
+    "marcador": "NPC_ROUTE12_FISHING_HOUSE_SUPER_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "super_rod"
+ },
+ "ITEM_TEA": {
+  "nome": "Tea",
+  "descricao": "An aromatic tea prepared by an old lady. It will slake even the worst thirst.",
+  "onde": [
+   {
+    "local": "Celadon City (Condominiums 1F)",
+    "mapa": "MAP_CELADON_CITY_CONDOMINIUMS_1F",
+    "marcador": "NPC_CELADON_CITY_CONDOMINIUMS_1F_TEA",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tea"
+ },
+ "ITEM_TEACHY_TV": {
+  "nome": "Teachy TV",
+  "descricao": "A television set that is tuned to a program with useful tips for novice TRAINERS.",
+  "onde": [
+   {
+    "local": "Viridian City",
+    "mapa": "MAP_VIRIDIAN_CITY",
+    "marcador": "NPC_VIRIDIAN_CITY_TEACHY_TV",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "teachy_tv"
+ },
+ "ITEM_THICK_CLUB": {
+  "nome": "Thick Club",
+  "descricao": "A hard bone of some sort to be held by a CUBONE or MAROWAK. It raises the ATTACK stat.",
+  "onde": [
+   {
+    "local": "Cubone",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_CUBONE",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Marowak",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MAROWAK",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "thick_club"
+ },
+ "ITEM_THUNDER_STONE": {
+  "nome": "Thunderstone",
+  "descricao": "A peculiar stone that makes certain species of Pokémon evolve. It has a thunderbolt pattern.",
+  "onde": [
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "FLAG_HIDE_POWER_PLANT_THUNDER_STONE",
+    "como": ""
+   },
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "FLAG_HIDDEN_ITEM_POWER_PLANT_THUNDER_STONE",
+    "como": "escondido"
+   },
+   {
+    "local": "Celadon City (Department Store 4F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "thunder_stone"
+ },
+ "ITEM_TINY_MUSHROOM": {
+  "nome": "Tinymushroom",
+  "descricao": "A small and rare mushroom. It is quite popular among certain people.",
+  "onde": [
+   {
+    "local": "Mt. Moon (B1F)",
+    "mapa": "MAP_MT_MOON_B1F",
+    "marcador": "FLAG_HIDDEN_ITEM_MT_MOON_B1F_TINY_MUSHROOM",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Moon (B1F)",
+    "mapa": "MAP_MT_MOON_B1F",
+    "marcador": "FLAG_HIDDEN_ITEM_MT_MOON_B1F_TINY_MUSHROOM_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Moon (B1F)",
+    "mapa": "MAP_MT_MOON_B1F",
+    "marcador": "FLAG_HIDDEN_ITEM_MT_MOON_B1F_TINY_MUSHROOM_3",
+    "como": "escondido"
+   },
+   {
+    "local": "Paras",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_PARAS",
+    "como": "segurado, 50% dos selvagens"
+   },
+   {
+    "local": "Parasect",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_PARASECT",
+    "como": "segurado, 50% dos selvagens"
+   }
+  ],
+  "img": "tiny_mushroom"
+ },
+ "ITEM_TM01": {
+  "nome": "TM01 Focus Punch",
+  "descricao": "An extremely powerful attack. However, if the user is hit before using the move, they will flinch.",
+  "onde": [
+   {
+    "local": "Silph Co. (5F)",
+    "mapa": "MAP_SILPH_CO_5F",
+    "marcador": "FLAG_HIDE_SILPH_CO_5F_TM01",
+    "como": ""
+   }
+  ],
+  "img": "tm01"
+ },
+ "ITEM_TM02": {
+  "nome": "TM02 Dragon Claw",
+  "descricao": "Sharp, huge claws hook and slash the foe quickly and with great power.",
+  "onde": [
+   {
+    "local": "Victory Road (1F)",
+    "mapa": "MAP_VICTORY_ROAD_1F",
+    "marcador": "FLAG_HIDE_VICTORY_ROAD_1F_TM02",
+    "como": ""
+   }
+  ],
+  "img": "tm02"
+ },
+ "ITEM_TM03": {
+  "nome": "TM03 Water Pulse",
+  "descricao": "The foe is hit with a pulsing blast of water. It may also confuse the target.",
+  "onde": [
+   {
+    "local": "Cerulean City (Gym)",
+    "mapa": "MAP_CERULEAN_CITY_GYM",
+    "marcador": "NPC_CERULEAN_CITY_GYM_TM03",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm03"
+ },
+ "ITEM_TM04": {
+  "nome": "TM04 Calm Mind",
+  "descricao": "The user calms its spirit and focuses its mind to raise its SP. ATK and SP. DEF stats.",
+  "onde": [
+   {
+    "local": "Saffron City (Gym)",
+    "mapa": "MAP_SAFFRON_CITY_GYM",
+    "marcador": "NPC_SAFFRON_CITY_GYM_TM04",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm04"
+ },
+ "ITEM_TM05": {
+  "nome": "TM05 Roar",
+  "descricao": "A savage roar that causes the foe to switch out of battle. In the wild, ROAR ends the battle.",
+  "onde": [
+   {
+    "local": "Route 4",
+    "mapa": "MAP_ROUTE4",
+    "marcador": "FLAG_HIDE_ROUTE4_TM05",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm05"
+ },
+ "ITEM_TM06": {
+  "nome": "TM06 Toxic",
+  "descricao": "A move that leaves the foe badly poisoned. Its poison damage worsens every turn.",
+  "onde": [
+   {
+    "local": "Fuchsia City (Gym)",
+    "mapa": "MAP_FUCHSIA_CITY_GYM",
+    "marcador": "NPC_FUCHSIA_CITY_GYM_TM06",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm06"
+ },
+ "ITEM_TM07": {
+  "nome": "TM07 Hail",
+  "descricao": "Summons a hailstorm that lasts for five turns. The hailstorm damages all types except the ICE type.",
+  "onde": [
+   {
+    "local": "Victory Road (2F)",
+    "mapa": "MAP_VICTORY_ROAD_2F",
+    "marcador": "FLAG_HIDE_VICTORY_ROAD_2F_TM07",
+    "como": ""
+   }
+  ],
+  "img": "tm07"
+ },
+ "ITEM_TM08": {
+  "nome": "TM08 Bulk Up",
+  "descricao": "The user tightens all its muscles and bulks up, boosting both its ATTACK and DEFENSE stats.",
+  "onde": [
+   {
+    "local": "Silph Co. (7F)",
+    "mapa": "MAP_SILPH_CO_7F",
+    "marcador": "FLAG_HIDE_SILPH_CO_7F_TM08",
+    "como": ""
+   }
+  ],
+  "img": "tm08"
+ },
+ "ITEM_TM09": {
+  "nome": "TM09 Bullet Seed",
+  "descricao": "The user shoots seeds at the foe in rapid succession. Two to five seeds are shot at once.",
+  "onde": [
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "FLAG_HIDE_MT_MOON_1F_TM09",
+    "como": ""
+   }
+  ],
+  "img": "tm09"
+ },
+ "ITEM_TM11": {
+  "nome": "TM11 Sunny Day",
+  "descricao": "The weather is turned sunny for five turns. Over that time, FIRE-type moves are powered up.",
+  "onde": [
+   {
+    "local": "Safari Zone (East)",
+    "mapa": "MAP_SAFARI_ZONE_EAST",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_EAST_TM11",
+    "como": ""
+   }
+  ],
+  "img": "tm11"
+ },
+ "ITEM_TM12": {
+  "nome": "TM12 Taunt",
+  "descricao": "A taunted foe may become enraged. It will then only be able to use attack moves.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B2F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B2F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B2F_TM12",
+    "como": ""
+   }
+  ],
+  "img": "tm12"
+ },
+ "ITEM_TM13": {
+  "nome": "TM13 Ice Beam",
+  "descricao": "An icy-cold beam is shot at the foe. It may leave the target frozen.",
+  "onde": [
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
+    "marcador": "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_TM13",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
+    "marcador": null,
+    "como": "à venda por fichas do Game Corner"
+   }
+  ],
+  "img": "tm13"
+ },
+ "ITEM_TM14": {
+  "nome": "TM14 Blizzard",
+  "descricao": "A vicious snow-and-wind attack that strikes all foes in battle. It may cause freezing.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (B1F)",
+    "mapa": "MAP_POKEMON_MANSION_B1F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_B1F_TM14",
+    "como": ""
+   }
+  ],
+  "img": "tm14"
+ },
+ "ITEM_TM15": {
+  "nome": "TM15 Hyper Beam",
+  "descricao": "A harsh attack that inflicts severe damage on the foe. However, the user must rest the next turn.",
+  "onde": [
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm15"
+ },
+ "ITEM_TM16": {
+  "nome": "TM16 Light Screen",
+  "descricao": "A wall of light is created over five turns. It reduces damage from SP. ATK attacks.",
+  "onde": [
+   {
+    "local": "Celadon City (Department Store Roof)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_ROOF",
+    "marcador": "NPC_CELADON_CITY_DEPARTMENT_STORE_ROOF_TM16",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm16"
+ },
+ "ITEM_TM17": {
+  "nome": "TM17 Protect",
+  "descricao": "The user is completely protected from attack in the turn it is used. It may fail if used in succession.",
+  "onde": [
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "FLAG_HIDE_POWER_PLANT_TM17",
+    "como": ""
+   }
+  ],
+  "img": "tm17"
+ },
+ "ITEM_TM18": {
+  "nome": "TM18 Rain Dance",
+  "descricao": "A heavy rain is summoned for five turns. Over that time, WATER-type moves are powered up.",
+  "onde": [
+   {
+    "local": "Route 15",
+    "mapa": "MAP_ROUTE15",
+    "marcador": "FLAG_HIDE_ROUTE15_TM18",
+    "como": ""
+   }
+  ],
+  "img": "tm18"
+ },
+ "ITEM_TM19": {
+  "nome": "TM19 Giga Drain",
+  "descricao": "The user strikes the foe with tentacles or roots, stealing the target's HP and healing itself.",
+  "onde": [
+   {
+    "local": "Celadon City (Gym)",
+    "mapa": "MAP_CELADON_CITY_GYM",
+    "marcador": "NPC_CELADON_CITY_GYM_TM19",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm19"
+ },
+ "ITEM_TM20": {
+  "nome": "TM20 Safeguard",
+  "descricao": "Protects the party with a shield against all status problems over five turns.",
+  "onde": [
+   {
+    "local": "Celadon City (Department Store Roof)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_ROOF",
+    "marcador": "NPC_CELADON_CITY_DEPARTMENT_STORE_ROOF_TM20",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm20"
+ },
+ "ITEM_TM21": {
+  "nome": "TM21 Frustration",
+  "descricao": "This attack move grows more powerful the more the Pokémon dislikes its TRAINER.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B3F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B3F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B3F_TM21",
+    "como": ""
+   }
+  ],
+  "img": "tm21"
+ },
+ "ITEM_TM22": {
+  "nome": "TM22 Solarbeam",
+  "descricao": "A 2-turn attack that uses the first turn for absorbing sunlight, then blasting the foe in the next turn.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (B1F)",
+    "mapa": "MAP_POKEMON_MANSION_B1F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_B1F_TM22",
+    "como": ""
+   }
+  ],
+  "img": "tm22"
+ },
+ "ITEM_TM23": {
+  "nome": "TM23 Iron Tail",
+  "descricao": "The foe is slammed with a sturdy tail of steel. It may lower the target's DEFENSE stat.",
+  "onde": [
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
+    "marcador": "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_TM23",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
+    "marcador": null,
+    "como": "à venda por fichas do Game Corner"
+   }
+  ],
+  "img": "tm23"
+ },
+ "ITEM_TM24": {
+  "nome": "TM24 Thunderbolt",
+  "descricao": "A massive jolt of electricity is launched at the foe. It may cause paralysis.",
+  "onde": [
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
+    "marcador": "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_TM24",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
+    "marcador": null,
+    "como": "à venda por fichas do Game Corner"
+   }
+  ],
+  "img": "tm24"
+ },
+ "ITEM_TM25": {
+  "nome": "TM25 Thunder",
+  "descricao": "Strikes the foe with a huge thunderbolt. It may cause paralysis.",
+  "onde": [
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "FLAG_HIDE_POWER_PLANT_TM25",
+    "como": ""
+   }
+  ],
+  "img": "tm25"
+ },
+ "ITEM_TM26": {
+  "nome": "TM26 Earthquake",
+  "descricao": "Causes an earthquake that strikes all Pokémon in battle, excluding the user.",
+  "onde": [
+   {
+    "local": "Viridian City (Gym)",
+    "mapa": "MAP_VIRIDIAN_CITY_GYM",
+    "marcador": "NPC_VIRIDIAN_CITY_GYM_TM26",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm26"
+ },
+ "ITEM_TM27": {
+  "nome": "TM27 Return",
+  "descricao": "This attack move grows more powerful the more the Pokémon likes its TRAINER.",
+  "onde": [
+   {
+    "local": "Route 12 (North Entrance 2F)",
+    "mapa": "MAP_ROUTE12_NORTH_ENTRANCE_2F",
+    "marcador": "NPC_ROUTE12_NORTH_ENTRANCE_2F_TM27",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm27"
+ },
+ "ITEM_TM28": {
+  "nome": "TM28 Dig",
+  "descricao": "A 2-turn attack in which the user digs underground, then strikes. It can be used to exit dungeons.",
+  "onde": [
+   {
+    "local": "Cerulean City",
+    "mapa": "MAP_CERULEAN_CITY",
+    "marcador": "NPC_CERULEAN_CITY_TM28",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm28"
+ },
+ "ITEM_TM29": {
+  "nome": "TM29 Psychic",
+  "descricao": "A powerful blast of telekinetic energy strikes the foe. It may lower the target's SP. DEF stat.",
+  "onde": [
+   {
+    "local": "Saffron City (Mr. Psychic's House)",
+    "mapa": "MAP_SAFFRON_CITY_MR_PSYCHICS_HOUSE",
+    "marcador": "NPC_SAFFRON_CITY_MR_PSYCHICS_HOUSE_TM29",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm29"
+ },
+ "ITEM_TM30": {
+  "nome": "TM30 Shadow Ball",
+  "descricao": "The foe is attacked with a shadowy lump. It may lower the target's SP. DEF stat.",
+  "onde": [
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
+    "marcador": "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_TM30",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
+    "marcador": null,
+    "como": "à venda por fichas do Game Corner"
+   }
+  ],
+  "img": "tm30"
+ },
+ "ITEM_TM31": {
+  "nome": "TM31 Brick Break",
+  "descricao": "Strikes the foe with a rock-hard fist, etc. It shatters barriers such as REFLECT and LIGHT SCREEN.",
+  "onde": [
+   {
+    "local": "S.S. Anne (1F Room 2)",
+    "mapa": "MAP_SSANNE_1F_ROOM2",
+    "marcador": "FLAG_HIDE_SSANNE_1F_ROOM2_TM31",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm31"
+ },
+ "ITEM_TM32": {
+  "nome": "TM32 Double Team",
+  "descricao": "The user begins moving so quickly that it creates illusory copies to raise its evasiveness.",
+  "onde": [
+   {
+    "local": "Safari Zone (West)",
+    "mapa": "MAP_SAFARI_ZONE_WEST",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_WEST_TM32",
+    "como": ""
+   }
+  ],
+  "img": "tm32"
+ },
+ "ITEM_TM33": {
+  "nome": "TM33 Reflect",
+  "descricao": "A tough barrier is put up over five turns. It reduces damage from physical attacks over that time.",
+  "onde": [
+   {
+    "local": "Celadon City (Department Store Roof)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_ROOF",
+    "marcador": "NPC_CELADON_CITY_DEPARTMENT_STORE_ROOF_TM33",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm33"
+ },
+ "ITEM_TM34": {
+  "nome": "TM34 Shock Wave",
+  "descricao": "A rapid jolt of electricity strikes the foe. This attack is impossible to evade.",
+  "onde": [
+   {
+    "local": "Vermilion City (Gym)",
+    "mapa": "MAP_VERMILION_CITY_GYM",
+    "marcador": "NPC_VERMILION_CITY_GYM_TM34",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm34"
+ },
+ "ITEM_TM35": {
+  "nome": "TM35 Flamethrower",
+  "descricao": "The foe is roasted with a heavy blast of fire. It may leave the target with a burn.",
+  "onde": [
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
+    "marcador": "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_TM35",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
+    "marcador": null,
+    "como": "à venda por fichas do Game Corner"
+   }
+  ],
+  "img": "tm35"
+ },
+ "ITEM_TM36": {
+  "nome": "TM36 Sludge Bomb",
+  "descricao": "Toxic sludge is hurled at the foe with great force. It may also poison the target.",
+  "onde": [
+   {
+    "local": "Rocket Warehouse",
+    "mapa": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_ROCKET_WAREHOUSE_TM36",
+    "como": ""
+   }
+  ],
+  "img": "tm36"
+ },
+ "ITEM_TM37": {
+  "nome": "TM37 Sandstorm",
+  "descricao": "Summons a sandstorm that lasts for five turns. It damages all types except ROCK, GROUND, and STEEL.",
+  "onde": [
+   {
+    "local": "Victory Road (2F)",
+    "mapa": "MAP_VICTORY_ROAD_2F",
+    "marcador": "FLAG_HIDE_VICTORY_ROAD_2F_TM37",
+    "como": ""
+   }
+  ],
+  "img": "tm37"
+ },
+ "ITEM_TM38": {
+  "nome": "TM38 Fire Blast",
+  "descricao": "The foe is incinerated with an intense flame. It may leave the target with a burn.",
+  "onde": [
+   {
+    "local": "Cinnabar Island (Gym)",
+    "mapa": "MAP_CINNABAR_ISLAND_GYM",
+    "marcador": "NPC_CINNABAR_ISLAND_GYM_TM38",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm38"
+ },
+ "ITEM_TM39": {
+  "nome": "TM39 Rock Tomb",
+  "descricao": "Boulders are hurled at the foe. It also lowers the target's SPEED stat if it hits.",
+  "onde": [
+   {
+    "local": "Pewter City (Gym)",
+    "mapa": "MAP_PEWTER_CITY_GYM",
+    "marcador": "NPC_PEWTER_CITY_GYM_TM39",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm39"
+ },
+ "ITEM_TM40": {
+  "nome": "TM40 Aerial Ace",
+  "descricao": "An extremely fast attack against one target. It is impossible to evade.",
+  "onde": [
+   {
+    "local": "Route 9",
+    "mapa": "MAP_ROUTE9",
+    "marcador": "FLAG_HIDE_ROUTE9_TM40",
+    "como": ""
+   }
+  ],
+  "img": "tm40"
+ },
+ "ITEM_TM41": {
+  "nome": "TM41 Torment",
+  "descricao": "If enraged by this move, the target becomes incapable of using the same move twice in a row.",
+  "onde": [
+   {
+    "local": "Silph Co. (4F)",
+    "mapa": "MAP_SILPH_CO_4F",
+    "marcador": "FLAG_HIDE_SILPH_CO_4F_TM41",
+    "como": ""
+   }
+  ],
+  "img": "tm41"
+ },
+ "ITEM_TM42": {
+  "nome": "TM42 Facade",
+  "descricao": "An attack move that becomes very powerful if the user is poisoned, burned, or paralyzed.",
+  "onde": [
+   {
+    "local": "Memorial Pillar",
+    "mapa": "MAP_FIVE_ISLAND_MEMORIAL_PILLAR",
+    "marcador": "NPC_FIVE_ISLAND_MEMORIAL_PILLAR_TM42",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm42"
+ },
+ "ITEM_TM43": {
+  "nome": "TM43 Secret Power",
+  "descricao": "An attack move that may have an additional effect depending on the battle terrain.",
+  "onde": [
+   {
+    "local": "Route 25",
+    "mapa": "MAP_ROUTE25",
+    "marcador": "FLAG_HIDE_ROUTE25_TM43",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm43"
+ },
+ "ITEM_TM44": {
+  "nome": "TM44 Rest",
+  "descricao": "A move that makes the user fall asleep over two turns to restore HP and heal any status problems.",
+  "onde": [
+   {
+    "local": "S.S. Anne (B1F Room 2)",
+    "mapa": "MAP_SSANNE_B1F_ROOM2",
+    "marcador": "FLAG_HIDE_SSANNE_B1F_ROOM2_TM44",
+    "como": ""
+   }
+  ],
+  "img": "tm44"
+ },
+ "ITEM_TM45": {
+  "nome": "TM45 Attract",
+  "descricao": "The foe, if it is the opposite gender as the user, becomes infatuated and may not attack.",
+  "onde": [
+   {
+    "local": "Route 24",
+    "mapa": "MAP_ROUTE24",
+    "marcador": "FLAG_HIDE_ROUTE24_TM45",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 2F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm45"
+ },
+ "ITEM_TM46": {
+  "nome": "TM46 Thief",
+  "descricao": "An attack that gives the user an opportunity to steal the foe's hold item.",
+  "onde": [
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "FLAG_HIDE_MT_MOON_B2F_TM46",
+    "como": ""
+   }
+  ],
+  "img": "tm46"
+ },
+ "ITEM_TM47": {
+  "nome": "TM47 Steel Wing",
+  "descricao": "The foe is struck with steel-hard wings. It may also raise the user's DEFENSE stat.",
+  "onde": [
+   {
+    "local": "Safari Zone (North)",
+    "mapa": "MAP_SAFARI_ZONE_NORTH",
+    "marcador": "FLAG_HIDE_SAFARI_ZONE_NORTH_TM47",
+    "como": ""
+   }
+  ],
+  "img": "tm47"
+ },
+ "ITEM_TM48": {
+  "nome": "TM48 Skill Swap",
+  "descricao": "A special power is transmitted to the foe, causing it to switch abilities with the user.",
+  "onde": [
+   {
+    "local": "Route 12",
+    "mapa": "MAP_ROUTE12",
+    "marcador": "FLAG_HIDE_ROUTE12_TM48",
+    "como": ""
+   }
+  ],
+  "img": "tm48"
+ },
+ "ITEM_TM49": {
+  "nome": "TM49 Snatch",
+  "descricao": "A move that steals the effects of any status-changing or healing move that the foe tries to use.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B4F_TM49",
+    "como": ""
+   }
+  ],
+  "img": "tm49"
+ },
+ "ITEM_TM50": {
+  "nome": "TM50 Overheat",
+  "descricao": "A maximum-power attack of great ferocity, but one that also sharply reduces the user's SP. ATK stat.",
+  "onde": [
+   {
+    "local": "Victory Road (3F)",
+    "mapa": "MAP_VICTORY_ROAD_3F",
+    "marcador": "FLAG_HIDE_VICTORY_ROAD_3F_TM50",
+    "como": ""
+   }
+  ],
+  "img": "tm50"
+ },
+ "ITEM_TOWN_MAP": {
+  "nome": "Town Map",
+  "descricao": "A very convenient map that can be viewed anytime. It even shows your  present location.",
+  "onde": [
+   {
+    "local": "Pallet Town (Rival's House)",
+    "mapa": "MAP_PALLET_TOWN_RIVALS_HOUSE",
+    "marcador": "NPC_PALLET_TOWN_RIVALS_HOUSE_TOWN_MAP",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "town_map"
+ },
+ "ITEM_TRI_PASS": {
+  "nome": "Tri-Pass",
+  "descricao": "A pass for ferries between ONE, TWO, and THREE ISLAND. It has a drawing of three islands.",
+  "onde": [
+   {
+    "local": "One Island (Pokémon Center 1F)",
+    "mapa": "MAP_ONE_ISLAND_POKEMON_CENTER_1F",
+    "marcador": "NPC_ONE_ISLAND_POKEMON_CENTER_1F_TRI_PASS",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tri_pass"
+ },
+ "ITEM_TWISTED_SPOON": {
+  "nome": "Twistedspoon",
+  "descricao": "An item to be held by a Pokémon. A spoon imbued with telekinetic power boosts PSYCHIC-type moves.",
+  "onde": [
+   {
+    "local": "Abra",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_ABRA",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Kadabra",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_KADABRA",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "twisted_spoon"
+ },
+ "ITEM_ULTRA_BALL": {
+  "nome": "Ultra Ball",
+  "descricao": "A very high-grade BALL that offers a higher Pokémon catch rate than a GREAT BALL.",
+  "onde": [
+   {
+    "local": "Cerulean Cave (1F)",
+    "mapa": "MAP_CERULEAN_CAVE_1F",
+    "marcador": "FLAG_HIDDEN_ITEM_CERULEAN_CAVE_1F_ULTRA_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Cerulean Cave (2F)",
+    "mapa": "MAP_CERULEAN_CAVE_2F",
+    "marcador": "FLAG_HIDE_CERULEAN_CAVE_2F_ULTRA_BALL",
+    "como": ""
+   },
+   {
+    "local": "Cerulean Cave (B1F)",
+    "mapa": "MAP_CERULEAN_CAVE_B1F",
+    "marcador": "FLAG_HIDE_CERULEAN_CAVE_B1F_ULTRA_BALL",
+    "como": ""
+   },
+   {
+    "local": "Four Island",
+    "mapa": "MAP_FOUR_ISLAND",
+    "marcador": "FLAG_HIDDEN_ITEM_FOUR_ISLAND_ULTRA_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Icefall Cave (1F)",
+    "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_1F",
+    "marcador": "FLAG_HIDE_FOUR_ISLAND_ICEFALL_CAVE_1F_ULTRA_BALL",
+    "como": ""
+   },
+   {
+    "local": "Mt. Ember (Exterior)",
+    "mapa": "MAP_MT_EMBER_EXTERIOR",
+    "marcador": "FLAG_HIDE_MT_EMBER_EXTERIOR_ULTRA_BALL",
+    "como": ""
+   },
+   {
+    "local": "Mt. Ember (Exterior)",
+    "mapa": "MAP_MT_EMBER_EXTERIOR",
+    "marcador": "FLAG_HIDDEN_ITEM_MT_EMBER_EXTERIOR_ULTRA_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Treasure Beach",
+    "mapa": "MAP_ONE_ISLAND_TREASURE_BEACH",
+    "marcador": "FLAG_HIDDEN_ITEM_ONE_ISLAND_TREASURE_BEACH_ULTRA_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Treasure Beach",
+    "mapa": "MAP_ONE_ISLAND_TREASURE_BEACH",
+    "marcador": "FLAG_HIDDEN_ITEM_ONE_ISLAND_TREASURE_BEACH_ULTRA_BALL_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 23",
+    "mapa": "MAP_ROUTE23",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE23_ULTRA_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Seafoam Islands (B4F)",
+    "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
+    "marcador": "FLAG_HIDE_SEAFOAM_ISLANDS_B4F_ULTRA_BALL",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (10F)",
+    "mapa": "MAP_SILPH_CO_10F",
+    "marcador": "FLAG_HIDE_SILPH_CO_10F_ULTRA_BALL",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (2F)",
+    "mapa": "MAP_SILPH_CO_2F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_2F_ULTRA_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Green Path",
+    "mapa": "MAP_SIX_ISLAND_GREEN_PATH",
+    "marcador": "FLAG_HIDDEN_ITEM_SIX_ISLAND_GREEN_PATH_ULTRA_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Victory Road (1F)",
+    "mapa": "MAP_VICTORY_ROAD_1F",
+    "marcador": "FLAG_HIDDEN_ITEM_VICTORY_ROAD_1F_ULTRA_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Four Island (Mart)",
+    "mapa": "MAP_FOUR_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Seven Island (Mart)",
+    "mapa": "MAP_SEVEN_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Six Island (Mart)",
+    "mapa": "MAP_SIX_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Three Island (Mart)",
+    "mapa": "MAP_THREE_ISLAND_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Trainer Tower (Lobby)",
+    "mapa": "MAP_TRAINER_TOWER_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Two Island",
+    "mapa": "MAP_TWO_ISLAND",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "ultra_ball"
+ },
+ "ITEM_UP_GRADE": {
+  "nome": "Up-Grade",
+  "descricao": "A transparent device filled with all sorts of data. It is made by SILPH CO.",
+  "onde": [
+   {
+    "local": "Rocket Warehouse",
+    "mapa": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+    "marcador": "FLAG_HIDE_FIVE_ISLAND_ROCKET_WAREHOUSE_UP_GRADE",
+    "como": ""
+   }
+  ],
+  "img": "up_grade"
+ },
+ "ITEM_VS_SEEKER": {
+  "nome": "Vs Seeker",
+  "descricao": "A device that indicates TRAINERS who want to battle. The battery charges while traveling.",
+  "onde": [
+   {
+    "local": "Vermilion City (Pokémon Center 1F)",
+    "mapa": "MAP_VERMILION_CITY_POKEMON_CENTER_1F",
+    "marcador": "NPC_VERMILION_CITY_POKEMON_CENTER_1F_VS_SEEKER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "vs_seeker"
+ },
+ "ITEM_WATER_STONE": {
+  "nome": "Water Stone",
+  "descricao": "A peculiar stone that makes certain species of Pokémon evolve. It is a clear light blue.",
+  "onde": [
+   {
+    "local": "Seafoam Islands (B1F)",
+    "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
+    "marcador": "FLAG_HIDE_SEAFOAM_ISLANDS_B1F_WATER_STONE",
+    "como": ""
+   },
+   {
+    "local": "Seafoam Islands (B4F)",
+    "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
+    "marcador": "FLAG_HIDDEN_ITEM_SEAFOAM_ISLANDS_B4F_WATER_STONE",
+    "como": "escondido"
+   },
+   {
+    "local": "Celadon City (Department Store 4F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "water_stone"
+ },
+ "ITEM_WEPEAR_BERRY": {
+  "nome": "Wepear Berry",
+  "descricao": "Can be ground up into a powder as an ingredient for medicine.",
+  "onde": [
+   {
+    "local": "Route 7",
+    "mapa": "MAP_ROUTE7",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE7_WEPEAR_BERRY",
+    "como": "escondido"
+   },
+   {
+    "local": "Berry Forest",
+    "mapa": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "marcador": "FLAG_HIDDEN_ITEM_THREE_ISLAND_BERRY_FOREST_WEPEAR_BERRY",
+    "como": "escondido"
+   }
+  ],
+  "img": "wepear_berry"
+ },
+ "ITEM_X_ACCURACY": {
+  "nome": "X Accuracy",
+  "descricao": "Raises the accuracy stat of Pokémon in battle. Wears off if the Pokémon is withdrawn.",
+  "onde": [
+   {
+    "local": "Pokémon Tower (6F)",
+    "mapa": "MAP_POKEMON_TOWER_6F",
+    "marcador": "FLAG_HIDE_POKEMON_TOWER_6F_X_ACCURACY",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_accuracy"
+ },
+ "ITEM_X_ATTACK": {
+  "nome": "X Attack",
+  "descricao": "Raises the ATTACK stat of Pokémon in battle. Wears off if the Pokémon is withdrawn.",
+  "onde": [
+   {
+    "local": "S.S. Anne (2F Room 4)",
+    "mapa": "MAP_SSANNE_2F_ROOM4",
+    "marcador": "FLAG_HIDE_SSANNE_2F_ROOM4_X_ATTACK",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_attack"
+ },
+ "ITEM_X_DEFEND": {
+  "nome": "X Defend",
+  "descricao": "Raises the DEFENSE stat of Pokémon in battle. Wears off if the Pokémon is withdrawn.",
+  "onde": [
+   {
+    "local": "Route 11",
+    "mapa": "MAP_ROUTE11",
+    "marcador": "FLAG_HIDE_ROUTE11_X_DEFEND",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_defend"
+ },
+ "ITEM_X_SPECIAL": {
+  "nome": "X Special",
+  "descricao": "Raises the SP. ATK stat of Pokémon in battle. Wears off if the Pokémon is withdrawn.",
+  "onde": [
+   {
+    "local": "Silph Co. (6F)",
+    "mapa": "MAP_SILPH_CO_6F",
+    "marcador": "FLAG_HIDE_SILPH_CO_6F_X_SPECIAL",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_special"
+ },
+ "ITEM_X_SPEED": {
+  "nome": "X Speed",
+  "descricao": "Raises the SPEED stat of Pokémon in battle. Wears off if the Pokémon is withdrawn.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B2F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B2F",
+    "marcador": "FLAG_HIDE_ROCKET_HIDEOUT_B2F_X_SPEED",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_speed"
+ },
+ "ITEM_ZINC": {
+  "nome": "Zinc",
+  "descricao": "A nutritious drink for Pokémon. It raises the base SP. DEF stat of one Pokémon.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (2F)",
+    "mapa": "MAP_POKEMON_MANSION_2F",
+    "marcador": "FLAG_HIDE_POKEMON_MANSION_2F_ZINC",
+    "como": ""
+   },
+   {
+    "local": "Route 14",
+    "mapa": "MAP_ROUTE14",
+    "marcador": "FLAG_HIDDEN_ITEM_ROUTE14_ZINC",
+    "como": "escondido"
+   },
+   {
+    "local": "Silph Co. (11F)",
+    "mapa": "MAP_SILPH_CO_11F",
+    "marcador": "FLAG_HIDE_SILPH_CO_11F_ZINC",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (7F)",
+    "mapa": "MAP_SILPH_CO_7F",
+    "marcador": "FLAG_HIDDEN_ITEM_SILPH_CO_7F_ZINC",
+    "como": "escondido"
+   },
+   {
+    "local": "Three Island",
+    "mapa": "MAP_THREE_ISLAND",
+    "marcador": "FLAG_HIDE_THREE_ISLAND_ZINC",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Department Store 5F)",
+    "mapa": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (House 5)",
+    "mapa": "MAP_CERULEAN_CITY_HOUSE5",
+    "marcador": null,
+    "como": "à venda por Berry Powder"
+   }
+  ],
+  "img": "zinc"
+ },
+ "SORTEIO": {
+  "nome": "Item sorteado",
+  "descricao": "O jogo sorteia o que você ganha.",
+  "img": "sorteio",
+  "onde": []
+ }
+}

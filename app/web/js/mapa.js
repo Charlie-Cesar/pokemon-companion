@@ -1,0 +1,445 @@
+// app/web/js/mapa.js
+
+import { coletado, coletar } from "./estado.js";
+import { barra, FASES, h, niveis, pct, semAcento } from "./util.js";
+
+const TILE = 16;
+const TIPOS = { item: "Itens visíveis", escondido: "Itens escondidos", tm: "TMs e HMs", berry: "Berries", npc: "Itens de NPCs", fixo: "Pokémon fixos" };
+const SINGULAR = { item: "Item visível", escondido: "Item escondido", tm: "TM ou HM", berry: "Berry", npc: "Item de NPC", fixo: "Pokémon fixo" };
+const CORES = { item: "#d8412f", escondido: "#7a4fc4", tm: "#2f7fd0", berry: "#3c9a3f", npc: "#d98a1f", fixo: "#c7a008" };
+const ZOOM = [0.06, 8];
+const ESCALA_VISAO = 0.4; // abaixo disso o mapa da região usa a imagem reduzida
+const PERTO = 0.25; // abaixo disso os marcadores viram pontos
+const desligados = new Set();
+const imagens = new Map();
+const cameras = {}; // cada cena continua de onde parou
+const cenaAtual = {}; // e cada jogo, da última cena aberta
+
+function imagem(url, aoCarregar) {
+  let im = imagens.get(url);
+  if (!im) {
+    im = new Image();
+    im.src = url;
+    imagens.set(url, im);
+  }
+  if (!im.complete) im.addEventListener("load", aoCarregar, { once: true });
+  return im;
+}
+
+export function telaMapa(corpo, jogo, alvo, foco) {
+  const { cenas, mapas } = jogo.mapas;
+  const principal = cenas[0];
+  const pinos = mapas.flatMap((m) => m.marcadores.map((k) => ({ ...k, mapa: m })));
+  const daCena = Map.groupBy(mapas, (m) => m.cena);
+  const pinosDaCena = Map.groupBy(pinos, (k) => k.mapa.cena);
+  const tela = h("canvas", { tabIndex: 0, "aria-label": "Mapa. Arraste para mover e use a roda do mouse para o zoom." });
+  const ctx = tela.getContext("2d");
+  const dica = h("div", { class: "dica", hidden: true });
+  const painel = h("aside", { class: "painel", "aria-label": "Detalhes da área" });
+  const url = (n) => `${jogo.img}${n}`;
+  const nome = (k) => (k.especie ? jogo.porId[k.especie].nome : jogo.itens[k.item].nome);
+  const figura = (k) => url(k.especie ? `icones/${jogo.porId[k.especie].img}.png` : `itens/${jogo.itens[k.item].img}.png`);
+  let cena = null;
+  let camera = null;
+  let grupos = []; // marcadores ligados, um grupo por casa
+  let area = null;
+  let pino = null;
+  let sobre = null;
+  let pedido = 0;
+  let medida = { w: 0, h: 0 };
+
+  const redesenhar = () => { pedido ||= requestAnimationFrame(desenhar); };
+  const agrupar = () => {
+    const casas = Map.groupBy((pinosDaCena.get(cena.id) ?? []).filter((k) => !desligados.has(k.tipo)), (k) => `${k.mapa.x + k.x},${k.mapa.y + k.y}`);
+    grupos = [...casas.values()];
+  };
+  function mudarCena(id) {
+    if (cena?.id !== id) {
+      cena = cenas.find((c) => c.id === id);
+      cenaAtual[jogo.id] = id;
+      seletor.value = id;
+      voltar.hidden = cena === principal;
+      sobre = null;
+      dica.hidden = true;
+      agrupar();
+      camera = cameras[`${jogo.id}/${id}`] ?? null;
+      if (!camera) inteiro();
+    }
+    redesenhar();
+  }
+  const paraTela = (x, y) => [(x - camera.x) * camera.z + medida.w / 2, (y - camera.y) * camera.z + medida.h / 2];
+  const paraMundo = (x, y) => [(x - medida.w / 2) / camera.z + camera.x, (y - medida.h / 2) / camera.z + camera.y];
+
+  function desenhar() {
+    pedido = 0;
+    if (!camera || !medida.w) return;
+    const dpr = devicePixelRatio || 1;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.fillStyle = "#0b211d";
+    ctx.fillRect(0, 0, medida.w, medida.h);
+    const longe = cena.visao && camera.z < ESCALA_VISAO;
+    ctx.imageSmoothingEnabled = camera.z < 1;
+    if (longe) {
+      const im = imagem(url(`mapas/${cena.visao}`), redesenhar);
+      const [x, y] = paraTela(0, 0);
+      if (im.complete && im.naturalWidth) ctx.drawImage(im, x, y, cena.largura * TILE * camera.z, cena.altura * TILE * camera.z);
+    }
+    const rotulos = [];
+    for (const m of daCena.get(cena.id)) {
+      const [x, y] = paraTela(m.x * TILE, m.y * TILE);
+      const [w, a] = [m.w * TILE * camera.z, m.h * TILE * camera.z];
+      if (x > medida.w || y - 30 > medida.h || x + w < 0 || y + a < 0) continue;
+      if (!longe) {
+        const im = imagem(url(`mapas/${m.img}`), redesenhar);
+        if (im.complete && im.naturalWidth) ctx.drawImage(im, Math.floor(x), Math.floor(y), Math.ceil(w) + 1, Math.ceil(a) + 1);
+      }
+      if (m === area) {
+        ctx.strokeStyle = "#ffd84a";
+        ctx.lineWidth = 4;
+        ctx.strokeRect(x, y, w, a);
+      } else if (cena.visao) {
+        ctx.strokeStyle = "rgba(255,255,255,.35)";
+        ctx.lineWidth = 1;
+        ctx.strokeRect(x, y, w, a);
+      }
+      rotulos.push([m, x, y, w]);
+    }
+    if (camera.z >= 0.7) for (const m of daCena.get(cena.id)) for (const p of m.passagens) if (p.x !== null) desenharPorta(m, p);
+    for (const g of grupos) desenharPino(g);
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    const usados = [];
+    const peso = (m) => (m === area ? 2 : m.curto.startsWith("Route") ? 0 : 1); // cidades antes das rotas
+    for (const [m, x, y, w] of rotulos.sort((a, b) => peso(b[0]) - peso(a[0]))) {
+      ctx.font = `600 ${m === area ? 14 : 12}px Bahnschrift, "Segoe UI", sans-serif`;
+      const lt = ctx.measureText(m.curto).width + 12;
+      const cx = Math.max(x + lt / 2, Math.min(x + w - lt / 2, Math.max(lt / 2 + 4, Math.min(medida.w - lt / 2 - 4, x + w / 2))));
+      const cy = cena.rua ? y + 14 : y - 12;
+      // nome que não cabe ou encosta em outro espera o zoom
+      if (m !== area && ((cena.visao && lt > Math.max(w * 1.25, m.curto.startsWith("Route") ? 0 : 130)) || usados.some((u) => Math.abs(u[0] - cx) < (u[2] + lt) / 2 && Math.abs(u[1] - cy) < 20))) continue;
+      usados.push([cx, cy, lt]);
+      ctx.fillStyle = m === area ? "#ffd84a" : "rgba(8,28,24,.82)";
+      ctx.fillRect(cx - lt / 2, cy - 10, lt, 20);
+      ctx.fillStyle = m === area ? "#10231f" : "#eaf5ef";
+      ctx.fillText(m.curto, cx, cy + 1);
+    }
+  }
+
+  function desenharPorta(m, p) {
+    const [x, y] = paraTela((m.x + p.x + 0.5) * TILE, (m.y + p.y + 0.5) * TILE);
+    if (x < -10 || y < -10 || x > medida.w + 10 || y > medida.h + 10) return;
+    const l = Math.max(7, Math.min(12, 6 * camera.z));
+    ctx.fillStyle = "rgba(8,28,24,.85)";
+    ctx.fillRect(x - l, y - l, l * 2, l * 2);
+    ctx.strokeStyle = "#fff";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(x - l * 0.5, y);
+    ctx.lineTo(x + l * 0.5, y);
+    ctx.lineTo(x + l * 0.1, y - l * 0.45);
+    ctx.moveTo(x + l * 0.5, y);
+    ctx.lineTo(x + l * 0.1, y + l * 0.45);
+    ctx.stroke();
+  }
+
+  const raio = () => (camera.z < PERTO ? 4 : Math.max(9, Math.min(20, 9 * camera.z)));
+
+  function desenharPino(g) {
+    const k = g.includes(pino) ? pino : g[0];
+    const [x, y] = paraTela((k.mapa.x + k.x + 0.5) * TILE, (k.mapa.y + k.y + 0.5) * TILE);
+    const r = raio();
+    if (x < -r || y < -r || x > medida.w + r || y > medida.h + r) return;
+    const feito = g.every((q) => coletado(jogo.id, q.id));
+    ctx.globalAlpha = feito ? 0.55 : 1;
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    if (r < 6) {
+      ctx.fillStyle = CORES[k.tipo];
+      ctx.fill();
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = g === sobre || k === pino ? "#ffd84a" : "#fffdf2";
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+      return;
+    }
+    ctx.fillStyle = "#fffdf2";
+    ctx.fill();
+    ctx.lineWidth = k === pino || g === sobre ? 5 : 3;
+    ctx.strokeStyle = CORES[k.tipo];
+    ctx.stroke();
+    const im = imagem(figura(k), redesenhar);
+    const f = k.especie ? 1.05 : 0.85;
+    if (im.complete && im.naturalWidth) ctx.drawImage(im, x - r * f, y - r * f, r * f * 2, r * f * 2);
+    ctx.globalAlpha = 1;
+    if (feito) {
+      ctx.fillStyle = "#1d7a4c";
+      ctx.beginPath();
+      ctx.arc(x + r * 0.7, y - r * 0.7, 7, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = "#fff";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(x + r * 0.7 - 3, y - r * 0.7);
+      ctx.lineTo(x + r * 0.7 - 1, y - r * 0.7 + 3);
+      ctx.lineTo(x + r * 0.7 + 4, y - r * 0.7 - 3);
+      ctx.stroke();
+    } else if (g.length > 1) {
+      ctx.fillStyle = "#10231f";
+      ctx.beginPath();
+      ctx.arc(x + r * 0.8, y + r * 0.8, 8, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#fff";
+      ctx.font = "700 11px Bahnschrift, sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(g.length, x + r * 0.8, y + r * 0.8 + 1);
+    }
+  }
+
+  function enquadrar(m) {
+    mudarCena(m.cena);
+    Object.assign(camera, { x: (m.x + m.w / 2) * TILE, y: (m.y + m.h / 2) * TILE, z: Math.min((medida.w - 60) / (m.w * TILE), (medida.h - 110) / (m.h * TILE), 3) });
+    redesenhar();
+  }
+  function enquadrarPino(k) {
+    enquadrar(k.mapa);
+    Object.assign(camera, { x: (k.mapa.x + k.x + 0.5) * TILE, y: (k.mapa.y + k.y + 0.5) * TILE, z: Math.max(camera.z, 1.4) });
+  }
+  function zoom(fator, cx = medida.w / 2, cy = medida.h / 2) {
+    const [mx, my] = paraMundo(cx, cy);
+    camera.z = Math.max(ZOOM[0], Math.min(ZOOM[1], camera.z * fator));
+    camera.x = mx - (cx - medida.w / 2) / camera.z;
+    camera.y = my - (cy - medida.h / 2) / camera.z;
+    redesenhar();
+  }
+  const longeDe = (k, x, y) => {
+    const [px, py] = paraTela((k.mapa.x + k.x + 0.5) * TILE, (k.mapa.y + k.y + 0.5) * TILE);
+    return Math.hypot(px - x, py - y);
+  };
+  const grupoEm = (x, y) => {
+    let melhor = null;
+    let dist = raio() + 3;
+    for (const g of grupos) {
+      const d = longeDe(g[0], x, y);
+      if (d <= dist) [melhor, dist] = [g, d];
+    }
+    return melhor;
+  };
+  const mapaEm = (x, y) => {
+    const [mx, my] = paraMundo(x, y).map((v) => v / TILE);
+    return daCena.get(cena.id).find((m) => mx >= m.x && my >= m.y && mx < m.x + m.w && my < m.y + m.h);
+  };
+  const portaEm = (x, y) => {
+    if (camera.z < 0.7) return null;
+    const [mx, my] = paraMundo(x, y).map((v) => v / TILE);
+    const m = mapaEm(x, y);
+    return m?.passagens.find((p) => p.x !== null && Math.abs(m.x + p.x + 0.5 - mx) < 0.8 && Math.abs(m.y + p.y + 0.5 - my) < 0.8) ?? null;
+  };
+
+  // ------------------------------------------------------------ painel
+  const etiqueta = (fase) => (fase === "historia" ? null : h("span", { class: `selo ${fase}` }, FASES[fase]));
+  const requisito = (n) => (jogo.notas.requisitos[n] ? [h("b", {}, n), `: ${jogo.notas.requisitos[n]}`] : h("b", {}, n));
+
+  function fichaPino(k) {
+    const it = k.item && jogo.itens[k.item];
+    const p = k.especie && jogo.porId[k.especie];
+    const ponto = grupos.find((g) => g.includes(k)) ?? [k];
+    const nota = jogo.notas.marcadores[k.id];
+    const precisa = [...k.precisa.map((n) => h("li", {}, requisito(n))),
+      k.ou.length ? h("li", {}, k.ou.map((c, i) => [i ? " ou " : null, h("b", {}, c.join(" + "))])) : null,
+      k.mare ? h("li", {}, h("b", {}, `Maré ${k.mare}`), k.mare === "alta" ? ": 0h às 2h59, 9h às 14h59 ou a partir das 21h" : ": 3h às 8h59 ou 15h às 20h59") : null,
+      k.exato ? null : h("li", {}, "Resolver o enigma do lugar para abrir o caminho")].filter(Boolean);
+    return h("section", { class: "ficha-item" },
+      ponto.length > 1 ? h("div", { class: "neste-ponto" }, h("small", {}, `${ponto.length} no mesmo ponto`), h("div", { class: "chips" }, ponto.map((q) =>
+        h("button", { type: "button", "aria-pressed": String(q === k), onclick: () => escolherPino(q) }, nome(q))))) : null,
+      h("div", { class: "ficha-item-topo" }, h("img", { src: figura(k), alt: "", width: 48, height: 48 }),
+        h("div", {}, h("h3", {}, nome(k)), h("small", {}, p ? [k.forma, k.nivel ? `, Nv. ${k.nivel}` : null] : SINGULAR[k.tipo]), etiqueta(k.fase ?? k.mapa.fase))),
+      it?.descricao ? h("p", { class: "desc" }, it.descricao) : null,
+      p ? h("p", {}, h("a", { class: "botao pequeno", href: `#/${jogo.id}/pokemon/${p.id}` }, `Ver página de ${p.nome}`)) : null,
+      h("dl", {},
+        nota ? [h("dt", {}, "Como conseguir"), h("dd", {}, nota)] : k.id.startsWith("NPC_") && !p ? [h("dt", {}, "Como conseguir"), h("dd", {}, k.tipo === "item" ? "Examine este ponto." : "Fale com o personagem neste ponto.")] : null,
+        k.tipo === "escondido" ? [h("dt", {}, "Como achar"), h("dd", {}, "Não aparece no chão. O Itemfinder reage perto dele. Fique ao lado do ponto e aperte A.")] : null,
+        h("dt", {}, "Como chegar"), h("dd", {}, k.caminho),
+        h("dt", {}, "O que é preciso"), h("dd", {}, precisa.length ? h("ul", {}, precisa) : "Nada, dá para chegar a pé."),
+        k.tipo === "berry" ? [h("dt", {}, "Renova"), h("dd", {}, "O pé dá frutas de novo se você replantar.")] : null),
+      botaoColetado(k));
+  }
+  function botaoColetado(k) {
+    const sim = coletado(jogo.id, k.id);
+    return h("button", { type: "button", class: "marca capturei", "aria-pressed": String(sim), onclick: () => { coletar(jogo.id, k.id, !sim); mostrarPainel(); redesenhar(); } },
+      k.tipo === "berry" ? "Colhi" : k.tipo === "fixo" ? "Já resolvi" : "Coletei");
+  }
+  function mostrarPainel(destaque) {
+    if (!area) {
+      const da = cena === principal ? pinos : pinosDaCena.get(cena.id) ?? [];
+      painel.replaceChildren(h("h2", {}, cena.nome), barra(da.filter((k) => coletado(jogo.id, k.id)).length, da.length, "Marcadores coletados"),
+        h("p", {}, cena.rua ? `${cena === principal ? "Progresso do jogo inteiro. " : ""}Clique numa área para ver os Pokémon e os itens dela, ou numa porta para entrar.` : "Clique numa sala para ver os detalhes."));
+      return;
+    }
+    const metodos = Map.groupBy(area.encontros, (e) => e.metodo);
+    const lista = pinos.filter((k) => k.mapa === area);
+    const portas = [...new Set(area.passagens.map((p) => p.para))].map((id) => jogo.mapaPorId[id]).filter((m) => m !== area);
+    painel.replaceChildren(
+      h("h2", {}, area.nome, etiqueta(area.fase)),
+      area.aviso ? h("p", { class: "alerta atencao" }, area.aviso) : "",
+      area.escuro ? h("p", { class: "alerta info" }, "É escuro aqui. Flash ilumina o caminho.") : "",
+      lista.length ? barra(lista.filter((k) => coletado(jogo.id, k.id)).length, lista.length, "Coletados na área") : "",
+      pino ? fichaPino(pino) : "",
+      ...(lista.length ? [h("h3", {}, "Itens e Pokémon fixos"),
+        h("ul", { class: "lista-itens" }, lista.map((k) => h("li", {},
+          h("button", { type: "button", class: coletado(jogo.id, k.id) ? "feito" : null, "aria-pressed": String(k === pino), onclick: () => escolherPino(k) },
+            h("img", { src: figura(k), alt: "", width: 24, height: 24 }), nome(k),
+            h("small", {}, coletado(jogo.id, k.id) ? "feito" : k.tipo === "fixo" ? k.forma : SINGULAR[k.tipo])))))] : []),
+      ...(metodos.size ? [h("h3", {}, "Pokémon selvagens")] : lista.length ? [] : [h("p", {}, "Aqui não há itens nem Pokémon selvagens.")]),
+      ...[...metodos].map(([met, l]) => h("section", { class: "metodo" }, h("h4", {}, met),
+        met === "Pesca especial" ? h("p", {}, "Só em 6 casas de água sorteadas, com qualquer vara.") : null,
+        h("ul", {}, l.toSorted((a, b) => b.chance - a.chance).map((e) => {
+          const p = jogo.porId[e.especie];
+          return h("li", {}, h("a", { href: `#/${jogo.id}/pokemon/${p.id}`, class: p.id === destaque ? "destaque" : null },
+            h("img", { src: url(`icones/${p.img}.png`), alt: "", width: 32, height: 32 }), h("span", {}, p.nome),
+            h("i", { class: "chance" }, h("i", { style: { width: `${e.chance}%` } })), h("b", {}, pct(e.chance)), h("small", {}, niveis(e))));
+        })))),
+      ...(portas.length ? [h("h3", {}, "Passagens"), h("ul", { class: "lista-itens" }, portas.map((m) => h("li", {},
+        h("button", { type: "button", onclick: () => irArea(m) }, m.nome, m.marcadores.length ? h("small", {}, `${m.marcadores.filter((k) => coletado(jogo.id, k.id)).length} / ${m.marcadores.length}`) : null))))] : []));
+  }
+  function escolherArea(m, destaque) {
+    area = m;
+    pino = null;
+    mostrarPainel(destaque);
+    painel.scrollTop = 0;
+    redesenhar();
+  }
+  function irArea(m, destaque) {
+    enquadrar(m);
+    escolherArea(m, destaque);
+  }
+  function escolherPino(k) {
+    area = k.mapa;
+    pino = k;
+    mostrarPainel();
+    painel.scrollTop = 0;
+    redesenhar();
+  }
+
+  // ------------------------------------------------------------ busca e filtros
+  const seletor = h("select", { "aria-label": "Escolher mapa", onchange: () => { area = pino = null; mudarCena(seletor.value); mostrarPainel(); } },
+    cenas.map((c) => h("option", { value: c.id }, c.nome)));
+  const voltar = h("button", { type: "button", class: "tudo", onclick: () => { area = pino = null; mudarCena(principal.id); mostrarPainel(); } }, `Voltar a ${principal.nome}`);
+  const resultados = h("ul", { class: "resultados", hidden: true });
+  const busca = h("input", { type: "search", placeholder: "Item, Pokémon ou local", "aria-label": "Buscar no mapa" });
+  const LIMITE = 60;
+  function buscar() {
+    const q = semAcento(busca.value.trim());
+    const op = (n, det, acao) => h("li", {}, h("button", { type: "button", onclick: () => { acao(); resultados.hidden = true; } }, n, h("small", {}, det)));
+    const irPino = (k) => () => {
+      if (desligados.delete(k.tipo)) { desenharFiltros(); agrupar(); }
+      enquadrarPino(k);
+      escolherPino(k);
+    };
+    const tem = (t) => semAcento(t).includes(q);
+    const vendas = Object.values(jogo.itens).filter((i) => tem(i.nome)).flatMap((i) => i.onde.filter((o) => o.mapa && !o.marcador).map((o) => [i, o]));
+    const achados = q.length < 2 ? [] : [
+      ...jogo.pokemon.filter((p) => tem(p.nome)).flatMap((p) => {
+        const fixos = pinos.filter((k) => k.especie === p.id).map((k) => op(p.nome, `${k.forma}, ${k.mapa.nome}`, irPino(k)));
+        const areas = Map.groupBy(p.locais, (l) => l.mapa);
+        const soltos = [...areas].map(([id, l]) => op(p.nome, `${pct(Math.max(...l.map((x) => x.chance)))}, ${jogo.mapaPorId[id].nome}`, () => irArea(jogo.mapaPorId[id], p.id)));
+        return fixos.length + soltos.length ? [...fixos, ...soltos] : [h("li", {}, h("a", { href: `#/${jogo.id}/pokemon/${p.id}` }, p.nome, h("small", {}, "Não aparece no mapa. Ver como obter")))];
+      }),
+      ...mapas.filter((m) => tem(m.nome)).map((m) => op(m.nome, "Local", () => irArea(m))),
+      ...pinos.filter((k) => k.item && tem(nome(k))).map((k) => op(nome(k), k.mapa.nome, irPino(k))),
+      ...vendas.map(([i, o]) => op(i.nome, `${o.como}, ${o.local}`, () => irArea(jogo.mapaPorId[o.mapa]))),
+    ];
+    resultados.hidden = q.length < 2;
+    resultados.replaceChildren(...(achados.length ? achados.slice(0, LIMITE) : [h("li", { class: "off" }, "Nada encontrado")]),
+      achados.length > LIMITE ? h("li", { class: "off" }, `Mais ${achados.length - LIMITE}. Escreva mais letras.`) : "");
+  }
+  busca.addEventListener("input", buscar);
+  busca.addEventListener("focus", buscar);
+  const filtros = h("div", { class: "filtros-mapa", role: "group", "aria-label": "Tipos de marcador" });
+  function desenharFiltros() {
+    filtros.replaceChildren(...Object.entries(TIPOS).map(([t, n]) => {
+      const todos = pinos.filter((k) => k.tipo === t);
+      if (!todos.length) return "";
+      return h("button", { type: "button", "aria-pressed": String(!desligados.has(t)), style: { "--cor": CORES[t] },
+        onclick: () => { desligados.has(t) ? desligados.delete(t) : desligados.add(t); desenharFiltros(); agrupar(); redesenhar(); } }, n, h("small", {}, todos.length));
+    }));
+  }
+  desenharFiltros();
+
+  // ------------------------------------------------------------ mouse e teclado
+  let arrasto = null;
+  tela.addEventListener("pointerdown", (e) => { arrasto = { x: e.offsetX, y: e.offsetY, cx: camera.x, cy: camera.y, moveu: false }; tela.setPointerCapture(e.pointerId); });
+  tela.addEventListener("pointermove", (e) => {
+    if (arrasto) {
+      const [dx, dy] = [e.offsetX - arrasto.x, e.offsetY - arrasto.y];
+      if (Math.hypot(dx, dy) > 4) arrasto.moveu = true;
+      if (arrasto.moveu) {
+        camera.x = Math.max(0, Math.min(cena.largura * TILE, arrasto.cx - dx / camera.z));
+        camera.y = Math.max(0, Math.min(cena.altura * TILE, arrasto.cy - dy / camera.z));
+        dica.hidden = true;
+        redesenhar();
+      }
+      return;
+    }
+    const g = grupoEm(e.offsetX, e.offsetY);
+    if (g !== sobre) { sobre = g; redesenhar(); }
+    const porta = g ? null : portaEm(e.offsetX, e.offsetY);
+    tela.style.cursor = g || porta || mapaEm(e.offsetX, e.offsetY) ? "pointer" : "grab";
+    dica.hidden = !g && !porta;
+    if (g || porta) {
+      dica.textContent = g ? [...new Set(g.map(nome))].join(", ") : `Ir para ${jogo.mapaPorId[porta.para].nome}`;
+      dica.style.transform = `translate(${Math.min(e.offsetX + 14, medida.w - dica.offsetWidth - 8)}px, ${e.offsetY + 14}px)`;
+    }
+  });
+  tela.addEventListener("pointerup", (e) => {
+    const clicou = arrasto && !arrasto.moveu;
+    arrasto = null;
+    if (!clicou) return;
+    resultados.hidden = true;
+    const g = grupoEm(e.offsetX, e.offsetY);
+    if (g) return escolherPino(g.find((k) => !coletado(jogo.id, k.id)) ?? g[0]);
+    const porta = portaEm(e.offsetX, e.offsetY);
+    if (porta) return irArea(jogo.mapaPorId[porta.para]);
+    const m = mapaEm(e.offsetX, e.offsetY);
+    if (m) escolherArea(m);
+  });
+  tela.addEventListener("pointercancel", () => { arrasto = null; });
+  tela.addEventListener("pointerleave", () => { dica.hidden = true; });
+  tela.addEventListener("wheel", (e) => { e.preventDefault(); zoom(1.0015 ** -e.deltaY, e.offsetX, e.offsetY); }, { passive: false });
+  tela.addEventListener("keydown", (e) => {
+    const passo = 80 / camera.z;
+    const acao = { ArrowLeft: () => { camera.x -= passo; }, ArrowRight: () => { camera.x += passo; }, ArrowUp: () => { camera.y -= passo; }, ArrowDown: () => { camera.y += passo; }, "+": () => zoom(1.3), "=": () => zoom(1.3), "-": () => zoom(1 / 1.3) }[e.key];
+    if (acao) { e.preventDefault(); acao(); redesenhar(); }
+  });
+
+  function inteiro() {
+    camera = cameras[`${jogo.id}/${cena.id}`] = { x: (cena.largura * TILE) / 2, y: (cena.altura * TILE) / 2, z: Math.min(medida.w / (cena.largura * TILE), (medida.h - 40) / (cena.altura * TILE), 3) * 0.94 };
+    redesenhar();
+  }
+  const palco = h("div", { class: "palco" }, tela, dica,
+    h("div", { class: "busca-mapa" }, seletor, busca, resultados), filtros,
+    h("div", { class: "zoom" }, voltar, h("button", { type: "button", class: "tudo", onclick: inteiro }, "Ver tudo"),
+      h("button", { type: "button", "aria-label": "Aproximar", onclick: () => zoom(1.4) }, "+"), h("button", { type: "button", "aria-label": "Afastar", onclick: () => zoom(1 / 1.4) }, "−")));
+  corpo.append(palco, painel);
+
+  let primeira = true;
+  const observador = new ResizeObserver(() => {
+    medida = { w: palco.clientWidth, h: palco.clientHeight };
+    const dpr = devicePixelRatio || 1;
+    tela.width = Math.round(medida.w * dpr);
+    tela.height = Math.round(medida.h * dpr);
+    if (primeira && medida.w) {
+      primeira = false;
+      const k = pinos.find((x) => x.id === foco);
+      mudarCena(jogo.mapaPorId[alvo]?.cena ?? cenaAtual[jogo.id] ?? principal.id);
+      if (k) {
+        enquadrarPino(k);
+        escolherPino(k);
+      } else if (jogo.mapaPorId[alvo]) irArea(jogo.mapaPorId[alvo], foco);
+      else mostrarPainel();
+    }
+    if (medida.w) desenhar();
+  });
+  observador.observe(palco);
+  return () => { observador.disconnect(); cancelAnimationFrame(pedido); };
+}
