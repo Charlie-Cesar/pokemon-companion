@@ -13,6 +13,6 @@ if atualizar.NOVA.exists():
     import servidor
     if not servidor.ja_aberto():
         atualizar.aplicar()
-    for nome in ("servidor", "atualizar"):  # recarrega o que acabou de ser trocado
+    for nome in ("servidor", "atualizar", "janela"):  # recarrega o que acabou de ser trocado
         sys.modules.pop(nome, None)
 runpy.run_path(str(APP / "servidor.py"), run_name="__main__")

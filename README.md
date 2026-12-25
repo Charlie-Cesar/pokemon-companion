@@ -13,6 +13,7 @@ Prontos: **Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, Fi
 1. Baixe o **PokemonCompanion.zip** na [última versão](https://github.com/Charlie-Cesar/pokemon-companion/releases/latest).
 2. Extraia o zip em uma pasta sua, como Documentos.
 3. Abra **Abrir Pokemon Companion.bat**. Não precisa instalar mais nada.
+4. Para deixar na barra de tarefas: com o app aberto, clique com o botão direito no ícone dele na barra e escolha **Fixar na barra de tarefas**.
 
 O arquivo não tem assinatura digital, então o Windows pode mostrar um aviso na primeira vez: clique em "Mais informações" e em "Executar assim mesmo".
 

@@ -22,6 +22,8 @@ LEIA = """POKÉMON COMPANION
 Para abrir: dois cliques em "Abrir Pokemon Companion.bat".
 Se o Windows avisar que protegeu o computador, clique em "Mais informações" e em "Executar assim mesmo".
 
+Para deixar na barra de tarefas: com o app aberto, clique com o botão direito no ícone dele na barra e escolha "Fixar na barra de tarefas".
+
 O app procura versões novas sozinho quando você abre. A nova entra na próxima abertura.
 Seu progresso fica na pasta "progresso" e não é alterado nas atualizações.
 Projeto de fã, gratuito, sem ligação com Nintendo, Game Freak ou The Pokémon Company.

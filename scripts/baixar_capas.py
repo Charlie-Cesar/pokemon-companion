@@ -60,7 +60,8 @@ if faltam:
     with ThreadPoolExecutor(3) as ex:
         for erro in filter(None, ex.map(baixar, faltam)):
             print(erro)
+cores = {j["id"]: {k: j[k] for k in ("cor", "fundo") if k in j} for g in json.loads(JOGOS.read_text("utf-8")) for j in g["jogos"]} if JOGOS.exists() else {}
 gravar(DADOS / "jogos.json", [{"grupo": g, "geracao": ger, "jogos": [
     {"id": slug(n), "nome": f"Pokémon {n}", "capa": f"{slug(n)}.webp" if (pasta / f"{slug(n)}.webp").exists() else None,
-     "pronto": slug(n) in PRONTOS} for n in js]} for g, ger, js in GRUPOS])
+     "pronto": slug(n) in PRONTOS, **cores.get(slug(n), {})} for n in js]} for g, ger, js in GRUPOS])
 print(len(nomes), "jogos,", len(list(pasta.glob("*.webp"))), "capas")

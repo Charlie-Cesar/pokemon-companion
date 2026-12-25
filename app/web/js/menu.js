@@ -1,5 +1,6 @@
 // app/web/js/menu.js
 
+import { inclinar, surgir, transicao } from "./animar.js";
 import { importar, mudarStatus, statusDe } from "./estado.js";
 import { avisar, buscarJson, h } from "./util.js";
 
@@ -22,11 +23,11 @@ function cartao(jogo, redesenhar) {
   const capa = jogo.capa
     ? h("img", { src: `/dados/capas/${jogo.capa}`, alt: "", loading: "lazy" })
     : h("span", { class: "sem-capa" }, jogo.nome);
-  return h("article", { class: `jogo s-${s || "sem"}${jogo.pronto ? " pronto" : ""}` },
+  return h("article", { class: `jogo s-${s || "sem"}`, style: { "--cor": jogo.cor, "--nome": `jogo-${jogo.id}` } },
     jogo.pronto
-      ? h("a", { class: "capa", href: `#/${jogo.id}/mapa`, "aria-label": `Abrir ${jogo.nome}` }, capa)
-      : h("div", { class: "capa" }, capa, h("span", { class: "em-breve" }, "Em breve")),
-    h("h3", {}, jogo.nome.replace("Pokémon ", "")),
+      ? inclinar(h("a", { class: "capa", href: `#/${jogo.id}/mapa`, "aria-label": `Abrir ${jogo.nome}` }, capa))
+      : h("div", { class: "capa" }, capa),
+    h("h4", {}, jogo.nome.replace("Pokémon ", "")),
     h("select", {
       "aria-label": `Status de ${jogo.nome}`,
       onchange: (e) => { mudarStatus(jogo, e.target.value); redesenhar(); },
@@ -53,24 +54,28 @@ export function telaMenu(grupos) {
     const todos = grupos.flatMap((g) => g.jogos);
     const conta = (v) => todos.filter((j) => statusDe(j) === v).length;
     const passa = (j) => filtro === null || statusDe(j) === filtro;
-    const chip = (v, n, q) => h("button", { type: "button", "aria-pressed": String(filtro === v), onclick: () => { filtro = v; redesenhar(); } }, n, h("small", {}, q));
+    const chip = (v, n, q) => h("button", { type: "button", "aria-pressed": String(filtro === v), onclick: () => { filtro = v; raiz.classList.add("filtrando"); transicao(redesenhar).finally(() => setTimeout(() => raiz.classList.remove("filtrando"), 400)); } }, n, h("small", {}, q));
     const entrada = h("input", { type: "file", accept: ".json,application/json", hidden: true, onchange: (e) => aoImportar(e, redesenhar) });
-    const lista = grupos.map((g) => [g, g.jogos.filter(passa)]).filter(([, js]) => js.length);
+    const estante = (pronto) => {
+      const lista = grupos.map((g) => [g, g.jogos.filter((j) => passa(j) && Boolean(j.pronto) === pronto)]).filter(([, js]) => js.length);
+      return lista.length ? h("div", { class: "grupos" }, lista.map(([g, js]) => h("section", { class: "grupo" },
+        h("h3", {}, g.grupo, h("small", {}, `Geração ${GERACOES[g.geracao]}`)),
+        h("div", { class: "jogos" }, js.map((j) => cartao(j, redesenhar)))))) : null;
+    };
+    const [prontos, depois] = [estante(true), estante(false)];
     raiz.replaceChildren(
       h("header", { class: "menu-topo" },
-        h("div", {}, h("h1", {}, "Meus jogos Pokémon"), h("p", {}, "Escolha um jogo para abrir o mapa e a Pokédex."), versao),
+        h("div", {}, h("h1", {}, "Meus jogos Pokémon"), versao),
         h("div", { class: "acoes" },
           h("a", { class: "botao", href: "/api/exportar", download: "" }, "Exportar backup"),
           h("button", { class: "botao", type: "button", onclick: () => entrada.click() }, "Importar backup"), entrada)),
       h("div", { class: "chips", role: "group", "aria-label": "Filtrar por status" },
         chip(null, "Todos", todos.length), STATUS.slice(1).map(([v, n]) => chip(v, n, conta(v))), chip("", "Sem status", conta(""))),
-      lista.length
-        ? h("main", { class: "grupos" }, lista.map(([g, js]) => h("section", { class: "grupo" },
-          h("h2", {}, g.grupo, h("small", {}, `Geração ${GERACOES[g.geracao]}`)),
-          h("div", { class: "jogos" }, js.map((j) => cartao(j, redesenhar))))))
-        : h("p", { class: "vazio" }, "Nenhum jogo com esse status."));
+      h("main", {}, prontos ?? "", depois ? h("section", { class: "em-breve" }, h("h2", {}, "Em breve"), depois) : "",
+        prontos || depois ? "" : h("p", { class: "vazio" }, "Nenhum jogo com esse status.")));
   };
   redesenhar();
+  surgir(raiz.querySelectorAll(".jogo"), { passo: 35, y: 24, ate: 20 });
   setTimeout(() => acompanharVersao(versao));
   return raiz;
 }

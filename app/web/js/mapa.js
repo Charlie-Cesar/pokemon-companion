@@ -1,5 +1,6 @@
 // app/web/js/mapa.js
 
+import { calmo, encher, surgir } from "./animar.js";
 import { coletado, coletar } from "./estado.js";
 import { barra, FASES, h, niveis, pct, semAcento } from "./util.js";
 
@@ -55,6 +56,37 @@ export function telaMapa(corpo, jogo, alvo, foco) {
   let sobre = null;
   let pedido = 0;
   let medida = { w: 0, h: 0 };
+  const cor = {}; // as cores do jogo, já calculadas, para o canvas
+
+  let voo = 0; // a câmera andando sozinha até um lugar
+  let chegada = null;
+  let pulso = 0; // quando o marcador foi escolhido, para o anel em volta dele
+
+  function parar() {
+    cancelAnimationFrame(voo);
+    voo = 0;
+    chegada = null;
+  }
+  function voar(d, ms = 480) {
+    parar();
+    if (calmo()) { Object.assign(camera, d); return redesenhar(); }
+    const de = { ...camera };
+    chegada = d;
+    let inicio = null;
+    const passo = (agora) => {
+      inicio ??= agora;
+      const t = Math.min(1, (agora - inicio) / ms);
+      const s = 1 - (1 - t) ** 3;
+      const z = de.z * (d.z / de.z) ** s;
+      // o centro anda no ritmo do zoom, para o destino não fugir da tela
+      const k = Math.abs(d.z / de.z - 1) < 0.01 ? s : (1 / de.z - 1 / z) / (1 / de.z - 1 / d.z);
+      Object.assign(camera, { x: de.x + (d.x - de.x) * k, y: de.y + (d.y - de.y) * k, z });
+      desenhar();
+      if (t < 1) voo = requestAnimationFrame(passo);
+      else parar();
+    };
+    voo = requestAnimationFrame(passo);
+  }
 
   const redesenhar = () => { pedido ||= requestAnimationFrame(desenhar); };
   const agrupar = () => {
@@ -63,6 +95,8 @@ export function telaMapa(corpo, jogo, alvo, foco) {
   };
   function mudarCena(id) {
     if (cena?.id !== id) {
+      parar();
+      if (cena && !calmo()) tela.animate([{ opacity: 0, transform: "scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 320, easing: "ease-out" });
       cena = cenas.find((c) => c.id === id);
       cenaAtual[jogo.id] = id;
       seletor.value = id;
@@ -83,7 +117,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     if (!camera || !medida.w) return;
     const dpr = devicePixelRatio || 1;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.fillStyle = "#0b211d";
+    ctx.fillStyle = cor.fundo;
     ctx.fillRect(0, 0, medida.w, medida.h);
     const longe = cena.visao && camera.z < ESCALA_VISAO;
     ctx.imageSmoothingEnabled = camera.z < 1;
@@ -102,11 +136,11 @@ export function telaMapa(corpo, jogo, alvo, foco) {
         if (im.complete && im.naturalWidth) ctx.drawImage(im, Math.floor(x), Math.floor(y), Math.ceil(w) + 1, Math.ceil(a) + 1);
       }
       if (m === area) {
-        ctx.strokeStyle = "#ffd84a";
+        ctx.strokeStyle = cor.acento;
         ctx.lineWidth = 4;
         ctx.strokeRect(x, y, w, a);
       } else if (cena.visao) {
-        ctx.strokeStyle = "rgba(255,255,255,.35)";
+        ctx.strokeStyle = "rgba(255,255,255,.28)";
         ctx.lineWidth = 1;
         ctx.strokeRect(x, y, w, a);
       }
@@ -120,15 +154,17 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     const peso = (m) => (m === area ? 2 : m.curto.startsWith("Route") ? 0 : 1); // cidades antes das rotas
     for (const [m, x, y, w] of rotulos.sort((a, b) => peso(b[0]) - peso(a[0]))) {
       ctx.font = `600 ${m === area ? 14 : 12}px Bahnschrift, "Segoe UI", sans-serif`;
-      const lt = ctx.measureText(m.curto).width + 12;
-      const cx = Math.max(x + lt / 2, Math.min(x + w - lt / 2, Math.max(lt / 2 + 4, Math.min(medida.w - lt / 2 - 4, x + w / 2))));
+      const lt = ctx.measureText(m.curto).width + 16;
+      const cx = Math.min(medida.w - lt / 2 - 4, Math.max(x + lt / 2, Math.min(x + w - lt / 2, Math.max(lt / 2 + 4, x + w / 2))));
       const cy = cena.rua ? y + 14 : y - 12;
       // nome que não cabe ou encosta em outro espera o zoom
       if (m !== area && ((cena.visao && lt > Math.max(w * 1.25, m.curto.startsWith("Route") ? 0 : 130)) || usados.some((u) => Math.abs(u[0] - cx) < (u[2] + lt) / 2 && Math.abs(u[1] - cy) < 20))) continue;
       usados.push([cx, cy, lt]);
-      ctx.fillStyle = m === area ? "#ffd84a" : "rgba(8,28,24,.82)";
-      ctx.fillRect(cx - lt / 2, cy - 10, lt, 20);
-      ctx.fillStyle = m === area ? "#10231f" : "#eaf5ef";
+      ctx.fillStyle = m === area ? cor.acento : cor.sup;
+      ctx.beginPath();
+      ctx.roundRect(cx - lt / 2, cy - 11, lt, 22, 6);
+      ctx.fill();
+      ctx.fillStyle = m === area ? cor["sobre-acento"] : cor.tinta;
       ctx.fillText(m.curto, cx, cy + 1);
     }
   }
@@ -137,8 +173,10 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     const [x, y] = paraTela((m.x + p.x + 0.5) * TILE, (m.y + p.y + 0.5) * TILE);
     if (x < -10 || y < -10 || x > medida.w + 10 || y > medida.h + 10) return;
     const l = Math.max(7, Math.min(12, 6 * camera.z));
-    ctx.fillStyle = "rgba(8,28,24,.85)";
-    ctx.fillRect(x - l, y - l, l * 2, l * 2);
+    ctx.fillStyle = cor.sup;
+    ctx.beginPath();
+    ctx.roundRect(x - l, y - l, l * 2, l * 2, l * 0.4);
+    ctx.fill();
     ctx.strokeStyle = "#fff";
     ctx.lineWidth = 2;
     ctx.beginPath();
@@ -158,6 +196,17 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     const r = raio();
     if (x < -r || y < -r || x > medida.w + r || y > medida.h + r) return;
     const feito = g.every((q) => coletado(jogo.id, q.id));
+    const idade = k === pino ? (performance.now() - pulso) / 600 : 9;
+    if (idade < 2) {
+      const a = idade % 1;
+      ctx.globalAlpha = 1 - a;
+      ctx.beginPath();
+      ctx.arc(x, y, r + 34 * (1 - (1 - a) ** 2), 0, Math.PI * 2);
+      ctx.lineWidth = 5;
+      ctx.strokeStyle = cor.acento;
+      ctx.stroke();
+      requestAnimationFrame(redesenhar);
+    }
     ctx.globalAlpha = feito ? 0.55 : 1;
     ctx.beginPath();
     ctx.arc(x, y, r, 0, Math.PI * 2);
@@ -165,7 +214,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
       ctx.fillStyle = CORES[k.tipo];
       ctx.fill();
       ctx.lineWidth = 1.5;
-      ctx.strokeStyle = g === sobre || k === pino ? "#ffd84a" : "#fffdf2";
+      ctx.strokeStyle = g === sobre || k === pino ? cor.acento : "#fffdf2";
       ctx.stroke();
       ctx.globalAlpha = 1;
       return;
@@ -204,18 +253,24 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     }
   }
 
-  function enquadrar(m) {
+  const centro = (m) => ({ x: (m.x + m.w / 2) * TILE, y: (m.y + m.h / 2) * TILE, z: Math.min((medida.w - 60) / (m.w * TILE), (medida.h - 110) / (m.h * TILE), 3) });
+  function enquadrar(m, d = centro(m)) {
+    const mesma = cena?.id === m.cena && area !== null;
     mudarCena(m.cena);
-    Object.assign(camera, { x: (m.x + m.w / 2) * TILE, y: (m.y + m.h / 2) * TILE, z: Math.min((medida.w - 60) / (m.w * TILE), (medida.h - 110) / (m.h * TILE), 3) });
+    if (mesma || cena.rua) voar(d);
+    else Object.assign(camera, d);
     redesenhar();
   }
-  function enquadrarPino(k) {
-    enquadrar(k.mapa);
-    Object.assign(camera, { x: (k.mapa.x + k.x + 0.5) * TILE, y: (k.mapa.y + k.y + 0.5) * TILE, z: Math.max(camera.z, 1.4) });
+  const enquadrarPino = (k) => enquadrar(k.mapa, { x: (k.mapa.x + k.x + 0.5) * TILE, y: (k.mapa.y + k.y + 0.5) * TILE, z: Math.max(centro(k.mapa).z, 1.4) });
+  const limite = (z) => Math.max(ZOOM[0], Math.min(ZOOM[1], z));
+  function zoomSuave(fator) {
+    const de = chegada ?? camera;
+    voar({ x: de.x, y: de.y, z: limite(de.z * fator) }, 220);
   }
   function zoom(fator, cx = medida.w / 2, cy = medida.h / 2) {
     const [mx, my] = paraMundo(cx, cy);
-    camera.z = Math.max(ZOOM[0], Math.min(ZOOM[1], camera.z * fator));
+    parar();
+    camera.z = limite(camera.z * fator);
     camera.x = mx - (cx - medida.w / 2) / camera.z;
     camera.y = my - (cy - medida.h / 2) / camera.z;
     redesenhar();
@@ -274,7 +329,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
   }
   function botaoColetado(k) {
     const sim = coletado(jogo.id, k.id);
-    return h("button", { type: "button", class: "marca capturei", "aria-pressed": String(sim), onclick: () => { coletar(jogo.id, k.id, !sim); mostrarPainel(); redesenhar(); } },
+    return h("button", { type: "button", class: "marca capturei", "aria-pressed": String(sim), onclick: () => { coletar(jogo.id, k.id, !sim); mostrarPainel(); if (!sim) painel.querySelector(".marca")?.classList.add("agora"); redesenhar(); } },
       k.tipo === "berry" ? "Colhi" : k.tipo === "fixo" ? "Já resolvi" : "Coletei");
   }
   function mostrarPainel(destaque) {
@@ -304,8 +359,8 @@ export function telaMapa(corpo, jogo, alvo, foco) {
         h("ul", {}, l.toSorted((a, b) => b.chance - a.chance).map((e) => {
           const p = jogo.porId[e.especie];
           return h("li", {}, h("a", { href: `#/${jogo.id}/pokemon/${p.id}`, class: p.id === destaque ? "destaque" : null },
-            h("img", { src: url(`icones/${p.img}.png`), alt: "", width: 32, height: 32 }), h("span", {}, p.nome),
-            h("i", { class: "chance" }, h("i", { style: { width: `${e.chance}%` } })), h("b", {}, pct(e.chance)), h("small", {}, niveis(e), e.quando ? `, ${e.quando}` : null)));
+            h("img", { src: url(`icones/${p.img}.png`), alt: "", width: 32, height: 32 }), h("span", {}, p.nome, h("small", {}, niveis(e), e.quando ? `, ${e.quando}` : null)),
+            h("i", { class: "chance" }, h("i", { style: { width: `${e.chance}%` } })), h("b", {}, pct(e.chance))));
         })))),
       ...(portas.length ? [h("h3", {}, "Passagens"), h("ul", { class: "lista-itens" }, portas.map((m) => h("li", {},
         h("button", { type: "button", onclick: () => irArea(m) }, m.nome, m.marcadores.length ? h("small", {}, `${m.marcadores.filter((k) => coletado(jogo.id, k.id)).length} / ${m.marcadores.length}`) : null))))] : []));
@@ -315,6 +370,8 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     pino = null;
     mostrarPainel(destaque);
     painel.scrollTop = 0;
+    surgir(painel.children, { passo: 30, x: 22, y: 0 });
+    encher(painel.querySelectorAll(".chance i"));
     redesenhar();
   }
   function irArea(m, destaque) {
@@ -322,10 +379,13 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     escolherArea(m, destaque);
   }
   function escolherPino(k) {
+    const outra = area !== k.mapa;
     area = k.mapa;
     pino = k;
+    pulso = calmo() ? 0 : performance.now();
     mostrarPainel();
     painel.scrollTop = 0;
+    surgir(outra ? painel.children : painel.querySelectorAll(".ficha-item"), { passo: 30, x: 22, y: 0 });
     redesenhar();
   }
 
@@ -368,7 +428,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     filtros.replaceChildren(...Object.entries(TIPOS).map(([t, n]) => {
       const todos = pinos.filter((k) => k.tipo === t);
       if (!todos.length) return "";
-      return h("button", { type: "button", "aria-pressed": String(!desligados.has(t)), style: { "--cor": CORES[t] },
+      return h("button", { type: "button", "aria-pressed": String(!desligados.has(t)), style: { "--cor-tipo": CORES[t] },
         onclick: () => { desligados.has(t) ? desligados.delete(t) : desligados.add(t); desenharFiltros(); agrupar(); redesenhar(); } }, n, h("small", {}, todos.length));
     }));
   }
@@ -376,7 +436,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
 
   // ------------------------------------------------------------ mouse e teclado
   let arrasto = null;
-  tela.addEventListener("pointerdown", (e) => { arrasto = { x: e.offsetX, y: e.offsetY, cx: camera.x, cy: camera.y, moveu: false }; tela.setPointerCapture(e.pointerId); });
+  tela.addEventListener("pointerdown", (e) => { parar(); arrasto = { x: e.offsetX, y: e.offsetY, cx: camera.x, cy: camera.y, moveu: false }; tela.setPointerCapture(e.pointerId); });
   tela.addEventListener("pointermove", (e) => {
     if (arrasto) {
       const [dx, dy] = [e.offsetX - arrasto.x, e.offsetY - arrasto.y];
@@ -415,19 +475,23 @@ export function telaMapa(corpo, jogo, alvo, foco) {
   tela.addEventListener("pointerleave", () => { dica.hidden = true; });
   tela.addEventListener("wheel", (e) => { e.preventDefault(); zoom(1.0015 ** -e.deltaY, e.offsetX, e.offsetY); }, { passive: false });
   tela.addEventListener("keydown", (e) => {
+    if (e.key.startsWith("Arrow")) parar();
     const passo = 80 / camera.z;
-    const acao = { ArrowLeft: () => { camera.x -= passo; }, ArrowRight: () => { camera.x += passo; }, ArrowUp: () => { camera.y -= passo; }, ArrowDown: () => { camera.y += passo; }, "+": () => zoom(1.3), "=": () => zoom(1.3), "-": () => zoom(1 / 1.3) }[e.key];
+    const acao = { ArrowLeft: () => { camera.x -= passo; }, ArrowRight: () => { camera.x += passo; }, ArrowUp: () => { camera.y -= passo; }, ArrowDown: () => { camera.y += passo; }, "+": () => zoomSuave(1.3), "=": () => zoomSuave(1.3), "-": () => zoomSuave(1 / 1.3) }[e.key];
     if (acao) { e.preventDefault(); acao(); redesenhar(); }
   });
 
   function inteiro() {
-    camera = cameras[`${jogo.id}/${cena.id}`] = { x: (cena.largura * TILE) / 2, y: (cena.altura * TILE) / 2, z: Math.min(medida.w / (cena.largura * TILE), (medida.h - 40) / (cena.altura * TILE), 3) * 0.94 };
+    camera = cameras[`${jogo.id}/${cena.id}`] = tudo();
     redesenhar();
+  }
+  function tudo() {
+    return { x: (cena.largura * TILE) / 2, y: (cena.altura * TILE) / 2, z: Math.min(medida.w / (cena.largura * TILE), (medida.h - 40) / (cena.altura * TILE), 3) * 0.94 };
   }
   const palco = h("div", { class: "palco" }, tela, dica,
     h("div", { class: "busca-mapa" }, seletor, busca, resultados), filtros,
-    h("div", { class: "zoom" }, voltar, h("button", { type: "button", class: "tudo", onclick: inteiro }, "Ver tudo"),
-      h("button", { type: "button", "aria-label": "Aproximar", onclick: () => zoom(1.4) }, "+"), h("button", { type: "button", "aria-label": "Afastar", onclick: () => zoom(1 / 1.4) }, "−")));
+    h("div", { class: "zoom" }, voltar, h("button", { type: "button", class: "tudo", onclick: () => voar(tudo()) }, "Ver tudo"),
+      h("button", { type: "button", "aria-label": "Aproximar", onclick: () => zoomSuave(1.4) }, "+"), h("button", { type: "button", "aria-label": "Afastar", onclick: () => zoomSuave(1 / 1.4) }, "−")));
   corpo.append(palco, painel);
 
   let primeira = true;
@@ -437,6 +501,11 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     tela.width = Math.round(medida.w * dpr);
     tela.height = Math.round(medida.h * dpr);
     if (primeira && medida.w) {
+      for (const n of ["fundo", "sup", "tinta", "acento", "sobre-acento"]) {
+        palco.style.color = `var(--${n})`;
+        cor[n] = getComputedStyle(palco).color;
+      }
+      palco.style.color = "";
       primeira = false;
       const k = pinos.find((x) => x.id === foco);
       mudarCena(jogo.mapaPorId[alvo]?.cena ?? cenaAtual[jogo.id] ?? principal.id);
@@ -449,5 +518,5 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     if (medida.w) desenhar();
   });
   observador.observe(palco);
-  return () => { observador.disconnect(); cancelAnimationFrame(pedido); };
+  return () => { observador.disconnect(); parar(); cancelAnimationFrame(pedido); };
 }

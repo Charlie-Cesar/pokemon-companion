@@ -1,7 +1,8 @@
 // app/web/js/pokedex.js
 
+import { capturar, evoluir, surgir } from "./animar.js";
 import { marca, marcar, obtido } from "./estado.js";
-import { barra, FASES, h, juntar, nomeTipo, numero, semAcento, tipoTag } from "./util.js";
+import { barra, corTipos, FASES, h, juntar, nomeTipo, numero, semAcento, tipoTag } from "./util.js";
 
 const SECOES = ["regional", "historia", "posgame"];
 const filtros = { busca: "", situacao: "", tipo: "", versao: "", forma: "", fase: "" };
@@ -45,6 +46,9 @@ export function botoesMarca(jogo, p, aoMudar) {
       const novo = !marca(jogo.id, p.id, qual);
       marcar(jogo.id, p.id, qual, novo);
       el.setAttribute("aria-pressed", String(novo));
+      const cartao = el.closest(".poke");
+      for (const x of [el, cartao]) x?.classList.toggle("agora", novo);
+      if (novo) (qual === "capturei" ? capturar : evoluir)(cartao?.querySelector(".placa") ?? el.closest(".ficha")?.querySelector("figure"));
       aoMudar?.();
     });
     return el;
@@ -92,7 +96,7 @@ export function telaPokedex(corpo, jogo) {
     const el = h("article", { class: `poke${obtido(jogo.id, p.id) ? " tenho" : ""}` },
       h("a", { href: `#/${jogo.id}/pokemon/${p.id}` },
         h("span", { class: "num" }, numero(p.regional ?? p.nacional)),
-        h("img", { src: `${jogo.img}pokemon/${p.img}_normal.png`, alt: "", width: 64, height: 64, loading: "lazy" }),
+        h("span", { class: "placa", style: corTipos(p.tipos) }, h("img", { src: `${jogo.img}pokemon/${p.img}_normal.png`, alt: "", width: 128, height: 128, loading: "lazy" })),
         h("h3", {}, p.nome)),
       h("div", { class: "tipos" }, p.tipos.map(tipoTag)), tagVersoes(jogo, p), p.secao === "posgame" && p.fase === "posgame" ? null : tagFase(p),
       botoesMarca(jogo, p, () => { el.classList.toggle("tenho", obtido(jogo.id, p.id)); atualizarProgresso(); }));
@@ -109,7 +113,7 @@ export function telaPokedex(corpo, jogo) {
     contagem.textContent = total === todos.length ? "" : `${total} de ${todos.length} Pokémon`;
   };
   const selecao = (chave, rotulo, opcoes) => h("label", {}, rotulo,
-    h("select", { onchange: (e) => { filtros[chave] = e.target.value; desenhar(); } },
+    h("select", { onchange: (e) => { filtros[chave] = e.target.value; desenhar(); surgir(corpo.querySelectorAll(".poke"), { passo: 10, ate: 28 }); } },
       opcoes.map(([v, n]) => h("option", { value: v, selected: filtros[chave] === v }, n))));
   const tipos = [...new Set(todos.flatMap((p) => p.tipos))].sort();
 
@@ -133,5 +137,6 @@ export function telaPokedex(corpo, jogo) {
   atualizarProgresso();
   desenhar();
   window.scrollTo(0, rolagem);
+  if (!rolagem) surgir(corpo.querySelectorAll(".poke"), { passo: 22, y: 26, ate: 28 });
   corpo.onclick = (e) => { if (e.target.closest(".poke a")) rolagem = window.scrollY; };
 }

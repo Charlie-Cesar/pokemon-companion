@@ -16,6 +16,7 @@ from urllib.parse import unquote, urlsplit
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "app"))
 import atualizar  # noqa: E402
+import janela  # noqa: E402
 
 WEB, DADOS = RAIZ / "app" / "web", RAIZ / "dados"
 PROGRESSO = Path(os.environ.get("COMPANION_PROGRESSO", RAIZ / "progresso"))
@@ -180,8 +181,10 @@ def abrir_janela():
     for base in (os.environ.get("ProgramFiles(x86)"), os.environ.get("ProgramFiles")):
         edge = Path(base or "") / "Microsoft/Edge/Application/msedge.exe"
         if base and edge.exists():
-            subprocess.run([str(edge), f"--app={ENDERECO}/", f"--user-data-dir={RAIZ / 'app' / '.janela'}", "--no-first-run",
-                            "--no-default-browser-check", "--disable-background-mode", "--disable-sync", "--window-size=1500,950"], check=False)
+            processo = subprocess.Popen([str(edge), f"--app={ENDERECO}/", f"--user-data-dir={RAIZ / 'app' / '.janela'}", "--no-first-run",
+                            "--no-default-browser-check", "--disable-background-mode", "--disable-sync", "--window-size=1500,950"])
+            threading.Thread(target=janela.acompanhar, args=(processo,), daemon=True).start()
+            processo.wait()
             return True
     webbrowser.open(ENDERECO)
     return False

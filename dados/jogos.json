@@ -7,18 +7,21 @@
     "id": "red",
     "nome": "Pokémon Red",
     "capa": "red.webp",
+    "cor": "#e0432f",
     "pronto": true
    },
    {
     "id": "blue",
     "nome": "Pokémon Blue",
     "capa": "blue.webp",
+    "cor": "#4079e0",
     "pronto": true
    },
    {
     "id": "yellow",
     "nome": "Pokémon Yellow",
     "capa": "yellow.webp",
+    "cor": "#f0c22e", "fundo": "#9e6400",
     "pronto": true
    }
   ]
@@ -31,18 +34,21 @@
     "id": "gold",
     "nome": "Pokémon Gold",
     "capa": "gold.webp",
+    "cor": "#d79f2a", "fundo": "#a85a06",
     "pronto": true
    },
    {
     "id": "silver",
     "nome": "Pokémon Silver",
     "capa": "silver.webp",
+    "cor": "#9db0c8",
     "pronto": true
    },
    {
     "id": "crystal",
     "nome": "Pokémon Crystal",
     "capa": "crystal.webp",
+    "cor": "#45bfd6",
     "pronto": true
    }
   ]
@@ -55,18 +61,21 @@
     "id": "ruby",
     "nome": "Pokémon Ruby",
     "capa": "ruby.webp",
+    "cor": "#d5314d",
     "pronto": true
    },
    {
     "id": "sapphire",
     "nome": "Pokémon Sapphire",
     "capa": "sapphire.webp",
+    "cor": "#3567e0",
     "pronto": true
    },
    {
     "id": "emerald",
     "nome": "Pokémon Emerald",
     "capa": "emerald.webp",
+    "cor": "#2bb26f",
     "pronto": true
    }
   ]
@@ -79,12 +88,14 @@
     "id": "firered",
     "nome": "Pokémon FireRed",
     "capa": "firered.webp",
+    "cor": "#f0702c",
     "pronto": true
    },
    {
     "id": "leafgreen",
     "nome": "Pokémon LeafGreen",
     "capa": "leafgreen.webp",
+    "cor": "#78bf3a",
     "pronto": true
    }
   ]

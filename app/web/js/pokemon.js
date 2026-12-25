@@ -1,8 +1,9 @@
 // app/web/js/pokemon.js
 
+import { encher, surgir } from "./animar.js";
 import { nota, salvarNota } from "./estado.js";
 import { botoesMarca, soOvo, tagFase, tagVersoes, visiveis } from "./pokedex.js";
-import { FASES, h, juntar, niveis, numero, pct, tipoTag } from "./util.js";
+import { FASES, h, juntar, niveis, numero, pct, tipoTag, corTipos } from "./util.js";
 
 const STATS = [["HP", "HP"], ["Attack", "Attack"], ["Defense", "Defense"], ["SpAttack", "Sp. Atk"], ["SpDefense", "Sp. Def"], ["Special", "Special"], ["Speed", "Speed"]];
 const quadro = (titulo, ...c) => h("section", { class: "quadro" }, h("h2", {}, titulo), ...c);
@@ -122,7 +123,7 @@ function golpes(jogo, p) {
   const botoes = h("div", { class: "chips", role: "group", "aria-label": "Tipo de golpe" });
   const abrir = (i) => {
     const [, col, linhas] = abas[i];
-    botoes.replaceChildren(...abas.map(([n, , l], j) => h("button", { type: "button", "aria-pressed": String(i === j), onclick: () => abrir(j) }, n, h("small", {}, l.length))));
+    botoes.replaceChildren(...abas.map(([n, , l], j) => h("button", { type: "button", "aria-pressed": String(i === j), onclick: () => { abrir(j); surgir(area.querySelectorAll("tbody tr"), { passo: 18, x: 14, y: 0 }); } }, n, h("small", {}, l.length))));
     area.replaceChildren(
       i === 2 && linhas.length && p.anterior ? h("p", {}, `São da forma que nasce do ovo (${jogo.arvore[p.familia[0]].nome}) e continuam depois de evoluir.`) : "",
       linhas.length ? h("table", { class: "golpes" }, h("thead", {}, h("tr", {}, [col, "Golpe", "Tipo", "Categoria", "Poder", "Precisão", "PP"].filter(Boolean).map((t) => h("th", {}, t)))), h("tbody", {}, linhas)) : h("p", { class: "vazio" }, "Nenhum."));
@@ -157,13 +158,13 @@ export function telaPokemon(corpo, jogo, p) {
 
   corpo.append(
     h("nav", { class: "vizinhos" }, viz(-1, (n) => `← ${n}`), h("a", { href: `#/${jogo.id}/pokedex` }, "Pokédex"), viz(1, (n) => `${n} →`)),
-    h("section", { class: "quadro ficha" },
+    h("section", { class: "quadro ficha", style: corTipos(p.tipos) },
       h("div", { class: "sprites" }, sprite("normal", "Normal"), jogo.geracao > 1 ? sprite("shiny", "Shiny") : null),
       h("div", { class: "dados" },
         h("p", { class: "numeros" }, `${p.regional ? `${jogo.regiao} ${numero(p.regional)}, ` : ""}Nacional ${numero(p.nacional)}`), h("h1", {}, p.nome),
         h("div", { class: "tipos" }, p.tipos.map(tipoTag), tagVersoes(jogo, p), tagFase(p)), botoesMarca(jogo, p),
         h("dl", { class: "habilidades" }, p.habilidades.map((x) => [h("dt", {}, x.nome), h("dd", {}, x.descricao)]))),
-      h("div", { class: "stats" }, stats.map(([k, n]) => [h("span", {}, n), h("b", {}, p.stats[k]), h("div", { class: "stat" }, h("i", { style: { width: `${Math.min(100, p.stats[k] / 1.6)}%` } }))]),
+      h("div", { class: "stats" }, stats.map(([k, n]) => [h("span", {}, n), h("b", {}, p.stats[k]), h("div", { class: "stat" }, h("i", { style: { width: `${Math.min(100, p.stats[k] / 1.6)}%`, "--v": p.stats[k] } }))]),
         h("span", {}, "Total"), h("b", {}, total), h("span"))),
     ...avisos.map((a) => h("p", { class: `alerta ${a.tipo}` }, a.texto)),
     h("div", { class: "colunas" },
@@ -173,4 +174,7 @@ export function telaPokemon(corpo, jogo, p) {
           ? h("ul", { class: "carrega" }, p.itensSelvagem.map((x) => h("li", {}, icone(jogo, x.item), jogo.itens[x.item].nome, h("b", {}, pct(x.chance)))))
           : h("p", {}, "Nenhum.")) : null,
         quadro("Minhas anotações", texto, estado))));
+  surgir(corpo.querySelectorAll(".dados > *"), { passo: 45, x: 18, y: 0 });
+  surgir(corpo.querySelectorAll(".alerta, .colunas .quadro"), { passo: 50, y: 20 });
+  encher(corpo.querySelectorAll(".stat i"));
 }
