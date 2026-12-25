@@ -1,0 +1,2434 @@
+{
+ "ITEM_ANTIDOTE": {
+  "nome": "Antidote",
+  "descricao": "Cura envenenamento.",
+  "onde": [
+   {
+    "local": "Viridian Forest",
+    "mapa": "MAP_VIRIDIAN_FOREST",
+    "marcador": "ESCONDIDO_VIRIDIAN_FOREST_16_42",
+    "como": "escondido"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "antidote"
+ },
+ "ITEM_AWAKENING": {
+  "nome": "Awakening",
+  "descricao": "Acorda.",
+  "onde": [
+   {
+    "local": "Pokémon Tower (4F)",
+    "mapa": "MAP_POKEMON_TOWER_4F",
+    "marcador": "BOLA_POKEMONTOWER4F_AWAKENING",
+    "como": ""
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "awakening"
+ },
+ "ITEM_BICYCLE": {
+  "nome": "Bicycle",
+  "descricao": "Dobra a velocidade de quem anda.",
+  "onde": [
+   {
+    "local": "Cerulean City (Bike Shop)",
+    "mapa": "MAP_BIKE_SHOP",
+    "marcador": "NPC_BIKE_SHOP_BICYCLE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "bicycle"
+ },
+ "ITEM_BIKE_VOUCHER": {
+  "nome": "Bike Voucher",
+  "descricao": "Troque por uma Bicycle em Cerulean City.",
+  "onde": [
+   {
+    "local": "Vermilion City (Pokémon Fan Club)",
+    "mapa": "MAP_POKEMON_FAN_CLUB",
+    "marcador": "NPC_POKEMON_FAN_CLUB_BIKE_VOUCHER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "bike_voucher"
+ },
+ "ITEM_CALCIUM": {
+  "nome": "Calcium",
+  "descricao": "Aumenta o Special de um Pokémon.",
+  "onde": [
+   {
+    "local": "Route 13",
+    "mapa": "MAP_ROUTE_13",
+    "marcador": "ESCONDIDO_ROUTE_13_16_13",
+    "como": "escondido"
+   },
+   {
+    "local": "Silph Co. (7F)",
+    "mapa": "MAP_SILPH_CO_7F",
+    "marcador": "BOLA_SILPHCO7F_CALCIUM",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (2F)",
+    "mapa": "MAP_POKEMON_MANSION_2F",
+    "marcador": "BOLA_POKEMONMANSION2F_CALCIUM",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 5F)",
+    "mapa": "MAP_CELADON_MART_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "calcium"
+ },
+ "ITEM_CARBOS": {
+  "nome": "Carbos",
+  "descricao": "Aumenta a Speed de um Pokémon.",
+  "onde": [
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "BOLA_POWERPLANT_CARBOS",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (1F)",
+    "mapa": "MAP_POKEMON_MANSION_1F",
+    "marcador": "BOLA_POKEMONMANSION1F_CARBOS",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (East)",
+    "mapa": "MAP_SAFARI_ZONE_EAST",
+    "marcador": "BOLA_SAFARIZONEEAST_CARBOS",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (10F)",
+    "mapa": "MAP_SILPH_CO_10F",
+    "marcador": "BOLA_SILPHCO10F_CARBOS",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 5F)",
+    "mapa": "MAP_CELADON_MART_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "carbos"
+ },
+ "ITEM_CARD_KEY": {
+  "nome": "Card Key",
+  "descricao": "Abre as portas da Silph Co.",
+  "onde": [
+   {
+    "local": "Silph Co. (5F)",
+    "mapa": "MAP_SILPH_CO_5F",
+    "marcador": "BOLA_SILPHCO5F_CARD_KEY",
+    "como": ""
+   }
+  ],
+  "img": "card_key"
+ },
+ "ITEM_COIN_CASE": {
+  "nome": "Coin Case",
+  "descricao": "Guarda as fichas do Game Corner, até 9999.",
+  "onde": [
+   {
+    "local": "Celadon City (Diner)",
+    "mapa": "MAP_CELADON_DINER",
+    "marcador": "NPC_CELADON_DINER_COIN_CASE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "coin_case"
+ },
+ "ITEM_DOME_FOSSIL": {
+  "nome": "Dome Fossil",
+  "descricao": "O laboratório de Cinnabar Island transforma em Kabuto.",
+  "onde": [
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "NPC_MT_MOON_B2F_DOME_FOSSIL",
+    "como": ""
+   }
+  ],
+  "img": "dome_fossil"
+ },
+ "ITEM_ELIXER": {
+  "nome": "Elixer",
+  "descricao": "Recupera 10 de PP de todos os golpes.",
+  "onde": [
+   {
+    "local": "Route 25",
+    "mapa": "MAP_ROUTE_25",
+    "marcador": "ESCONDIDO_ROUTE_25_10_1",
+    "como": "escondido"
+   },
+   {
+    "local": "Underground Path (West-East)",
+    "mapa": "MAP_UNDERGROUND_PATH_WEST_EAST",
+    "marcador": "ESCONDIDO_UNDERGROUND_PATH_WEST_EAST_21_5",
+    "como": "escondido"
+   },
+   {
+    "local": "Pokémon Tower (4F)",
+    "mapa": "MAP_POKEMON_TOWER_4F",
+    "marcador": "BOLA_POKEMONTOWER4F_ELIXER",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Tower (5F)",
+    "mapa": "MAP_POKEMON_TOWER_5F",
+    "marcador": "ESCONDIDO_POKEMON_TOWER_5F_4_12",
+    "como": "escondido"
+   },
+   {
+    "local": "Silph Co. (5F)",
+    "mapa": "MAP_SILPH_CO_5F",
+    "marcador": "ESCONDIDO_SILPH_CO_5F_12_3",
+    "como": "escondido"
+   }
+  ],
+  "img": "elixer"
+ },
+ "ITEM_ESCAPE_ROPE": {
+  "nome": "Escape Rope",
+  "descricao": "Leva de volta ao último Pokémon Center, de dentro de cavernas e prédios fechados.",
+  "onde": [
+   {
+    "local": "Route 11",
+    "mapa": "MAP_ROUTE_11",
+    "marcador": "ESCONDIDO_ROUTE_11_48_5",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "BOLA_MTMOON1F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Tower (3F)",
+    "mapa": "MAP_POKEMON_TOWER_3F",
+    "marcador": "BOLA_POKEMONTOWER3F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (1F)",
+    "mapa": "MAP_POKEMON_MANSION_1F",
+    "marcador": "BOLA_POKEMONMANSION1F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Rocket Hideout (B1F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B1F",
+    "marcador": "BOLA_ROCKETHIDEOUTB1F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (4F)",
+    "mapa": "MAP_SILPH_CO_4F",
+    "marcador": "BOLA_SILPHCO4F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "escape_rope"
+ },
+ "ITEM_ETHER": {
+  "nome": "Ether",
+  "descricao": "Recupera 10 de PP de um golpe.",
+  "onde": [
+   {
+    "local": "Route 9",
+    "mapa": "MAP_ROUTE_9",
+    "marcador": "ESCONDIDO_ROUTE_9_14_7",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 25",
+    "mapa": "MAP_ROUTE_25",
+    "marcador": "ESCONDIDO_ROUTE_25_38_3",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "ESCONDIDO_MT_MOON_B2F_33_9",
+    "como": "escondido"
+   },
+   {
+    "local": "S.S. Anne (B1F Rooms)",
+    "mapa": "MAP_SS_ANNE_B1F_ROOMS",
+    "marcador": "BOLA_SSANNEB1FROOMS_ETHER",
+    "como": ""
+   }
+  ],
+  "img": "ether"
+ },
+ "ITEM_EXP_ALL": {
+  "nome": "Exp. All",
+  "descricao": "Divide a experiência da batalha com toda a equipe.",
+  "onde": [
+   {
+    "local": "Route 15 (Gate 2F)",
+    "mapa": "MAP_ROUTE_15_GATE_2F",
+    "marcador": "NPC_ROUTE_15_GATE_2F_EXP_ALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "exp_all"
+ },
+ "ITEM_FIRE_STONE": {
+  "nome": "Fire Stone",
+  "descricao": "Faz evoluir Vulpix, Growlithe e Eevee.",
+  "onde": [
+   {
+    "local": "Celadon City (Mart 4F)",
+    "mapa": "MAP_CELADON_MART_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "fire_stone"
+ },
+ "ITEM_FULL_HEAL": {
+  "nome": "Full Heal",
+  "descricao": "Cura qualquer status.",
+  "onde": [
+   {
+    "local": "Victory Road (2F)",
+    "mapa": "MAP_VICTORY_ROAD_2F",
+    "marcador": "BOLA_VICTORYROAD2F_FULL_HEAL",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (4F)",
+    "mapa": "MAP_SILPH_CO_4F",
+    "marcador": "BOLA_SILPHCO4F_FULL_HEAL",
+    "como": ""
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pokémon League (Lobby)",
+    "mapa": "MAP_INDIGO_PLATEAU_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "full_heal"
+ },
+ "ITEM_FULL_RESTORE": {
+  "nome": "Full Restore",
+  "descricao": "Recupera todo o HP e cura qualquer status.",
+  "onde": [
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE_17",
+    "marcador": "ESCONDIDO_ROUTE_17_8_45",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 23",
+    "mapa": "MAP_ROUTE_23",
+    "marcador": "ESCONDIDO_ROUTE_23_9_44",
+    "como": "escondido"
+   },
+   {
+    "local": "Underground Path (North-South)",
+    "mapa": "MAP_UNDERGROUND_PATH_NORTH_SOUTH",
+    "marcador": "ESCONDIDO_UNDERGROUND_PATH_NORTH_SOUTH_3_4",
+    "como": "escondido"
+   },
+   {
+    "local": "Victory Road (2F)",
+    "mapa": "MAP_VICTORY_ROAD_2F",
+    "marcador": "ESCONDIDO_VICTORY_ROAD_2F_26_7",
+    "como": "escondido"
+   },
+   {
+    "local": "Pokémon Mansion (B1F)",
+    "mapa": "MAP_POKEMON_MANSION_B1F",
+    "marcador": "BOLA_POKEMONMANSIONB1F_FULL_RESTORE",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (East)",
+    "mapa": "MAP_SAFARI_ZONE_EAST",
+    "marcador": "BOLA_SAFARIZONEEAST_FULL_RESTORE",
+    "como": ""
+   },
+   {
+    "local": "Cerulean Cave (2F)",
+    "mapa": "MAP_CERULEAN_CAVE_2F",
+    "marcador": "BOLA_CERULEANCAVE2F_FULL_RESTORE",
+    "como": ""
+   },
+   {
+    "local": "Pokémon League (Lobby)",
+    "mapa": "MAP_INDIGO_PLATEAU_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "full_restore"
+ },
+ "ITEM_GOLD_TEETH": {
+  "nome": "Gold Teeth",
+  "descricao": "Devolva ao Warden de Fuchsia City para receber a HM04 Strength.",
+  "onde": [
+   {
+    "local": "Safari Zone (West)",
+    "mapa": "MAP_SAFARI_ZONE_WEST",
+    "marcador": "BOLA_SAFARIZONEWEST_GOLD_TEETH",
+    "como": ""
+   }
+  ],
+  "img": "gold_teeth"
+ },
+ "ITEM_GOOD_ROD": {
+  "nome": "Good Rod",
+  "descricao": "Pesca Goldeen e Poliwag.",
+  "onde": [
+   {
+    "local": "Fuchsia City (Good Rod House)",
+    "mapa": "MAP_FUCHSIA_GOOD_ROD_HOUSE",
+    "marcador": "NPC_FUCHSIA_GOOD_ROD_HOUSE_GOOD_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "good_rod"
+ },
+ "ITEM_GREAT_BALL": {
+  "nome": "Great Ball",
+  "descricao": "Captura melhor que a Poké Ball.",
+  "onde": [
+   {
+    "local": "Route 4",
+    "mapa": "MAP_ROUTE_4",
+    "marcador": "ESCONDIDO_ROUTE_4_40_3",
+    "como": "escondido"
+   },
+   {
+    "local": "S.S. Anne (Kitchen)",
+    "mapa": "MAP_SS_ANNE_KITCHEN",
+    "marcador": "ESCONDIDO_SS_ANNE_KITCHEN_13_9",
+    "como": "escondido"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pokémon League (Lobby)",
+    "mapa": "MAP_INDIGO_PLATEAU_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "great_ball"
+ },
+ "ITEM_GUARD_SPEC": {
+  "nome": "Guard Spec.",
+  "descricao": "Nesta batalha, seus atributos não podem ser baixados.",
+  "onde": [
+   {
+    "local": "Victory Road (2F)",
+    "mapa": "MAP_VICTORY_ROAD_2F",
+    "marcador": "BOLA_VICTORYROAD2F_GUARD_SPEC",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 5F)",
+    "mapa": "MAP_CELADON_MART_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "guard_spec"
+ },
+ "ITEM_HELIX_FOSSIL": {
+  "nome": "Helix Fossil",
+  "descricao": "O laboratório de Cinnabar Island transforma em Omanyte.",
+  "onde": [
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "NPC_MT_MOON_B2F_HELIX_FOSSIL",
+    "como": ""
+   }
+  ],
+  "img": "helix_fossil"
+ },
+ "ITEM_HM_CUT": {
+  "nome": "HM01 Cut",
+  "descricao": "Ensina Cut. Só causa dano.",
+  "onde": [
+   {
+    "local": "S.S. Anne (Captain's Room)",
+    "mapa": "MAP_SS_ANNE_CAPTAINS_ROOM",
+    "marcador": "NPC_SS_ANNE_CAPTAINS_ROOM_HM_CUT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_cut"
+ },
+ "ITEM_HM_FLASH": {
+  "nome": "HM05 Flash",
+  "descricao": "Ensina Flash. Baixa a precisão do alvo em 1 estágio.",
+  "onde": [
+   {
+    "local": "Route 2 (Gate)",
+    "mapa": "MAP_ROUTE_2_GATE",
+    "marcador": "NPC_ROUTE_2_GATE_HM_FLASH",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_flash"
+ },
+ "ITEM_HM_FLY": {
+  "nome": "HM02 Fly",
+  "descricao": "Ensina Fly. Voa no primeiro turno e ataca no segundo.",
+  "onde": [
+   {
+    "local": "Route 16 (Fly House)",
+    "mapa": "MAP_ROUTE_16_FLY_HOUSE",
+    "marcador": "NPC_ROUTE_16_FLY_HOUSE_HM_FLY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_fly"
+ },
+ "ITEM_HM_STRENGTH": {
+  "nome": "HM04 Strength",
+  "descricao": "Ensina Strength. Só causa dano.",
+  "onde": [
+   {
+    "local": "Fuchsia City (Warden's House)",
+    "mapa": "MAP_WARDENS_HOUSE",
+    "marcador": "NPC_WARDENS_HOUSE_HM_STRENGTH",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_strength"
+ },
+ "ITEM_HM_SURF": {
+  "nome": "HM03 Surf",
+  "descricao": "Ensina Surf. Só causa dano.",
+  "onde": [
+   {
+    "local": "Safari Zone (Secret House)",
+    "mapa": "MAP_SAFARI_ZONE_SECRET_HOUSE",
+    "marcador": "NPC_SAFARI_ZONE_SECRET_HOUSE_HM_SURF",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_surf"
+ },
+ "ITEM_HP_UP": {
+  "nome": "HP Up",
+  "descricao": "Aumenta o HP de um Pokémon.",
+  "onde": [
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE_2",
+    "marcador": "BOLA_ROUTE2_HP_UP",
+    "como": ""
+   },
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "BOLA_MTMOONB2F_HP_UP",
+    "como": ""
+   },
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "BOLA_POWERPLANT_HP_UP",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Tower (4F)",
+    "mapa": "MAP_POKEMON_TOWER_4F",
+    "marcador": "BOLA_POKEMONTOWER4F_HP_UP",
+    "como": ""
+   },
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "BOLA_ROCKETHIDEOUTB4F_HP_UP",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (6F)",
+    "mapa": "MAP_SILPH_CO_6F",
+    "marcador": "BOLA_SILPHCO6F_HP_UP",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 5F)",
+    "mapa": "MAP_CELADON_MART_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "hp_up"
+ },
+ "ITEM_HYPER_POTION": {
+  "nome": "Hyper Potion",
+  "descricao": "Recupera 200 de HP.",
+  "onde": [
+   {
+    "local": "Route 12",
+    "mapa": "MAP_ROUTE_12",
+    "marcador": "ESCONDIDO_ROUTE_12_2_63",
+    "como": "escondido"
+   },
+   {
+    "local": "S.S. Anne (B1F Rooms)",
+    "mapa": "MAP_SS_ANNE_B1F_ROOMS",
+    "marcador": "ESCONDIDO_SS_ANNE_B1F_ROOMS_3_1",
+    "como": "escondido"
+   },
+   {
+    "local": "Rocket Hideout (B1F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B1F",
+    "marcador": "BOLA_ROCKETHIDEOUTB1F_HYPER_POTION",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (3F)",
+    "mapa": "MAP_SILPH_CO_3F",
+    "marcador": "BOLA_SILPHCO3F_HYPER_POTION",
+    "como": ""
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "hyper_potion"
+ },
+ "ITEM_IRON": {
+  "nome": "Iron",
+  "descricao": "Aumenta a Defense de um Pokémon.",
+  "onde": [
+   {
+    "local": "Route 12",
+    "mapa": "MAP_ROUTE_12",
+    "marcador": "BOLA_ROUTE12_IRON",
+    "como": ""
+   },
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "BOLA_ROCKETHIDEOUTB4F_IRON",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (3F)",
+    "mapa": "MAP_POKEMON_MANSION_3F",
+    "marcador": "BOLA_POKEMONMANSION3F_IRON",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 5F)",
+    "mapa": "MAP_CELADON_MART_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "iron"
+ },
+ "ITEM_ITEMFINDER": {
+  "nome": "Itemfinder",
+  "descricao": "Avisa se há um item escondido por perto.",
+  "onde": [
+   {
+    "local": "Route 11 (Gate 2F)",
+    "mapa": "MAP_ROUTE_11_GATE_2F",
+    "marcador": "NPC_ROUTE_11_GATE_2F_ITEMFINDER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "itemfinder"
+ },
+ "ITEM_LEAF_STONE": {
+  "nome": "Leaf Stone",
+  "descricao": "Faz evoluir Gloom, Weepinbell e Exeggcute.",
+  "onde": [
+   {
+    "local": "Celadon City (Mart 4F)",
+    "mapa": "MAP_CELADON_MART_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "leaf_stone"
+ },
+ "ITEM_LIFT_KEY": {
+  "nome": "Lift Key",
+  "descricao": "Liga o elevador do Rocket Hideout.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "BOLA_ROCKETHIDEOUTB4F_LIFT_KEY",
+    "como": ""
+   }
+  ],
+  "img": "lift_key"
+ },
+ "ITEM_MASTER_BALL": {
+  "nome": "Master Ball",
+  "descricao": "Captura qualquer Pokémon selvagem, sem falhar.",
+  "onde": [
+   {
+    "local": "Silph Co. (11F)",
+    "mapa": "MAP_SILPH_CO_11F",
+    "marcador": "NPC_SILPH_CO_11F_MASTER_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "master_ball"
+ },
+ "ITEM_MAX_ELIXER": {
+  "nome": "Max Elixer",
+  "descricao": "Recupera todo o PP de todos os golpes.",
+  "onde": [
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE_17",
+    "marcador": "ESCONDIDO_ROUTE_17_8_121",
+    "como": "escondido"
+   },
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "ESCONDIDO_POWER_PLANT_17_16",
+    "como": "escondido"
+   },
+   {
+    "local": "Seafoam Islands (B3F)",
+    "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
+    "marcador": "ESCONDIDO_SEAFOAM_ISLANDS_B3F_9_16",
+    "como": "escondido"
+   },
+   {
+    "local": "Cerulean Cave (B1F)",
+    "mapa": "MAP_CERULEAN_CAVE_B1F",
+    "marcador": "BOLA_CERULEANCAVEB1F_MAX_ELIXER",
+    "como": ""
+   },
+   {
+    "local": "Cerulean Cave (1F)",
+    "mapa": "MAP_CERULEAN_CAVE_1F",
+    "marcador": "BOLA_CERULEANCAVE1F_MAX_ELIXER",
+    "como": ""
+   }
+  ],
+  "img": "max_elixer"
+ },
+ "ITEM_MAX_ETHER": {
+  "nome": "Max Ether",
+  "descricao": "Recupera todo o PP de um golpe.",
+  "onde": [
+   {
+    "local": "Vermilion City",
+    "mapa": "MAP_VERMILION_CITY",
+    "marcador": "ESCONDIDO_VERMILION_CITY_14_11",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 10",
+    "mapa": "MAP_ROUTE_10",
+    "marcador": "ESCONDIDO_ROUTE_10_16_53",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 23",
+    "mapa": "MAP_ROUTE_23",
+    "marcador": "ESCONDIDO_ROUTE_23_8_90",
+    "como": "escondido"
+   },
+   {
+    "local": "S.S. Anne (2F Rooms)",
+    "mapa": "MAP_SS_ANNE_2F_ROOMS",
+    "marcador": "BOLA_SSANNE2FROOMS_MAX_ETHER",
+    "como": ""
+   }
+  ],
+  "img": "max_ether"
+ },
+ "ITEM_MAX_POTION": {
+  "nome": "Max Potion",
+  "descricao": "Recupera todo o HP.",
+  "onde": [
+   {
+    "local": "S.S. Anne (B1F Rooms)",
+    "mapa": "MAP_SS_ANNE_B1F_ROOMS",
+    "marcador": "BOLA_SSANNEB1FROOMS_MAX_POTION",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (3F)",
+    "mapa": "MAP_POKEMON_MANSION_3F",
+    "marcador": "BOLA_POKEMONMANSION3F_MAX_POTION",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (East)",
+    "mapa": "MAP_SAFARI_ZONE_EAST",
+    "marcador": "BOLA_SAFARIZONEEAST_MAX_RESTORE",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (West)",
+    "mapa": "MAP_SAFARI_ZONE_WEST",
+    "marcador": "BOLA_SAFARIZONEWEST_MAX_POTION",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (9F)",
+    "mapa": "MAP_SILPH_CO_9F",
+    "marcador": "ESCONDIDO_SILPH_CO_9F_2_15",
+    "como": "escondido"
+   },
+   {
+    "local": "Pokémon League (Lobby)",
+    "mapa": "MAP_INDIGO_PLATEAU_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "max_potion"
+ },
+ "ITEM_MAX_REVIVE": {
+  "nome": "Max Revive",
+  "descricao": "Reanima com todo o HP.",
+  "onde": [
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE_17",
+    "marcador": "ESCONDIDO_ROUTE_17_4_91",
+    "como": "escondido"
+   },
+   {
+    "local": "Victory Road (3F)",
+    "mapa": "MAP_VICTORY_ROAD_3F",
+    "marcador": "BOLA_VICTORYROAD3F_MAX_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (4F)",
+    "mapa": "MAP_SILPH_CO_4F",
+    "marcador": "BOLA_SILPHCO4F_MAX_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (3F)",
+    "mapa": "MAP_POKEMON_MANSION_3F",
+    "marcador": "ESCONDIDO_POKEMON_MANSION_3F_1_9",
+    "como": "escondido"
+   },
+   {
+    "local": "Safari Zone (West)",
+    "mapa": "MAP_SAFARI_ZONE_WEST",
+    "marcador": "BOLA_SAFARIZONEWEST_MAX_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Cerulean Cave (2F)",
+    "mapa": "MAP_CERULEAN_CAVE_2F",
+    "marcador": "BOLA_CERULEANCAVE2F_MAX_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Cerulean Cave (B1F)",
+    "mapa": "MAP_CERULEAN_CAVE_B1F",
+    "marcador": "BOLA_CERULEANCAVEB1F_MAX_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Cerulean Cave (1F)",
+    "mapa": "MAP_CERULEAN_CAVE_1F",
+    "marcador": "BOLA_CERULEANCAVE1F_MAX_REVIVE",
+    "como": ""
+   }
+  ],
+  "img": "max_revive"
+ },
+ "ITEM_MOON_STONE": {
+  "nome": "Moon Stone",
+  "descricao": "Faz evoluir Nidorina, Nidorino, Clefairy e Jigglypuff.",
+  "onde": [
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE_2",
+    "marcador": "BOLA_ROUTE2_MOON_STONE",
+    "como": ""
+   },
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "BOLA_MTMOON1F_MOON_STONE",
+    "como": ""
+   },
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "ESCONDIDO_MT_MOON_B2F_18_12",
+    "como": "escondido"
+   },
+   {
+    "local": "Pokémon Mansion (1F)",
+    "mapa": "MAP_POKEMON_MANSION_1F",
+    "marcador": "ESCONDIDO_POKEMON_MANSION_1F_8_16",
+    "como": "escondido"
+   },
+   {
+    "local": "Rocket Hideout (B2F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B2F",
+    "marcador": "BOLA_ROCKETHIDEOUTB2F_MOON_STONE",
+    "como": ""
+   }
+  ],
+  "img": "moon_stone"
+ },
+ "ITEM_NUGGET": {
+  "nome": "Nugget",
+  "descricao": "Serve para vender por 5000.",
+  "onde": [
+   {
+    "local": "Route 24",
+    "mapa": "MAP_ROUTE_24",
+    "marcador": "NPC_ROUTE_24_NUGGET",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Underground Path (West-East)",
+    "mapa": "MAP_UNDERGROUND_PATH_WEST_EAST",
+    "marcador": "ESCONDIDO_UNDERGROUND_PATH_WEST_EAST_12_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Pokémon Tower (5F)",
+    "mapa": "MAP_POKEMON_TOWER_5F",
+    "marcador": "BOLA_POKEMONTOWER5F_NUGGET",
+    "como": ""
+   },
+   {
+    "local": "Seafoam Islands (B2F)",
+    "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
+    "marcador": "ESCONDIDO_SEAFOAM_ISLANDS_B2F_15_15",
+    "como": "escondido"
+   },
+   {
+    "local": "Saffron City (Copycat's House 2F)",
+    "mapa": "MAP_COPYCATS_HOUSE_2F",
+    "marcador": "ESCONDIDO_COPYCATS_HOUSE_2F_1_1",
+    "como": "escondido"
+   },
+   {
+    "local": "Rocket Hideout (B2F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B2F",
+    "marcador": "BOLA_ROCKETHIDEOUTB2F_NUGGET",
+    "como": ""
+   },
+   {
+    "local": "Rocket Hideout (B3F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B3F",
+    "marcador": "ESCONDIDO_ROCKET_HIDEOUT_B3F_27_17",
+    "como": "escondido"
+   },
+   {
+    "local": "Safari Zone (Center)",
+    "mapa": "MAP_SAFARI_ZONE_CENTER",
+    "marcador": "BOLA_SAFARIZONECENTER_NUGGET",
+    "como": ""
+   }
+  ],
+  "img": "nugget"
+ },
+ "ITEM_OAKS_PARCEL": {
+  "nome": "Oak's Parcel",
+  "descricao": "Entregue ao Professor Oak para receber a Pokédex.",
+  "onde": [
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": "NPC_VIRIDIAN_MART_OAKS_PARCEL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "oaks_parcel"
+ },
+ "ITEM_OLD_AMBER": {
+  "nome": "Old Amber",
+  "descricao": "O laboratório de Cinnabar Island transforma em Aerodactyl.",
+  "onde": [
+   {
+    "local": "Pewter City (Museum 1F)",
+    "mapa": "MAP_MUSEUM_1F",
+    "marcador": "NPC_MUSEUM_1F_OLD_AMBER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "old_amber"
+ },
+ "ITEM_OLD_ROD": {
+  "nome": "Old Rod",
+  "descricao": "Pesca só Magikarp.",
+  "onde": [
+   {
+    "local": "Vermilion City (Old Rod House)",
+    "mapa": "MAP_VERMILION_OLD_ROD_HOUSE",
+    "marcador": "NPC_VERMILION_OLD_ROD_HOUSE_OLD_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "old_rod"
+ },
+ "ITEM_POKE_BALL": {
+  "nome": "Poké Ball",
+  "descricao": "A bola comum de captura.",
+  "onde": [
+   {
+    "local": "Pallet Town (Oak's Lab)",
+    "mapa": "MAP_OAKS_LAB",
+    "marcador": "NPC_OAKS_LAB_POKE_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Viridian Forest",
+    "mapa": "MAP_VIRIDIAN_FOREST",
+    "marcador": "BOLA_VIRIDIANFOREST_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "poke_ball"
+ },
+ "ITEM_POKE_FLUTE": {
+  "nome": "Poké Flute",
+  "descricao": "Acorda qualquer Pokémon, até o Snorlax que fecha a estrada.",
+  "onde": [
+   {
+    "local": "Lavender Town (Mr. Fuji's House)",
+    "mapa": "MAP_MR_FUJIS_HOUSE",
+    "marcador": "NPC_MR_FUJIS_HOUSE_POKE_FLUTE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "poke_flute"
+ },
+ "ITEM_POTION": {
+  "nome": "Potion",
+  "descricao": "Recupera 20 de HP.",
+  "onde": [
+   {
+    "local": "Viridian City",
+    "mapa": "MAP_VIRIDIAN_CITY",
+    "marcador": "ESCONDIDO_VIRIDIAN_CITY_14_4",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 1",
+    "mapa": "MAP_ROUTE_1",
+    "marcador": "NPC_ROUTE_1_POTION",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Viridian Forest",
+    "mapa": "MAP_VIRIDIAN_FOREST",
+    "marcador": "BOLA_VIRIDIANFOREST_POTION1",
+    "como": ""
+   },
+   {
+    "local": "Viridian Forest",
+    "mapa": "MAP_VIRIDIAN_FOREST",
+    "marcador": "BOLA_VIRIDIANFOREST_POTION2",
+    "como": ""
+   },
+   {
+    "local": "Viridian Forest",
+    "mapa": "MAP_VIRIDIAN_FOREST",
+    "marcador": "ESCONDIDO_VIRIDIAN_FOREST_1_18",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "BOLA_MTMOON1F_POTION1",
+    "como": ""
+   },
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "BOLA_MTMOON1F_POTION2",
+    "como": ""
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "potion"
+ },
+ "ITEM_PP_UP": {
+  "nome": "PP Up",
+  "descricao": "Aumenta o PP máximo de um golpe.",
+  "onde": [
+   {
+    "local": "Celadon City",
+    "mapa": "MAP_CELADON_CITY",
+    "marcador": "ESCONDIDO_CELADON_CITY_48_15",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 13",
+    "mapa": "MAP_ROUTE_13",
+    "marcador": "ESCONDIDO_ROUTE_13_1_14",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE_17",
+    "marcador": "ESCONDIDO_ROUTE_17_17_72",
+    "como": "escondido"
+   },
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "ESCONDIDO_POWER_PLANT_12_1",
+    "como": "escondido"
+   },
+   {
+    "local": "Rocket Hideout (B1F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B1F",
+    "marcador": "ESCONDIDO_ROCKET_HIDEOUT_B1F_21_15",
+    "como": "escondido"
+   },
+   {
+    "local": "Cerulean Cave (2F)",
+    "mapa": "MAP_CERULEAN_CAVE_2F",
+    "marcador": "ESCONDIDO_CERULEAN_CAVE_2F_16_13",
+    "como": "escondido"
+   },
+   {
+    "local": "Cerulean Cave (B1F)",
+    "mapa": "MAP_CERULEAN_CAVE_B1F",
+    "marcador": "ESCONDIDO_CERULEAN_CAVE_B1F_8_14",
+    "como": "escondido"
+   },
+   {
+    "local": "Cerulean Cave (1F)",
+    "mapa": "MAP_CERULEAN_CAVE_1F",
+    "marcador": "ESCONDIDO_CERULEAN_CAVE_1F_18_7",
+    "como": "escondido"
+   }
+  ],
+  "img": "pp_up"
+ },
+ "ITEM_PROTEIN": {
+  "nome": "Protein",
+  "descricao": "Aumenta o Attack de um Pokémon.",
+  "onde": [
+   {
+    "local": "Silph Co. (5F)",
+    "mapa": "MAP_SILPH_CO_5F",
+    "marcador": "BOLA_SILPHCO5F_PROTEIN",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (North)",
+    "mapa": "MAP_SAFARI_ZONE_NORTH",
+    "marcador": "BOLA_SAFARIZONENORTH_PROTEIN",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 5F)",
+    "mapa": "MAP_CELADON_MART_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "protein"
+ },
+ "ITEM_RARE_CANDY": {
+  "nome": "Rare Candy",
+  "descricao": "Sobe 1 nível.",
+  "onde": [
+   {
+    "local": "Cerulean City",
+    "mapa": "MAP_CERULEAN_CITY",
+    "marcador": "ESCONDIDO_CERULEAN_CITY_15_8",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE_17",
+    "marcador": "ESCONDIDO_ROUTE_17_15_14",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "BOLA_MTMOON1F_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "BOLA_POWERPLANT_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "S.S. Anne (2F Rooms)",
+    "mapa": "MAP_SS_ANNE_2F_ROOMS",
+    "marcador": "BOLA_SSANNE2FROOMS_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Victory Road (1F)",
+    "mapa": "MAP_VICTORY_ROAD_1F",
+    "marcador": "BOLA_VICTORYROAD1F_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Tower (6F)",
+    "mapa": "MAP_POKEMON_TOWER_6F",
+    "marcador": "BOLA_POKEMONTOWER6F_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Fuchsia City (Warden's House)",
+    "mapa": "MAP_WARDENS_HOUSE",
+    "marcador": "BOLA_WARDENSHOUSE_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Rocket Hideout (B3F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B3F",
+    "marcador": "BOLA_ROCKETHIDEOUTB3F_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (B1F)",
+    "mapa": "MAP_POKEMON_MANSION_B1F",
+    "marcador": "BOLA_POKEMONMANSIONB1F_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Pokémon Mansion (B1F)",
+    "mapa": "MAP_POKEMON_MANSION_B1F",
+    "marcador": "ESCONDIDO_POKEMON_MANSION_B1F_1_9",
+    "como": "escondido"
+   },
+   {
+    "local": "Cerulean Cave (2F)",
+    "mapa": "MAP_CERULEAN_CAVE_2F",
+    "marcador": "BOLA_CERULEANCAVE2F_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Cerulean Cave (1F)",
+    "mapa": "MAP_CERULEAN_CAVE_1F",
+    "marcador": "BOLA_CERULEANCAVE1F_RARE_CANDY",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (10F)",
+    "mapa": "MAP_SILPH_CO_10F",
+    "marcador": "BOLA_SILPHCO10F_RARE_CANDY",
+    "como": ""
+   }
+  ],
+  "img": "rare_candy"
+ },
+ "ITEM_REVIVE": {
+  "nome": "Revive",
+  "descricao": "Reanima com metade do HP.",
+  "onde": [
+   {
+    "local": "Viridian City (Gym)",
+    "mapa": "MAP_VIRIDIAN_GYM",
+    "marcador": "BOLA_VIRIDIANGYM_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (West)",
+    "mapa": "MAP_SAFARI_ZONE_WEST",
+    "marcador": "ESCONDIDO_SAFARI_ZONE_WEST_6_5",
+    "como": "escondido"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pokémon League (Lobby)",
+    "mapa": "MAP_INDIGO_PLATEAU_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "revive"
+ },
+ "ITEM_SECRET_KEY": {
+  "nome": "Secret Key",
+  "descricao": "Abre o ginásio de Cinnabar Island.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (B1F)",
+    "mapa": "MAP_POKEMON_MANSION_B1F",
+    "marcador": "BOLA_POKEMONMANSIONB1F_SECRET_KEY",
+    "como": ""
+   }
+  ],
+  "img": "secret_key"
+ },
+ "ITEM_SILPH_SCOPE": {
+  "nome": "Silph Scope",
+  "descricao": "Revela os fantasmas da Pokémon Tower.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "BOLA_ROCKETHIDEOUTB4F_SILPH_SCOPE",
+    "como": ""
+   }
+  ],
+  "img": "silph_scope"
+ },
+ "ITEM_SUPER_POTION": {
+  "nome": "Super Potion",
+  "descricao": "Recupera 50 de HP.",
+  "onde": [
+   {
+    "local": "Route 10",
+    "mapa": "MAP_ROUTE_10",
+    "marcador": "ESCONDIDO_ROUTE_10_9_17",
+    "como": "escondido"
+   },
+   {
+    "local": "Rocket Hideout (B2F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B2F",
+    "marcador": "BOLA_ROCKETHIDEOUTB2F_SUPER_POTION",
+    "como": ""
+   },
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "ESCONDIDO_ROCKET_HIDEOUT_B4F_25_1",
+    "como": "escondido"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "super_potion"
+ },
+ "ITEM_SUPER_ROD": {
+  "nome": "Super Rod",
+  "descricao": "Pesca Pokémon diferentes em cada lugar.",
+  "onde": [
+   {
+    "local": "Route 12 (Super Rod House)",
+    "mapa": "MAP_ROUTE_12_SUPER_ROD_HOUSE",
+    "marcador": "NPC_ROUTE_12_SUPER_ROD_HOUSE_SUPER_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "super_rod"
+ },
+ "ITEM_S_S_TICKET": {
+  "nome": "S.S. Ticket",
+  "descricao": "Passagem para o navio S.S. Anne.",
+  "onde": [
+   {
+    "local": "Route 25 (Bill's House)",
+    "mapa": "MAP_BILLS_HOUSE",
+    "marcador": "NPC_BILLS_HOUSE_S_S_TICKET",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "s_s_ticket"
+ },
+ "ITEM_THUNDER_STONE": {
+  "nome": "Thunder Stone",
+  "descricao": "Faz evoluir Pikachu e Eevee.",
+  "onde": [
+   {
+    "local": "Celadon City (Mart 4F)",
+    "mapa": "MAP_CELADON_MART_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "thunder_stone"
+ },
+ "ITEM_TM_BIDE": {
+  "nome": "TM34 Bide",
+  "descricao": "Ensina Bide. Aguenta de 2 a 3 turnos e devolve o dobro do dano recebido.",
+  "onde": [
+   {
+    "local": "Pewter City (Gym)",
+    "mapa": "MAP_PEWTER_GYM",
+    "marcador": "NPC_PEWTER_GYM_TM_BIDE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_bide"
+ },
+ "ITEM_TM_BLIZZARD": {
+  "nome": "TM14 Blizzard",
+  "descricao": "Ensina Blizzard. 10% de chance de congelar.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (B1F)",
+    "mapa": "MAP_POKEMON_MANSION_B1F",
+    "marcador": "BOLA_POKEMONMANSIONB1F_TM_BLIZZARD",
+    "como": ""
+   }
+  ],
+  "img": "tm_blizzard"
+ },
+ "ITEM_TM_BODY_SLAM": {
+  "nome": "TM08 Body Slam",
+  "descricao": "Ensina Body Slam. 30% de chance de paralisar.",
+  "onde": [
+   {
+    "local": "S.S. Anne (1F Rooms)",
+    "mapa": "MAP_SS_ANNE_1F_ROOMS",
+    "marcador": "BOLA_SSANNE1FROOMS_TM_BODY_SLAM",
+    "como": ""
+   }
+  ],
+  "img": "tm_body_slam"
+ },
+ "ITEM_TM_BUBBLEBEAM": {
+  "nome": "TM11 Bubblebeam",
+  "descricao": "Ensina Bubblebeam. 33% de chance de baixar a Speed do alvo.",
+  "onde": [
+   {
+    "local": "Cerulean City (Gym)",
+    "mapa": "MAP_CERULEAN_GYM",
+    "marcador": "NPC_CERULEAN_GYM_TM_BUBBLEBEAM",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_bubblebeam"
+ },
+ "ITEM_TM_COUNTER": {
+  "nome": "TM18 Counter",
+  "descricao": "Ensina Counter. Devolve o dobro do dano recebido, se o golpe do adversário for do tipo Normal ou Fighting.",
+  "onde": [
+   {
+    "local": "Celadon City (Mart 3F)",
+    "mapa": "MAP_CELADON_MART_3F",
+    "marcador": "NPC_CELADON_MART_3F_TM_COUNTER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_counter"
+ },
+ "ITEM_TM_DIG": {
+  "nome": "TM28 Dig",
+  "descricao": "Ensina Dig. Prepara no primeiro turno e ataca no segundo.",
+  "onde": [
+   {
+    "local": "Cerulean City",
+    "mapa": "MAP_CERULEAN_CITY",
+    "marcador": "NPC_CERULEAN_CITY_TM_DIG",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_dig"
+ },
+ "ITEM_TM_DOUBLE_EDGE": {
+  "nome": "TM10 Double-Edge",
+  "descricao": "Ensina Double-Edge. Quem usa perde 1/4 do dano causado.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B3F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B3F",
+    "marcador": "BOLA_ROCKETHIDEOUTB3F_TM_DOUBLE_EDGE",
+    "como": ""
+   }
+  ],
+  "img": "tm_double_edge"
+ },
+ "ITEM_TM_DOUBLE_TEAM": {
+  "nome": "TM32 Double Team",
+  "descricao": "Ensina Double Team. Sobe a evasão em 1 estágio.",
+  "onde": [
+   {
+    "local": "Safari Zone (West)",
+    "mapa": "MAP_SAFARI_ZONE_WEST",
+    "marcador": "BOLA_SAFARIZONEWEST_TM_DOUBLE_TEAM",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_double_team"
+ },
+ "ITEM_TM_DRAGON_RAGE": {
+  "nome": "TM23 Dragon Rage",
+  "descricao": "Ensina Dragon Rage. Sempre tira 40 de HP.",
+  "onde": [
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_GAME_CORNER_PRIZE_ROOM",
+    "marcador": "NPC_GAME_CORNER_PRIZE_ROOM_TM_DRAGON_RAGE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_dragon_rage"
+ },
+ "ITEM_TM_DREAM_EATER": {
+  "nome": "TM42 Dream Eater",
+  "descricao": "Ensina Dream Eater. Só funciona em alvo dormindo. Recupera metade do dano causado.",
+  "onde": [
+   {
+    "local": "Viridian City",
+    "mapa": "MAP_VIRIDIAN_CITY",
+    "marcador": "NPC_VIRIDIAN_CITY_TM_DREAM_EATER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_dream_eater"
+ },
+ "ITEM_TM_EARTHQUAKE": {
+  "nome": "TM26 Earthquake",
+  "descricao": "Ensina Earthquake. Só causa dano.",
+  "onde": [
+   {
+    "local": "Silph Co. (10F)",
+    "mapa": "MAP_SILPH_CO_10F",
+    "marcador": "BOLA_SILPHCO10F_TM_EARTHQUAKE",
+    "como": ""
+   }
+  ],
+  "img": "tm_earthquake"
+ },
+ "ITEM_TM_EGG_BOMB": {
+  "nome": "TM37 Egg Bomb",
+  "descricao": "Ensina Egg Bomb. Só causa dano.",
+  "onde": [
+   {
+    "local": "Safari Zone (East)",
+    "mapa": "MAP_SAFARI_ZONE_EAST",
+    "marcador": "BOLA_SAFARIZONEEAST_TM_EGG_BOMB",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_egg_bomb"
+ },
+ "ITEM_TM_EXPLOSION": {
+  "nome": "TM47 Explosion",
+  "descricao": "Ensina Explosion. Quem usa desmaia. Corta a Defense do alvo pela metade na conta do dano.",
+  "onde": [
+   {
+    "local": "Victory Road (3F)",
+    "mapa": "MAP_VICTORY_ROAD_3F",
+    "marcador": "BOLA_VICTORYROAD3F_TM_EXPLOSION",
+    "como": ""
+   }
+  ],
+  "img": "tm_explosion"
+ },
+ "ITEM_TM_FIRE_BLAST": {
+  "nome": "TM38 Fire Blast",
+  "descricao": "Ensina Fire Blast. 30% de chance de queimar.",
+  "onde": [
+   {
+    "local": "Cinnabar Island (Gym)",
+    "mapa": "MAP_CINNABAR_GYM",
+    "marcador": "NPC_CINNABAR_GYM_TM_FIRE_BLAST",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_fire_blast"
+ },
+ "ITEM_TM_FISSURE": {
+  "nome": "TM27 Fissure",
+  "descricao": "Ensina Fissure. Derruba com um golpe só. Falha se o alvo for mais rápido.",
+  "onde": [
+   {
+    "local": "Viridian City (Gym)",
+    "mapa": "MAP_VIRIDIAN_GYM",
+    "marcador": "NPC_VIRIDIAN_GYM_TM_FISSURE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_fissure"
+ },
+ "ITEM_TM_HORN_DRILL": {
+  "nome": "TM07 Horn Drill",
+  "descricao": "Ensina Horn Drill. Derruba com um golpe só. Falha se o alvo for mais rápido.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B2F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B2F",
+    "marcador": "BOLA_ROCKETHIDEOUTB2F_TM_HORN_DRILL",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_horn_drill"
+ },
+ "ITEM_TM_HYPER_BEAM": {
+  "nome": "TM15 Hyper Beam",
+  "descricao": "Ensina Hyper Beam. Descansa no turno seguinte, menos quando derruba o alvo.",
+  "onde": [
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_GAME_CORNER_PRIZE_ROOM",
+    "marcador": "NPC_GAME_CORNER_PRIZE_ROOM_TM_HYPER_BEAM",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_hyper_beam"
+ },
+ "ITEM_TM_ICE_BEAM": {
+  "nome": "TM13 Ice Beam",
+  "descricao": "Ensina Ice Beam. 10% de chance de congelar.",
+  "onde": [
+   {
+    "local": "Celadon City (Mart Roof)",
+    "mapa": "MAP_CELADON_MART_ROOF",
+    "marcador": "NPC_CELADON_MART_ROOF_TM_ICE_BEAM",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_ice_beam"
+ },
+ "ITEM_TM_MEGA_DRAIN": {
+  "nome": "TM21 Mega Drain",
+  "descricao": "Ensina Mega Drain. Recupera metade do dano causado.",
+  "onde": [
+   {
+    "local": "Celadon City (Gym)",
+    "mapa": "MAP_CELADON_GYM",
+    "marcador": "NPC_CELADON_GYM_TM_MEGA_DRAIN",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_mega_drain"
+ },
+ "ITEM_TM_MEGA_KICK": {
+  "nome": "TM05 Mega Kick",
+  "descricao": "Ensina Mega Kick. Só causa dano.",
+  "onde": [
+   {
+    "local": "Victory Road (2F)",
+    "mapa": "MAP_VICTORY_ROAD_2F",
+    "marcador": "BOLA_VICTORYROAD2F_TM_MEGA_KICK",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_mega_kick"
+ },
+ "ITEM_TM_MEGA_PUNCH": {
+  "nome": "TM01 Mega Punch",
+  "descricao": "Ensina Mega Punch. Só causa dano.",
+  "onde": [
+   {
+    "local": "Mt. Moon (B2F)",
+    "mapa": "MAP_MT_MOON_B2F",
+    "marcador": "BOLA_MTMOONB2F_TM_MEGA_PUNCH",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_mega_punch"
+ },
+ "ITEM_TM_METRONOME": {
+  "nome": "TM35 Metronome",
+  "descricao": "Ensina Metronome. Usa um golpe sorteado.",
+  "onde": [
+   {
+    "local": "Cinnabar Island (Lab Metronome Room)",
+    "mapa": "MAP_CINNABAR_LAB_METRONOME_ROOM",
+    "marcador": "NPC_CINNABAR_LAB_METRONOME_ROOM_TM_METRONOME",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_metronome"
+ },
+ "ITEM_TM_MIMIC": {
+  "nome": "TM31 Mimic",
+  "descricao": "Ensina Mimic. Copia um golpe do adversário até o fim da batalha.",
+  "onde": [
+   {
+    "local": "Saffron City (Copycat's House 2F)",
+    "mapa": "MAP_COPYCATS_HOUSE_2F",
+    "marcador": "NPC_COPYCATS_HOUSE_2F_TM_MIMIC",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_mimic"
+ },
+ "ITEM_TM_PAY_DAY": {
+  "nome": "TM16 Pay Day",
+  "descricao": "Ensina Pay Day. Espalha moedas: dinheiro extra depois da batalha.",
+  "onde": [
+   {
+    "local": "Route 12",
+    "mapa": "MAP_ROUTE_12",
+    "marcador": "BOLA_ROUTE12_TM_PAY_DAY",
+    "como": ""
+   }
+  ],
+  "img": "tm_pay_day"
+ },
+ "ITEM_TM_PSYCHIC_M": {
+  "nome": "TM29 Psychic",
+  "descricao": "Ensina Psychic. 33% de chance de baixar o Special do alvo.",
+  "onde": [
+   {
+    "local": "Saffron City (Mr. Psychic's House)",
+    "mapa": "MAP_MR_PSYCHICS_HOUSE",
+    "marcador": "NPC_MR_PSYCHICS_HOUSE_TM_PSYCHIC_M",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_psychic_m"
+ },
+ "ITEM_TM_PSYWAVE": {
+  "nome": "TM46 Psywave",
+  "descricao": "Ensina Psywave. O dano é sorteado, até 1,5 vez o nível de quem usa.",
+  "onde": [
+   {
+    "local": "Saffron City (Gym)",
+    "mapa": "MAP_SAFFRON_GYM",
+    "marcador": "NPC_SAFFRON_GYM_TM_PSYWAVE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_psywave"
+ },
+ "ITEM_TM_RAGE": {
+  "nome": "TM20 Rage",
+  "descricao": "Ensina Rage. Não para mais de atacar. O Attack sobe cada vez que leva um golpe.",
+  "onde": [
+   {
+    "local": "Route 15",
+    "mapa": "MAP_ROUTE_15",
+    "marcador": "BOLA_ROUTE15_TM_RAGE",
+    "como": ""
+   }
+  ],
+  "img": "tm_rage"
+ },
+ "ITEM_TM_RAZOR_WIND": {
+  "nome": "TM02 Razor Wind",
+  "descricao": "Ensina Razor Wind. Prepara no primeiro turno e ataca no segundo.",
+  "onde": [
+   {
+    "local": "Rocket Hideout (B4F)",
+    "mapa": "MAP_ROCKET_HIDEOUT_B4F",
+    "marcador": "BOLA_ROCKETHIDEOUTB4F_TM_RAZOR_WIND",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_razor_wind"
+ },
+ "ITEM_TM_REFLECT": {
+  "nome": "TM33 Reflect",
+  "descricao": "Ensina Reflect. Dobra a Defense de quem usa contra golpes físicos, até sair da batalha.",
+  "onde": [
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "BOLA_POWERPLANT_TM_REFLECT",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_reflect"
+ },
+ "ITEM_TM_REST": {
+  "nome": "TM44 Rest",
+  "descricao": "Ensina Rest. Dorme por 2 turnos e recupera todo o HP.",
+  "onde": [
+   {
+    "local": "S.S. Anne (B1F Rooms)",
+    "mapa": "MAP_SS_ANNE_B1F_ROOMS",
+    "marcador": "BOLA_SSANNEB1FROOMS_TM_REST",
+    "como": ""
+   }
+  ],
+  "img": "tm_rest"
+ },
+ "ITEM_TM_ROCK_SLIDE": {
+  "nome": "TM48 Rock Slide",
+  "descricao": "Ensina Rock Slide. Só causa dano.",
+  "onde": [
+   {
+    "local": "Celadon City (Mart Roof)",
+    "mapa": "MAP_CELADON_MART_ROOF",
+    "marcador": "NPC_CELADON_MART_ROOF_TM_ROCK_SLIDE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_rock_slide"
+ },
+ "ITEM_TM_SEISMIC_TOSS": {
+  "nome": "TM19 Seismic Toss",
+  "descricao": "Ensina Seismic Toss. O dano é igual ao nível de quem usa.",
+  "onde": [
+   {
+    "local": "Route 25",
+    "mapa": "MAP_ROUTE_25",
+    "marcador": "BOLA_ROUTE25_TM_SEISMIC_TOSS",
+    "como": ""
+   }
+  ],
+  "img": "tm_seismic_toss"
+ },
+ "ITEM_TM_SELFDESTRUCT": {
+  "nome": "TM36 Selfdestruct",
+  "descricao": "Ensina Selfdestruct. Quem usa desmaia. Corta a Defense do alvo pela metade na conta do dano.",
+  "onde": [
+   {
+    "local": "Silph Co. (2F)",
+    "mapa": "MAP_SILPH_CO_2F",
+    "marcador": "NPC_SILPH_CO_2F_TM_SELFDESTRUCT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_selfdestruct"
+ },
+ "ITEM_TM_SKULL_BASH": {
+  "nome": "TM40 Skull Bash",
+  "descricao": "Ensina Skull Bash. Prepara no primeiro turno e ataca no segundo.",
+  "onde": [
+   {
+    "local": "Safari Zone (North)",
+    "mapa": "MAP_SAFARI_ZONE_NORTH",
+    "marcador": "BOLA_SAFARIZONENORTH_TM_SKULL_BASH",
+    "como": ""
+   }
+  ],
+  "img": "tm_skull_bash"
+ },
+ "ITEM_TM_SKY_ATTACK": {
+  "nome": "TM43 Sky Attack",
+  "descricao": "Ensina Sky Attack. Prepara no primeiro turno e ataca no segundo.",
+  "onde": [
+   {
+    "local": "Victory Road (1F)",
+    "mapa": "MAP_VICTORY_ROAD_1F",
+    "marcador": "BOLA_VICTORYROAD1F_TM_SKY_ATTACK",
+    "como": ""
+   }
+  ],
+  "img": "tm_sky_attack"
+ },
+ "ITEM_TM_SOFTBOILED": {
+  "nome": "TM41 Softboiled",
+  "descricao": "Ensina Softboiled. Recupera metade do HP máximo.",
+  "onde": [
+   {
+    "local": "Celadon City",
+    "mapa": "MAP_CELADON_CITY",
+    "marcador": "NPC_CELADON_CITY_TM_SOFTBOILED",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_softboiled"
+ },
+ "ITEM_TM_SOLARBEAM": {
+  "nome": "TM22 Solarbeam",
+  "descricao": "Ensina Solarbeam. Prepara no primeiro turno e ataca no segundo.",
+  "onde": [
+   {
+    "local": "Pokémon Mansion (B1F)",
+    "mapa": "MAP_POKEMON_MANSION_B1F",
+    "marcador": "BOLA_POKEMONMANSIONB1F_TM_SOLARBEAM",
+    "como": ""
+   }
+  ],
+  "img": "tm_solarbeam"
+ },
+ "ITEM_TM_SUBMISSION": {
+  "nome": "TM17 Submission",
+  "descricao": "Ensina Submission. Quem usa perde 1/4 do dano causado.",
+  "onde": [
+   {
+    "local": "Victory Road (2F)",
+    "mapa": "MAP_VICTORY_ROAD_2F",
+    "marcador": "BOLA_VICTORYROAD2F_TM_SUBMISSION",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_submission"
+ },
+ "ITEM_TM_SUBSTITUTE": {
+  "nome": "TM50 Substitute",
+  "descricao": "Ensina Substitute. Gasta 1/4 do HP máximo e cria um boneco que recebe o dano.",
+  "onde": [
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_GAME_CORNER_PRIZE_ROOM",
+    "marcador": "NPC_GAME_CORNER_PRIZE_ROOM_TM_SUBSTITUTE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_substitute"
+ },
+ "ITEM_TM_SWIFT": {
+  "nome": "TM39 Swift",
+  "descricao": "Ensina Swift. Nunca erra.",
+  "onde": [
+   {
+    "local": "Route 12 (Gate 2F)",
+    "mapa": "MAP_ROUTE_12_GATE_2F",
+    "marcador": "NPC_ROUTE_12_GATE_2F_TM_SWIFT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_swift"
+ },
+ "ITEM_TM_SWORDS_DANCE": {
+  "nome": "TM03 Swords Dance",
+  "descricao": "Ensina Swords Dance. Sobe o Attack em 2 estágios.",
+  "onde": [
+   {
+    "local": "Silph Co. (7F)",
+    "mapa": "MAP_SILPH_CO_7F",
+    "marcador": "BOLA_SILPHCO7F_TM_SWORDS_DANCE",
+    "como": ""
+   }
+  ],
+  "img": "tm_swords_dance"
+ },
+ "ITEM_TM_TAKE_DOWN": {
+  "nome": "TM09 Take Down",
+  "descricao": "Ensina Take Down. Quem usa perde 1/4 do dano causado.",
+  "onde": [
+   {
+    "local": "Silph Co. (5F)",
+    "mapa": "MAP_SILPH_CO_5F",
+    "marcador": "BOLA_SILPHCO5F_TM_TAKE_DOWN",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 2F)",
+    "mapa": "MAP_CELADON_MART_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_take_down"
+ },
+ "ITEM_TM_TELEPORT": {
+  "nome": "TM30 Teleport",
+  "descricao": "Ensina Teleport. Encerra a batalha contra um Pokémon selvagem. Contra treinadores, falha.",
+  "onde": [
+   {
+    "local": "Route 9",
+    "mapa": "MAP_ROUTE_9",
+    "marcador": "BOLA_ROUTE9_TM_TELEPORT",
+    "como": ""
+   }
+  ],
+  "img": "tm_teleport"
+ },
+ "ITEM_TM_THUNDER": {
+  "nome": "TM25 Thunder",
+  "descricao": "Ensina Thunder. 10% de chance de paralisar.",
+  "onde": [
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "BOLA_POWERPLANT_TM_THUNDER",
+    "como": ""
+   }
+  ],
+  "img": "tm_thunder"
+ },
+ "ITEM_TM_THUNDERBOLT": {
+  "nome": "TM24 Thunderbolt",
+  "descricao": "Ensina Thunderbolt. 10% de chance de paralisar.",
+  "onde": [
+   {
+    "local": "Vermilion City (Gym)",
+    "mapa": "MAP_VERMILION_GYM",
+    "marcador": "NPC_VERMILION_GYM_TM_THUNDERBOLT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_thunderbolt"
+ },
+ "ITEM_TM_THUNDER_WAVE": {
+  "nome": "TM45 Thunder Wave",
+  "descricao": "Ensina Thunder Wave. Paralisa o alvo.",
+  "onde": [
+   {
+    "local": "Route 24",
+    "mapa": "MAP_ROUTE_24",
+    "marcador": "BOLA_ROUTE24_TM_THUNDER_WAVE",
+    "como": ""
+   }
+  ],
+  "img": "tm_thunder_wave"
+ },
+ "ITEM_TM_TOXIC": {
+  "nome": "TM06 Toxic",
+  "descricao": "Ensina Toxic. Envenena, e o dano aumenta a cada turno.",
+  "onde": [
+   {
+    "local": "Fuchsia City (Gym)",
+    "mapa": "MAP_FUCHSIA_GYM",
+    "marcador": "NPC_FUCHSIA_GYM_TM_TOXIC",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_toxic"
+ },
+ "ITEM_TM_TRI_ATTACK": {
+  "nome": "TM49 Tri Attack",
+  "descricao": "Ensina Tri Attack. Só causa dano.",
+  "onde": [
+   {
+    "local": "Celadon City (Mart Roof)",
+    "mapa": "MAP_CELADON_MART_ROOF",
+    "marcador": "NPC_CELADON_MART_ROOF_TM_TRI_ATTACK",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_tri_attack"
+ },
+ "ITEM_TM_WATER_GUN": {
+  "nome": "TM12 Water Gun",
+  "descricao": "Ensina Water Gun. Só causa dano.",
+  "onde": [
+   {
+    "local": "Mt. Moon (1F)",
+    "mapa": "MAP_MT_MOON_1F",
+    "marcador": "BOLA_MTMOON1F_TM_WATER_GUN",
+    "como": ""
+   }
+  ],
+  "img": "tm_water_gun"
+ },
+ "ITEM_TM_WHIRLWIND": {
+  "nome": "TM04 Whirlwind",
+  "descricao": "Ensina Whirlwind. Encerra a batalha contra um Pokémon selvagem. Contra treinadores, falha.",
+  "onde": [
+   {
+    "local": "Route 4",
+    "mapa": "MAP_ROUTE_4",
+    "marcador": "BOLA_ROUTE4_TM_WHIRLWIND",
+    "como": ""
+   }
+  ],
+  "img": "tm_whirlwind"
+ },
+ "ITEM_TOWN_MAP": {
+  "nome": "Town Map",
+  "descricao": "Mostra o mapa da região.",
+  "onde": [
+   {
+    "local": "Pallet Town (Casa do rival)",
+    "mapa": "MAP_BLUES_HOUSE",
+    "marcador": "NPC_BLUES_HOUSE_TOWN_MAP",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "town_map"
+ },
+ "ITEM_ULTRA_BALL": {
+  "nome": "Ultra Ball",
+  "descricao": "Captura melhor que a Great Ball.",
+  "onde": [
+   {
+    "local": "Route 23",
+    "mapa": "MAP_ROUTE_23",
+    "marcador": "ESCONDIDO_ROUTE_23_19_70",
+    "como": "escondido"
+   },
+   {
+    "local": "Seafoam Islands (B4F)",
+    "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
+    "marcador": "ESCONDIDO_SEAFOAM_ISLANDS_B4F_25_17",
+    "como": "escondido"
+   },
+   {
+    "local": "Victory Road (2F)",
+    "mapa": "MAP_VICTORY_ROAD_2F",
+    "marcador": "ESCONDIDO_VICTORY_ROAD_2F_5_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Cerulean Cave (2F)",
+    "mapa": "MAP_CERULEAN_CAVE_2F",
+    "marcador": "BOLA_CERULEANCAVE2F_ULTRA_BALL",
+    "como": ""
+   },
+   {
+    "local": "Cerulean Cave (B1F)",
+    "mapa": "MAP_CERULEAN_CAVE_B1F",
+    "marcador": "BOLA_CERULEANCAVEB1F_ULTRA_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Cerulean Cave (B1F)",
+    "mapa": "MAP_CERULEAN_CAVE_B1F",
+    "marcador": "BOLA_CERULEANCAVEB1F_ULTRA_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Cerulean Cave (1F)",
+    "mapa": "MAP_CERULEAN_CAVE_1F",
+    "marcador": "BOLA_CERULEANCAVE1F_ULTRA_BALL",
+    "como": ""
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cinnabar Island (Mart)",
+    "mapa": "MAP_CINNABAR_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pokémon League (Lobby)",
+    "mapa": "MAP_INDIGO_PLATEAU_LOBBY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "ultra_ball"
+ },
+ "ITEM_WATER_STONE": {
+  "nome": "Water Stone",
+  "descricao": "Faz evoluir Poliwhirl, Shellder, Staryu e Eevee.",
+  "onde": [
+   {
+    "local": "Celadon City (Mart 4F)",
+    "mapa": "MAP_CELADON_MART_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "water_stone"
+ },
+ "ITEM_X_ACCURACY": {
+  "nome": "X Accuracy",
+  "descricao": "Nesta batalha, seus golpes não erram.",
+  "onde": [
+   {
+    "local": "Pokémon Tower (6F)",
+    "mapa": "MAP_POKEMON_TOWER_6F",
+    "marcador": "BOLA_POKEMONTOWER6F_X_ACCURACY",
+    "como": ""
+   },
+   {
+    "local": "Silph Co. (6F)",
+    "mapa": "MAP_SILPH_CO_6F",
+    "marcador": "BOLA_SILPHCO6F_X_ACCURACY",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Mart 5F)",
+    "mapa": "MAP_CELADON_MART_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_accuracy"
+ },
+ "ITEM_X_SPECIAL": {
+  "nome": "X Special",
+  "descricao": "Sobe o Special nesta batalha.",
+  "onde": [
+   {
+    "local": "Underground Path (North-South)",
+    "mapa": "MAP_UNDERGROUND_PATH_NORTH_SOUTH",
+    "marcador": "ESCONDIDO_UNDERGROUND_PATH_NORTH_SOUTH_4_34",
+    "como": "escondido"
+   },
+   {
+    "local": "Celadon City (Mart 5F)",
+    "mapa": "MAP_CELADON_MART_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_special"
+ }
+}

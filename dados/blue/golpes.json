@@ -1,0 +1,1469 @@
+{
+ "MOVE_ABSORB": {
+  "nome": "Absorb",
+  "tipo": "GRASS",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "Recupera metade do dano causado."
+ },
+ "MOVE_ACID": {
+  "nome": "Acid",
+  "tipo": "POISON",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "33% de chance de baixar a Defense do alvo."
+ },
+ "MOVE_ACID_ARMOR": {
+  "nome": "Acid Armor",
+  "tipo": "POISON",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Sobe a Defense em 2 estágios."
+ },
+ "MOVE_AGILITY": {
+  "nome": "Agility",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Sobe a Speed em 2 estágios."
+ },
+ "MOVE_AMNESIA": {
+  "nome": "Amnesia",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Sobe o Special em 2 estágios."
+ },
+ "MOVE_AURORA_BEAM": {
+  "nome": "Aurora Beam",
+  "tipo": "ICE",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "33% de chance de baixar o Attack do alvo."
+ },
+ "MOVE_BARRAGE": {
+  "nome": "Barrage",
+  "tipo": "NORMAL",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Acerta de 2 a 5 vezes no mesmo turno."
+ },
+ "MOVE_BARRIER": {
+  "nome": "Barrier",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Sobe a Defense em 2 estágios."
+ },
+ "MOVE_BIDE": {
+  "nome": "Bide",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Aguenta de 2 a 3 turnos e devolve o dobro do dano recebido."
+ },
+ "MOVE_BIND": {
+  "nome": "Bind",
+  "tipo": "NORMAL",
+  "poder": 15,
+  "precisao": 75,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Prende o alvo por 2 a 5 turnos. Enquanto dura, ele não consegue atacar."
+ },
+ "MOVE_BITE": {
+  "nome": "Bite",
+  "tipo": "NORMAL",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Físico",
+  "descricao": "10% de chance de fazer o alvo recuar."
+ },
+ "MOVE_BLIZZARD": {
+  "nome": "Blizzard",
+  "tipo": "ICE",
+  "poder": 120,
+  "precisao": 90,
+  "pp": 5,
+  "categoria": "Especial",
+  "descricao": "10% de chance de congelar."
+ },
+ "MOVE_BODY_SLAM": {
+  "nome": "Body Slam",
+  "tipo": "NORMAL",
+  "poder": 85,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "30% de chance de paralisar."
+ },
+ "MOVE_BONEMERANG": {
+  "nome": "Bonemerang",
+  "tipo": "GROUND",
+  "poder": 50,
+  "precisao": 90,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Acerta 2 vezes."
+ },
+ "MOVE_BONE_CLUB": {
+  "nome": "Bone Club",
+  "tipo": "GROUND",
+  "poder": 65,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "10% de chance de fazer o alvo recuar."
+ },
+ "MOVE_BUBBLE": {
+  "nome": "Bubble",
+  "tipo": "WATER",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Especial",
+  "descricao": "33% de chance de baixar a Speed do alvo."
+ },
+ "MOVE_BUBBLEBEAM": {
+  "nome": "Bubblebeam",
+  "tipo": "WATER",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "33% de chance de baixar a Speed do alvo."
+ },
+ "MOVE_CLAMP": {
+  "nome": "Clamp",
+  "tipo": "WATER",
+  "poder": 35,
+  "precisao": 75,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Prende o alvo por 2 a 5 turnos. Enquanto dura, ele não consegue atacar."
+ },
+ "MOVE_COMET_PUNCH": {
+  "nome": "Comet Punch",
+  "tipo": "NORMAL",
+  "poder": 18,
+  "precisao": 85,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Acerta de 2 a 5 vezes no mesmo turno."
+ },
+ "MOVE_CONFUSE_RAY": {
+  "nome": "Confuse Ray",
+  "tipo": "GHOST",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Deixa o alvo confuso."
+ },
+ "MOVE_CONFUSION": {
+  "nome": "Confusion",
+  "tipo": "PSYCHIC",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Especial",
+  "descricao": "10% de chance de deixar o alvo confuso."
+ },
+ "MOVE_CONSTRICT": {
+  "nome": "Constrict",
+  "tipo": "NORMAL",
+  "poder": 10,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "33% de chance de baixar a Speed do alvo."
+ },
+ "MOVE_CONVERSION": {
+  "nome": "Conversion",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Copia os tipos do adversário."
+ },
+ "MOVE_COUNTER": {
+  "nome": "Counter",
+  "tipo": "FIGHTING",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Devolve o dobro do dano recebido, se o golpe do adversário for do tipo Normal ou Fighting."
+ },
+ "MOVE_CRABHAMMER": {
+  "nome": "Crabhammer",
+  "tipo": "WATER",
+  "poder": 90,
+  "precisao": 85,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Tem chance alta de acerto crítico."
+ },
+ "MOVE_CUT": {
+  "nome": "Cut",
+  "tipo": "NORMAL",
+  "poder": 50,
+  "precisao": 95,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_DEFENSE_CURL": {
+  "nome": "Defense Curl",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Sobe a Defense em 1 estágio."
+ },
+ "MOVE_DIG": {
+  "nome": "Dig",
+  "tipo": "GROUND",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Prepara no primeiro turno e ataca no segundo."
+ },
+ "MOVE_DISABLE": {
+  "nome": "Disable",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 55,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Trava um golpe do adversário por alguns turnos."
+ },
+ "MOVE_DIZZY_PUNCH": {
+  "nome": "Dizzy Punch",
+  "tipo": "NORMAL",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_DOUBLESLAP": {
+  "nome": "Doubleslap",
+  "tipo": "NORMAL",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Acerta de 2 a 5 vezes no mesmo turno."
+ },
+ "MOVE_DOUBLE_EDGE": {
+  "nome": "Double-Edge",
+  "tipo": "NORMAL",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Quem usa perde 1/4 do dano causado."
+ },
+ "MOVE_DOUBLE_KICK": {
+  "nome": "Double Kick",
+  "tipo": "FIGHTING",
+  "poder": 30,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "Acerta 2 vezes."
+ },
+ "MOVE_DOUBLE_TEAM": {
+  "nome": "Double Team",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "Sobe a evasão em 1 estágio."
+ },
+ "MOVE_DRAGON_RAGE": {
+  "nome": "Dragon Rage",
+  "tipo": "DRAGON",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Sempre tira 40 de HP."
+ },
+ "MOVE_DREAM_EATER": {
+  "nome": "Dream Eater",
+  "tipo": "PSYCHIC",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "Só funciona em alvo dormindo. Recupera metade do dano causado."
+ },
+ "MOVE_DRILL_PECK": {
+  "nome": "Drill Peck",
+  "tipo": "FLYING",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_EARTHQUAKE": {
+  "nome": "Earthquake",
+  "tipo": "GROUND",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_EGG_BOMB": {
+  "nome": "Egg Bomb",
+  "tipo": "NORMAL",
+  "poder": 100,
+  "precisao": 75,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_EMBER": {
+  "nome": "Ember",
+  "tipo": "FIRE",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Especial",
+  "descricao": "10% de chance de queimar."
+ },
+ "MOVE_EXPLOSION": {
+  "nome": "Explosion",
+  "tipo": "NORMAL",
+  "poder": 170,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Quem usa desmaia. Corta a Defense do alvo pela metade na conta do dano."
+ },
+ "MOVE_FIRE_BLAST": {
+  "nome": "Fire Blast",
+  "tipo": "FIRE",
+  "poder": 120,
+  "precisao": 85,
+  "pp": 5,
+  "categoria": "Especial",
+  "descricao": "30% de chance de queimar."
+ },
+ "MOVE_FIRE_PUNCH": {
+  "nome": "Fire Punch",
+  "tipo": "FIRE",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "10% de chance de queimar."
+ },
+ "MOVE_FIRE_SPIN": {
+  "nome": "Fire Spin",
+  "tipo": "FIRE",
+  "poder": 15,
+  "precisao": 70,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "Prende o alvo por 2 a 5 turnos. Enquanto dura, ele não consegue atacar."
+ },
+ "MOVE_FISSURE": {
+  "nome": "Fissure",
+  "tipo": "GROUND",
+  "poder": 1,
+  "precisao": 30,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Derruba com um golpe só. Falha se o alvo for mais rápido."
+ },
+ "MOVE_FLAMETHROWER": {
+  "nome": "Flamethrower",
+  "tipo": "FIRE",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "10% de chance de queimar."
+ },
+ "MOVE_FLASH": {
+  "nome": "Flash",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 70,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Baixa a precisão do alvo em 1 estágio."
+ },
+ "MOVE_FLY": {
+  "nome": "Fly",
+  "tipo": "FLYING",
+  "poder": 70,
+  "precisao": 95,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Voa no primeiro turno e ataca no segundo."
+ },
+ "MOVE_FOCUS_ENERGY": {
+  "nome": "Focus Energy",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Deveria aumentar a chance de acerto crítico, mas um erro do jogo faz o contrário: ela diminui."
+ },
+ "MOVE_FURY_ATTACK": {
+  "nome": "Fury Attack",
+  "tipo": "NORMAL",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Acerta de 2 a 5 vezes no mesmo turno."
+ },
+ "MOVE_FURY_SWIPES": {
+  "nome": "Fury Swipes",
+  "tipo": "NORMAL",
+  "poder": 18,
+  "precisao": 80,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Acerta de 2 a 5 vezes no mesmo turno."
+ },
+ "MOVE_GLARE": {
+  "nome": "Glare",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 75,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Paralisa o alvo."
+ },
+ "MOVE_GROWL": {
+  "nome": "Growl",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Baixa o Attack do alvo em 1 estágio."
+ },
+ "MOVE_GROWTH": {
+  "nome": "Growth",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Sobe o Special em 1 estágio."
+ },
+ "MOVE_GUILLOTINE": {
+  "nome": "Guillotine",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 30,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Derruba com um golpe só. Falha se o alvo for mais rápido."
+ },
+ "MOVE_GUST": {
+  "nome": "Gust",
+  "tipo": "NORMAL",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_HARDEN": {
+  "nome": "Harden",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Sobe a Defense em 1 estágio."
+ },
+ "MOVE_HAZE": {
+  "nome": "Haze",
+  "tipo": "ICE",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Zera as mudanças de atributos dos dois lados e cura o status do adversário."
+ },
+ "MOVE_HEADBUTT": {
+  "nome": "Headbutt",
+  "tipo": "NORMAL",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "30% de chance de fazer o alvo recuar."
+ },
+ "MOVE_HI_JUMP_KICK": {
+  "nome": "Hi Jump Kick",
+  "tipo": "FIGHTING",
+  "poder": 85,
+  "precisao": 90,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Se errar, quem usa perde 1 de HP."
+ },
+ "MOVE_HORN_ATTACK": {
+  "nome": "Horn Attack",
+  "tipo": "NORMAL",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_HORN_DRILL": {
+  "nome": "Horn Drill",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 30,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Derruba com um golpe só. Falha se o alvo for mais rápido."
+ },
+ "MOVE_HYDRO_PUMP": {
+  "nome": "Hydro Pump",
+  "tipo": "WATER",
+  "poder": 120,
+  "precisao": 80,
+  "pp": 5,
+  "categoria": "Especial",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_HYPER_BEAM": {
+  "nome": "Hyper Beam",
+  "tipo": "NORMAL",
+  "poder": 150,
+  "precisao": 90,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Descansa no turno seguinte, menos quando derruba o alvo."
+ },
+ "MOVE_HYPER_FANG": {
+  "nome": "Hyper Fang",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 90,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "10% de chance de fazer o alvo recuar."
+ },
+ "MOVE_HYPNOSIS": {
+  "nome": "Hypnosis",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 60,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Faz o alvo dormir."
+ },
+ "MOVE_ICE_BEAM": {
+  "nome": "Ice Beam",
+  "tipo": "ICE",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "10% de chance de congelar."
+ },
+ "MOVE_ICE_PUNCH": {
+  "nome": "Ice Punch",
+  "tipo": "ICE",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "10% de chance de congelar."
+ },
+ "MOVE_JUMP_KICK": {
+  "nome": "Jump Kick",
+  "tipo": "FIGHTING",
+  "poder": 70,
+  "precisao": 95,
+  "pp": 25,
+  "categoria": "Físico",
+  "descricao": "Se errar, quem usa perde 1 de HP."
+ },
+ "MOVE_KARATE_CHOP": {
+  "nome": "Karate Chop",
+  "tipo": "NORMAL",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Físico",
+  "descricao": "Tem chance alta de acerto crítico."
+ },
+ "MOVE_LEECH_LIFE": {
+  "nome": "Leech Life",
+  "tipo": "BUG",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Recupera metade do dano causado."
+ },
+ "MOVE_LEECH_SEED": {
+  "nome": "Leech Seed",
+  "tipo": "GRASS",
+  "poder": 0,
+  "precisao": 90,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Todo turno, tira 1/16 do HP do alvo e passa para quem usou."
+ },
+ "MOVE_LEER": {
+  "nome": "Leer",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Baixa a Defense do alvo em 1 estágio."
+ },
+ "MOVE_LICK": {
+  "nome": "Lick",
+  "tipo": "GHOST",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "30% de chance de paralisar."
+ },
+ "MOVE_LIGHT_SCREEN": {
+  "nome": "Light Screen",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Dobra o Special de quem usa contra golpes especiais, até sair da batalha."
+ },
+ "MOVE_LOVELY_KISS": {
+  "nome": "Lovely Kiss",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 75,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Faz o alvo dormir."
+ },
+ "MOVE_LOW_KICK": {
+  "nome": "Low Kick",
+  "tipo": "FIGHTING",
+  "poder": 50,
+  "precisao": 90,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "30% de chance de fazer o alvo recuar."
+ },
+ "MOVE_MEDITATE": {
+  "nome": "Meditate",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Sobe o Attack em 1 estágio."
+ },
+ "MOVE_MEGA_DRAIN": {
+  "nome": "Mega Drain",
+  "tipo": "GRASS",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Recupera metade do dano causado."
+ },
+ "MOVE_MEGA_KICK": {
+  "nome": "Mega Kick",
+  "tipo": "NORMAL",
+  "poder": 120,
+  "precisao": 75,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_MEGA_PUNCH": {
+  "nome": "Mega Punch",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_METRONOME": {
+  "nome": "Metronome",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Usa um golpe sorteado."
+ },
+ "MOVE_MIMIC": {
+  "nome": "Mimic",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Copia um golpe do adversário até o fim da batalha."
+ },
+ "MOVE_MINIMIZE": {
+  "nome": "Minimize",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Sobe a evasão em 1 estágio."
+ },
+ "MOVE_MIRROR_MOVE": {
+  "nome": "Mirror Move",
+  "tipo": "FLYING",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Repete o último golpe usado pelo adversário."
+ },
+ "MOVE_MIST": {
+  "nome": "Mist",
+  "tipo": "ICE",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Impede que o adversário baixe seus atributos."
+ },
+ "MOVE_NIGHT_SHADE": {
+  "nome": "Night Shade",
+  "tipo": "GHOST",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "O dano é igual ao nível de quem usa."
+ },
+ "MOVE_PAY_DAY": {
+  "nome": "Pay Day",
+  "tipo": "NORMAL",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Espalha moedas: dinheiro extra depois da batalha."
+ },
+ "MOVE_PECK": {
+  "nome": "Peck",
+  "tipo": "FLYING",
+  "poder": 35,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_PETAL_DANCE": {
+  "nome": "Petal Dance",
+  "tipo": "GRASS",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "Ataca por 3 a 4 turnos sem parar e depois fica confuso."
+ },
+ "MOVE_PIN_MISSILE": {
+  "nome": "Pin Missile",
+  "tipo": "BUG",
+  "poder": 14,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Acerta de 2 a 5 vezes no mesmo turno."
+ },
+ "MOVE_POISONPOWDER": {
+  "nome": "Poisonpowder",
+  "tipo": "POISON",
+  "poder": 0,
+  "precisao": 75,
+  "pp": 35,
+  "categoria": "Status",
+  "descricao": "Envenena o alvo."
+ },
+ "MOVE_POISON_GAS": {
+  "nome": "Poison Gas",
+  "tipo": "POISON",
+  "poder": 0,
+  "precisao": 55,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Envenena o alvo."
+ },
+ "MOVE_POISON_STING": {
+  "nome": "Poison Sting",
+  "tipo": "POISON",
+  "poder": 15,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "20% de chance de envenenar."
+ },
+ "MOVE_POUND": {
+  "nome": "Pound",
+  "tipo": "NORMAL",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_PSYBEAM": {
+  "nome": "Psybeam",
+  "tipo": "PSYCHIC",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "10% de chance de deixar o alvo confuso."
+ },
+ "MOVE_PSYCHIC_M": {
+  "nome": "Psychic",
+  "tipo": "PSYCHIC",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "33% de chance de baixar o Special do alvo."
+ },
+ "MOVE_PSYWAVE": {
+  "nome": "Psywave",
+  "tipo": "PSYCHIC",
+  "poder": 1,
+  "precisao": 80,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "O dano é sorteado, até 1,5 vez o nível de quem usa."
+ },
+ "MOVE_QUICK_ATTACK": {
+  "nome": "Quick Attack",
+  "tipo": "NORMAL",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "Ataca primeiro."
+ },
+ "MOVE_RAGE": {
+  "nome": "Rage",
+  "tipo": "NORMAL",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Não para mais de atacar. O Attack sobe cada vez que leva um golpe."
+ },
+ "MOVE_RAZOR_LEAF": {
+  "nome": "Razor Leaf",
+  "tipo": "GRASS",
+  "poder": 55,
+  "precisao": 95,
+  "pp": 25,
+  "categoria": "Especial",
+  "descricao": "Tem chance alta de acerto crítico."
+ },
+ "MOVE_RAZOR_WIND": {
+  "nome": "Razor Wind",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 75,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Prepara no primeiro turno e ataca no segundo."
+ },
+ "MOVE_RECOVER": {
+  "nome": "Recover",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Recupera metade do HP máximo."
+ },
+ "MOVE_REFLECT": {
+  "nome": "Reflect",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Dobra a Defense de quem usa contra golpes físicos, até sair da batalha."
+ },
+ "MOVE_REST": {
+  "nome": "Rest",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Dorme por 2 turnos e recupera todo o HP."
+ },
+ "MOVE_ROAR": {
+  "nome": "Roar",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Encerra a batalha contra um Pokémon selvagem. Contra treinadores, falha."
+ },
+ "MOVE_ROCK_SLIDE": {
+  "nome": "Rock Slide",
+  "tipo": "ROCK",
+  "poder": 75,
+  "precisao": 90,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_ROCK_THROW": {
+  "nome": "Rock Throw",
+  "tipo": "ROCK",
+  "poder": 50,
+  "precisao": 65,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_ROLLING_KICK": {
+  "nome": "Rolling Kick",
+  "tipo": "FIGHTING",
+  "poder": 60,
+  "precisao": 85,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "30% de chance de fazer o alvo recuar."
+ },
+ "MOVE_SAND_ATTACK": {
+  "nome": "Sand-Attack",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "Baixa a precisão do alvo em 1 estágio."
+ },
+ "MOVE_SCRATCH": {
+  "nome": "Scratch",
+  "tipo": "NORMAL",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_SCREECH": {
+  "nome": "Screech",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 85,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Baixa a Defense do alvo em 2 estágios."
+ },
+ "MOVE_SEISMIC_TOSS": {
+  "nome": "Seismic Toss",
+  "tipo": "FIGHTING",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "O dano é igual ao nível de quem usa."
+ },
+ "MOVE_SELFDESTRUCT": {
+  "nome": "Selfdestruct",
+  "tipo": "NORMAL",
+  "poder": 130,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Quem usa desmaia. Corta a Defense do alvo pela metade na conta do dano."
+ },
+ "MOVE_SHARPEN": {
+  "nome": "Sharpen",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Sobe o Attack em 1 estágio."
+ },
+ "MOVE_SING": {
+  "nome": "Sing",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 55,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "Faz o alvo dormir."
+ },
+ "MOVE_SKULL_BASH": {
+  "nome": "Skull Bash",
+  "tipo": "NORMAL",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Prepara no primeiro turno e ataca no segundo."
+ },
+ "MOVE_SKY_ATTACK": {
+  "nome": "Sky Attack",
+  "tipo": "FLYING",
+  "poder": 140,
+  "precisao": 90,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Prepara no primeiro turno e ataca no segundo."
+ },
+ "MOVE_SLAM": {
+  "nome": "Slam",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 75,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_SLASH": {
+  "nome": "Slash",
+  "tipo": "NORMAL",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Tem chance alta de acerto crítico."
+ },
+ "MOVE_SLEEP_POWDER": {
+  "nome": "Sleep Powder",
+  "tipo": "GRASS",
+  "poder": 0,
+  "precisao": 75,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "Faz o alvo dormir."
+ },
+ "MOVE_SLUDGE": {
+  "nome": "Sludge",
+  "tipo": "POISON",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "40% de chance de envenenar."
+ },
+ "MOVE_SMOG": {
+  "nome": "Smog",
+  "tipo": "POISON",
+  "poder": 20,
+  "precisao": 70,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "40% de chance de envenenar."
+ },
+ "MOVE_SMOKESCREEN": {
+  "nome": "Smokescreen",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Baixa a precisão do alvo em 1 estágio."
+ },
+ "MOVE_SOFTBOILED": {
+  "nome": "Softboiled",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Recupera metade do HP máximo."
+ },
+ "MOVE_SOLARBEAM": {
+  "nome": "Solarbeam",
+  "tipo": "GRASS",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Prepara no primeiro turno e ataca no segundo."
+ },
+ "MOVE_SONICBOOM": {
+  "nome": "Sonicboom",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 90,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Sempre tira 20 de HP."
+ },
+ "MOVE_SPIKE_CANNON": {
+  "nome": "Spike Cannon",
+  "tipo": "NORMAL",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Acerta de 2 a 5 vezes no mesmo turno."
+ },
+ "MOVE_SPLASH": {
+  "nome": "Splash",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Não faz nada."
+ },
+ "MOVE_SPORE": {
+  "nome": "Spore",
+  "tipo": "GRASS",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "Faz o alvo dormir."
+ },
+ "MOVE_STOMP": {
+  "nome": "Stomp",
+  "tipo": "NORMAL",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "30% de chance de fazer o alvo recuar."
+ },
+ "MOVE_STRENGTH": {
+  "nome": "Strength",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_STRING_SHOT": {
+  "nome": "String Shot",
+  "tipo": "BUG",
+  "poder": 0,
+  "precisao": 95,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Baixa a Speed do alvo em 1 estágio."
+ },
+ "MOVE_STUN_SPORE": {
+  "nome": "Stun Spore",
+  "tipo": "GRASS",
+  "poder": 0,
+  "precisao": 75,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Paralisa o alvo."
+ },
+ "MOVE_SUBMISSION": {
+  "nome": "Submission",
+  "tipo": "FIGHTING",
+  "poder": 80,
+  "precisao": 80,
+  "pp": 25,
+  "categoria": "Físico",
+  "descricao": "Quem usa perde 1/4 do dano causado."
+ },
+ "MOVE_SUBSTITUTE": {
+  "nome": "Substitute",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Gasta 1/4 do HP máximo e cria um boneco que recebe o dano."
+ },
+ "MOVE_SUPERSONIC": {
+  "nome": "Supersonic",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 55,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Deixa o alvo confuso."
+ },
+ "MOVE_SUPER_FANG": {
+  "nome": "Super Fang",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 90,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Tira metade do HP atual do alvo."
+ },
+ "MOVE_SURF": {
+  "nome": "Surf",
+  "tipo": "WATER",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_SWIFT": {
+  "nome": "Swift",
+  "tipo": "NORMAL",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Nunca erra."
+ },
+ "MOVE_SWORDS_DANCE": {
+  "nome": "Swords Dance",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Sobe o Attack em 2 estágios."
+ },
+ "MOVE_TACKLE": {
+  "nome": "Tackle",
+  "tipo": "NORMAL",
+  "poder": 35,
+  "precisao": 95,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_TAIL_WHIP": {
+  "nome": "Tail Whip",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Baixa a Defense do alvo em 1 estágio."
+ },
+ "MOVE_TAKE_DOWN": {
+  "nome": "Take Down",
+  "tipo": "NORMAL",
+  "poder": 90,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Quem usa perde 1/4 do dano causado."
+ },
+ "MOVE_TELEPORT": {
+  "nome": "Teleport",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Encerra a batalha contra um Pokémon selvagem. Contra treinadores, falha."
+ },
+ "MOVE_THRASH": {
+  "nome": "Thrash",
+  "tipo": "NORMAL",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Ataca por 3 a 4 turnos sem parar e depois fica confuso."
+ },
+ "MOVE_THUNDER": {
+  "nome": "Thunder",
+  "tipo": "ELECTRIC",
+  "poder": 120,
+  "precisao": 70,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "10% de chance de paralisar."
+ },
+ "MOVE_THUNDERBOLT": {
+  "nome": "Thunderbolt",
+  "tipo": "ELECTRIC",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "10% de chance de paralisar."
+ },
+ "MOVE_THUNDERPUNCH": {
+  "nome": "Thunderpunch",
+  "tipo": "ELECTRIC",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "10% de chance de paralisar."
+ },
+ "MOVE_THUNDERSHOCK": {
+  "nome": "Thundershock",
+  "tipo": "ELECTRIC",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Especial",
+  "descricao": "10% de chance de paralisar."
+ },
+ "MOVE_THUNDER_WAVE": {
+  "nome": "Thunder Wave",
+  "tipo": "ELECTRIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Paralisa o alvo."
+ },
+ "MOVE_TOXIC": {
+  "nome": "Toxic",
+  "tipo": "POISON",
+  "poder": 0,
+  "precisao": 85,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Envenena, e o dano aumenta a cada turno."
+ },
+ "MOVE_TRANSFORM": {
+  "nome": "Transform",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Vira uma cópia do adversário, com os golpes dele."
+ },
+ "MOVE_TRI_ATTACK": {
+  "nome": "Tri Attack",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_TWINEEDLE": {
+  "nome": "Twineedle",
+  "tipo": "BUG",
+  "poder": 25,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Acerta 2 vezes. 20% de chance de envenenar."
+ },
+ "MOVE_VICEGRIP": {
+  "nome": "Vicegrip",
+  "tipo": "NORMAL",
+  "poder": 55,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_VINE_WHIP": {
+  "nome": "Vine Whip",
+  "tipo": "GRASS",
+  "poder": 35,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_WATERFALL": {
+  "nome": "Waterfall",
+  "tipo": "WATER",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_WATER_GUN": {
+  "nome": "Water Gun",
+  "tipo": "WATER",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Especial",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_WHIRLWIND": {
+  "nome": "Whirlwind",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Encerra a batalha contra um Pokémon selvagem. Contra treinadores, falha."
+ },
+ "MOVE_WING_ATTACK": {
+  "nome": "Wing Attack",
+  "tipo": "FLYING",
+  "poder": 35,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "Só causa dano."
+ },
+ "MOVE_WITHDRAW": {
+  "nome": "Withdraw",
+  "tipo": "WATER",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Sobe a Defense em 1 estágio."
+ },
+ "MOVE_WRAP": {
+  "nome": "Wrap",
+  "tipo": "NORMAL",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Prende o alvo por 2 a 5 turnos. Enquanto dura, ele não consegue atacar."
+ }
+}

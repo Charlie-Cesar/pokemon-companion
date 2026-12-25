@@ -1,12 +1,17 @@
 """Organiza os mapas em cenas (Hoenn, fundo do mar, cada caverna ou cidade por dentro) e descreve o caminho até cada ponto."""
+import importlib
 import re
 from collections import defaultdict, deque
 from math import sqrt
 
+from alcance import antes
 from comum import J, ler_json, titulo
-from mundo import LIGACOES, LIGACOES_DIVE, MARE, Alcance, andar, antes, layouts, mapas, script_warp, usados
 
-secoes = {s["id"]: titulo(s.get("name", s["id"])) for s in ler_json("src/data/region_map/region_map_sections.json")["map_sections"]}
+mundo = importlib.import_module(getattr(J, "MUNDO", "mundo"))  # o motor de Game Boy tem mapas em outro formato
+Alcance, andar, layouts, mapas, script_warp, usados = mundo.Alcance, mundo.andar, mundo.layouts, mundo.mapas, mundo.script_warp, mundo.usados
+LIGACOES, LIGACOES_DIVE, MARE = J.LIGACOES, J.LIGACOES_DIVE, J.MARE
+
+secoes = getattr(mundo, "secoes", None) or {s["id"]: titulo(s.get("name", s["id"])) for s in ler_json("src/data/region_map/region_map_sections.json")["map_sections"]}
 secoes |= J.SECOES
 
 
@@ -55,6 +60,8 @@ def nome_mapa(mid):
 def nome_curto(mid):
     if acima(mid):
         return "Debaixo d'água"
+    if "curto" in mapas[mid]:  # o motor de Game Boy já traz o nome pronto
+        return mapas[mid]["curto"]
     partes = mapas[mid]["name"].split("_", 1)
     if len(partes) == 1:
         return ""
@@ -139,7 +146,7 @@ def montar():
         area = sum((bw + 4) * (bh + 6) for _, bw, bh in blocos)
         alvo = max(max(bw for _, bw, _ in blocos), int(sqrt(area * 1.7)))
         x = y = linha = larg = 0
-        cid = sec.removeprefix("MAPSEC_").lower()
+        cid = re.sub(r"\W+", "_", sec.removeprefix("MAPSEC_").lower())
         for b, bw, bh in blocos:
             if x and x + bw > alvo:
                 x, y, linha = 0, y + linha + 6, 0
@@ -164,8 +171,7 @@ def passagens():
         for c in mapas[mid]["connections"]:
             if c["direction"] in ("dive", "emerge") and c["map"] in usados:
                 saida[mid].append({"x": None, "y": None, "para": c["map"]})
-    from mundo import dive_warp
-    extras = [(a, b) for a, b, *_ in LIGACOES + LIGACOES_DIVE if not (J.LIGACOES_OCULTAS and J.LIGACOES_OCULTAS.search(a))] + [(a, d[0]) for a, d in dive_warp.items()] + [(a, b) for a, b in MARE.items()] + [(b, a) for a, b in MARE.items()]
+    extras = [(a, b) for a, b, *_ in LIGACOES + LIGACOES_DIVE if not (J.LIGACOES_OCULTAS and J.LIGACOES_OCULTAS.search(a))] + [(a, d[0]) for a, d in mundo.dive_warp.items()] + [(a, b) for a, b in MARE.items()] + [(b, a) for a, b in MARE.items()]
     for a, b in extras:
         if a in usados and b in usados and all(p["para"] != b for p in saida[a]):
             saida[a].append({"x": None, "y": None, "para": b})

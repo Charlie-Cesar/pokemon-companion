@@ -21,7 +21,7 @@ async function carregarJogo(id) {
     const info = grupos.flatMap((g) => g.jogos).find((j) => j.id === id);
     const indice = (l) => Object.fromEntries(l.map((p) => [p.id, p]));
     jogosCarregados[id] = {
-      id, info, mapas, pokemon, golpes, itens, notas, ...mapas.jogo,
+      geracao: 3, id, info, mapas, pokemon, golpes, itens, notas, ...mapas.jogo,
       img: `/dados/${mapas.jogo.imagens}/img/`, // versões irmãs dividem as imagens
       porId: indice(pokemon),
       arvore: indice([...pokemon, ...parentes]), // inclui evoluções que não entram na lista do jogo

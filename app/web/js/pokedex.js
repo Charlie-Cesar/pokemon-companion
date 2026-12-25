@@ -120,7 +120,7 @@ export function telaPokedex(corpo, jogo) {
       selecao("tipo", "Tipo", [["", "Todos"], ...tipos.map((t) => [t, nomeTipo(t)])]),
       selecao("versao", "Exclusividade", [["", "Todas"], ["todas", `Nas ${QUANTAS[jogo.versoes.length]} versões`], [`so ${jogo.versao}`, `Só no ${jogo.versao}`],
         ...jogo.versoes.filter((v) => (v === jogo.versao ? comFora(jogo) : jogo.versoes.length > 2)).map((v) => [`sem ${v}`, `Não tem no ${v}`])]),
-      selecao("forma", "Como obter", [["", "Todas"], ["selvagem", "Selvagem"], ["evolucao", "Evolução"], ["presente", "Presente"], ["unica", "Encontro único"], ["troca", "Troca com NPC"], ["ovo", "Só por ovo"], ...(comFora(jogo) ? [["fora", "Só trazendo de fora"]] : [])]),
+      selecao("forma", "Como obter", [["", "Todas"], ["selvagem", "Selvagem"], ["evolucao", "Evolução"], ["presente", "Presente"], ["unica", "Encontro único"], ["troca", "Troca com NPC"], ...(jogo.geracao > 1 ? [["ovo", "Só por ovo"]] : []), ...(comFora(jogo) ? [["fora", "Só trazendo de fora"]] : [])]),
       selecao("fase", "Quando", [["", "Sempre"], ["historia", "Durante a história"], ...Object.entries(FASES).filter(([k]) => k !== "fora" || comFora(jogo))])),
     fora ? h("label", { class: "mostrar-fora" }, h("input", { type: "checkbox", checked: comFora(jogo), onchange: (e) => {
       mostrarFora[jogo.id] = e.target.checked;

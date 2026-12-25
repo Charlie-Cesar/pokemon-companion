@@ -4,7 +4,7 @@ import { nota, salvarNota } from "./estado.js";
 import { botoesMarca, soOvo, tagFase, tagVersoes, visiveis } from "./pokedex.js";
 import { FASES, h, juntar, niveis, numero, pct, tipoTag } from "./util.js";
 
-const STATS = [["HP", "HP"], ["Attack", "Attack"], ["Defense", "Defense"], ["SpAttack", "Sp. Atk"], ["SpDefense", "Sp. Def"], ["Speed", "Speed"]];
+const STATS = [["HP", "HP"], ["Attack", "Attack"], ["Defense", "Defense"], ["SpAttack", "Sp. Atk"], ["SpDefense", "Sp. Def"], ["Special", "Special"], ["Speed", "Speed"]];
 const quadro = (titulo, ...c) => h("section", { class: "quadro" }, h("h2", {}, titulo), ...c);
 const icone = (jogo, item) => h("img", { class: "icone-item", src: `${jogo.img}itens/${jogo.itens[item].img}.png`, alt: "", width: 24, height: 24 });
 
@@ -96,7 +96,7 @@ function captura(jogo, p) {
     c.selvagem ? null : h("p", {}, `Você não captura este em batalha no ${jogo.versao}. Os números valem só como referência.`),
     h("p", {}, "Taxa de captura ", h("b", {}, c.taxa), " de 255. Recomendada: ", h("b", {}, c.recomendada), net ? ", ou Net Ball se você tiver." : "."),
     h("table", { class: "compacta" }, h("thead", {}, h("tr", {}, h("th", {}, "Chance por bola"), h("th", {}, "HP cheio"), h("th", {}, "HP quase no fim"))), h("tbody", {}, linhas)),
-    h("ul", { class: "cuidados" }, cuidados.map((t) => h("li", {}, t)), h("li", {}, "Dormindo ou congelado, a taxa dobra. Envenenado, queimado ou paralisado, sobe 50%.")));
+    h("ul", { class: "cuidados" }, cuidados.map((t) => h("li", {}, t)), h("li", {}, c.status ?? "Dormindo ou congelado, a taxa dobra. Envenenado, queimado ou paralisado, sobe 50%.")));
 }
 
 function defesas(p) {
@@ -117,7 +117,7 @@ function golpes(jogo, p) {
   };
   const abas = [
     ["Por nível", "Nível", g.nivel.map(([n, m]) => linha(n, m))], ["TM e HM", "Máquina", g.maquina.map(([n, m]) => linha(n, m))],
-    ["Egg moves", null, g.ovo.map((m) => linha(null, m))], ["Tutor", null, g.tutor.map((m) => linha(null, m))]];
+    ...(jogo.geracao > 1 ? [["Egg moves", null, g.ovo.map((m) => linha(null, m))], ["Tutor", null, g.tutor.map((m) => linha(null, m))]] : [])];
   const area = h("div", { class: "rolavel" });
   const botoes = h("div", { class: "chips", role: "group", "aria-label": "Tipo de golpe" });
   const abrir = (i) => {
@@ -133,7 +133,8 @@ function golpes(jogo, p) {
 
 export function telaPokemon(corpo, jogo, p) {
   const sprite = (v, n) => h("figure", {}, h("img", { src: `${jogo.img}pokemon/${p.img}_${v}.png`, alt: `${p.nome} ${n.toLowerCase()}`, width: 128, height: 128 }), h("figcaption", {}, n));
-  const total = STATS.reduce((s, [k]) => s + p.stats[k], 0);
+  const stats = STATS.filter(([k]) => k in p.stats); // a primeira geração tem um Special só
+  const total = stats.reduce((s, [k]) => s + p.stats[k], 0);
   const lista = p.fase === "fora" ? jogo.pokemon : visiveis(jogo);
   const i = lista.indexOf(p);
   const viz = (d, t) => (lista[i + d] ? h("a", { href: `#/${jogo.id}/pokemon/${lista[i + d].id}` }, t(lista[i + d].nome)) : h("span"));
@@ -157,19 +158,19 @@ export function telaPokemon(corpo, jogo, p) {
   corpo.append(
     h("nav", { class: "vizinhos" }, viz(-1, (n) => `← ${n}`), h("a", { href: `#/${jogo.id}/pokedex` }, "Pokédex"), viz(1, (n) => `${n} →`)),
     h("section", { class: "quadro ficha" },
-      h("div", { class: "sprites" }, sprite("normal", "Normal"), sprite("shiny", "Shiny")),
+      h("div", { class: "sprites" }, sprite("normal", "Normal"), jogo.geracao > 1 ? sprite("shiny", "Shiny") : null),
       h("div", { class: "dados" },
         h("p", { class: "numeros" }, `${p.regional ? `${jogo.regiao} ${numero(p.regional)}, ` : ""}Nacional ${numero(p.nacional)}`), h("h1", {}, p.nome),
         h("div", { class: "tipos" }, p.tipos.map(tipoTag), tagVersoes(jogo, p), tagFase(p)), botoesMarca(jogo, p),
         h("dl", { class: "habilidades" }, p.habilidades.map((x) => [h("dt", {}, x.nome), h("dd", {}, x.descricao)]))),
-      h("div", { class: "stats" }, STATS.map(([k, n]) => [h("span", {}, n), h("b", {}, p.stats[k]), h("div", { class: "stat" }, h("i", { style: { width: `${Math.min(100, p.stats[k] / 1.6)}%` } }))]),
+      h("div", { class: "stats" }, stats.map(([k, n]) => [h("span", {}, n), h("b", {}, p.stats[k]), h("div", { class: "stat" }, h("i", { style: { width: `${Math.min(100, p.stats[k] / 1.6)}%` } }))]),
         h("span", {}, "Total"), h("b", {}, total), h("span"))),
     ...avisos.map((a) => h("p", { class: `alerta ${a.tipo}` }, a.texto)),
     h("div", { class: "colunas" },
       h("div", {}, comoObter(jogo, p), golpes(jogo, p)),
       h("div", {}, quadro("Linha evolutiva", linhaEvolutiva(jogo, p)), captura(jogo, p), defesas(p),
-        quadro("Itens que carrega selvagem", p.itensSelvagem.length
+        jogo.geracao > 1 ? quadro("Itens que carrega selvagem", p.itensSelvagem.length
           ? h("ul", { class: "carrega" }, p.itensSelvagem.map((x) => h("li", {}, icone(jogo, x.item), jogo.itens[x.item].nome, h("b", {}, pct(x.chance)))))
-          : h("p", {}, "Nenhum.")),
+          : h("p", {}, "Nenhum.")) : null,
         quadro("Minhas anotações", texto, estado))));
 }

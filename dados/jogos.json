@@ -7,19 +7,19 @@
     "id": "red",
     "nome": "Pokémon Red",
     "capa": "red.webp",
-    "pronto": false
+    "pronto": true
    },
    {
     "id": "blue",
     "nome": "Pokémon Blue",
     "capa": "blue.webp",
-    "pronto": false
+    "pronto": true
    },
    {
     "id": "yellow",
     "nome": "Pokémon Yellow",
     "capa": "yellow.webp",
-    "pronto": false
+    "pronto": true
    }
   ]
  },

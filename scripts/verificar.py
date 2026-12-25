@@ -5,13 +5,11 @@ Uso: python scripts/verificar.py emerald|firered|leafgreen|ruby|sapphire [--sem-
 import json
 import re
 import sys
-import urllib.error
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-from comum import BASE, DADOS, FONTE, J, JOGO, gravar
+from comum import BASE, DADOS, J, JOGO
+from pokeapi import api, slug
 
-CACHE = FONTE / "pokeapi"
 E, IMG = DADOS / JOGO, DADOS / J.IMAGENS / "img"
 DEX, GRUPO = J.REGIAO.lower(), {"emerald": "emerald", "ruby": "ruby-sapphire", "sapphire": "ruby-sapphire"}.get(JOGO, "firered-leafgreen")  # nomes na PokéAPI
 ler = lambda n: json.loads((E / n).read_text(encoding="utf8"))
@@ -25,28 +23,6 @@ def conferir(ok, texto):
     feitas += 1
     if not ok:
         falhas.append(texto)
-
-
-def api(rota):
-    arq = CACHE / (rota.strip("/").replace("/", "_") + ".json")
-    if not arq.exists():
-        req = urllib.request.Request(f"https://pokeapi.co/api/v2/{rota}", headers={"User-Agent": "personal-offline-tool/1.0"})
-        try:
-            with urllib.request.urlopen(req, timeout=40) as r:
-                gravar(arq, json.load(r))
-        except urllib.error.HTTPError as erro:
-            if erro.code != 404:
-                raise
-            return None
-    return json.loads(arq.read_text(encoding="utf8"))
-
-
-RENOMEADOS = {"faint-attack": "feint-attack", "smelling-salt": "smelling-salts", "hi-jump-kick": "high-jump-kick"}  # grafia trocada depois da Geração III
-
-
-def slug(s):
-    s = s.lower().replace("_", "-").removeprefix("move-").removeprefix("item-")
-    return RENOMEADOS.get(s, s)
 
 
 # ---------------- 1. contagens direto dos arquivos, sem usar o extrator

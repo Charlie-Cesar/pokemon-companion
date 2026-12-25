@@ -6,7 +6,7 @@ App para acompanhar os jogos Pokémon enquanto você joga, em uma segunda tela. 
 - **Pokédex** dividida entre a região, a história e o pós-game, com marcação de capturado e evoluído.
 - **Página de cada Pokémon** com como obter, exclusividade de versão, evolução, golpes e dicas de captura.
 
-Prontos: **Ruby, Sapphire, Emerald, FireRed e LeafGreen**. Os outros jogos aparecem no menu como "Em breve".
+Prontos: **Red, Blue, Yellow, Ruby, Sapphire, Emerald, FireRed e LeafGreen**. Os outros jogos aparecem no menu como "Em breve".
 
 ## Instalar
 
@@ -31,6 +31,7 @@ Com Python 3.13: `Abrir.pyw` abre o app. Uma cópia com `.git` não se atualiza 
 | `scripts/preparar_fontes.py` | baixa as fontes dos dados, nas versões usadas aqui |
 | `scripts/extrair.py <jogo>` | gera `dados/<jogo>` (precisa de Pillow) |
 | `scripts/verificar.py <jogo>` | confere as contagens com a fonte e os valores com a PokéAPI |
+| `scripts/extrair_gb.py` e `scripts/verificar_gb.py` | o mesmo, para os jogos de Game Boy |
 | `scripts/publicar.py <versão> "<texto>"` | monta os pacotes e publica |
 
 ## Fontes e direitos
