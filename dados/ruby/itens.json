@@ -1,0 +1,5557 @@
+{
+ "ITEM_ACRO_BIKE": {
+  "nome": "Acro Bike",
+  "descricao": "A folding bicycle capable of jumps and wheelies.",
+  "onde": [
+   {
+    "local": "Mauville City (Bike Shop)",
+    "mapa": "MAP_MAUVILLE_CITY_BIKE_SHOP",
+    "marcador": "NPC_MAUVILLE_CITY_BIKE_SHOP_ACRO_BIKE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "acro_bike"
+ },
+ "ITEM_AMULET_COIN": {
+  "nome": "Amulet Coin",
+  "descricao": "Doubles money in battle if the holder takes part.",
+  "onde": [
+   {
+    "local": "Littleroot Town (Brendan's House 1F)",
+    "mapa": "MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F",
+    "marcador": "NPC_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F_AMULET_COIN",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Littleroot Town (May's House 1F)",
+    "mapa": "MAP_LITTLEROOT_TOWN_MAYS_HOUSE_1F",
+    "marcador": "NPC_LITTLEROOT_TOWN_MAYS_HOUSE_1F_AMULET_COIN",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "amulet_coin"
+ },
+ "ITEM_ANTIDOTE": {
+  "nome": "Antidote",
+  "descricao": "Heals a poisoned POKéMON.",
+  "onde": [
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "FLAG_HIDDEN_ITEM_55",
+    "como": "escondido"
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fortree City (Mart)",
+    "mapa": "MAP_FORTREE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavaridge Town (Mart)",
+    "mapa": "MAP_LAVARIDGE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mauville City (Mart)",
+    "mapa": "MAP_MAUVILLE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Oldale Town (Mart)",
+    "mapa": "MAP_OLDALE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City (Mart)",
+    "mapa": "MAP_SLATEPORT_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Verdanturf Town (Mart)",
+    "mapa": "MAP_VERDANTURF_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "antidote"
+ },
+ "ITEM_ASPEAR_BERRY": {
+  "nome": "Aspear Berry",
+  "descricao": "A hold item that defrosts POKéMON in battle.",
+  "onde": [
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "BERRY_TREE_37",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "BERRY_TREE_38",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "BERRY_TREE_39",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 121",
+    "mapa": "MAP_ROUTE121",
+    "marcador": "BERRY_TREE_48",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "aspear_berry"
+ },
+ "ITEM_BASEMENT_KEY": {
+  "nome": "Basement Key",
+  "descricao": "The key for NEW MAUVILLE beneath MAUVILLE CITY.",
+  "onde": [
+   {
+    "local": "Mauville City",
+    "mapa": "MAP_MAUVILLE_CITY",
+    "marcador": "NPC_MAUVILLE_CITY_BASEMENT_KEY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "basement_key"
+ },
+ "ITEM_BEAD_MAIL": {
+  "nome": "Bead Mail",
+  "descricao": "MAIL featuring a sketch of the holding POKéMON.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House Puzzle 8)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE8",
+    "marcador": "FLAG_ITEM_TRICK_HOUSE_PUZZLE_8_BEAD_MAIL",
+    "como": ""
+   }
+  ],
+  "img": "bead_mail"
+ },
+ "ITEM_BELUE_BERRY": {
+  "nome": "Belue Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow BELUE.",
+  "onde": [
+   {
+    "local": "Route 123 (Berry Master's House)",
+    "mapa": "MAP_ROUTE123_BERRY_MASTERS_HOUSE",
+    "marcador": "NPC_ROUTE123_BERRY_MASTERS_HOUSE_BELUE_BERRY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "belue_berry"
+ },
+ "ITEM_BIG_PEARL": {
+  "nome": "Big Pearl",
+  "descricao": "A lovely large pearl that would sell at a high price.",
+  "onde": [
+   {
+    "local": "Route 133",
+    "mapa": "MAP_ROUTE133",
+    "marcador": "FLAG_ITEM_ROUTE133_1",
+    "como": ""
+   },
+   {
+    "local": "Shoal Cave (Entrance Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM",
+    "marcador": "FLAG_ITEM_SHOAL_CAVE_LOW_TIDE_ENTRANCE_1",
+    "como": ""
+   },
+   {
+    "local": "Route 124 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE124",
+    "marcador": "FLAG_HIDDEN_ITEM_B",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 126 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE126",
+    "marcador": "FLAG_HIDDEN_ITEM_14",
+    "como": "escondido"
+   },
+   {
+    "local": "Gulpin",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_GULPIN",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "big_pearl"
+ },
+ "ITEM_BLACK_FLUTE": {
+  "nome": "Black Flute",
+  "descricao": "A glass flute that keeps away wild POKéMON.",
+  "onde": [
+   {
+    "local": "Route 113 (Glass Workshop)",
+    "mapa": "MAP_ROUTE113_GLASS_WORKSHOP",
+    "marcador": "NPC_ROUTE113_GLASS_WORKSHOP_BLACK_FLUTE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "black_flute"
+ },
+ "ITEM_BLACK_GLASSES": {
+  "nome": "Blackglasses",
+  "descricao": "A hold item that raises the power of DARK-type moves.",
+  "onde": [
+   {
+    "local": "Route 116",
+    "mapa": "MAP_ROUTE116",
+    "marcador": "FLAG_HIDDEN_ITEM_BLACK_GLASSES",
+    "como": "escondido"
+   }
+  ],
+  "img": "black_glasses"
+ },
+ "ITEM_BLUE_FLUTE": {
+  "nome": "Blue Flute",
+  "descricao": "A glass flute that awakens sleeping POKéMON.",
+  "onde": [
+   {
+    "local": "Route 113 (Glass Workshop)",
+    "mapa": "MAP_ROUTE113_GLASS_WORKSHOP",
+    "marcador": "NPC_ROUTE113_GLASS_WORKSHOP_BLUE_FLUTE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "blue_flute"
+ },
+ "ITEM_BLUE_SCARF": {
+  "nome": "Blue Scarf",
+  "descricao": "A hold item that raises BEAUTY in CONTESTS.",
+  "onde": [
+   {
+    "local": "Slateport City (Pokémon Fan Club)",
+    "mapa": "MAP_SLATEPORT_CITY_POKEMON_FAN_CLUB",
+    "marcador": "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_BLUE_SCARF",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "blue_scarf"
+ },
+ "ITEM_BLUE_SHARD": {
+  "nome": "Blue Shard",
+  "descricao": "A shard from an ancient item. Can be sold cheaply.",
+  "onde": [
+   {
+    "local": "Route 124",
+    "mapa": "MAP_ROUTE124",
+    "marcador": "FLAG_ITEM_ROUTE124_3",
+    "como": ""
+   },
+   {
+    "local": "Route 126 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE126",
+    "marcador": "FLAG_HIDDEN_ITEM_C",
+    "como": "escondido"
+   },
+   {
+    "local": "Clamperl",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_CLAMPERL",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "blue_shard"
+ },
+ "ITEM_BLUK_BERRY": {
+  "nome": "Bluk Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow BLUK.",
+  "onde": [
+   {
+    "local": "Route 115",
+    "mapa": "MAP_ROUTE115",
+    "marcador": "BERRY_TREE_55",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 115",
+    "mapa": "MAP_ROUTE115",
+    "marcador": "BERRY_TREE_56",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "bluk_berry"
+ },
+ "ITEM_BURN_HEAL": {
+  "nome": "Burn Heal",
+  "descricao": "Heals POKéMON of a burn.",
+  "onde": [
+   {
+    "local": "Jagged Pass",
+    "mapa": "MAP_JAGGED_PASS",
+    "marcador": "FLAG_ITEM_JAGGED_PASS_1",
+    "como": ""
+   },
+   {
+    "local": "Lavaridge Town (Mart)",
+    "mapa": "MAP_LAVARIDGE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Verdanturf Town (Mart)",
+    "mapa": "MAP_VERDANTURF_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "burn_heal"
+ },
+ "ITEM_CALCIUM": {
+  "nome": "Calcium",
+  "descricao": "Raises the stat SP. ATK of one POKéMON.",
+  "onde": [
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "FLAG_HIDDEN_ITEM_5",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "FLAG_ITEM_ROUTE123_1",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (Northeast)",
+    "mapa": "MAP_SAFARI_ZONE_NORTHEAST",
+    "marcador": "FLAG_ITEM_SAFARI_ZONE_NORTHEAST_1",
+    "como": ""
+   },
+   {
+    "local": "Route 124 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE124",
+    "marcador": "FLAG_HIDDEN_ITEM_24",
+    "como": "escondido"
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City",
+    "mapa": "MAP_SLATEPORT_CITY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "calcium"
+ },
+ "ITEM_CARBOS": {
+  "nome": "Carbos",
+  "descricao": "Raises the stat SPEED of one POKéMON.",
+  "onde": [
+   {
+    "local": "Route 114",
+    "mapa": "MAP_ROUTE114",
+    "marcador": "FLAG_HIDDEN_ITEM_4",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 121",
+    "mapa": "MAP_ROUTE121",
+    "marcador": "FLAG_ITEM_ROUTE121_1",
+    "como": ""
+   },
+   {
+    "local": "Route 127",
+    "mapa": "MAP_ROUTE127",
+    "marcador": "FLAG_ITEM_ROUTE127_2",
+    "como": ""
+   },
+   {
+    "local": "Route 124 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE124",
+    "marcador": "FLAG_HIDDEN_ITEM_8",
+    "como": "escondido"
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City",
+    "mapa": "MAP_SLATEPORT_CITY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "carbos"
+ },
+ "ITEM_CHARCOAL": {
+  "nome": "Charcoal",
+  "descricao": "A hold item that raises the power of FIRE-type moves.",
+  "onde": [
+   {
+    "local": "Lavaridge Town (Herb Shop)",
+    "mapa": "MAP_LAVARIDGE_TOWN_HERB_SHOP",
+    "marcador": "NPC_LAVARIDGE_TOWN_HERB_SHOP_CHARCOAL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "charcoal"
+ },
+ "ITEM_CHERI_BERRY": {
+  "nome": "Cheri Berry",
+  "descricao": "A hold item that heals paralysis in battle.",
+  "onde": [
+   {
+    "local": "Route 103",
+    "mapa": "MAP_ROUTE103",
+    "marcador": "BERRY_TREE_5",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 103",
+    "mapa": "MAP_ROUTE103",
+    "marcador": "BERRY_TREE_7",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "BERRY_TREE_8",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "BERRY_TREE_76",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "cheri_berry"
+ },
+ "ITEM_CHESTO_BERRY": {
+  "nome": "Chesto Berry",
+  "descricao": "A hold item that awakens POKéMON in battle.",
+  "onde": [
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "NPC_ROUTE104_CHESTO_BERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 116",
+    "mapa": "MAP_ROUTE116",
+    "marcador": "BERRY_TREE_26",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 116",
+    "mapa": "MAP_ROUTE116",
+    "marcador": "BERRY_TREE_66",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 121",
+    "mapa": "MAP_ROUTE121",
+    "marcador": "BERRY_TREE_50",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Whismur",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_WHISMUR",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Loudred",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_LOUDRED",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Spinda",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SPINDA",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "chesto_berry"
+ },
+ "ITEM_CLAW_FOSSIL": {
+  "nome": "Claw Fossil",
+  "descricao": "A fossil of an ancient, seafloor-dwelling POKéMON.",
+  "onde": [
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "NPC_ROUTE111_CLAW_FOSSIL",
+    "como": ""
+   }
+  ],
+  "img": "claw_fossil"
+ },
+ "ITEM_CLEANSE_TAG": {
+  "nome": "Cleanse Tag",
+  "descricao": "A hold item that helps repel wild POKéMON.",
+  "onde": [
+   {
+    "local": "Mt. Pyre (1F)",
+    "mapa": "MAP_MT_PYRE_1F",
+    "marcador": "NPC_MT_PYRE_1F_CLEANSE_TAG",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "cleanse_tag"
+ },
+ "ITEM_COIN_CASE": {
+  "nome": "Coin Case",
+  "descricao": "A case that holds up to 9,999 COINS.",
+  "onde": [
+   {
+    "local": "Mauville City (House 2)",
+    "mapa": "MAP_MAUVILLE_CITY_HOUSE2",
+    "marcador": "NPC_MAUVILLE_CITY_HOUSE2_COIN_CASE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "coin_case"
+ },
+ "ITEM_CONTEST_PASS": {
+  "nome": "Contest Pass",
+  "descricao": "The pass required for entering POKéMON CONTESTS.",
+  "onde": [
+   {
+    "local": "Verdanturf Town (Contest Lobby)",
+    "mapa": "MAP_VERDANTURF_TOWN_CONTEST_LOBBY",
+    "marcador": "NPC_VERDANTURF_TOWN_CONTEST_LOBBY_CONTEST_PASS",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "contest_pass"
+ },
+ "ITEM_DEEP_SEA_SCALE": {
+  "nome": "Deepseascale",
+  "descricao": "A hold item that raises the SP. DEF of CLAMPERL.",
+  "onde": [
+   {
+    "local": "Slateport City (Harbor)",
+    "mapa": "MAP_SLATEPORT_CITY_HARBOR",
+    "marcador": "NPC_SLATEPORT_CITY_HARBOR_DEEP_SEA_SCALE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "deep_sea_scale"
+ },
+ "ITEM_DEEP_SEA_TOOTH": {
+  "nome": "Deepseatooth",
+  "descricao": "A hold item that raises the SP. ATK of CLAMPERL.",
+  "onde": [
+   {
+    "local": "Slateport City (Harbor)",
+    "mapa": "MAP_SLATEPORT_CITY_HARBOR",
+    "marcador": "NPC_SLATEPORT_CITY_HARBOR_DEEP_SEA_TOOTH",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "deep_sea_tooth"
+ },
+ "ITEM_DEVON_GOODS": {
+  "nome": "Devon Goods",
+  "descricao": "A package that contains DEVON's machine parts.",
+  "onde": [
+   {
+    "local": "Rusturf Tunnel",
+    "mapa": "MAP_RUSTURF_TUNNEL",
+    "marcador": "NPC_RUSTURF_TUNNEL_DEVON_GOODS",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "devon_goods"
+ },
+ "ITEM_DEVON_SCOPE": {
+  "nome": "Devon Scope",
+  "descricao": "A device by DEVON that signals any unseeable POKéMON.",
+  "onde": [
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "NPC_ROUTE120_DEVON_SCOPE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "devon_scope"
+ },
+ "ITEM_DIRE_HIT": {
+  "nome": "Dire Hit",
+  "descricao": "Raises the critical-hit ratio during one battle.",
+  "onde": [
+   {
+    "local": "Route 110",
+    "mapa": "MAP_ROUTE110",
+    "marcador": "FLAG_ITEM_ROUTE110_2",
+    "como": ""
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mauville City (Mart)",
+    "mapa": "MAP_MAUVILLE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "dire_hit"
+ },
+ "ITEM_DIVE_BALL": {
+  "nome": "Dive Ball",
+  "descricao": "A BALL that works better on POKéMON on the ocean floor.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Rooms 2 B1F)",
+    "mapa": "MAP_ABANDONED_SHIP_ROOMS2_B1F",
+    "marcador": "FLAG_ITEM_ABANDONED_SHIP_ROOMS_2_B1F_DIVE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Mossdeep City (Mart)",
+    "mapa": "MAP_MOSSDEEP_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "dive_ball"
+ },
+ "ITEM_DRAGON_SCALE": {
+  "nome": "Dragon Scale",
+  "descricao": "A strange scale held by DRAGON-type POKéMON.",
+  "onde": [
+   {
+    "local": "Horsea",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_HORSEA",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Bagon",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_BAGON",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "dragon_scale"
+ },
+ "ITEM_DURIN_BERRY": {
+  "nome": "Durin Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow DURIN.",
+  "onde": [
+   {
+    "local": "Route 123 (Berry Master's House)",
+    "mapa": "MAP_ROUTE123_BERRY_MASTERS_HOUSE",
+    "marcador": "NPC_ROUTE123_BERRY_MASTERS_HOUSE_DURIN_BERRY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "durin_berry"
+ },
+ "ITEM_ELIXIR": {
+  "nome": "Elixir",
+  "descricao": "Restores the PP of all moves by 10.",
+  "onde": [
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "FLAG_ITEM_ROUTE119_3",
+    "como": ""
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "FLAG_ITEM_ROUTE123_4",
+    "como": ""
+   },
+   {
+    "local": "Sootopolis City (House 8)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_HOUSE8",
+    "marcador": "NPC_SOOTOPOLIS_CITY_HOUSE8_ELIXIR",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Sootopolis City (House 8)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_HOUSE8",
+    "marcador": "NPC_SOOTOPOLIS_CITY_HOUSE8_ELIXIR_2",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Victory Road (B2F)",
+    "mapa": "MAP_VICTORY_ROAD_B2F",
+    "marcador": "FLAG_HIDDEN_ITEM_52",
+    "como": "escondido"
+   }
+  ],
+  "img": "elixir"
+ },
+ "ITEM_ENIGMA_BERRY": {
+  "nome": "Enigma Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow a mystery.",
+  "onde": [
+   {
+    "local": "Petalburg City (Gym)",
+    "mapa": "MAP_PETALBURG_CITY_GYM",
+    "marcador": "NPC_PETALBURG_CITY_GYM_ENIGMA_BERRY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "enigma_berry"
+ },
+ "ITEM_ESCAPE_ROPE": {
+  "nome": "Escape Rope",
+  "descricao": "Use to escape instantly from a cave or a dungeon.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Rooms B1F)",
+    "mapa": "MAP_ABANDONED_SHIP_ROOMS_B1F",
+    "marcador": "FLAG_ITEM_ABANDONED_SHIP_ROOMS_B1F_ESCAPE_ROPE",
+    "como": ""
+   },
+   {
+    "local": "Granite Cave (1F)",
+    "mapa": "MAP_GRANITE_CAVE_1F",
+    "marcador": "FLAG_ITEM_GRANITE_CAVE_1F_1",
+    "como": ""
+   },
+   {
+    "local": "New Mauville (Inside)",
+    "mapa": "MAP_NEW_MAUVILLE_INSIDE",
+    "marcador": "FLAG_ITEM_NEW_MAUVILLE_INSIDE_2",
+    "como": ""
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City (Mart)",
+    "mapa": "MAP_SLATEPORT_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "escape_rope"
+ },
+ "ITEM_ETHER": {
+  "nome": "Ether",
+  "descricao": "Restores the PP of a selected move by 10.",
+  "onde": [
+   {
+    "local": "Petalburg City",
+    "mapa": "MAP_PETALBURG_CITY",
+    "marcador": "FLAG_ITEM_PETALBURG_2",
+    "como": ""
+   },
+   {
+    "local": "Petalburg Woods",
+    "mapa": "MAP_PETALBURG_WOODS",
+    "marcador": "FLAG_ITEM_PETALBURG_WOODS_3",
+    "como": ""
+   },
+   {
+    "local": "Route 109",
+    "mapa": "MAP_ROUTE109",
+    "marcador": "FLAG_HIDDEN_ITEM_40",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 113",
+    "mapa": "MAP_ROUTE113",
+    "marcador": "FLAG_HIDDEN_ITEM_3",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 116",
+    "mapa": "MAP_ROUTE116",
+    "marcador": "FLAG_ITEM_ROUTE116_2",
+    "como": ""
+   }
+  ],
+  "img": "ether"
+ },
+ "ITEM_EVERSTONE": {
+  "nome": "Everstone",
+  "descricao": "A wondrous stone & a hold item that prevents evolution.",
+  "onde": [
+   {
+    "local": "Granite Cave (B2F)",
+    "mapa": "MAP_GRANITE_CAVE_B2F",
+    "marcador": "FLAG_HIDDEN_ITEM_30",
+    "como": "escondido"
+   },
+   {
+    "local": "Granite Cave (B2F)",
+    "mapa": "MAP_GRANITE_CAVE_B2F",
+    "marcador": "FLAG_HIDDEN_ITEM_31",
+    "como": "escondido"
+   },
+   {
+    "local": "Geodude",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_GEODUDE",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Graveler",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_GRAVELER",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "everstone"
+ },
+ "ITEM_EXP_SHARE": {
+  "nome": "EXP. Share",
+  "descricao": "A hold item that gets EXP. points from battles.",
+  "onde": [
+   {
+    "local": "Rustboro City (Devon Corp 3F)",
+    "mapa": "MAP_RUSTBORO_CITY_DEVON_CORP_3F",
+    "marcador": "NPC_RUSTBORO_CITY_DEVON_CORP_3F_EXP_SHARE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "exp_share"
+ },
+ "ITEM_FIRE_STONE": {
+  "nome": "Fire Stone",
+  "descricao": "Makes certain species of POKéMON evolve.",
+  "onde": [
+   {
+    "local": "Fiery Path",
+    "mapa": "MAP_FIERY_PATH",
+    "marcador": "FLAG_ITEM_FIERY_PATH_2",
+    "como": ""
+   },
+   {
+    "local": "Route 124 (Diving Treasure Hunter's House)",
+    "mapa": "MAP_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE",
+    "marcador": "NPC_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE_FIRE_STONE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "fire_stone"
+ },
+ "ITEM_FOCUS_BAND": {
+  "nome": "Focus Band",
+  "descricao": "A hold item that occasionally prevents fainting.",
+  "onde": [
+   {
+    "local": "Shoal Cave (Lower Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_LOWER_ROOM",
+    "marcador": "NPC_SHOAL_CAVE_LOW_TIDE_LOWER_ROOM_FOCUS_BAND",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "focus_band"
+ },
+ "ITEM_FULL_HEAL": {
+  "nome": "Full Heal",
+  "descricao": "Heals all the status problems of one POKéMON.",
+  "onde": [
+   {
+    "local": "Jagged Pass",
+    "mapa": "MAP_JAGGED_PASS",
+    "marcador": "FLAG_HIDDEN_ITEM_4D",
+    "como": "escondido"
+   },
+   {
+    "local": "Meteor Falls (1F 1R)",
+    "mapa": "MAP_METEOR_FALLS_1F_1R",
+    "marcador": "FLAG_ITEM_METEOR_FALLS_1F_1R_2",
+    "como": ""
+   },
+   {
+    "local": "New Mauville (Inside)",
+    "mapa": "MAP_NEW_MAUVILLE_INSIDE",
+    "marcador": "FLAG_ITEM_NEW_MAUVILLE_INSIDE_4",
+    "como": ""
+   },
+   {
+    "local": "Route 110",
+    "mapa": "MAP_ROUTE110",
+    "marcador": "FLAG_HIDDEN_ITEM_37",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "FLAG_HIDDEN_ITEM_44",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "FLAG_ITEM_ROUTE120_2",
+    "como": ""
+   },
+   {
+    "local": "Route 121",
+    "mapa": "MAP_ROUTE121",
+    "marcador": "FLAG_HIDDEN_ITEM_49",
+    "como": "escondido"
+   },
+   {
+    "local": "Victory Road (B2F)",
+    "mapa": "MAP_VICTORY_ROAD_B2F",
+    "marcador": "FLAG_ITEM_VICTORY_ROAD_B2F_1",
+    "como": ""
+   },
+   {
+    "local": "Ever Grande City (Pokémon League)",
+    "mapa": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mossdeep City (Mart)",
+    "mapa": "MAP_MOSSDEEP_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Sootopolis City (Mart)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "full_heal"
+ },
+ "ITEM_FULL_RESTORE": {
+  "nome": "Full Restore",
+  "descricao": "Fully restores the HP and status of a POKéMON.",
+  "onde": [
+   {
+    "local": "Victory Road (B1F)",
+    "mapa": "MAP_VICTORY_ROAD_B1F",
+    "marcador": "FLAG_ITEM_VICTORY_ROAD_B1F_2",
+    "como": ""
+   },
+   {
+    "local": "Ever Grande City (Pokémon League)",
+    "mapa": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "full_restore"
+ },
+ "ITEM_GLITTER_MAIL": {
+  "nome": "Glitter Mail",
+  "descricao": "A PIKACHU-print MAIL to be held by a POKéMON.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House Puzzle 6)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE6",
+    "marcador": "FLAG_ITEM_TRICK_HOUSE_PUZZLE_6_GLITTER_MAIL",
+    "como": ""
+   }
+  ],
+  "img": "glitter_mail"
+ },
+ "ITEM_GOOD_ROD": {
+  "nome": "Good Rod",
+  "descricao": "A decent fishing rod for catching wild POKéMON.",
+  "onde": [
+   {
+    "local": "Route 118",
+    "mapa": "MAP_ROUTE118",
+    "marcador": "NPC_ROUTE118_GOOD_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "good_rod"
+ },
+ "ITEM_GO_GOGGLES": {
+  "nome": "Go-Goggles",
+  "descricao": "Nifty goggles that protect eyes from desert sandstorms.",
+  "onde": [
+   {
+    "local": "Lavaridge Town",
+    "mapa": "MAP_LAVARIDGE_TOWN",
+    "marcador": "NPC_LAVARIDGE_TOWN_GO_GOGGLES",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "go_goggles"
+ },
+ "ITEM_GREAT_BALL": {
+  "nome": "Great Ball",
+  "descricao": "A good BALL with a higher catch rate than a POKé BALL.",
+  "onde": [
+   {
+    "local": "Jagged Pass",
+    "mapa": "MAP_JAGGED_PASS",
+    "marcador": "FLAG_HIDDEN_ITEM_4C",
+    "como": "escondido"
+   },
+   {
+    "local": "Petalburg Woods",
+    "mapa": "MAP_PETALBURG_WOODS",
+    "marcador": "FLAG_ITEM_PETALBURG_WOODS_2",
+    "como": ""
+   },
+   {
+    "local": "Petalburg Woods",
+    "mapa": "MAP_PETALBURG_WOODS",
+    "marcador": "NPC_PETALBURG_WOODS_GREAT_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 109",
+    "mapa": "MAP_ROUTE109",
+    "marcador": "FLAG_HIDDEN_ITEM_33",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 110",
+    "mapa": "MAP_ROUTE110",
+    "marcador": "FLAG_HIDDEN_ITEM_35",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 115",
+    "mapa": "MAP_ROUTE115",
+    "marcador": "FLAG_ITEM_ROUTE115_4",
+    "como": ""
+   },
+   {
+    "local": "Route 117",
+    "mapa": "MAP_ROUTE117",
+    "marcador": "FLAG_ITEM_ROUTE117_1",
+    "como": ""
+   },
+   {
+    "local": "Rustboro City",
+    "mapa": "MAP_RUSTBORO_CITY",
+    "marcador": "NPC_RUSTBORO_CITY_GREAT_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fortree City (Mart)",
+    "mapa": "MAP_FORTREE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavaridge Town (Mart)",
+    "mapa": "MAP_LAVARIDGE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mauville City (Mart)",
+    "mapa": "MAP_MAUVILLE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City (Mart)",
+    "mapa": "MAP_SLATEPORT_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Verdanturf Town (Mart)",
+    "mapa": "MAP_VERDANTURF_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "great_ball"
+ },
+ "ITEM_GREEN_SCARF": {
+  "nome": "Green Scarf",
+  "descricao": "A hold item that raises SMART in CONTESTS.",
+  "onde": [
+   {
+    "local": "Slateport City (Pokémon Fan Club)",
+    "mapa": "MAP_SLATEPORT_CITY_POKEMON_FAN_CLUB",
+    "marcador": "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_GREEN_SCARF",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "green_scarf"
+ },
+ "ITEM_GREEN_SHARD": {
+  "nome": "Green Shard",
+  "descricao": "A shard from an ancient item. Can be sold cheaply.",
+  "onde": [
+   {
+    "local": "Route 126",
+    "mapa": "MAP_ROUTE126",
+    "marcador": "FLAG_ITEM_ROUTE126_1",
+    "como": ""
+   },
+   {
+    "local": "Route 124 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE124",
+    "marcador": "FLAG_HIDDEN_ITEM_9",
+    "como": "escondido"
+   },
+   {
+    "local": "Relicanth",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_RELICANTH",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "green_shard"
+ },
+ "ITEM_GREPA_BERRY": {
+  "nome": "Grepa Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow GREPA.",
+  "onde": [
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_60",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_61",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_65",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_72",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "grepa_berry"
+ },
+ "ITEM_GUARD_SPEC": {
+  "nome": "Guard Spec.",
+  "descricao": "Prevents stat reduction when used in battle.",
+  "onde": [
+   {
+    "local": "Route 103",
+    "mapa": "MAP_ROUTE103",
+    "marcador": "FLAG_ITEM_ROUTE103_1",
+    "como": ""
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mauville City (Mart)",
+    "mapa": "MAP_MAUVILLE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "guard_spec"
+ },
+ "ITEM_HARBOR_MAIL": {
+  "nome": "Harbor Mail",
+  "descricao": "A WINGULL-print MAIL to be held by a POKéMON.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Rooms 1F)",
+    "mapa": "MAP_ABANDONED_SHIP_ROOMS_1F",
+    "marcador": "FLAG_ITEM_ABANDONED_SHIP_ROOMS_1F_HARBOR_MAIL",
+    "como": ""
+   },
+   {
+    "local": "Route 110 (Trick House Puzzle 2)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE2",
+    "marcador": "FLAG_ITEM_TRICK_HOUSE_PUZZLE_2_HARBOR_MAIL",
+    "como": ""
+   },
+   {
+    "local": "Slateport City (Mart)",
+    "mapa": "MAP_SLATEPORT_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "harbor_mail"
+ },
+ "ITEM_HARD_STONE": {
+  "nome": "Hard Stone",
+  "descricao": "A hold item that raises the power of ROCK-type moves.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House End)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_END",
+    "marcador": "NPC_ROUTE110_TRICK_HOUSE_END_HARD_STONE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Aron",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_ARON",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Lairon",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_LAIRON",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "hard_stone"
+ },
+ "ITEM_HEART_SCALE": {
+  "nome": "Heart Scale",
+  "descricao": "A lovely scale. It is coveted by collectors.",
+  "onde": [
+   {
+    "local": "Lilycove City",
+    "mapa": "MAP_LILYCOVE_CITY",
+    "marcador": "FLAG_HIDDEN_ITEM_1B",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "FLAG_HIDDEN_ITEM_58",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 105",
+    "mapa": "MAP_ROUTE105",
+    "marcador": "FLAG_HIDDEN_ITEM_59",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 106",
+    "mapa": "MAP_ROUTE106",
+    "marcador": "FLAG_HIDDEN_ITEM_2F",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 109",
+    "mapa": "MAP_ROUTE109",
+    "marcador": "FLAG_HIDDEN_ITEM_34",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 109",
+    "mapa": "MAP_ROUTE109",
+    "marcador": "FLAG_HIDDEN_ITEM_5A",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 109",
+    "mapa": "MAP_ROUTE109",
+    "marcador": "FLAG_HIDDEN_ITEM_5B",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 115",
+    "mapa": "MAP_ROUTE115",
+    "marcador": "FLAG_HIDDEN_ITEM_61",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 118",
+    "mapa": "MAP_ROUTE118",
+    "marcador": "FLAG_HIDDEN_ITEM_42",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 128",
+    "mapa": "MAP_ROUTE128",
+    "marcador": "FLAG_HIDDEN_ITEM_5C",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 128",
+    "mapa": "MAP_ROUTE128",
+    "marcador": "FLAG_HIDDEN_ITEM_5D",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 128",
+    "mapa": "MAP_ROUTE128",
+    "marcador": "FLAG_HIDDEN_ITEM_5E",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 124 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE124",
+    "marcador": "FLAG_HIDDEN_ITEM_D",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 124 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE124",
+    "marcador": "FLAG_HIDDEN_ITEM_26",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 126 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE126",
+    "marcador": "FLAG_HIDDEN_ITEM_E",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 127 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE127",
+    "marcador": "FLAG_HIDDEN_ITEM_17",
+    "como": "escondido"
+   },
+   {
+    "local": "Luvdisc",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_LUVDISC",
+    "como": "segurado, 50% dos selvagens"
+   }
+  ],
+  "img": "heart_scale"
+ },
+ "ITEM_HM_CUT": {
+  "nome": "HM01 Cut",
+  "descricao": "Attacks the foe with sharp blades or claws.",
+  "onde": [
+   {
+    "local": "Rustboro City (Cutter's House)",
+    "mapa": "MAP_RUSTBORO_CITY_CUTTERS_HOUSE",
+    "marcador": "NPC_RUSTBORO_CITY_CUTTERS_HOUSE_HM_CUT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_cut"
+ },
+ "ITEM_HM_DIVE": {
+  "nome": "HM08 Dive",
+  "descricao": "Dives underwater the 1st turn, then attacks next turn.",
+  "onde": [
+   {
+    "local": "Mossdeep City (Steven's House)",
+    "mapa": "MAP_MOSSDEEP_CITY_STEVENS_HOUSE",
+    "marcador": "NPC_MOSSDEEP_CITY_STEVENS_HOUSE_HM_DIVE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_dive"
+ },
+ "ITEM_HM_FLASH": {
+  "nome": "HM05 Flash",
+  "descricao": "Looses a powerful blast of light that reduces accuracy.",
+  "onde": [
+   {
+    "local": "Granite Cave (1F)",
+    "mapa": "MAP_GRANITE_CAVE_1F",
+    "marcador": "NPC_GRANITE_CAVE_1F_HM_FLASH",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_flash"
+ },
+ "ITEM_HM_FLY": {
+  "nome": "HM02 Fly",
+  "descricao": "Flies up on the first turn, then attacks next turn.",
+  "onde": [
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "NPC_ROUTE119_HM_FLY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_fly"
+ },
+ "ITEM_HM_ROCK_SMASH": {
+  "nome": "HM06 Rock Smash",
+  "descricao": "A rock-crushingly tough attack that may lower DEFENSE.",
+  "onde": [
+   {
+    "local": "Mauville City (House 1)",
+    "mapa": "MAP_MAUVILLE_CITY_HOUSE1",
+    "marcador": "NPC_MAUVILLE_CITY_HOUSE1_HM_ROCK_SMASH",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_rock_smash"
+ },
+ "ITEM_HM_STRENGTH": {
+  "nome": "HM04 Strength",
+  "descricao": "Builds enormous power, then slams the foe.",
+  "onde": [
+   {
+    "local": "Rusturf Tunnel",
+    "mapa": "MAP_RUSTURF_TUNNEL",
+    "marcador": "NPC_RUSTURF_TUNNEL_HM_STRENGTH",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_strength"
+ },
+ "ITEM_HM_SURF": {
+  "nome": "HM03 Surf",
+  "descricao": "Creates a huge wave, then crashes it down on the foe.",
+  "onde": [
+   {
+    "local": "Petalburg City (Wally's House)",
+    "mapa": "MAP_PETALBURG_CITY_WALLYS_HOUSE",
+    "marcador": "NPC_PETALBURG_CITY_WALLYS_HOUSE_HM_SURF",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_surf"
+ },
+ "ITEM_HM_WATERFALL": {
+  "nome": "HM07 Waterfall",
+  "descricao": "Attacks the foe with enough power to climb waterfalls.",
+  "onde": [
+   {
+    "local": "Cave of Origin (B3F)",
+    "mapa": "MAP_CAVE_OF_ORIGIN_B3F",
+    "marcador": "FLAG_ITEM_CAVE_OF_ORIGIN_B3F_1",
+    "como": ""
+   }
+  ],
+  "img": "hm_waterfall"
+ },
+ "ITEM_HONDEW_BERRY": {
+  "nome": "Hondew Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow HONDEW.",
+  "onde": [
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "BERRY_TREE_83",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "BERRY_TREE_84",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "hondew_berry"
+ },
+ "ITEM_HP_UP": {
+  "nome": "HP Up",
+  "descricao": "Raises the HP of one POKéMON.",
+  "onde": [
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "FLAG_ITEM_ROUTE111_3",
+    "como": ""
+   },
+   {
+    "local": "Route 116",
+    "mapa": "MAP_ROUTE116",
+    "marcador": "FLAG_ITEM_ROUTE116_4",
+    "como": ""
+   },
+   {
+    "local": "Route 121",
+    "mapa": "MAP_ROUTE121",
+    "marcador": "FLAG_HIDDEN_ITEM_27",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 127 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE127",
+    "marcador": "FLAG_HIDDEN_ITEM_16",
+    "como": "escondido"
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City",
+    "mapa": "MAP_SLATEPORT_CITY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "hp_up"
+ },
+ "ITEM_HYPER_POTION": {
+  "nome": "Hyper Potion",
+  "descricao": "Restores the HP of a POKéMON by 200 points.",
+  "onde": [
+   {
+    "local": "Route 118",
+    "mapa": "MAP_ROUTE118",
+    "marcador": "FLAG_ITEM_ROUTE118_1",
+    "como": ""
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "FLAG_ITEM_ROUTE119_6",
+    "como": ""
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "FLAG_ITEM_ROUTE119_7",
+    "como": ""
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "FLAG_ITEM_ROUTE120_3",
+    "como": ""
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "FLAG_HIDDEN_ITEM_4A",
+    "como": "escondido"
+   },
+   {
+    "local": "Ever Grande City (Pokémon League)",
+    "mapa": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fortree City (Mart)",
+    "mapa": "MAP_FORTREE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mossdeep City (Mart)",
+    "mapa": "MAP_MOSSDEEP_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Sootopolis City (Mart)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "hyper_potion"
+ },
+ "ITEM_ICE_HEAL": {
+  "nome": "Ice Heal",
+  "descricao": "Defrosts a frozen POKéMON.",
+  "onde": [
+   {
+    "local": "Lavaridge Town",
+    "mapa": "MAP_LAVARIDGE_TOWN",
+    "marcador": "FLAG_HIDDEN_ITEM_LAVARIDGE_TOWN_ICE_HEAL",
+    "como": "escondido"
+   },
+   {
+    "local": "Shoal Cave (Stairs Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM",
+    "marcador": "FLAG_ITEM_SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM_1",
+    "como": ""
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Verdanturf Town (Mart)",
+    "mapa": "MAP_VERDANTURF_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "ice_heal"
+ },
+ "ITEM_IRON": {
+  "nome": "Iron",
+  "descricao": "Raises the stat DEFENSE of one POKéMON.",
+  "onde": [
+   {
+    "local": "Route 105",
+    "mapa": "MAP_ROUTE105",
+    "marcador": "FLAG_ITEM_ROUTE105_1",
+    "como": ""
+   },
+   {
+    "local": "Route 115",
+    "mapa": "MAP_ROUTE115",
+    "marcador": "FLAG_ITEM_ROUTE115_3",
+    "como": ""
+   },
+   {
+    "local": "Route 118",
+    "mapa": "MAP_ROUTE118",
+    "marcador": "FLAG_HIDDEN_ITEM_43",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 126 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE126",
+    "marcador": "FLAG_HIDDEN_ITEM_13",
+    "como": "escondido"
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City",
+    "mapa": "MAP_SLATEPORT_CITY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "iron"
+ },
+ "ITEM_ITEMFINDER": {
+  "nome": "Itemfinder",
+  "descricao": "A device that signals an invisible item by sound.",
+  "onde": [
+   {
+    "local": "Route 110",
+    "mapa": "MAP_ROUTE110",
+    "marcador": "NPC_ROUTE110_ITEMFINDER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "itemfinder"
+ },
+ "ITEM_KELPSY_BERRY": {
+  "nome": "Kelpsy Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow KELPSY.",
+  "onde": [
+   {
+    "local": "Route 115",
+    "mapa": "MAP_ROUTE115",
+    "marcador": "BERRY_TREE_69",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 115",
+    "mapa": "MAP_ROUTE115",
+    "marcador": "BERRY_TREE_70",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 115",
+    "mapa": "MAP_ROUTE115",
+    "marcador": "BERRY_TREE_71",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "kelpsy_berry"
+ },
+ "ITEM_KINGS_ROCK": {
+  "nome": "King's Rock",
+  "descricao": "A hold item that may cause flinching when the foe is hit.",
+  "onde": [
+   {
+    "local": "Mossdeep City",
+    "mapa": "MAP_MOSSDEEP_CITY",
+    "marcador": "NPC_MOSSDEEP_CITY_KINGS_ROCK",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Hariyama",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_HARIYAMA",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "kings_rock"
+ },
+ "ITEM_LAVA_COOKIE": {
+  "nome": "Lava Cookie",
+  "descricao": "A local specialty that heals all status problems.",
+  "onde": [
+   {
+    "local": "Mt. Chimney",
+    "mapa": "MAP_MT_CHIMNEY",
+    "marcador": "NPC_MT_CHIMNEY_LAVA_COOKIE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "lava_cookie"
+ },
+ "ITEM_LAX_INCENSE": {
+  "nome": "Lax Incense",
+  "descricao": "A hold item that slightly lowers the foe's accuracy.",
+  "onde": [
+   {
+    "local": "Mt. Pyre (5F)",
+    "mapa": "MAP_MT_PYRE_5F",
+    "marcador": "FLAG_ITEM_MT_PYRE_5F_1",
+    "como": ""
+   }
+  ],
+  "img": "lax_incense"
+ },
+ "ITEM_LEAF_STONE": {
+  "nome": "Leaf Stone",
+  "descricao": "Makes certain species of POKéMON evolve.",
+  "onde": [
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "FLAG_ITEM_ROUTE119_4",
+    "como": ""
+   },
+   {
+    "local": "Route 124 (Diving Treasure Hunter's House)",
+    "mapa": "MAP_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE",
+    "marcador": "NPC_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE_LEAF_STONE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "leaf_stone"
+ },
+ "ITEM_LEFTOVERS": {
+  "nome": "Leftovers",
+  "descricao": "A hold item that gradually restores HP in battle.",
+  "onde": [
+   {
+    "local": "S.S. Tidal",
+    "mapa": "MAP_SS_TIDAL_LOWER_DECK",
+    "marcador": "FLAG_HIDDEN_ITEM_23",
+    "como": "escondido"
+   }
+  ],
+  "img": "leftovers"
+ },
+ "ITEM_LEPPA_BERRY": {
+  "nome": "Leppa Berry",
+  "descricao": "A hold item that restores 10 PP in battle.",
+  "onde": [
+   {
+    "local": "Route 103",
+    "mapa": "MAP_ROUTE103",
+    "marcador": "BERRY_TREE_6",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "BERRY_TREE_10",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "BERRY_TREE_86",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_62",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_64",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Skitty",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SKITTY",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "leppa_berry"
+ },
+ "ITEM_LETTER": {
+  "nome": "Letter",
+  "descricao": "A letter to STEVEN from the PRESIDENT of the DEVON CORP.",
+  "onde": [
+   {
+    "local": "Rustboro City (Devon Corp 3F)",
+    "mapa": "MAP_RUSTBORO_CITY_DEVON_CORP_3F",
+    "marcador": "NPC_RUSTBORO_CITY_DEVON_CORP_3F_LETTER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "letter"
+ },
+ "ITEM_LIECHI_BERRY": {
+  "nome": "Liechi Berry",
+  "descricao": "A hold item that raises ATTACK in a pinch.",
+  "onde": [
+   {
+    "local": "Route 130",
+    "mapa": "MAP_ROUTE130",
+    "marcador": "BERRY_TREE_82",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "liechi_berry"
+ },
+ "ITEM_LIGHT_BALL": {
+  "nome": "Light Ball",
+  "descricao": "A hold item that raises the SP. ATK of PIKACHU.",
+  "onde": [
+   {
+    "local": "Pikachu",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_PIKACHU",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "light_ball"
+ },
+ "ITEM_LUXURY_BALL": {
+  "nome": "Luxury Ball",
+  "descricao": "A cozy BALL that makes POKéMON more friendly.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Hidden Floor Rooms)",
+    "mapa": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+    "marcador": "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_6_LUXURY_BALL",
+    "como": ""
+   },
+   {
+    "local": "Lilycove City (Contest Lobby)",
+    "mapa": "MAP_LILYCOVE_CITY_CONTEST_LOBBY",
+    "marcador": "NPC_LILYCOVE_CITY_CONTEST_LOBBY_LUXURY_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "luxury_ball"
+ },
+ "ITEM_MACHO_BRACE": {
+  "nome": "Macho Brace",
+  "descricao": "A hold item that promotes growth, but reduces SPEED.",
+  "onde": [
+   {
+    "local": "Route 111 (Winstrate Family's House)",
+    "mapa": "MAP_ROUTE111_WINSTRATE_FAMILYS_HOUSE",
+    "marcador": "NPC_ROUTE111_WINSTRATE_FAMILYS_HOUSE_MACHO_BRACE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "macho_brace"
+ },
+ "ITEM_MACH_BIKE": {
+  "nome": "Mach Bike",
+  "descricao": "A folding bicycle that more than doubles foot speed.",
+  "onde": [
+   {
+    "local": "Mauville City (Bike Shop)",
+    "mapa": "MAP_MAUVILLE_CITY_BIKE_SHOP",
+    "marcador": "NPC_MAUVILLE_CITY_BIKE_SHOP_MACH_BIKE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "mach_bike"
+ },
+ "ITEM_MAGNET": {
+  "nome": "Magnet",
+  "descricao": "A hold item that boosts ELECTRIC-type moves.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House End)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_END",
+    "marcador": "NPC_ROUTE110_TRICK_HOUSE_END_MAGNET",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "magnet"
+ },
+ "ITEM_MASTER_BALL": {
+  "nome": "Master Ball",
+  "descricao": "The best BALL that catches a POKéMON without fail.",
+  "onde": [
+   {
+    "local": "Magma Hideout (B1F)",
+    "mapa": "MAP_MAGMA_HIDEOUT_B1F",
+    "marcador": "FLAG_ITEM_MAGMA_HIDEOUT_B1F_1",
+    "como": ""
+   }
+  ],
+  "img": "master_ball"
+ },
+ "ITEM_MAX_ELIXIR": {
+  "nome": "Max Elixir",
+  "descricao": "Fully restores the PP of a POKéMON's moves.",
+  "onde": [
+   {
+    "local": "Magma Hideout (B1F)",
+    "mapa": "MAP_MAGMA_HIDEOUT_B1F",
+    "marcador": "FLAG_ITEM_MAGMA_HIDEOUT_B1F_2",
+    "como": ""
+   },
+   {
+    "local": "Victory Road (1F)",
+    "mapa": "MAP_VICTORY_ROAD_1F",
+    "marcador": "FLAG_ITEM_VICTORY_ROAD_1F_1",
+    "como": ""
+   }
+  ],
+  "img": "max_elixir"
+ },
+ "ITEM_MAX_ETHER": {
+  "nome": "Max Ether",
+  "descricao": "Fully restores the PP of a selected move.",
+  "onde": [
+   {
+    "local": "Mt. Pyre (Exterior)",
+    "mapa": "MAP_MT_PYRE_EXTERIOR",
+    "marcador": "FLAG_HIDDEN_ITEM_4E",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 113",
+    "mapa": "MAP_ROUTE113",
+    "marcador": "FLAG_ITEM_ROUTE113_1",
+    "como": ""
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "FLAG_HIDDEN_ITEM_57",
+    "como": "escondido"
+   },
+   {
+    "local": "Rusturf Tunnel",
+    "mapa": "MAP_RUSTURF_TUNNEL",
+    "marcador": "FLAG_ITEM_RUSTURF_TUNNEL_2",
+    "como": ""
+   }
+  ],
+  "img": "max_ether"
+ },
+ "ITEM_MAX_POTION": {
+  "nome": "Max Potion",
+  "descricao": "Fully restores the HP of a POKéMON.",
+  "onde": [
+   {
+    "local": "Mt. Pyre (Exterior)",
+    "mapa": "MAP_MT_PYRE_EXTERIOR",
+    "marcador": "FLAG_ITEM_MT_PYRE_EXTERIOR_1",
+    "como": ""
+   },
+   {
+    "local": "Ever Grande City (Pokémon League)",
+    "mapa": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Sootopolis City (Mart)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "max_potion"
+ },
+ "ITEM_MAX_REPEL": {
+  "nome": "Max Repel",
+  "descricao": "Repels weak wild POKéMON for 250 steps.",
+  "onde": [
+   {
+    "local": "Lilycove City",
+    "mapa": "MAP_LILYCOVE_CITY",
+    "marcador": "FLAG_ITEM_LILYCOVE_1",
+    "como": ""
+   },
+   {
+    "local": "Victory Road (B2F)",
+    "mapa": "MAP_VICTORY_ROAD_B2F",
+    "marcador": "FLAG_HIDDEN_ITEM_53",
+    "como": "escondido"
+   },
+   {
+    "local": "Ever Grande City (Pokémon League)",
+    "mapa": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mossdeep City (Mart)",
+    "mapa": "MAP_MOSSDEEP_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Sootopolis City (Mart)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "max_repel"
+ },
+ "ITEM_MAX_REVIVE": {
+  "nome": "Max Revive",
+  "descricao": "Revives a fainted POKéMON with all its HP.",
+  "onde": [
+   {
+    "local": "Petalburg City",
+    "mapa": "MAP_PETALBURG_CITY",
+    "marcador": "FLAG_ITEM_PETALBURG_CITY_MAX_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Safari Zone (Southwest)",
+    "mapa": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "marcador": "FLAG_ITEM_SAFARI_ZONE_SOUTHWEST",
+    "como": ""
+   }
+  ],
+  "img": "max_revive"
+ },
+ "ITEM_MECH_MAIL": {
+  "nome": "Mech Mail",
+  "descricao": "A MAGNEMITE-print MAIL to be held by a POKéMON.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House Puzzle 4)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE4",
+    "marcador": "FLAG_ITEM_TRICK_HOUSE_PUZZLE_4_MECH_MAIL",
+    "como": ""
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "mech_mail"
+ },
+ "ITEM_MENTAL_HERB": {
+  "nome": "Mental Herb",
+  "descricao": "A hold item that snaps POKéMON out of infatuation.",
+  "onde": [
+   {
+    "local": "Fortree City (House 4)",
+    "mapa": "MAP_FORTREE_CITY_HOUSE4",
+    "marcador": "NPC_FORTREE_CITY_HOUSE4_MENTAL_HERB",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "mental_herb"
+ },
+ "ITEM_METAL_COAT": {
+  "nome": "Metal Coat",
+  "descricao": "A hold item that raises the power of STEEL-type moves.",
+  "onde": [
+   {
+    "local": "Magnemite",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MAGNEMITE",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Magneton",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MAGNETON",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "metal_coat"
+ },
+ "ITEM_METEORITE": {
+  "nome": "Meteorite",
+  "descricao": "A meteorite found at METEOR FALLS.",
+  "onde": [
+   {
+    "local": "Mt. Chimney",
+    "mapa": "MAP_MT_CHIMNEY",
+    "marcador": "NPC_MT_CHIMNEY_METEORITE",
+    "como": ""
+   }
+  ],
+  "img": "meteorite"
+ },
+ "ITEM_MIRACLE_SEED": {
+  "nome": "Miracle Seed",
+  "descricao": "A hold item that raises the power of GRASS-type moves.",
+  "onde": [
+   {
+    "local": "Petalburg Woods",
+    "mapa": "MAP_PETALBURG_WOODS",
+    "marcador": "NPC_PETALBURG_WOODS_MIRACLE_SEED",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "miracle_seed"
+ },
+ "ITEM_MOON_STONE": {
+  "nome": "Moon Stone",
+  "descricao": "Makes certain species of POKéMON evolve.",
+  "onde": [
+   {
+    "local": "Meteor Falls (1F 1R)",
+    "mapa": "MAP_METEOR_FALLS_1F_1R",
+    "marcador": "FLAG_ITEM_METEOR_FALLS_1F_1R_3",
+    "como": ""
+   }
+  ],
+  "img": "moon_stone"
+ },
+ "ITEM_MYSTIC_WATER": {
+  "nome": "Mystic Water",
+  "descricao": "A hold item that raises the power of WATER-type moves.",
+  "onde": [],
+  "img": "mystic_water"
+ },
+ "ITEM_NANAB_BERRY": {
+  "nome": "Nanab Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow NANAB.",
+  "onde": [
+   {
+    "local": "Route 110",
+    "mapa": "MAP_ROUTE110",
+    "marcador": "BERRY_TREE_16",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 110",
+    "mapa": "MAP_ROUTE110",
+    "marcador": "BERRY_TREE_17",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 110",
+    "mapa": "MAP_ROUTE110",
+    "marcador": "BERRY_TREE_18",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "BERRY_TREE_44",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 121",
+    "mapa": "MAP_ROUTE121",
+    "marcador": "BERRY_TREE_52",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 121",
+    "mapa": "MAP_ROUTE121",
+    "marcador": "BERRY_TREE_53",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "nanab_berry"
+ },
+ "ITEM_NEST_BALL": {
+  "nome": "Nest Ball",
+  "descricao": "A BALL that works better on weaker POKéMON.",
+  "onde": [
+   {
+    "local": "Magma Hideout (B2F)",
+    "mapa": "MAP_MAGMA_HIDEOUT_B2F",
+    "marcador": "FLAG_ITEM_MAGMA_HIDEOUT_B2F_1",
+    "como": ""
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "FLAG_ITEM_ROUTE120_4",
+    "como": ""
+   },
+   {
+    "local": "Verdanturf Town (Mart)",
+    "mapa": "MAP_VERDANTURF_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "nest_ball"
+ },
+ "ITEM_NET_BALL": {
+  "nome": "Net Ball",
+  "descricao": "A BALL that works well on WATER- and BUG-type POKéMON.",
+  "onde": [
+   {
+    "local": "Mossdeep City",
+    "mapa": "MAP_MOSSDEEP_CITY",
+    "marcador": "FLAG_ITEM_MOSSDEEP_1",
+    "como": ""
+   },
+   {
+    "local": "Mossdeep City (Mart)",
+    "mapa": "MAP_MOSSDEEP_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "net_ball"
+ },
+ "ITEM_NEVER_MELT_ICE": {
+  "nome": "Nevermeltice",
+  "descricao": "A hold item that raises the power of ICE-type moves.",
+  "onde": [
+   {
+    "local": "Shoal Cave (Ice Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_ICE_ROOM",
+    "marcador": "FLAG_ITEM_SHOAL_CAVE_LOW_TIDE_ICE_ROOM_2",
+    "como": ""
+   }
+  ],
+  "img": "never_melt_ice"
+ },
+ "ITEM_NUGGET": {
+  "nome": "Nugget",
+  "descricao": "A nugget of pure gold. Can be sold at a high price.",
+  "onde": [
+   {
+    "local": "Fallarbor Town",
+    "mapa": "MAP_FALLARBOR_TOWN",
+    "marcador": "FLAG_HIDDEN_ITEM_FALLARBOR_TOWN_NUGGET",
+    "como": "escondido"
+   },
+   {
+    "local": "Magma Hideout (B1F)",
+    "mapa": "MAP_MAGMA_HIDEOUT_B1F",
+    "marcador": "FLAG_ITEM_MAGMA_HIDEOUT_B1F_3",
+    "como": ""
+   },
+   {
+    "local": "Route 110 (Trick House End)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_END",
+    "marcador": "FLAG_HIDDEN_ITEM_1",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 112",
+    "mapa": "MAP_ROUTE112",
+    "marcador": "FLAG_ITEM_ROUTE112_1",
+    "como": ""
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "FLAG_ITEM_ROUTE120_1",
+    "como": ""
+   },
+   {
+    "local": "Route 121",
+    "mapa": "MAP_ROUTE121",
+    "marcador": "FLAG_HIDDEN_ITEM_28",
+    "como": "escondido"
+   },
+   {
+    "local": "Grimer",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_GRIMER",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "nugget"
+ },
+ "ITEM_OLD_ROD": {
+  "nome": "Old Rod",
+  "descricao": "Use by any body of water to fish for wild POKéMON.",
+  "onde": [
+   {
+    "local": "Dewford Town",
+    "mapa": "MAP_DEWFORD_TOWN",
+    "marcador": "NPC_DEWFORD_TOWN_OLD_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "old_rod"
+ },
+ "ITEM_ORANGE_MAIL": {
+  "nome": "Orange Mail",
+  "descricao": "A ZIGZAGOON-print MAIL to be held by a POKéMON.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House Puzzle 1)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE1",
+    "marcador": "FLAG_ITEM_TRICK_HOUSE_PUZZLE_1_ORANGE_MAIL",
+    "como": ""
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "orange_mail"
+ },
+ "ITEM_ORAN_BERRY": {
+  "nome": "Oran Berry",
+  "descricao": "A hold item that restores 10 HP in battle.",
+  "onde": [
+   {
+    "local": "Route 102",
+    "mapa": "MAP_ROUTE102",
+    "marcador": "BERRY_TREE_2",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "BERRY_TREE_11",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "BERRY_TREE_4",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "BERRY_TREE_80",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "BERRY_TREE_81",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Zigzagoon",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_ZIGZAGOON",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Linoone",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_LINOONE",
+    "como": "segurado, 50% dos selvagens"
+   },
+   {
+    "local": "Pikachu",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_PIKACHU",
+    "como": "segurado, 50% dos selvagens"
+   }
+  ],
+  "img": "oran_berry"
+ },
+ "ITEM_PAMTRE_BERRY": {
+  "nome": "Pamtre Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow PAMTRE.",
+  "onde": [
+   {
+    "local": "Route 123 (Berry Master's House)",
+    "mapa": "MAP_ROUTE123_BERRY_MASTERS_HOUSE",
+    "marcador": "NPC_ROUTE123_BERRY_MASTERS_HOUSE_PAMTRE_BERRY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "pamtre_berry"
+ },
+ "ITEM_PARALYZE_HEAL": {
+  "nome": "Parlyz Heal",
+  "descricao": "Heals a paralyzed POKéMON.",
+  "onde": [
+   {
+    "local": "New Mauville (Inside)",
+    "mapa": "MAP_NEW_MAUVILLE_INSIDE",
+    "marcador": "FLAG_ITEM_NEW_MAUVILLE_INSIDE_5",
+    "como": ""
+   },
+   {
+    "local": "Petalburg Woods",
+    "mapa": "MAP_PETALBURG_WOODS",
+    "marcador": "FLAG_ITEM_PETALBURG_WOODS_4",
+    "como": ""
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fortree City (Mart)",
+    "mapa": "MAP_FORTREE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavaridge Town (Mart)",
+    "mapa": "MAP_LAVARIDGE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mauville City (Mart)",
+    "mapa": "MAP_MAUVILLE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Oldale Town (Mart)",
+    "mapa": "MAP_OLDALE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City (Mart)",
+    "mapa": "MAP_SLATEPORT_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Verdanturf Town (Mart)",
+    "mapa": "MAP_VERDANTURF_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "paralyze_heal"
+ },
+ "ITEM_PEARL": {
+  "nome": "Pearl",
+  "descricao": "A pretty pearl. Can be sold cheaply.",
+  "onde": [
+   {
+    "local": "Route 124 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE124",
+    "marcador": "FLAG_HIDDEN_ITEM_A",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 126 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE126",
+    "marcador": "FLAG_HIDDEN_ITEM_11",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 128 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE128",
+    "marcador": "FLAG_HIDDEN_ITEM_1A",
+    "como": "escondido"
+   }
+  ],
+  "img": "pearl"
+ },
+ "ITEM_PECHA_BERRY": {
+  "nome": "Pecha Berry",
+  "descricao": "A hold item that heals poisoning in battle.",
+  "onde": [
+   {
+    "local": "Fallarbor Town (Contest Lobby)",
+    "mapa": "MAP_FALLARBOR_TOWN_CONTEST_LOBBY",
+    "marcador": "NPC_FALLARBOR_TOWN_CONTEST_LOBBY_PECHA_BERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Fallarbor Town (Contest Lobby)",
+    "mapa": "MAP_FALLARBOR_TOWN_CONTEST_LOBBY",
+    "marcador": "NPC_FALLARBOR_TOWN_CONTEST_LOBBY_PECHA_BERRY_2",
+    "como": ""
+   },
+   {
+    "local": "Lilycove City (Contest Lobby)",
+    "mapa": "MAP_LILYCOVE_CITY_CONTEST_LOBBY",
+    "marcador": "NPC_LILYCOVE_CITY_CONTEST_LOBBY_PECHA_BERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Lilycove City (Contest Lobby)",
+    "mapa": "MAP_LILYCOVE_CITY_CONTEST_LOBBY",
+    "marcador": "NPC_LILYCOVE_CITY_CONTEST_LOBBY_PECHA_BERRY_2",
+    "como": ""
+   },
+   {
+    "local": "Route 102",
+    "mapa": "MAP_ROUTE102",
+    "marcador": "BERRY_TREE_1",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "BERRY_TREE_13",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 112",
+    "mapa": "MAP_ROUTE112",
+    "marcador": "BERRY_TREE_23",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 112",
+    "mapa": "MAP_ROUTE112",
+    "marcador": "BERRY_TREE_22",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "BERRY_TREE_40",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "BERRY_TREE_41",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "BERRY_TREE_42",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_87",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Slateport City (Contest Lobby)",
+    "mapa": "MAP_SLATEPORT_CITY_CONTEST_LOBBY",
+    "marcador": "NPC_SLATEPORT_CITY_CONTEST_LOBBY_PECHA_BERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Slateport City (Contest Lobby)",
+    "mapa": "MAP_SLATEPORT_CITY_CONTEST_LOBBY",
+    "marcador": "NPC_SLATEPORT_CITY_CONTEST_LOBBY_PECHA_BERRY_2",
+    "como": ""
+   },
+   {
+    "local": "Verdanturf Town (Contest Lobby)",
+    "mapa": "MAP_VERDANTURF_TOWN_CONTEST_LOBBY",
+    "marcador": "NPC_VERDANTURF_TOWN_CONTEST_LOBBY_PECHA_BERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Verdanturf Town (Contest Lobby)",
+    "mapa": "MAP_VERDANTURF_TOWN_CONTEST_LOBBY",
+    "marcador": "NPC_VERDANTURF_TOWN_CONTEST_LOBBY_PECHA_BERRY_2",
+    "como": ""
+   },
+   {
+    "local": "Poochyena",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_POOCHYENA",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "pecha_berry"
+ },
+ "ITEM_PERSIM_BERRY": {
+  "nome": "Persim Berry",
+  "descricao": "A hold item that heals confusion in battle.",
+  "onde": [
+   {
+    "local": "Route 114",
+    "mapa": "MAP_ROUTE114",
+    "marcador": "BERRY_TREE_77",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 114",
+    "mapa": "MAP_ROUTE114",
+    "marcador": "BERRY_TREE_78",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 114",
+    "mapa": "MAP_ROUTE114",
+    "marcador": "BERRY_TREE_68",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 121",
+    "mapa": "MAP_ROUTE121",
+    "marcador": "BERRY_TREE_47",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Kecleon",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_KECLEON",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Girafarig",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_GIRAFARIG",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "persim_berry"
+ },
+ "ITEM_PINAP_BERRY": {
+  "nome": "Pinap Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow PINAP.",
+  "onde": [
+   {
+    "local": "Route 116",
+    "mapa": "MAP_ROUTE116",
+    "marcador": "BERRY_TREE_25",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 116",
+    "mapa": "MAP_ROUTE116",
+    "marcador": "BERRY_TREE_67",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "BERRY_TREE_45",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "pinap_berry"
+ },
+ "ITEM_PINK_SCARF": {
+  "nome": "Pink Scarf",
+  "descricao": "A hold item that raises CUTE in CONTESTS.",
+  "onde": [
+   {
+    "local": "Slateport City (Pokémon Fan Club)",
+    "mapa": "MAP_SLATEPORT_CITY_POKEMON_FAN_CLUB",
+    "marcador": "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_PINK_SCARF",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "pink_scarf"
+ },
+ "ITEM_POISON_BARB": {
+  "nome": "Poison Barb",
+  "descricao": "A hold item that raises the power of POISON-type moves.",
+  "onde": [
+   {
+    "local": "Roselia",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_ROSELIA",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Cacnea",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_CACNEA",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "poison_barb"
+ },
+ "ITEM_POKEBLOCK_CASE": {
+  "nome": "{Pokeblock} Case",
+  "descricao": "A case for holding {POKEBLOCK}S made with a BERRY BLENDER.",
+  "onde": [
+   {
+    "local": "Slateport City (Contest Lobby)",
+    "mapa": "MAP_SLATEPORT_CITY_CONTEST_LOBBY",
+    "marcador": "NPC_SLATEPORT_CITY_CONTEST_LOBBY_POKEBLOCK_CASE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "pokeblock_case"
+ },
+ "ITEM_POKE_BALL": {
+  "nome": "Poké Ball",
+  "descricao": "A tool used for catching wild POKéMON.",
+  "onde": [
+   {
+    "local": "Granite Cave (B1F)",
+    "mapa": "MAP_GRANITE_CAVE_B1F",
+    "marcador": "FLAG_ITEM_GRANITE_CAVE_B1F_1",
+    "como": ""
+   },
+   {
+    "local": "Lilycove City",
+    "mapa": "MAP_LILYCOVE_CITY",
+    "marcador": "FLAG_HIDDEN_ITEM_LILYCOVE_CITY_POKE_BALL",
+    "como": "escondido"
+   },
+   {
+    "local": "Littleroot Town (Professor Birch's Lab)",
+    "mapa": "MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB",
+    "marcador": "NPC_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB_POKE_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Petalburg Woods",
+    "mapa": "MAP_PETALBURG_WOODS",
+    "marcador": "FLAG_HIDDEN_ITEM_3D",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "FLAG_ITEM_ROUTE104_2",
+    "como": ""
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "FLAG_HIDDEN_ITEM_3E",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 106",
+    "mapa": "MAP_ROUTE106",
+    "marcador": "FLAG_HIDDEN_ITEM_3F",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 110",
+    "mapa": "MAP_ROUTE110",
+    "marcador": "FLAG_HIDDEN_ITEM_41",
+    "como": "escondido"
+   },
+   {
+    "local": "Rusturf Tunnel",
+    "mapa": "MAP_RUSTURF_TUNNEL",
+    "marcador": "FLAG_ITEM_RUSTURF_TUNNEL_1",
+    "como": ""
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mauville City (Mart)",
+    "mapa": "MAP_MAUVILLE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Oldale Town (Mart)",
+    "mapa": "MAP_OLDALE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City (Mart)",
+    "mapa": "MAP_SLATEPORT_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "poke_ball"
+ },
+ "ITEM_POMEG_BERRY": {
+  "nome": "Pomeg Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow POMEG.",
+  "onde": [
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "BERRY_TREE_34",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "BERRY_TREE_35",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "BERRY_TREE_36",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_58",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_59",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_15",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_30",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "pomeg_berry"
+ },
+ "ITEM_POTION": {
+  "nome": "Potion",
+  "descricao": "Restores the HP of a POKéMON by 20 points.",
+  "onde": [
+   {
+    "local": "Oldale Town",
+    "mapa": "MAP_OLDALE_TOWN",
+    "marcador": "NPC_OLDALE_TOWN_POTION",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Petalburg Woods",
+    "mapa": "MAP_PETALBURG_WOODS",
+    "marcador": "FLAG_HIDDEN_ITEM_3A",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 102",
+    "mapa": "MAP_ROUTE102",
+    "marcador": "FLAG_ITEM_ROUTE102_1",
+    "como": ""
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "FLAG_ITEM_ROUTE104_4",
+    "como": ""
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "FLAG_HIDDEN_ITEM_25",
+    "como": "escondido"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Oldale Town (Mart)",
+    "mapa": "MAP_OLDALE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City (Mart)",
+    "mapa": "MAP_SLATEPORT_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "potion"
+ },
+ "ITEM_PP_MAX": {
+  "nome": "PP Max",
+  "descricao": "Raises the PP of a move to its maximum points.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House End)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_END",
+    "marcador": "NPC_ROUTE110_TRICK_HOUSE_END_PP_MAX",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "pp_max"
+ },
+ "ITEM_PP_UP": {
+  "nome": "PP Up",
+  "descricao": "Raises the maximum PP of a selected move.",
+  "onde": [
+   {
+    "local": "Lilycove City",
+    "mapa": "MAP_LILYCOVE_CITY",
+    "marcador": "FLAG_HIDDEN_ITEM_LILYCOVE_CITY_PP_UP",
+    "como": "escondido"
+   },
+   {
+    "local": "Meteor Falls (1F 1R)",
+    "mapa": "MAP_METEOR_FALLS_1F_1R",
+    "marcador": "FLAG_ITEM_METEOR_FALLS_1F_1R_4",
+    "como": ""
+   },
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "FLAG_ITEM_ROUTE104_1",
+    "como": ""
+   },
+   {
+    "local": "Route 109",
+    "mapa": "MAP_ROUTE109",
+    "marcador": "FLAG_ITEM_ROUTE109_1",
+    "como": ""
+   },
+   {
+    "local": "Victory Road (1F)",
+    "mapa": "MAP_VICTORY_ROAD_1F",
+    "marcador": "FLAG_ITEM_VICTORY_ROAD_1F_2",
+    "como": ""
+   }
+  ],
+  "img": "pp_up"
+ },
+ "ITEM_PREMIER_BALL": {
+  "nome": "Premier Ball",
+  "descricao": "A rare BALL made in commemoration of some event.",
+  "onde": [
+   {
+    "local": "Rustboro City (Flat 2 2F)",
+    "mapa": "MAP_RUSTBORO_CITY_FLAT2_2F",
+    "marcador": "NPC_RUSTBORO_CITY_FLAT2_2F_PREMIER_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "premier_ball"
+ },
+ "ITEM_PROTEIN": {
+  "nome": "Protein",
+  "descricao": "Raises the stat ATTACK of one POKéMON.",
+  "onde": [
+   {
+    "local": "Route 106",
+    "mapa": "MAP_ROUTE106",
+    "marcador": "FLAG_ITEM_ROUTE106_1",
+    "como": ""
+   },
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "FLAG_HIDDEN_ITEM_38",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 114",
+    "mapa": "MAP_ROUTE114",
+    "marcador": "FLAG_ITEM_ROUTE114_2",
+    "como": ""
+   },
+   {
+    "local": "Route 128 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE128",
+    "marcador": "FLAG_HIDDEN_ITEM_19",
+    "como": "escondido"
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City",
+    "mapa": "MAP_SLATEPORT_CITY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "protein"
+ },
+ "ITEM_QUALOT_BERRY": {
+  "nome": "Qualot Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow QUALOT.",
+  "onde": [
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_73",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_74",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_79",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_14",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "qualot_berry"
+ },
+ "ITEM_QUICK_CLAW": {
+  "nome": "Quick Claw",
+  "descricao": "A hold item that occasionally allows the first strike.",
+  "onde": [
+   {
+    "local": "Rustboro City (Pokémon School)",
+    "mapa": "MAP_RUSTBORO_CITY_POKEMON_SCHOOL",
+    "marcador": "NPC_RUSTBORO_CITY_POKEMON_SCHOOL_QUICK_CLAW",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Sandshrew",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SANDSHREW",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "quick_claw"
+ },
+ "ITEM_RARE_CANDY": {
+  "nome": "Rare Candy",
+  "descricao": "Raises the level of a POKéMON by one.",
+  "onde": [
+   {
+    "local": "Granite Cave (B2F)",
+    "mapa": "MAP_GRANITE_CAVE_B2F",
+    "marcador": "FLAG_ITEM_GRANITE_CAVE_B2F_2",
+    "como": ""
+   },
+   {
+    "local": "Mt. Pyre (Summit)",
+    "mapa": "MAP_MT_PYRE_SUMMIT",
+    "marcador": "FLAG_HIDDEN_ITEM_50",
+    "como": "escondido"
+   },
+   {
+    "local": "Petalburg City",
+    "mapa": "MAP_PETALBURG_CITY",
+    "marcador": "FLAG_HIDDEN_ITEM_5F",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 108",
+    "mapa": "MAP_ROUTE108",
+    "marcador": "FLAG_HIDDEN_ITEM_56",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 110",
+    "mapa": "MAP_ROUTE110",
+    "marcador": "FLAG_ITEM_ROUTE110_1",
+    "como": ""
+   },
+   {
+    "local": "Route 110 (Trick House End)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_END",
+    "marcador": "NPC_ROUTE110_TRICK_HOUSE_END_RARE_CANDY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "FLAG_HIDDEN_ITEM_39",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 114",
+    "mapa": "MAP_ROUTE114",
+    "marcador": "FLAG_ITEM_ROUTE114_1",
+    "como": ""
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "FLAG_ITEM_ROUTE119_5",
+    "como": ""
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "FLAG_HIDDEN_ITEM_47",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "FLAG_HIDDEN_ITEM_45",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "FLAG_ITEM_ROUTE123_2",
+    "como": ""
+   },
+   {
+    "local": "Route 132",
+    "mapa": "MAP_ROUTE132",
+    "marcador": "FLAG_ITEM_ROUTE132_1",
+    "como": ""
+   },
+   {
+    "local": "Shoal Cave (Inner Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+    "marcador": "FLAG_ITEM_SHOAL_CAVE_LOW_TIDE_INNER_ROOM_1",
+    "como": ""
+   }
+  ],
+  "img": "rare_candy"
+ },
+ "ITEM_RAWST_BERRY": {
+  "nome": "Rawst Berry",
+  "descricao": "A hold item that heals a burn in battle.",
+  "onde": [
+   {
+    "local": "Route 112",
+    "mapa": "MAP_ROUTE112",
+    "marcador": "BERRY_TREE_24",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 112",
+    "mapa": "MAP_ROUTE112",
+    "marcador": "BERRY_TREE_21",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 121",
+    "mapa": "MAP_ROUTE121",
+    "marcador": "BERRY_TREE_49",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_89",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Numel",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_NUMEL",
+    "como": "segurado, 100% dos selvagens"
+   },
+   {
+    "local": "Vulpix",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_VULPIX",
+    "como": "segurado, 100% dos selvagens"
+   }
+  ],
+  "img": "rawst_berry"
+ },
+ "ITEM_RAZZ_BERRY": {
+  "nome": "Razz Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow RAZZ.",
+  "onde": [
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "BERRY_TREE_19",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "BERRY_TREE_20",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "NPC_ROUTE111_RAZZ_BERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "BERRY_TREE_43",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "razz_berry"
+ },
+ "ITEM_RED_FLUTE": {
+  "nome": "Red Flute",
+  "descricao": "A glass flute that snaps POKéMON out of attraction.",
+  "onde": [
+   {
+    "local": "Route 113 (Glass Workshop)",
+    "mapa": "MAP_ROUTE113_GLASS_WORKSHOP",
+    "marcador": "NPC_ROUTE113_GLASS_WORKSHOP_RED_FLUTE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "red_flute"
+ },
+ "ITEM_RED_ORB": {
+  "nome": "Red Orb",
+  "descricao": "A red, glowing orb said to contain an ancient power.",
+  "onde": [
+   {
+    "local": "Mt. Pyre (Summit)",
+    "mapa": "MAP_MT_PYRE_SUMMIT",
+    "marcador": "NPC_MT_PYRE_SUMMIT_RED_ORB",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "red_orb"
+ },
+ "ITEM_RED_SCARF": {
+  "nome": "Red Scarf",
+  "descricao": "A hold item that raises COOL in CONTESTS.",
+  "onde": [
+   {
+    "local": "Slateport City (Pokémon Fan Club)",
+    "mapa": "MAP_SLATEPORT_CITY_POKEMON_FAN_CLUB",
+    "marcador": "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_RED_SCARF",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "red_scarf"
+ },
+ "ITEM_RED_SHARD": {
+  "nome": "Red Shard",
+  "descricao": "A shard from an ancient item. Can be sold cheaply.",
+  "onde": [
+   {
+    "local": "Route 124",
+    "mapa": "MAP_ROUTE124",
+    "marcador": "FLAG_ITEM_ROUTE124_2",
+    "como": ""
+   },
+   {
+    "local": "Route 127 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE127",
+    "marcador": "FLAG_HIDDEN_ITEM_18",
+    "como": "escondido"
+   },
+   {
+    "local": "Corsola",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_CORSOLA",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "red_shard"
+ },
+ "ITEM_REPEAT_BALL": {
+  "nome": "Repeat Ball",
+  "descricao": "A BALL that works better on POKéMON caught before.",
+  "onde": [
+   {
+    "local": "Route 116",
+    "mapa": "MAP_ROUTE116",
+    "marcador": "NPC_ROUTE116_REPEAT_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "repeat_ball"
+ },
+ "ITEM_REPEL": {
+  "nome": "Repel",
+  "descricao": "Repels weak wild POKéMON for 100 steps.",
+  "onde": [
+   {
+    "local": "Granite Cave (B2F)",
+    "mapa": "MAP_GRANITE_CAVE_B2F",
+    "marcador": "FLAG_ITEM_GRANITE_CAVE_B2F_1",
+    "como": ""
+   },
+   {
+    "local": "Route 116",
+    "mapa": "MAP_ROUTE116",
+    "marcador": "FLAG_ITEM_ROUTE116_3",
+    "como": ""
+   },
+   {
+    "local": "Route 117",
+    "mapa": "MAP_ROUTE117",
+    "marcador": "FLAG_HIDDEN_ITEM_48",
+    "como": "escondido"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City (Mart)",
+    "mapa": "MAP_SLATEPORT_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Verdanturf Town (Mart)",
+    "mapa": "MAP_VERDANTURF_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "repel"
+ },
+ "ITEM_REVIVE": {
+  "nome": "Revive",
+  "descricao": "Revives a fainted POKéMON with half its HP.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Rooms 2 1F)",
+    "mapa": "MAP_ABANDONED_SHIP_ROOMS2_1F",
+    "marcador": "FLAG_ITEM_ABANDONED_SHIP_ROOMS_2_1F_REVIVE",
+    "como": ""
+   },
+   {
+    "local": "Route 109",
+    "mapa": "MAP_ROUTE109",
+    "marcador": "FLAG_HIDDEN_ITEM_32",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 110",
+    "mapa": "MAP_ROUTE110",
+    "marcador": "FLAG_HIDDEN_ITEM_36",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 114",
+    "mapa": "MAP_ROUTE114",
+    "marcador": "FLAG_HIDDEN_ITEM_2A",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 117",
+    "mapa": "MAP_ROUTE117",
+    "marcador": "FLAG_ITEM_ROUTE117_2",
+    "como": ""
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "FLAG_HIDDEN_ITEM_54",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "FLAG_HIDDEN_ITEM_29",
+    "como": "escondido"
+   },
+   {
+    "local": "Ever Grande City (Pokémon League)",
+    "mapa": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fortree City (Mart)",
+    "mapa": "MAP_FORTREE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavaridge Town (Mart)",
+    "mapa": "MAP_LAVARIDGE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mossdeep City (Mart)",
+    "mapa": "MAP_MOSSDEEP_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Sootopolis City (Mart)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "revive"
+ },
+ "ITEM_ROOM_1_KEY": {
+  "nome": "Rm. 1 Key",
+  "descricao": "A key that opens a door inside the ABANDONED SHIP.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Hidden Floor Rooms)",
+    "mapa": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+    "marcador": "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_1_KEY",
+    "como": "escondido"
+   }
+  ],
+  "img": "room_1_key"
+ },
+ "ITEM_ROOM_2_KEY": {
+  "nome": "Rm. 2 Key",
+  "descricao": "A key that opens a door inside the ABANDONED SHIP.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Hidden Floor Rooms)",
+    "mapa": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+    "marcador": "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_2_KEY",
+    "como": "escondido"
+   }
+  ],
+  "img": "room_2_key"
+ },
+ "ITEM_ROOM_4_KEY": {
+  "nome": "Rm. 4 Key",
+  "descricao": "A key that opens a door inside the ABANDONED SHIP.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Hidden Floor Rooms)",
+    "mapa": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+    "marcador": "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_4_KEY",
+    "como": "escondido"
+   }
+  ],
+  "img": "room_4_key"
+ },
+ "ITEM_ROOM_6_KEY": {
+  "nome": "Rm. 6 Key",
+  "descricao": "A key that opens a door inside the ABANDONED SHIP.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Hidden Floor Rooms)",
+    "mapa": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+    "marcador": "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_6_KEY",
+    "como": "escondido"
+   }
+  ],
+  "img": "room_6_key"
+ },
+ "ITEM_ROOT_FOSSIL": {
+  "nome": "Root Fossil",
+  "descricao": "A fossil of an ancient, seafloor-dwelling POKéMON.",
+  "onde": [
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "NPC_ROUTE111_ROOT_FOSSIL",
+    "como": ""
+   }
+  ],
+  "img": "root_fossil"
+ },
+ "ITEM_SCANNER": {
+  "nome": "Scanner",
+  "descricao": "A device found inside the ABANDONED SHIP.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Hidden Floor Rooms)",
+    "mapa": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+    "marcador": "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_2_SCANNER",
+    "como": ""
+   }
+  ],
+  "img": "scanner"
+ },
+ "ITEM_SEA_INCENSE": {
+  "nome": "Sea Incense",
+  "descricao": "A hold item that slightly boosts WATER-type moves.",
+  "onde": [
+   {
+    "local": "Mt. Pyre (4F)",
+    "mapa": "MAP_MT_PYRE_4F",
+    "marcador": "FLAG_ITEM_MT_PYRE_4F_1",
+    "como": ""
+   }
+  ],
+  "img": "sea_incense"
+ },
+ "ITEM_SHADOW_MAIL": {
+  "nome": "Shadow Mail",
+  "descricao": "A DUSKULL-print MAIL to be held by a POKéMON.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House Puzzle 3)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE3",
+    "marcador": "FLAG_ITEM_TRICK_HOUSE_PUZZLE_3_SHADOW_MAIL",
+    "como": ""
+   },
+   {
+    "local": "Sootopolis City (Mart)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "shadow_mail"
+ },
+ "ITEM_SHARP_BEAK": {
+  "nome": "Sharp Beak",
+  "descricao": "A hold item that raises the power of FLYING-type moves.",
+  "onde": [
+   {
+    "local": "Doduo",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_DODUO",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Dodrio",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_DODRIO",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "sharp_beak"
+ },
+ "ITEM_SHELL_BELL": {
+  "nome": "Shell Bell",
+  "descricao": "A hold item that restores HP upon striking the foe.",
+  "onde": [
+   {
+    "local": "Shoal Cave (Entrance Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM",
+    "marcador": "NPC_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM_SHELL_BELL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "shell_bell"
+ },
+ "ITEM_SHOAL_SALT": {
+  "nome": "Shoal Salt",
+  "descricao": "Salt obtained from deep inside the SHOAL CAVE.",
+  "onde": [
+   {
+    "local": "Shoal Cave (Inner Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+    "marcador": "NPC_SHOAL_CAVE_LOW_TIDE_INNER_ROOM_SHOAL_SALT",
+    "como": ""
+   },
+   {
+    "local": "Shoal Cave (Inner Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+    "marcador": "NPC_SHOAL_CAVE_LOW_TIDE_INNER_ROOM_SHOAL_SALT_2",
+    "como": ""
+   },
+   {
+    "local": "Shoal Cave (Lower Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_LOWER_ROOM",
+    "marcador": "NPC_SHOAL_CAVE_LOW_TIDE_LOWER_ROOM_SHOAL_SALT",
+    "como": ""
+   },
+   {
+    "local": "Shoal Cave (Stairs Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM",
+    "marcador": "NPC_SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM_SHOAL_SALT",
+    "como": ""
+   }
+  ],
+  "img": "shoal_salt"
+ },
+ "ITEM_SHOAL_SHELL": {
+  "nome": "Shoal Shell",
+  "descricao": "A seashell found deep inside the SHOAL CAVE.",
+  "onde": [
+   {
+    "local": "Shoal Cave (Inner Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+    "marcador": "NPC_SHOAL_CAVE_LOW_TIDE_INNER_ROOM_SHOAL_SHELL",
+    "como": ""
+   },
+   {
+    "local": "Shoal Cave (Inner Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+    "marcador": "NPC_SHOAL_CAVE_LOW_TIDE_INNER_ROOM_SHOAL_SHELL_2",
+    "como": ""
+   },
+   {
+    "local": "Shoal Cave (Inner Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+    "marcador": "NPC_SHOAL_CAVE_LOW_TIDE_INNER_ROOM_SHOAL_SHELL_3",
+    "como": ""
+   },
+   {
+    "local": "Shoal Cave (Inner Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+    "marcador": "NPC_SHOAL_CAVE_LOW_TIDE_INNER_ROOM_SHOAL_SHELL_4",
+    "como": ""
+   }
+  ],
+  "img": "shoal_shell"
+ },
+ "ITEM_SILK_SCARF": {
+  "nome": "Silk Scarf",
+  "descricao": "A hold item that raises the power of NORMAL-type moves.",
+  "onde": [
+   {
+    "local": "Dewford Town (House 2)",
+    "mapa": "MAP_DEWFORD_TOWN_HOUSE2",
+    "marcador": "NPC_DEWFORD_TOWN_HOUSE2_SILK_SCARF",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "silk_scarf"
+ },
+ "ITEM_SILVER_POWDER": {
+  "nome": "Silverpowder",
+  "descricao": "A hold item that raises the power of BUG-type moves.",
+  "onde": [],
+  "img": "silver_powder"
+ },
+ "ITEM_SITRUS_BERRY": {
+  "nome": "Sitrus Berry",
+  "descricao": "A hold item that restores 30 HP in battle.",
+  "onde": [
+   {
+    "local": "Route 118",
+    "mapa": "MAP_ROUTE118",
+    "marcador": "BERRY_TREE_31",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 118",
+    "mapa": "MAP_ROUTE118",
+    "marcador": "BERRY_TREE_33",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "BERRY_TREE_85",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "BERRY_TREE_88",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Linoone",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_LINOONE",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "sitrus_berry"
+ },
+ "ITEM_SMOKE_BALL": {
+  "nome": "Smoke Ball",
+  "descricao": "A hold item that can be used to flee from a wild POKéMON.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House End)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_END",
+    "marcador": "NPC_ROUTE110_TRICK_HOUSE_END_SMOKE_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Koffing",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_KOFFING",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "smoke_ball"
+ },
+ "ITEM_SODA_POP": {
+  "nome": "Soda Pop",
+  "descricao": "A fizzy soda drink that restores HP by 60 points.",
+  "onde": [
+   {
+    "local": "Route 109 (Seashore House)",
+    "mapa": "MAP_ROUTE109_SEASHORE_HOUSE",
+    "marcador": "NPC_ROUTE109_SEASHORE_HOUSE_SODA_POP",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Lilycove City (Department Store Rooftop)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_ROOFTOP",
+    "marcador": null,
+    "como": "à venda na máquina de bebidas"
+   }
+  ],
+  "img": "soda_pop"
+ },
+ "ITEM_SOFT_SAND": {
+  "nome": "Soft Sand",
+  "descricao": "A hold item that raises the power of GROUND-type moves.",
+  "onde": [
+   {
+    "local": "Route 109",
+    "mapa": "MAP_ROUTE109",
+    "marcador": "NPC_ROUTE109_SOFT_SAND",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Trapinch",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_TRAPINCH",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "soft_sand"
+ },
+ "ITEM_SOOTHE_BELL": {
+  "nome": "Soothe Bell",
+  "descricao": "A hold item that calms spirits and fosters friendship.",
+  "onde": [
+   {
+    "local": "Slateport City (Pokémon Fan Club)",
+    "mapa": "MAP_SLATEPORT_CITY_POKEMON_FAN_CLUB",
+    "marcador": "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_SOOTHE_BELL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "soothe_bell"
+ },
+ "ITEM_SOOT_SACK": {
+  "nome": "Soot Sack",
+  "descricao": "A sack used to gather and hold volcanic ash.",
+  "onde": [
+   {
+    "local": "Route 113 (Glass Workshop)",
+    "mapa": "MAP_ROUTE113_GLASS_WORKSHOP",
+    "marcador": "NPC_ROUTE113_GLASS_WORKSHOP_SOOT_SACK",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "soot_sack"
+ },
+ "ITEM_SPELL_TAG": {
+  "nome": "Spell Tag",
+  "descricao": "A hold item that raises the power of GHOST-type moves.",
+  "onde": [
+   {
+    "local": "Shuppet",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SHUPPET",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Duskull",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_DUSKULL",
+    "como": "segurado, 5% dos selvagens"
+   },
+   {
+    "local": "Dusclops",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_DUSCLOPS",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "spell_tag"
+ },
+ "ITEM_SPELON_BERRY": {
+  "nome": "Spelon Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow SPELON.",
+  "onde": [
+   {
+    "local": "Route 123 (Berry Master's House)",
+    "mapa": "MAP_ROUTE123_BERRY_MASTERS_HOUSE",
+    "marcador": "NPC_ROUTE123_BERRY_MASTERS_HOUSE_SPELON_BERRY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "spelon_berry"
+ },
+ "ITEM_SS_TICKET": {
+  "nome": "S.S. Ticket",
+  "descricao": "The ticket required for sailing on a ferry.",
+  "onde": [
+   {
+    "local": "Littleroot Town (Brendan's House 1F)",
+    "mapa": "MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F",
+    "marcador": "NPC_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F_SS_TICKET",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "ss_ticket"
+ },
+ "ITEM_STARDUST": {
+  "nome": "Stardust",
+  "descricao": "Beautiful red sand. Can be sold at a high price.",
+  "onde": [
+   {
+    "local": "Route 106",
+    "mapa": "MAP_ROUTE106",
+    "marcador": "FLAG_HIDDEN_ITEM_2E",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "FLAG_ITEM_ROUTE111_2",
+    "como": ""
+   },
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "FLAG_HIDDEN_ITEM_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 126 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE126",
+    "marcador": "FLAG_HIDDEN_ITEM_10",
+    "como": "escondido"
+   },
+   {
+    "local": "Staryu",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_STARYU",
+    "como": "segurado, 50% dos selvagens"
+   }
+  ],
+  "img": "stardust"
+ },
+ "ITEM_STAR_PIECE": {
+  "nome": "Star Piece",
+  "descricao": "A red gem shard. It would sell for a very high price.",
+  "onde": [
+   {
+    "local": "Route 133",
+    "mapa": "MAP_ROUTE133",
+    "marcador": "FLAG_ITEM_ROUTE133_2",
+    "como": ""
+   },
+   {
+    "local": "Route 127 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE127",
+    "marcador": "FLAG_HIDDEN_ITEM_15",
+    "como": "escondido"
+   },
+   {
+    "local": "Staryu",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_STARYU",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "star_piece"
+ },
+ "ITEM_STORAGE_KEY": {
+  "nome": "Storage Key",
+  "descricao": "The key to the storage inside the ABANDONED SHIP.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Captain's Office)",
+    "mapa": "MAP_ABANDONED_SHIP_CAPTAINS_OFFICE",
+    "marcador": "FLAG_ITEM_ABANDONED_SHIP_CAPTAINS_OFFICE_STORAGE_KEY",
+    "como": ""
+   }
+  ],
+  "img": "storage_key"
+ },
+ "ITEM_SUN_STONE": {
+  "nome": "Sun Stone",
+  "descricao": "Makes certain species of POKéMON evolve.",
+  "onde": [
+   {
+    "local": "Mossdeep City (Space Center 1F)",
+    "mapa": "MAP_MOSSDEEP_CITY_SPACE_CENTER_1F",
+    "marcador": "NPC_MOSSDEEP_CITY_SPACE_CENTER_1F_SUN_STONE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Solrock",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SOLROCK",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "sun_stone"
+ },
+ "ITEM_SUPER_POTION": {
+  "nome": "Super Potion",
+  "descricao": "Restores the HP of a POKéMON by 50 points.",
+  "onde": [
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "FLAG_HIDDEN_ITEM_2C",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 115",
+    "mapa": "MAP_ROUTE115",
+    "marcador": "FLAG_ITEM_ROUTE115_1",
+    "como": ""
+   },
+   {
+    "local": "Route 116",
+    "mapa": "MAP_ROUTE116",
+    "marcador": "FLAG_HIDDEN_ITEM_2D",
+    "como": "escondido"
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fortree City (Mart)",
+    "mapa": "MAP_FORTREE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavaridge Town (Mart)",
+    "mapa": "MAP_LAVARIDGE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mauville City (Mart)",
+    "mapa": "MAP_MAUVILLE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City (Mart)",
+    "mapa": "MAP_SLATEPORT_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Verdanturf Town (Mart)",
+    "mapa": "MAP_VERDANTURF_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "super_potion"
+ },
+ "ITEM_SUPER_REPEL": {
+  "nome": "Super Repel",
+  "descricao": "Repels weak wild POKéMON for 200 steps.",
+  "onde": [
+   {
+    "local": "Mt. Pyre (3F)",
+    "mapa": "MAP_MT_PYRE_3F",
+    "marcador": "FLAG_ITEM_MT_PYRE_3F_1",
+    "como": ""
+   },
+   {
+    "local": "Route 113",
+    "mapa": "MAP_ROUTE113",
+    "marcador": "FLAG_ITEM_ROUTE113_2",
+    "como": ""
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "FLAG_ITEM_ROUTE119_1",
+    "como": ""
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "FLAG_HIDDEN_ITEM_7",
+    "como": "escondido"
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fortree City (Mart)",
+    "mapa": "MAP_FORTREE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavaridge Town (Mart)",
+    "mapa": "MAP_LAVARIDGE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "super_repel"
+ },
+ "ITEM_SUPER_ROD": {
+  "nome": "Super Rod",
+  "descricao": "The best fishing rod for catching wild POKéMON.",
+  "onde": [
+   {
+    "local": "Mossdeep City (House 3)",
+    "mapa": "MAP_MOSSDEEP_CITY_HOUSE3",
+    "marcador": "NPC_MOSSDEEP_CITY_HOUSE3_SUPER_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "super_rod"
+ },
+ "ITEM_THUNDER_STONE": {
+  "nome": "Thunderstone",
+  "descricao": "Makes certain species of POKéMON evolve.",
+  "onde": [
+   {
+    "local": "New Mauville (Inside)",
+    "mapa": "MAP_NEW_MAUVILLE_INSIDE",
+    "marcador": "FLAG_ITEM_NEW_MAUVILLE_INSIDE_3",
+    "como": ""
+   },
+   {
+    "local": "Route 124 (Diving Treasure Hunter's House)",
+    "mapa": "MAP_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE",
+    "marcador": "NPC_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE_THUNDER_STONE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "thunder_stone"
+ },
+ "ITEM_TIMER_BALL": {
+  "nome": "Timer Ball",
+  "descricao": "More effective as more turns are taken in battle.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House End)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_END",
+    "marcador": "NPC_ROUTE110_TRICK_HOUSE_END_TIMER_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "timer_ball"
+ },
+ "ITEM_TINY_MUSHROOM": {
+  "nome": "Tinymushroom",
+  "descricao": "A plain, ordinary mushroom. Can be sold cheaply.",
+  "onde": [
+   {
+    "local": "Petalburg Woods",
+    "mapa": "MAP_PETALBURG_WOODS",
+    "marcador": "FLAG_HIDDEN_ITEM_3B",
+    "como": "escondido"
+   },
+   {
+    "local": "Petalburg Woods",
+    "mapa": "MAP_PETALBURG_WOODS",
+    "marcador": "FLAG_HIDDEN_ITEM_3C",
+    "como": "escondido"
+   }
+  ],
+  "img": "tiny_mushroom"
+ },
+ "ITEM_TM_AERIAL_ACE": {
+  "nome": "TM40 Aerial Ace",
+  "descricao": "An extremely fast attack that can't be avoided.",
+  "onde": [
+   {
+    "local": "Fortree City (Gym)",
+    "mapa": "MAP_FORTREE_CITY_GYM",
+    "marcador": "NPC_FORTREE_CITY_GYM_TM_AERIAL_ACE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_aerial_ace"
+ },
+ "ITEM_TM_ATTRACT": {
+  "nome": "TM45 Attract",
+  "descricao": "Makes it tough to attack a foe of the opposite gender.",
+  "onde": [
+   {
+    "local": "Verdanturf Town (Contest Lobby)",
+    "mapa": "MAP_VERDANTURF_TOWN_CONTEST_LOBBY",
+    "marcador": "NPC_VERDANTURF_TOWN_CONTEST_LOBBY_TM_ATTRACT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_attract"
+ },
+ "ITEM_TM_BLIZZARD": {
+  "nome": "TM14 Blizzard",
+  "descricao": "A vicious snow-and-wind attack that may freeze the foe.",
+  "onde": [
+   {
+    "local": "Lilycove City (Department Store 4F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_blizzard"
+ },
+ "ITEM_TM_BRICK_BREAK": {
+  "nome": "TM31 Brick Break",
+  "descricao": "Destroys barriers like LIGHT SCREEN and causes damage.",
+  "onde": [
+   {
+    "local": "Sootopolis City (House 1)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_HOUSE1",
+    "marcador": "NPC_SOOTOPOLIS_CITY_HOUSE1_TM_BRICK_BREAK",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_brick_break"
+ },
+ "ITEM_TM_BULK_UP": {
+  "nome": "TM08 Bulk Up",
+  "descricao": "Bulks up the body to boost both ATTACK & DEFENSE.",
+  "onde": [
+   {
+    "local": "Dewford Town (Gym)",
+    "mapa": "MAP_DEWFORD_TOWN_GYM",
+    "marcador": "NPC_DEWFORD_TOWN_GYM_TM_BULK_UP",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_bulk_up"
+ },
+ "ITEM_TM_BULLET_SEED": {
+  "nome": "TM09 Bullet Seed",
+  "descricao": "Shoots 2 to 5 seeds in a row to strike the foe.",
+  "onde": [
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "NPC_ROUTE104_TM_BULLET_SEED",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_bullet_seed"
+ },
+ "ITEM_TM_CALM_MIND": {
+  "nome": "TM04 Calm Mind",
+  "descricao": "Raises SP. ATK and SP. DEF by focusing the mind.",
+  "onde": [
+   {
+    "local": "Mossdeep City (Gym)",
+    "mapa": "MAP_MOSSDEEP_CITY_GYM",
+    "marcador": "NPC_MOSSDEEP_CITY_GYM_TM_CALM_MIND",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_calm_mind"
+ },
+ "ITEM_TM_DIG": {
+  "nome": "TM28 Dig",
+  "descricao": "Digs underground the 1st turn, then strikes next turn.",
+  "onde": [
+   {
+    "local": "Route 114 (Fossil Maniac's House)",
+    "mapa": "MAP_ROUTE114_FOSSIL_MANIACS_HOUSE",
+    "marcador": "NPC_ROUTE114_FOSSIL_MANIACS_HOUSE_TM_DIG",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_dig"
+ },
+ "ITEM_TM_DOUBLE_TEAM": {
+  "nome": "TM32 Double Team",
+  "descricao": "Creates illusory copies to enhance elusiveness.",
+  "onde": [
+   {
+    "local": "Mauville City (Game Corner)",
+    "mapa": "MAP_MAUVILLE_CITY_GAME_CORNER",
+    "marcador": "NPC_MAUVILLE_CITY_GAME_CORNER_TM_DOUBLE_TEAM",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 113",
+    "mapa": "MAP_ROUTE113",
+    "marcador": "FLAG_HIDDEN_ITEM_1E",
+    "como": "escondido"
+   }
+  ],
+  "img": "tm_double_team"
+ },
+ "ITEM_TM_DRAGON_CLAW": {
+  "nome": "TM02 Dragon Claw",
+  "descricao": "Hooks and slashes the foe with long, sharp claws.",
+  "onde": [
+   {
+    "local": "Meteor Falls (B1F 2R)",
+    "mapa": "MAP_METEOR_FALLS_B1F_2R",
+    "marcador": "FLAG_ITEM_METEOR_FALLS_B1F_2R_1",
+    "como": ""
+   }
+  ],
+  "img": "tm_dragon_claw"
+ },
+ "ITEM_TM_EARTHQUAKE": {
+  "nome": "TM26 Earthquake",
+  "descricao": "Causes a quake that has no effect on flying foes.",
+  "onde": [
+   {
+    "local": "Seafloor Cavern (Room 9)",
+    "mapa": "MAP_SEAFLOOR_CAVERN_ROOM9",
+    "marcador": "FLAG_ITEM_SEAFLOOR_CAVERN_ROOM_9_1",
+    "como": ""
+   }
+  ],
+  "img": "tm_earthquake"
+ },
+ "ITEM_TM_FACADE": {
+  "nome": "TM42 Facade",
+  "descricao": "Raises ATTACK when poisoned, burned, or paralyzed.",
+  "onde": [
+   {
+    "local": "Petalburg City (Gym)",
+    "mapa": "MAP_PETALBURG_CITY_GYM",
+    "marcador": "NPC_PETALBURG_CITY_GYM_TM_FACADE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_facade"
+ },
+ "ITEM_TM_FIRE_BLAST": {
+  "nome": "TM38 Fire Blast",
+  "descricao": "A powerful fire attack that may burn the foe.",
+  "onde": [
+   {
+    "local": "Lilycove City (Department Store 4F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_fire_blast"
+ },
+ "ITEM_TM_FLAMETHROWER": {
+  "nome": "TM35 Flamethrower",
+  "descricao": "Looses a stream of fire that may burn the foe.",
+  "onde": [
+   {
+    "local": "Mauville City (Game Corner)",
+    "mapa": "MAP_MAUVILLE_CITY_GAME_CORNER",
+    "marcador": "NPC_MAUVILLE_CITY_GAME_CORNER_TM_FLAMETHROWER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_flamethrower"
+ },
+ "ITEM_TM_FOCUS_PUNCH": {
+  "nome": "TM01 Focus Punch",
+  "descricao": "Powerful, but makes the user flinch if hit by the foe.",
+  "onde": [
+   {
+    "local": "Route 115",
+    "mapa": "MAP_ROUTE115",
+    "marcador": "FLAG_ITEM_ROUTE115_2",
+    "como": ""
+   }
+  ],
+  "img": "tm_focus_punch"
+ },
+ "ITEM_TM_FRUSTRATION": {
+  "nome": "TM21 Frustration",
+  "descricao": "The less the user likes you, the more powerful this move.",
+  "onde": [
+   {
+    "local": "Pacifidlog Town (House 2)",
+    "mapa": "MAP_PACIFIDLOG_TOWN_HOUSE2",
+    "marcador": "NPC_PACIFIDLOG_TOWN_HOUSE2_TM_FRUSTRATION",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_frustration"
+ },
+ "ITEM_TM_GIGA_DRAIN": {
+  "nome": "TM19 Giga Drain",
+  "descricao": "Recovers half the HP of the damage  this move inflicts.",
+  "onde": [
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "NPC_ROUTE123_TM_GIGA_DRAIN",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_giga_drain"
+ },
+ "ITEM_TM_HAIL": {
+  "nome": "TM07 Hail",
+  "descricao": "Summons a hailstorm that hurts all types except ICE.",
+  "onde": [
+   {
+    "local": "Shoal Cave (Ice Room, maré baixa)",
+    "mapa": "MAP_SHOAL_CAVE_LOW_TIDE_ICE_ROOM",
+    "marcador": "FLAG_ITEM_SHOAL_CAVE_LOW_TIDE_ICE_ROOM_1",
+    "como": ""
+   }
+  ],
+  "img": "tm_hail"
+ },
+ "ITEM_TM_HIDDEN_POWER": {
+  "nome": "TM10 Hidden Power",
+  "descricao": "The attack power varies among different POKéMON.",
+  "onde": [
+   {
+    "local": "Fortree City (House 2)",
+    "mapa": "MAP_FORTREE_CITY_HOUSE2",
+    "marcador": "NPC_FORTREE_CITY_HOUSE2_TM_HIDDEN_POWER",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Slateport City",
+    "mapa": "MAP_SLATEPORT_CITY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_hidden_power"
+ },
+ "ITEM_TM_HYPER_BEAM": {
+  "nome": "TM15 Hyper Beam",
+  "descricao": "Powerful, but needs recharging the next turn.",
+  "onde": [
+   {
+    "local": "Lilycove City (Department Store 4F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_hyper_beam"
+ },
+ "ITEM_TM_ICE_BEAM": {
+  "nome": "TM13 Ice Beam",
+  "descricao": "Fires an icy cold beam that may freeze the foe.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Room B1F)",
+    "mapa": "MAP_ABANDONED_SHIP_ROOM_B1F",
+    "marcador": "FLAG_ITEM_ABANDONED_SHIP_ROOMS_B1F_TM_ICE_BEAM",
+    "como": ""
+   },
+   {
+    "local": "Mauville City (Game Corner)",
+    "mapa": "MAP_MAUVILLE_CITY_GAME_CORNER",
+    "marcador": "NPC_MAUVILLE_CITY_GAME_CORNER_TM_ICE_BEAM",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_ice_beam"
+ },
+ "ITEM_TM_IRON_TAIL": {
+  "nome": "TM23 Iron Tail",
+  "descricao": "Slams the foe with a hard tail. It may lower DEFENSE.",
+  "onde": [
+   {
+    "local": "Meteor Falls (1F 1R)",
+    "mapa": "MAP_METEOR_FALLS_1F_1R",
+    "marcador": "FLAG_ITEM_METEOR_FALLS_1F_1R_1",
+    "como": ""
+   }
+  ],
+  "img": "tm_iron_tail"
+ },
+ "ITEM_TM_LIGHT_SCREEN": {
+  "nome": "TM16 Light Screen",
+  "descricao": "Creates a wall of light that lowers SP. ATK damage.",
+  "onde": [
+   {
+    "local": "Lilycove City (Department Store 4F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_light_screen"
+ },
+ "ITEM_TM_OVERHEAT": {
+  "nome": "TM50 Overheat",
+  "descricao": "Enables full-power attack, but sharply lowers SP. ATK.",
+  "onde": [
+   {
+    "local": "Lavaridge Town (Gym 1F)",
+    "mapa": "MAP_LAVARIDGE_TOWN_GYM_1F",
+    "marcador": "NPC_LAVARIDGE_TOWN_GYM_1F_TM_OVERHEAT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_overheat"
+ },
+ "ITEM_TM_PROTECT": {
+  "nome": "TM17 Protect",
+  "descricao": "Negates all damage, but may fail if used in succession.",
+  "onde": [
+   {
+    "local": "Lilycove City (Department Store 4F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_protect"
+ },
+ "ITEM_TM_PSYCHIC": {
+  "nome": "TM29 Psychic",
+  "descricao": "A powerful psychic attack that may lower SP. DEF.",
+  "onde": [
+   {
+    "local": "Mauville City (Game Corner)",
+    "mapa": "MAP_MAUVILLE_CITY_GAME_CORNER",
+    "marcador": "NPC_MAUVILLE_CITY_GAME_CORNER_TM_PSYCHIC",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Victory Road (B1F)",
+    "mapa": "MAP_VICTORY_ROAD_B1F",
+    "marcador": "FLAG_ITEM_VICTORY_ROAD_B1F_1",
+    "como": ""
+   }
+  ],
+  "img": "tm_psychic"
+ },
+ "ITEM_TM_RAIN_DANCE": {
+  "nome": "TM18 Rain Dance",
+  "descricao": "Raises the power of WATER-type moves for 5 turns.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Hidden Floor Rooms)",
+    "mapa": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+    "marcador": "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_1_TM_RAIN_DANCE",
+    "como": ""
+   }
+  ],
+  "img": "tm_rain_dance"
+ },
+ "ITEM_TM_REFLECT": {
+  "nome": "TM33 Reflect",
+  "descricao": "Creates a wall of light that weakens physical attacks.",
+  "onde": [
+   {
+    "local": "Lilycove City (Department Store 4F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_reflect"
+ },
+ "ITEM_TM_REST": {
+  "nome": "TM44 Rest",
+  "descricao": "The user sleeps for 2 turns to restore health and status.",
+  "onde": [
+   {
+    "local": "Lilycove City (House 2)",
+    "mapa": "MAP_LILYCOVE_CITY_HOUSE2",
+    "marcador": "NPC_LILYCOVE_CITY_HOUSE2_TM_REST",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_rest"
+ },
+ "ITEM_TM_RETURN": {
+  "nome": "TM27 Return",
+  "descricao": "The more the user likes you, the more powerful this move.",
+  "onde": [
+   {
+    "local": "Fallarbor Town (House 1)",
+    "mapa": "MAP_FALLARBOR_TOWN_HOUSE1",
+    "marcador": "NPC_FALLARBOR_TOWN_HOUSE1_TM_RETURN",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Pacifidlog Town (House 2)",
+    "mapa": "MAP_PACIFIDLOG_TOWN_HOUSE2",
+    "marcador": "NPC_PACIFIDLOG_TOWN_HOUSE2_TM_RETURN",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_return"
+ },
+ "ITEM_TM_ROAR": {
+  "nome": "TM05 Roar",
+  "descricao": "A savage roar that makes the foe flee  to end the battle.",
+  "onde": [
+   {
+    "local": "Route 114",
+    "mapa": "MAP_ROUTE114",
+    "marcador": "NPC_ROUTE114_TM_ROAR",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_roar"
+ },
+ "ITEM_TM_ROCK_TOMB": {
+  "nome": "TM39 Rock Tomb",
+  "descricao": "Stops the foe from moving with rocks. May lower SPEED.",
+  "onde": [
+   {
+    "local": "Rustboro City (Gym)",
+    "mapa": "MAP_RUSTBORO_CITY_GYM",
+    "marcador": "NPC_RUSTBORO_CITY_GYM_TM_ROCK_TOMB",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_rock_tomb"
+ },
+ "ITEM_TM_SAFEGUARD": {
+  "nome": "TM20 Safeguard",
+  "descricao": "Prevents status abnormality with a mystical power.",
+  "onde": [
+   {
+    "local": "Lilycove City (Department Store 4F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_safeguard"
+ },
+ "ITEM_TM_SANDSTORM": {
+  "nome": "TM37 Sandstorm",
+  "descricao": "Causes a sandstorm that hits the foe over several turns.",
+  "onde": [
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "FLAG_ITEM_ROUTE111_1",
+    "como": ""
+   }
+  ],
+  "img": "tm_sandstorm"
+ },
+ "ITEM_TM_SECRET_POWER": {
+  "nome": "TM43 Secret Power",
+  "descricao": "Adds an effect to attack depending on the location.",
+  "onde": [
+   {
+    "local": "Route 111",
+    "mapa": "MAP_ROUTE111",
+    "marcador": "NPC_ROUTE111_TM_SECRET_POWER",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Slateport City",
+    "mapa": "MAP_SLATEPORT_CITY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_secret_power"
+ },
+ "ITEM_TM_SHADOW_BALL": {
+  "nome": "TM30 Shadow Ball",
+  "descricao": "Hurls a dark lump at the foe. It may lower SP. DEF.",
+  "onde": [
+   {
+    "local": "Mt. Pyre (6F)",
+    "mapa": "MAP_MT_PYRE_6F",
+    "marcador": "FLAG_ITEM_MT_PYRE_6F_1",
+    "como": ""
+   }
+  ],
+  "img": "tm_shadow_ball"
+ },
+ "ITEM_TM_SHOCK_WAVE": {
+  "nome": "TM34 Shock Wave",
+  "descricao": "Zaps the foe with a jolt of electricity that never misses.",
+  "onde": [
+   {
+    "local": "Mauville City (Gym)",
+    "mapa": "MAP_MAUVILLE_CITY_GYM",
+    "marcador": "NPC_MAUVILLE_CITY_GYM_TM_SHOCK_WAVE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_shock_wave"
+ },
+ "ITEM_TM_SKILL_SWAP": {
+  "nome": "TM48 Skill Swap",
+  "descricao": "Switches abilities with the foe on the turn this is used.",
+  "onde": [
+   {
+    "local": "Mt. Pyre (Exterior)",
+    "mapa": "MAP_MT_PYRE_EXTERIOR",
+    "marcador": "FLAG_ITEM_MT_PYRE_EXTERIOR_2",
+    "como": ""
+   }
+  ],
+  "img": "tm_skill_swap"
+ },
+ "ITEM_TM_SLUDGE_BOMB": {
+  "nome": "TM36 Sludge Bomb",
+  "descricao": "Hurls sludge at the foe. It may poison the foe.",
+  "onde": [
+   {
+    "local": "Dewford Town (Hall)",
+    "mapa": "MAP_DEWFORD_TOWN_HALL",
+    "marcador": "NPC_DEWFORD_TOWN_HALL_TM_SLUDGE_BOMB",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_sludge_bomb"
+ },
+ "ITEM_TM_SNATCH": {
+  "nome": "TM49 Snatch",
+  "descricao": "Steals the effects of the move the foe is trying to use.",
+  "onde": [
+   {
+    "local": "S.S. Tidal",
+    "mapa": "MAP_SS_TIDAL_ROOMS",
+    "marcador": "NPC_SS_TIDAL_ROOMS_TM_SNATCH",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_snatch"
+ },
+ "ITEM_TM_SOLAR_BEAM": {
+  "nome": "TM22 Solarbeam",
+  "descricao": "Absorbs sunlight in the 1st turn, then attacks next turn.",
+  "onde": [
+   {
+    "local": "Safari Zone (Northwest)",
+    "mapa": "MAP_SAFARI_ZONE_NORTHWEST",
+    "marcador": "FLAG_ITEM_SAFARI_ZONE_NORTHWEST_1",
+    "como": ""
+   }
+  ],
+  "img": "tm_solar_beam"
+ },
+ "ITEM_TM_STEEL_WING": {
+  "nome": "TM47 Steel Wing",
+  "descricao": "Spreads hard-edged wings and slams into the foe.",
+  "onde": [
+   {
+    "local": "Granite Cave (Steven's Room)",
+    "mapa": "MAP_GRANITE_CAVE_STEVENS_ROOM",
+    "marcador": "NPC_GRANITE_CAVE_STEVENS_ROOM_TM_STEEL_WING",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_steel_wing"
+ },
+ "ITEM_TM_SUNNY_DAY": {
+  "nome": "TM11 Sunny Day",
+  "descricao": "Raises the power of FIRE-type moves for 5 turns.",
+  "onde": [
+   {
+    "local": "Scorched Slab",
+    "mapa": "MAP_SCORCHED_SLAB",
+    "marcador": "FLAG_ITEM_SCORCHED_SLAB_1",
+    "como": ""
+   }
+  ],
+  "img": "tm_sunny_day"
+ },
+ "ITEM_TM_TAUNT": {
+  "nome": "TM12 Taunt",
+  "descricao": "Enrages the foe so it can only use attack moves.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House End)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_END",
+    "marcador": "NPC_ROUTE110_TRICK_HOUSE_END_TM_TAUNT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_taunt"
+ },
+ "ITEM_TM_THIEF": {
+  "nome": "TM46 Thief",
+  "descricao": "While attacking, it may steal the foe's held item.",
+  "onde": [
+   {
+    "local": "Slateport City (Oceanic Museum 1F)",
+    "mapa": "MAP_SLATEPORT_CITY_OCEANIC_MUSEUM_1F",
+    "marcador": "NPC_SLATEPORT_CITY_OCEANIC_MUSEUM_1F_TM_THIEF",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_thief"
+ },
+ "ITEM_TM_THUNDER": {
+  "nome": "TM25 Thunder",
+  "descricao": "Strikes the foe with a thunderbolt. It may paralyze.",
+  "onde": [
+   {
+    "local": "Lilycove City (Department Store 4F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_thunder"
+ },
+ "ITEM_TM_THUNDERBOLT": {
+  "nome": "TM24 Thunderbolt",
+  "descricao": "A powerful electric attack that may cause paralysis.",
+  "onde": [
+   {
+    "local": "Mauville City",
+    "mapa": "MAP_MAUVILLE_CITY",
+    "marcador": "NPC_MAUVILLE_CITY_TM_THUNDERBOLT",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Mauville City (Game Corner)",
+    "mapa": "MAP_MAUVILLE_CITY_GAME_CORNER",
+    "marcador": "NPC_MAUVILLE_CITY_GAME_CORNER_TM_THUNDERBOLT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_thunderbolt"
+ },
+ "ITEM_TM_TORMENT": {
+  "nome": "TM41 Torment",
+  "descricao": "Prevents the foe from using the same move in a row.",
+  "onde": [
+   {
+    "local": "Slateport City (Contest Hall)",
+    "mapa": "MAP_SLATEPORT_CITY_CONTEST_HALL",
+    "marcador": "NPC_SLATEPORT_CITY_CONTEST_HALL_TM_TORMENT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_torment"
+ },
+ "ITEM_TM_TOXIC": {
+  "nome": "TM06 Toxic",
+  "descricao": "Poisons the foe with a toxin that gradually worsens.",
+  "onde": [
+   {
+    "local": "Fiery Path",
+    "mapa": "MAP_FIERY_PATH",
+    "marcador": "FLAG_ITEM_FIERY_PATH_1",
+    "como": ""
+   }
+  ],
+  "img": "tm_toxic"
+ },
+ "ITEM_TM_WATER_PULSE": {
+  "nome": "TM03 Water Pulse",
+  "descricao": "Generates an ultrasonic wave that may confuse.",
+  "onde": [
+   {
+    "local": "Sootopolis City (Gym 1F)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_GYM_1F",
+    "marcador": "NPC_SOOTOPOLIS_CITY_GYM_1F_TM_WATER_PULSE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_water_pulse"
+ },
+ "ITEM_TROPIC_MAIL": {
+  "nome": "Tropic Mail",
+  "descricao": "A BELLOSSOM-print MAIL to be held by a POKéMON.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House Puzzle 7)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE7",
+    "marcador": "FLAG_ITEM_TRICK_HOUSE_PUZZLE_7_TROPIC_MAIL",
+    "como": ""
+   }
+  ],
+  "img": "tropic_mail"
+ },
+ "ITEM_TWISTED_SPOON": {
+  "nome": "Twistedspoon",
+  "descricao": "A hold item that boosts PSYCHIC-type moves.",
+  "onde": [
+   {
+    "local": "Abra",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_ABRA",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "twisted_spoon"
+ },
+ "ITEM_ULTRA_BALL": {
+  "nome": "Ultra Ball",
+  "descricao": "A better BALL with a higher catch rate than a GREAT BALL.",
+  "onde": [
+   {
+    "local": "Mt. Pyre (2F)",
+    "mapa": "MAP_MT_PYRE_2F",
+    "marcador": "FLAG_ITEM_MT_PYRE_2F_1",
+    "como": ""
+   },
+   {
+    "local": "Mt. Pyre (Exterior)",
+    "mapa": "MAP_MT_PYRE_EXTERIOR",
+    "marcador": "FLAG_HIDDEN_ITEM_1D",
+    "como": "escondido"
+   },
+   {
+    "local": "New Mauville (Inside)",
+    "mapa": "MAP_NEW_MAUVILLE_INSIDE",
+    "marcador": "FLAG_ITEM_NEW_MAUVILLE_INSIDE_1",
+    "como": ""
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "FLAG_HIDDEN_ITEM_6",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 123",
+    "mapa": "MAP_ROUTE123",
+    "marcador": "FLAG_ITEM_ROUTE123_3",
+    "como": ""
+   },
+   {
+    "local": "Route 126 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE126",
+    "marcador": "FLAG_HIDDEN_ITEM_F",
+    "como": "escondido"
+   },
+   {
+    "local": "Victory Road (1F)",
+    "mapa": "MAP_VICTORY_ROAD_1F",
+    "marcador": "FLAG_HIDDEN_ITEM_51",
+    "como": "escondido"
+   },
+   {
+    "local": "Ever Grande City (Pokémon League)",
+    "mapa": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fortree City (Mart)",
+    "mapa": "MAP_FORTREE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mossdeep City (Mart)",
+    "mapa": "MAP_MOSSDEEP_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Sootopolis City (Mart)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "ultra_ball"
+ },
+ "ITEM_WAILMER_PAIL": {
+  "nome": "Wailmer Pail",
+  "descricao": "A tool used for watering BERRIES and plants.",
+  "onde": [
+   {
+    "local": "Route 104 (Pretty Petal Flower Shop)",
+    "mapa": "MAP_ROUTE104_PRETTY_PETAL_FLOWER_SHOP",
+    "marcador": "NPC_ROUTE104_PRETTY_PETAL_FLOWER_SHOP_WAILMER_PAIL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "wailmer_pail"
+ },
+ "ITEM_WATER_STONE": {
+  "nome": "Water Stone",
+  "descricao": "Makes certain species of POKéMON evolve.",
+  "onde": [
+   {
+    "local": "Abandoned Ship (Hidden Floor Rooms)",
+    "mapa": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+    "marcador": "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_3_WATER_STONE",
+    "como": ""
+   },
+   {
+    "local": "Route 124 (Diving Treasure Hunter's House)",
+    "mapa": "MAP_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE",
+    "marcador": "NPC_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE_WATER_STONE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "water_stone"
+ },
+ "ITEM_WATMEL_BERRY": {
+  "nome": "Watmel Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow WATMEL.",
+  "onde": [
+   {
+    "local": "Route 123 (Berry Master's House)",
+    "mapa": "MAP_ROUTE123_BERRY_MASTERS_HOUSE",
+    "marcador": "NPC_ROUTE123_BERRY_MASTERS_HOUSE_WATMEL_BERRY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "watmel_berry"
+ },
+ "ITEM_WAVE_MAIL": {
+  "nome": "Wave Mail",
+  "descricao": "A WAILMER-print MAIL to be held by a POKéMON.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House Puzzle 2)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE2",
+    "marcador": "FLAG_ITEM_TRICK_HOUSE_PUZZLE_2_WAVE_MAIL",
+    "como": ""
+   },
+   {
+    "local": "Lilycove City (Department Store 2F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "wave_mail"
+ },
+ "ITEM_WEPEAR_BERRY": {
+  "nome": "Wepear Berry",
+  "descricao": "{POKEBLOCK} ingredient. Plant in loamy soil to grow WEPEAR.",
+  "onde": [
+   {
+    "local": "Route 117",
+    "mapa": "MAP_ROUTE117",
+    "marcador": "BERRY_TREE_29",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 117",
+    "mapa": "MAP_ROUTE117",
+    "marcador": "BERRY_TREE_28",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 117",
+    "mapa": "MAP_ROUTE117",
+    "marcador": "BERRY_TREE_27",
+    "como": "pé de berry"
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "BERRY_TREE_46",
+    "como": "pé de berry"
+   }
+  ],
+  "img": "wepear_berry"
+ },
+ "ITEM_WHITE_FLUTE": {
+  "nome": "White Flute",
+  "descricao": "A glass flute that lures wild POKéMON.",
+  "onde": [
+   {
+    "local": "Route 113 (Glass Workshop)",
+    "mapa": "MAP_ROUTE113_GLASS_WORKSHOP",
+    "marcador": "NPC_ROUTE113_GLASS_WORKSHOP_WHITE_FLUTE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "white_flute"
+ },
+ "ITEM_WHITE_HERB": {
+  "nome": "White Herb",
+  "descricao": "A hold item that restores any lowered stat.",
+  "onde": [
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "NPC_ROUTE104_WHITE_HERB",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "white_herb"
+ },
+ "ITEM_WOOD_MAIL": {
+  "nome": "Wood Mail",
+  "descricao": "A SLAKOTH-print MAIL to be held by a POKéMON.",
+  "onde": [
+   {
+    "local": "Route 110 (Trick House Puzzle 3)",
+    "mapa": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE3",
+    "marcador": "FLAG_ITEM_TRICK_HOUSE_PUZZLE_3_WOOD_MAIL",
+    "como": ""
+   },
+   {
+    "local": "Fortree City (Mart)",
+    "mapa": "MAP_FORTREE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "wood_mail"
+ },
+ "ITEM_X_ACCURACY": {
+  "nome": "X Accuracy",
+  "descricao": "Raises accuracy of attack moves during one battle.",
+  "onde": [
+   {
+    "local": "Route 104",
+    "mapa": "MAP_ROUTE104",
+    "marcador": "FLAG_ITEM_ROUTE104_3",
+    "como": ""
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mauville City (Mart)",
+    "mapa": "MAP_MAUVILLE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_accuracy"
+ },
+ "ITEM_X_ATTACK": {
+  "nome": "X Attack",
+  "descricao": "Raises the stat ATTACK during one battle.",
+  "onde": [
+   {
+    "local": "Petalburg Woods",
+    "mapa": "MAP_PETALBURG_WOODS",
+    "marcador": "FLAG_ITEM_PETALBURG_WOODS_1",
+    "como": ""
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mauville City (Mart)",
+    "mapa": "MAP_MAUVILLE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mossdeep City (Mart)",
+    "mapa": "MAP_MOSSDEEP_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Sootopolis City (Mart)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_attack"
+ },
+ "ITEM_X_DEFEND": {
+  "nome": "X Defend",
+  "descricao": "Raises the stat DEFENSE during one battle.",
+  "onde": [
+   {
+    "local": "Rustboro City",
+    "mapa": "MAP_RUSTBORO_CITY",
+    "marcador": "FLAG_ITEM_RUSTBORO_CITY_X_DEFEND",
+    "como": ""
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mauville City (Mart)",
+    "mapa": "MAP_MAUVILLE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mossdeep City (Mart)",
+    "mapa": "MAP_MOSSDEEP_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Sootopolis City (Mart)",
+    "mapa": "MAP_SOOTOPOLIS_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_defend"
+ },
+ "ITEM_X_SPECIAL": {
+  "nome": "X Special",
+  "descricao": "Raises the stat SP. ATK during one battle.",
+  "onde": [
+   {
+    "local": "Route 116",
+    "mapa": "MAP_ROUTE116",
+    "marcador": "FLAG_ITEM_ROUTE116_1",
+    "como": ""
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Verdanturf Town (Mart)",
+    "mapa": "MAP_VERDANTURF_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_special"
+ },
+ "ITEM_X_SPEED": {
+  "nome": "X Speed",
+  "descricao": "Raises the stat SPEED during one battle.",
+  "onde": [
+   {
+    "local": "Mauville City",
+    "mapa": "MAP_MAUVILLE_CITY",
+    "marcador": "FLAG_ITEM_MAUVILLE_CITY_X_SPEED",
+    "como": ""
+   },
+   {
+    "local": "Fallarbor Town (Mart)",
+    "mapa": "MAP_FALLARBOR_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavaridge Town (Mart)",
+    "mapa": "MAP_LAVARIDGE_TOWN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mauville City (Mart)",
+    "mapa": "MAP_MAUVILLE_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Petalburg City (Mart)",
+    "mapa": "MAP_PETALBURG_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Rustboro City (Mart)",
+    "mapa": "MAP_RUSTBORO_CITY_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_speed"
+ },
+ "ITEM_YELLOW_FLUTE": {
+  "nome": "Yellow Flute",
+  "descricao": "A glass flute that snaps POKéMON out of confusion.",
+  "onde": [
+   {
+    "local": "Route 113 (Glass Workshop)",
+    "mapa": "MAP_ROUTE113_GLASS_WORKSHOP",
+    "marcador": "NPC_ROUTE113_GLASS_WORKSHOP_YELLOW_FLUTE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "yellow_flute"
+ },
+ "ITEM_YELLOW_SCARF": {
+  "nome": "Yellow Scarf",
+  "descricao": "A hold item that raises TOUGH in CONTESTS.",
+  "onde": [
+   {
+    "local": "Slateport City (Pokémon Fan Club)",
+    "mapa": "MAP_SLATEPORT_CITY_POKEMON_FAN_CLUB",
+    "marcador": "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_YELLOW_SCARF",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "yellow_scarf"
+ },
+ "ITEM_YELLOW_SHARD": {
+  "nome": "Yellow Shard",
+  "descricao": "A shard from an ancient item. Can be sold cheaply.",
+  "onde": [
+   {
+    "local": "Route 124",
+    "mapa": "MAP_ROUTE124",
+    "marcador": "FLAG_ITEM_ROUTE124_1",
+    "como": ""
+   },
+   {
+    "local": "Route 126 (debaixo d'água)",
+    "mapa": "MAP_UNDERWATER_ROUTE126",
+    "marcador": "FLAG_HIDDEN_ITEM_12",
+    "como": "escondido"
+   },
+   {
+    "local": "Chinchou",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_CHINCHOU",
+    "como": "segurado, 5% dos selvagens"
+   }
+  ],
+  "img": "yellow_shard"
+ },
+ "ITEM_ZINC": {
+  "nome": "Zinc",
+  "descricao": "Raises the stat SP. DEF of one POKéMON.",
+  "onde": [
+   {
+    "local": "Mt. Pyre (Summit)",
+    "mapa": "MAP_MT_PYRE_SUMMIT",
+    "marcador": "FLAG_HIDDEN_ITEM_4F",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 119",
+    "mapa": "MAP_ROUTE119",
+    "marcador": "FLAG_ITEM_ROUTE119_2",
+    "como": ""
+   },
+   {
+    "local": "Route 120",
+    "mapa": "MAP_ROUTE120",
+    "marcador": "FLAG_HIDDEN_ITEM_46",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 127",
+    "mapa": "MAP_ROUTE127",
+    "marcador": "FLAG_ITEM_ROUTE127_1",
+    "como": ""
+   },
+   {
+    "local": "Lilycove City (Department Store 3F)",
+    "mapa": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Slateport City",
+    "mapa": "MAP_SLATEPORT_CITY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "zinc"
+ },
+ "SORTEIO": {
+  "nome": "Item sorteado",
+  "descricao": "O jogo sorteia o que você ganha.",
+  "img": "sorteio",
+  "onde": []
+ }
+}

@@ -1,6 +1,6 @@
 """Gera dados/<jogo> a partir da decompilação. Pode ser rodado de novo a qualquer momento.
 
-Uso: python extrair.py emerald | firered | leafgreen
+Uso: python extrair.py emerald | firered | leafgreen | ruby | sapphire
 """
 import importlib
 import json
@@ -472,7 +472,8 @@ def main():
     for sp in fixos:
         versoes[sp].add(J.VERSAO)
 
-    arquivos = {m: f"{mapas[m]['name'].lower()}.png" for m in usados}
+    proprios = getattr(J, "IMAGEM_PROPRIA", ())  # mapas desenhados à parte quando as versões dividem a pasta
+    arquivos = {m: f"{mapas[m]['name'].lower()}{'_' + JOGO if m in proprios else ''}.png" for m in usados}
     desenhar_ja = {m: a for m, a in arquivos.items() if JOGO == J.IMAGENS and not SO_DADOS or not (IMG / "mapas" / a).exists()}
     visoes = {c["id"]: Image.new("RGBA", (c["largura"] * 4, c["altura"] * 4)) for c in cenas if "visao" in c}
     with ProcessPoolExecutor(4) as ex:

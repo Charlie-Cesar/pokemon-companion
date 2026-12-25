@@ -1,6 +1,6 @@
 """Confere os dados gerados: contagens contra a decompilação e valores contra a PokéAPI (segunda fonte).
 
-Uso: python scripts/verificar.py emerald|firered|leafgreen [--sem-api]
+Uso: python scripts/verificar.py emerald|firered|leafgreen|ruby|sapphire [--sem-api]
 """
 import json
 import re
@@ -13,7 +13,7 @@ from comum import BASE, DADOS, FONTE, J, JOGO, gravar
 
 CACHE = FONTE / "pokeapi"
 E, IMG = DADOS / JOGO, DADOS / J.IMAGENS / "img"
-DEX, GRUPO = J.REGIAO.lower(), {"emerald": "emerald"}.get(JOGO, "firered-leafgreen")  # nomes na PokéAPI
+DEX, GRUPO = J.REGIAO.lower(), {"emerald": "emerald", "ruby": "ruby-sapphire", "sapphire": "ruby-sapphire"}.get(JOGO, "firered-leafgreen")  # nomes na PokéAPI
 ler = lambda n: json.loads((E / n).read_text(encoding="utf8"))
 mapas, pokemon, golpes, itens, notas = (ler(f"{n}.json") for n in ("mapas", "pokemon", "golpes", "itens", "notas"))
 parentes, pokemon = {p["id"] for p in pokemon["parentes"]}, pokemon["lista"]
@@ -62,7 +62,7 @@ for e in json.loads((BASE / "src/data/wild_encounters.json").read_text(encoding=
 porId = {p["id"]: p for p in pokemon}
 VAGAS = {"land_mons": 1, "water_mons": 1, "rock_smash_mons": 1, "fishing_mons": 3}
 ids_mapas = {m["id"] for m in mapas["mapas"]}
-arvores = set(re.findall(r"setberrytree (\w+)", (BASE / "data/scripts/new_game.inc").read_text(encoding="utf8"))) if JOGO == "emerald" else set()
+arvores = set(re.findall(r"setberrytree (\w+)", (BASE / "data/scripts/new_game.inc").read_text(encoding="utf8"))) if J.REGIAO == "Hoenn" else set()
 fichas = lambda x: x.get("item") == "ITEM_NONE"  # fichas do Game Corner, que não são um item
 todos = [k for m in mapas["mapas"] for k in m["marcadores"]]
 conferir(len({k["id"] for k in todos}) == len(todos), "marcador com id repetido")
@@ -88,7 +88,7 @@ for m in mapas["mapas"]:
     conferir(sum(r["chance"] for r in normais) == sum(VAGAS[t] for t in VAGAS if t in e) * 100, f"{m['id']}: as chances não somam 100% por método")
     conferir({r["especie"] for r in normais} == {x["species"] for t in VAGAS if t in e for x in e[t]["mons"]}, f"{m['id']}: espécies")
     conferir({r["especie"] for r in m["encontros"]} <= set(porId), f"{m['id']}: Pokémon sem página")
-fora_do_app = {mid: b for mid, b in bruto.items() if mid not in ids_mapas}
+fora_do_app = {mid: b for mid, b in bruto.items() if mid not in ids_mapas and not getattr(J, "SO_NA_OUTRA", re.compile("^$")).search(mid)}
 perdidos = [(mid, o["script"]) for mid, b in fora_do_app.items() for o in b.get("object_events", []) if o.get("script") in bolas]
 perdidos += [(mid, x["item"]) for mid, b in fora_do_app.items() for x in b.get("bg_events", []) if x["type"] == "hidden_item" and not fichas(x)]
 conferir(not perdidos, f"itens em mapas que ficaram de fora: {perdidos}")
@@ -96,11 +96,11 @@ sobra = {m for m in set(enc) - ids_mapas if "UNUSED" not in m}
 conferir(not sobra, f"encontros em mapas que ficaram de fora: {sorted(sobra)}")
 
 # ---------------- 2. páginas completas e imagens
-NENHUMA = {"SPECIES_JIRACHI"} if JOGO == "emerald" else {"SPECIES_MEW"}  # não existe em nenhuma das versões do grupo
+NENHUMA = {"SPECIES_JIRACHI"} if J.REGIAO == "Hoenn" else {"SPECIES_MEW"}  # não existe em nenhuma das versões do grupo
 for p in pokemon:
     n = p["id"]
     conferir(bool(p["golpes"]["nivel"] and p["habilidades"] and p["tipos"]), f"{n}: página incompleta")
-    conferir(bool(p["locais"] or p["anterior"] or p["fixos"] or p.get("trazer") or notas["pokemon"].get(n, {}).get("passos") or len(p["familia"]) > 1 or n in NENHUMA), f"{n}: sem forma de obter")
+    conferir(bool(p["locais"] or p["anterior"] or p["fixos"] or p.get("trazer") or notas["pokemon"].get(n, {}).get("passos") or len(p["familia"]) > 1 or n in NENHUMA or p["fase"] == "fora" and not J.MOSTRAR_FORA), f"{n}: sem forma de obter")
     for f in (f"pokemon/{p['img']}_normal.png", f"pokemon/{p['img']}_shiny.png", f"icones/{p['img']}.png"):
         conferir((IMG / f).exists(), f"{n}: falta {f}")
     conferir(all(x in porId or x in parentes for x in p["familia"]), f"{n}: família com Pokémon sem nome")
@@ -122,9 +122,9 @@ for m in mapas["mapas"]:
 if "--sem-api" not in sys.argv:
     def baixar(p):
         n = p["nacional"]
-        return p, api(f"pokemon/{'deoxys-' + FORMA if n == 386 else n}"), api(f"pokemon-species/{n}"), api(f"pokemon/{n}/encounters")
+        return p, api(f"pokemon/{'deoxys-' + FORMA if n == 386 and FORMA != 'normal' else n}"), api(f"pokemon-species/{n}"), api(f"pokemon/{n}/encounters")
 
-    FORMA = {"emerald": "speed", "firered": "attack", "leafgreen": "defense"}[JOGO]
+    FORMA = {"emerald": "speed", "firered": "attack", "leafgreen": "defense", "ruby": "normal", "sapphire": "normal"}[JOGO]
     ORDEM = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix"]
 
     def antigo(lista, chave):
@@ -235,8 +235,8 @@ if "--sem-api" not in sys.argv:
 EXPLICADAS = {
     "Kyogre: taxa de captura 5 x 3": "Gen III é 5 (Serebii confirma)", "Groudon: taxa de captura 5 x 3": "Gen III é 5, como Kyogre",
     "Rayquaza: taxa de captura 3 x 45": "Gen III é 3 (Serebii confirma)", "MOVE_LUSTER_PURGE: poder 70 x 95": "valor da Gen III",
-    "MOVE_SPIT_UP": "poder variável", "MOVE_CURSE": "tipo ??? nos dois", "nº 251": "Celebi do disco bônus japonês, não está no jogo",
-    **({f"nº {n}:": "tabela de evento da Altering Cave, nunca distribuída neste jogo" for n in (179, 190, 204, 213, 216, 228, 234, 235)} if JOGO != "emerald" else {}), "Jirachi: a PokéAPI mostra": "disco bônus, não está no jogo"}
+    "MOVE_SPIT_UP": "poder variável", "MOVE_CURSE": "tipo ??? nos dois", "nº 385": "Jirachi do disco bônus, não está no jogo", "nº 251": "Celebi do disco bônus japonês, não está no jogo",
+    **({f"nº {n}:": "tabela de evento da Altering Cave, nunca distribuída neste jogo" for n in (179, 190, 204, 213, 216, 228, 234, 235)} if J.REGIAO == "Kanto" else {}), "Jirachi: a PokéAPI mostra": "disco bônus, não está no jogo"}
 explicadas = [f for f in falhas if any(f.startswith(k) for k in EXPLICADAS)]
 falhas = [f for f in falhas if f not in explicadas]
 print(f"{feitas} conferências, {len(falhas)} diferenças sem explicação, {len(explicadas)} explicadas")

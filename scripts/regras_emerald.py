@@ -35,7 +35,7 @@ def filtrar(mid, curto, alvo):
 
 
 def iniciais(por):
-    bolsa = next(o for o in mapas["MAP_ROUTE101"]["object_events"] if "BirchsBag" in o["script"])
+    bolsa = next(o for o in mapas["MAP_ROUTE101"]["object_events"] if "BIRCHS_BAG" in o["graphics_id"])
     for sp in re.findall(r"SPECIES_\w+", re.search(r"sStarterMon\[STARTER_MON_COUNT\] =\s*\{(.*?)\};", ler("src/starter_choose.c"), re.S).group(1)):
         por("MAP_ROUTE101", f"NPC_ROUTE101_{sp[8:]}", "fixo", bolsa["x"], bolsa["y"], especie=sp, forma="Inicial", nivel=5)
 

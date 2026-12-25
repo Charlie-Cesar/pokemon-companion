@@ -55,13 +55,13 @@
     "id": "ruby",
     "nome": "Pokémon Ruby",
     "capa": "ruby.webp",
-    "pronto": false
+    "pronto": true
    },
    {
     "id": "sapphire",
     "nome": "Pokémon Sapphire",
     "capa": "sapphire.webp",
-    "pronto": false
+    "pronto": true
    },
    {
     "id": "emerald",

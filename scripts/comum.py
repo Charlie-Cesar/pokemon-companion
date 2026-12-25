@@ -13,7 +13,7 @@ RUBY = FONTE / "pokeruby"
 DADOS = RAIZ / "dados"
 
 # o jogo vem do nome dado na linha de comando; os processos auxiliares recebem pelo ambiente
-JOGOS = {"emerald": "jogo_emerald", "firered": "jogo_frlg", "leafgreen": "jogo_frlg"}
+JOGOS = {"emerald": "jogo_emerald", "firered": "jogo_frlg", "leafgreen": "jogo_frlg", "ruby": "jogo_rs", "sapphire": "jogo_rs"}
 JOGO = next((a for a in sys.argv[1:] if a in JOGOS), os.environ.get("COMPANION_JOGO", "emerald"))
 os.environ["COMPANION_JOGO"] = JOGO
 J = importlib.import_module(JOGOS[JOGO])
