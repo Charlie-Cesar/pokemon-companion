@@ -54,13 +54,13 @@ function comoObter(jogo, p) {
   }
   for (const [chave, l] of Map.groupBy(p.fixos, (f) => `${f.forma} ${f.mapa}`)) {
     const f = l[0];
-    const nota = jogo.notas.marcadores[f.marcador]?.replace(/ ?Se você derrotar, ele não volta.*$/, ""); // já está no aviso do topo
+    const nota = jogo.notas.marcadores[f.marcador]?.replace(/ ?(Se você derrotar, ele não volta|Encontro único: ele some).*$/, ""); // já está no aviso do topo
     passos.push(h("li", {}, h("b", {}, `${f.forma}. `), FIXO[f.forma](f, l.length), nota && !chave.startsWith("Troca") ? ` ${nota}` : "", " ", selo(f.fase), " ", f.mapa ? botaoMapa(jogo, f.mapa, f.marcador) : null));
   }
   if (campanha.length) {
     const melhor = campanha[0];
     const cedo = campanha.reduce((a, b) => (b.min < a.min ? b : a));
-    passos.push(h("li", {}, h("b", {}, "Captura. "), `O melhor lugar é ${melhor.local}: ${melhor.metodo}, ${pct(melhor.chance)} de chance, ${niveis(melhor)}. `, melhor.posGame ? selo("posgame") : null,
+    passos.push(h("li", {}, h("b", {}, "Captura. "), `O melhor lugar é ${melhor.local}: ${melhor.metodo}, ${pct(melhor.chance)} de chance${melhor.quando ? ` (${melhor.quando})` : ""}, ${niveis(melhor)}. `, melhor.posGame ? selo("posgame") : null,
       cedo.min < melhor.min ? ` Em nível mais baixo: ${cedo.local} (${cedo.metodo}, ${pct(cedo.chance)}, ${niveis(cedo)}).` : ""));
   }
   if (ant) {
@@ -78,7 +78,7 @@ function comoObter(jogo, p) {
   const melhor = campanha[0];
   const linhas = p.locais.map((l) => h("tr", { class: l === melhor ? "melhor" : null },
     h("td", {}, l.local, l === melhor ? h("span", { class: "selo" }, "Melhor lugar") : null, l.posGame ? selo("posgame") : null),
-    h("td", {}, l.metodo), h("td", { class: "n" }, pct(l.chance)), h("td", { class: "n" }, niveis(l)), h("td", {}, botaoMapa(jogo, l.mapa, p.id))));
+    h("td", {}, l.metodo, l.quando ? h("small", { class: "quando" }, l.quando) : null), h("td", { class: "n" }, pct(l.chance)), h("td", { class: "n" }, niveis(l)), h("td", {}, botaoMapa(jogo, l.mapa, p.id))));
   const tabela = (ls) => h("div", { class: "rolavel" }, h("table", {},
     h("thead", {}, h("tr", {}, ["Local", "Método", "Chance", "Nível", ""].map((t) => h("th", {}, t)))), h("tbody", {}, ls)));
   return quadro(`Como obter no ${jogo.versao}`, h("ul", { class: "passos" }, passos),

@@ -1,0 +1,2252 @@
+{
+ "MOVE_ABSORB": {
+  "nome": "Absorb",
+  "tipo": "GRASS",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "Steals 1/2 of the damage inflicted."
+ },
+ "MOVE_ACID": {
+  "nome": "Acid",
+  "tipo": "POISON",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "An attack that may lower DEFENSE."
+ },
+ "MOVE_ACID_ARMOR": {
+  "nome": "Acid Armor",
+  "tipo": "POISON",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Sharply raises the user's DEFENSE."
+ },
+ "MOVE_AEROBLAST": {
+  "nome": "Aeroblast",
+  "tipo": "FLYING",
+  "poder": 100,
+  "precisao": 95,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Has a high critical hit ratio."
+ },
+ "MOVE_AGILITY": {
+  "nome": "Agility",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Sharply increases the user's SPEED."
+ },
+ "MOVE_AMNESIA": {
+  "nome": "Amnesia",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Sharply raises the user's SPCL.DEF."
+ },
+ "MOVE_ANCIENTPOWER": {
+  "nome": "Ancientpower",
+  "tipo": "ROCK",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "An attack that may raise all stats."
+ },
+ "MOVE_ATTRACT": {
+  "nome": "Attract",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "Makes the opposite gender infatuated."
+ },
+ "MOVE_AURORA_BEAM": {
+  "nome": "Aurora Beam",
+  "tipo": "ICE",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "An attack that may lower ATTACK."
+ },
+ "MOVE_BARRAGE": {
+  "nome": "Barrage",
+  "tipo": "NORMAL",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Throws orbs to hit 2-5 times."
+ },
+ "MOVE_BARRIER": {
+  "nome": "Barrier",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Sharply increases user's DEFENSE."
+ },
+ "MOVE_BATON_PASS": {
+  "nome": "Baton Pass",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Switches while keeping effects."
+ },
+ "MOVE_BEAT_UP": {
+  "nome": "Beat Up",
+  "tipo": "DARK",
+  "poder": 10,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Party Pokémon join in the attack."
+ },
+ "MOVE_BELLY_DRUM": {
+  "nome": "Belly Drum",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Reduces own HP to maximize ATTACK."
+ },
+ "MOVE_BIDE": {
+  "nome": "Bide",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Waits 2-3 turns & hits back double."
+ },
+ "MOVE_BIND": {
+  "nome": "Bind",
+  "tipo": "NORMAL",
+  "poder": 15,
+  "precisao": 75,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Binds the target for 2-5 turns."
+ },
+ "MOVE_BITE": {
+  "nome": "Bite",
+  "tipo": "DARK",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Especial",
+  "descricao": "An attack that may cause flinching."
+ },
+ "MOVE_BLIZZARD": {
+  "nome": "Blizzard",
+  "tipo": "ICE",
+  "poder": 120,
+  "precisao": 70,
+  "pp": 5,
+  "categoria": "Especial",
+  "descricao": "An attack that may freeze the foe."
+ },
+ "MOVE_BODY_SLAM": {
+  "nome": "Body Slam",
+  "tipo": "NORMAL",
+  "poder": 85,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "An attack that may cause paralysis."
+ },
+ "MOVE_BONEMERANG": {
+  "nome": "Bonemerang",
+  "tipo": "GROUND",
+  "poder": 50,
+  "precisao": 90,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "An attack that strikes twice."
+ },
+ "MOVE_BONE_CLUB": {
+  "nome": "Bone Club",
+  "tipo": "GROUND",
+  "poder": 65,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "An attack that may cause flinching."
+ },
+ "MOVE_BONE_RUSH": {
+  "nome": "Bone Rush",
+  "tipo": "GROUND",
+  "poder": 25,
+  "precisao": 80,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "An attack that hits 2-5 times."
+ },
+ "MOVE_BUBBLE": {
+  "nome": "Bubble",
+  "tipo": "WATER",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Especial",
+  "descricao": "An attack that may reduce SPEED."
+ },
+ "MOVE_BUBBLEBEAM": {
+  "nome": "Bubblebeam",
+  "tipo": "WATER",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "An attack that may lower SPEED."
+ },
+ "MOVE_CHARM": {
+  "nome": "Charm",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Sharply lowers the foe's ATTACK."
+ },
+ "MOVE_CLAMP": {
+  "nome": "Clamp",
+  "tipo": "WATER",
+  "poder": 35,
+  "precisao": 75,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Traps the foe for 2-5 turns."
+ },
+ "MOVE_COMET_PUNCH": {
+  "nome": "Comet Punch",
+  "tipo": "NORMAL",
+  "poder": 18,
+  "precisao": 85,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Repeatedly punches 2-5 times."
+ },
+ "MOVE_CONFUSE_RAY": {
+  "nome": "Confuse Ray",
+  "tipo": "GHOST",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "A move that causes confusion."
+ },
+ "MOVE_CONFUSION": {
+  "nome": "Confusion",
+  "tipo": "PSYCHIC",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Especial",
+  "descricao": "An attack that may cause confusion."
+ },
+ "MOVE_CONSTRICT": {
+  "nome": "Constrict",
+  "tipo": "NORMAL",
+  "poder": 10,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "An attack that may lower SPEED."
+ },
+ "MOVE_CONVERSION": {
+  "nome": "Conversion",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Change user's type to a move's type."
+ },
+ "MOVE_CONVERSION2": {
+  "nome": "Conversion2",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "The user's type is made resistant."
+ },
+ "MOVE_COTTON_SPORE": {
+  "nome": "Cotton Spore",
+  "tipo": "GRASS",
+  "poder": 0,
+  "precisao": 85,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Sharply reduces the foe's SPEED."
+ },
+ "MOVE_COUNTER": {
+  "nome": "Counter",
+  "tipo": "FIGHTING",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Returns a physical blow double."
+ },
+ "MOVE_CRABHAMMER": {
+  "nome": "Crabhammer",
+  "tipo": "WATER",
+  "poder": 90,
+  "precisao": 85,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Has a high critical hit ratio."
+ },
+ "MOVE_CROSS_CHOP": {
+  "nome": "Cross Chop",
+  "tipo": "FIGHTING",
+  "poder": 100,
+  "precisao": 80,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Has a high critical hit ratio."
+ },
+ "MOVE_CRUNCH": {
+  "nome": "Crunch",
+  "tipo": "DARK",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "An attack that may lower SPCL.DEF."
+ },
+ "MOVE_CURSE": {
+  "nome": "Curse",
+  "tipo": "CURSE",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Works differently for ghost-types."
+ },
+ "MOVE_CUT": {
+  "nome": "Cut",
+  "tipo": "NORMAL",
+  "poder": 50,
+  "precisao": 95,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "Cuts using claws, scythes, etc."
+ },
+ "MOVE_DEFENSE_CURL": {
+  "nome": "Defense Curl",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Heightens the user's DEFENSE."
+ },
+ "MOVE_DESTINY_BOND": {
+  "nome": "Destiny Bond",
+  "tipo": "GHOST",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "The foe faints if the user does."
+ },
+ "MOVE_DETECT": {
+  "nome": "Detect",
+  "tipo": "FIGHTING",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Evades attack that turn. It may fail."
+ },
+ "MOVE_DIG": {
+  "nome": "Dig",
+  "tipo": "GROUND",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "1st turn: Burrow 2nd turn: Attack"
+ },
+ "MOVE_DISABLE": {
+  "nome": "Disable",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 55,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Disables the foe's most recent move."
+ },
+ "MOVE_DIZZY_PUNCH": {
+  "nome": "Dizzy Punch",
+  "tipo": "NORMAL",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "An attack that may cause confusion."
+ },
+ "MOVE_DOUBLESLAP": {
+  "nome": "Doubleslap",
+  "tipo": "NORMAL",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Repeatedly slaps 2-5 times."
+ },
+ "MOVE_DOUBLE_EDGE": {
+  "nome": "Double-Edge",
+  "tipo": "NORMAL",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "A tackle that also hurts the user."
+ },
+ "MOVE_DOUBLE_KICK": {
+  "nome": "Double Kick",
+  "tipo": "FIGHTING",
+  "poder": 30,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "A double kicking attack."
+ },
+ "MOVE_DOUBLE_TEAM": {
+  "nome": "Double Team",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "Heightens evasiveness."
+ },
+ "MOVE_DRAGONBREATH": {
+  "nome": "Dragonbreath",
+  "tipo": "DRAGON",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "A strong breath attack."
+ },
+ "MOVE_DRAGON_RAGE": {
+  "nome": "Dragon Rage",
+  "tipo": "DRAGON",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Always inflicts 40HP damage."
+ },
+ "MOVE_DREAM_EATER": {
+  "nome": "Dream Eater",
+  "tipo": "PSYCHIC",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "Steals HP from a sleeping victim."
+ },
+ "MOVE_DRILL_PECK": {
+  "nome": "Drill Peck",
+  "tipo": "FLYING",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "A strong, spinning-peck attack."
+ },
+ "MOVE_DYNAMICPUNCH": {
+  "nome": "Dynamicpunch",
+  "tipo": "FIGHTING",
+  "poder": 100,
+  "precisao": 50,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "An attack that always confuses."
+ },
+ "MOVE_EARTHQUAKE": {
+  "nome": "Earthquake",
+  "tipo": "GROUND",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Tough but useless vs. flying foes."
+ },
+ "MOVE_EGG_BOMB": {
+  "nome": "Egg Bomb",
+  "tipo": "NORMAL",
+  "poder": 100,
+  "precisao": 75,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Eggs are hurled at the foe."
+ },
+ "MOVE_EMBER": {
+  "nome": "Ember",
+  "tipo": "FIRE",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Especial",
+  "descricao": "An attack that may inflict a burn."
+ },
+ "MOVE_ENCORE": {
+  "nome": "Encore",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Makes the foe repeat 2-6 times."
+ },
+ "MOVE_ENDURE": {
+  "nome": "Endure",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Always leaves at least 1HP."
+ },
+ "MOVE_EXPLOSION": {
+  "nome": "Explosion",
+  "tipo": "NORMAL",
+  "poder": 250,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Very powerful but makes user faint."
+ },
+ "MOVE_EXTREMESPEED": {
+  "nome": "Extremespeed",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "A powerful firststrike move."
+ },
+ "MOVE_FAINT_ATTACK": {
+  "nome": "Faint Attack",
+  "tipo": "DARK",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "An attack that never misses."
+ },
+ "MOVE_FALSE_SWIPE": {
+  "nome": "False Swipe",
+  "tipo": "NORMAL",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Físico",
+  "descricao": "Leaves the foe with at least 1HP."
+ },
+ "MOVE_FIRE_BLAST": {
+  "nome": "Fire Blast",
+  "tipo": "FIRE",
+  "poder": 120,
+  "precisao": 85,
+  "pp": 5,
+  "categoria": "Especial",
+  "descricao": "An attack that may cause a burn."
+ },
+ "MOVE_FIRE_PUNCH": {
+  "nome": "Fire Punch",
+  "tipo": "FIRE",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "A fiery punch. May cause a burn."
+ },
+ "MOVE_FIRE_SPIN": {
+  "nome": "Fire Spin",
+  "tipo": "FIRE",
+  "poder": 15,
+  "precisao": 70,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "Traps foe in fire for 2-5 turns."
+ },
+ "MOVE_FISSURE": {
+  "nome": "Fissure",
+  "tipo": "GROUND",
+  "poder": 1,
+  "precisao": 30,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "A ground-type, one-hit KO attack."
+ },
+ "MOVE_FLAIL": {
+  "nome": "Flail",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Stronger if the user's HP is low."
+ },
+ "MOVE_FLAMETHROWER": {
+  "nome": "Flamethrower",
+  "tipo": "FIRE",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "An attack that may inflict a burn."
+ },
+ "MOVE_FLAME_WHEEL": {
+  "nome": "Flame Wheel",
+  "tipo": "FIRE",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Especial",
+  "descricao": "An attack that may cause a burn."
+ },
+ "MOVE_FLASH": {
+  "nome": "Flash",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 70,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Blinds the foe to reduce accuracy."
+ },
+ "MOVE_FLY": {
+  "nome": "Fly",
+  "tipo": "FLYING",
+  "poder": 70,
+  "precisao": 95,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "1st turn: Fly 2nd turn: Attack"
+ },
+ "MOVE_FOCUS_ENERGY": {
+  "nome": "Focus Energy",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Raises the critical hit ratio."
+ },
+ "MOVE_FORESIGHT": {
+  "nome": "Foresight",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Negates accuracy reduction moves."
+ },
+ "MOVE_FRUSTRATION": {
+  "nome": "Frustration",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "An attack based on lack of loyalty."
+ },
+ "MOVE_FURY_ATTACK": {
+  "nome": "Fury Attack",
+  "tipo": "NORMAL",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Jabs the target 2-5 times."
+ },
+ "MOVE_FURY_CUTTER": {
+  "nome": "Fury Cutter",
+  "tipo": "BUG",
+  "poder": 10,
+  "precisao": 95,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Successive hits raise power."
+ },
+ "MOVE_FURY_SWIPES": {
+  "nome": "Fury Swipes",
+  "tipo": "NORMAL",
+  "poder": 18,
+  "precisao": 80,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Quickly scratches 2-5 times."
+ },
+ "MOVE_FUTURE_SIGHT": {
+  "nome": "Future Sight",
+  "tipo": "PSYCHIC",
+  "poder": 80,
+  "precisao": 90,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "An attack that hits on 3rd turn."
+ },
+ "MOVE_GIGA_DRAIN": {
+  "nome": "Giga Drain",
+  "tipo": "GRASS",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Especial",
+  "descricao": "Steals 1/2 of the damage inflicted."
+ },
+ "MOVE_GLARE": {
+  "nome": "Glare",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 75,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "A move that may cause paralysis."
+ },
+ "MOVE_GROWL": {
+  "nome": "Growl",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Reduces the foe's ATTACK."
+ },
+ "MOVE_GROWTH": {
+  "nome": "Growth",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Raises the SPCL. ATK rating."
+ },
+ "MOVE_GUILLOTINE": {
+  "nome": "Guillotine",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 30,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "A one-hit KO, pincer attack."
+ },
+ "MOVE_GUST": {
+  "nome": "Gust",
+  "tipo": "FLYING",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "Whips up a strong gust of wind."
+ },
+ "MOVE_HARDEN": {
+  "nome": "Harden",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Raises the user's DEFENSE."
+ },
+ "MOVE_HAZE": {
+  "nome": "Haze",
+  "tipo": "ICE",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Eliminates all stat changes."
+ },
+ "MOVE_HEADBUTT": {
+  "nome": "Headbutt",
+  "tipo": "NORMAL",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "An attack that may make foe flinch."
+ },
+ "MOVE_HEAL_BELL": {
+  "nome": "Heal Bell",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Eliminates all status problems."
+ },
+ "MOVE_HIDDEN_POWER": {
+  "nome": "Hidden Power",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "The power varies with the Pokémon."
+ },
+ "MOVE_HI_JUMP_KICK": {
+  "nome": "Hi Jump Kick",
+  "tipo": "FIGHTING",
+  "poder": 85,
+  "precisao": 90,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "May miss and hurt the user."
+ },
+ "MOVE_HORN_ATTACK": {
+  "nome": "Horn Attack",
+  "tipo": "NORMAL",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Físico",
+  "descricao": "An attack using a horn to jab."
+ },
+ "MOVE_HORN_DRILL": {
+  "nome": "Horn Drill",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 30,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "A one-hit KO, drill attack."
+ },
+ "MOVE_HYDRO_PUMP": {
+  "nome": "Hydro Pump",
+  "tipo": "WATER",
+  "poder": 120,
+  "precisao": 80,
+  "pp": 5,
+  "categoria": "Especial",
+  "descricao": "A powerful watertype attack."
+ },
+ "MOVE_HYPER_BEAM": {
+  "nome": "Hyper Beam",
+  "tipo": "NORMAL",
+  "poder": 150,
+  "precisao": 90,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "1st turn: Attack 2nd turn: Rest"
+ },
+ "MOVE_HYPER_FANG": {
+  "nome": "Hyper Fang",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 90,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "An attack that may cause flinching."
+ },
+ "MOVE_HYPNOSIS": {
+  "nome": "Hypnosis",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 60,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "May put the foe to sleep."
+ },
+ "MOVE_ICE_BEAM": {
+  "nome": "Ice Beam",
+  "tipo": "ICE",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "An attack that may freeze the foe."
+ },
+ "MOVE_ICE_PUNCH": {
+  "nome": "Ice Punch",
+  "tipo": "ICE",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "An icy punch. May cause freezing."
+ },
+ "MOVE_ICY_WIND": {
+  "nome": "Icy Wind",
+  "tipo": "ICE",
+  "poder": 55,
+  "precisao": 95,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "An icy attack that lowers SPEED."
+ },
+ "MOVE_IRON_TAIL": {
+  "nome": "Iron Tail",
+  "tipo": "STEEL",
+  "poder": 100,
+  "precisao": 75,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "An attack that may reduce DEFENSE."
+ },
+ "MOVE_JUMP_KICK": {
+  "nome": "Jump Kick",
+  "tipo": "FIGHTING",
+  "poder": 70,
+  "precisao": 95,
+  "pp": 25,
+  "categoria": "Físico",
+  "descricao": "May miss, damaging the user."
+ },
+ "MOVE_KARATE_CHOP": {
+  "nome": "Karate Chop",
+  "tipo": "FIGHTING",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Físico",
+  "descricao": "Has a high critical hit ratio."
+ },
+ "MOVE_KINESIS": {
+  "nome": "Kinesis",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 80,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "Reduces the foe's accuracy."
+ },
+ "MOVE_LEECH_LIFE": {
+  "nome": "Leech Life",
+  "tipo": "BUG",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Steals 1/2 of the damage inflicted."
+ },
+ "MOVE_LEECH_SEED": {
+  "nome": "Leech Seed",
+  "tipo": "GRASS",
+  "poder": 0,
+  "precisao": 90,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Steals HP from the foe on every turn."
+ },
+ "MOVE_LEER": {
+  "nome": "Leer",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Reduces the foe's DEFENSE."
+ },
+ "MOVE_LICK": {
+  "nome": "Lick",
+  "tipo": "GHOST",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "An attack that may cause paralysis."
+ },
+ "MOVE_LIGHT_SCREEN": {
+  "nome": "Light Screen",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Ups SPCL.DEF with a wall of light."
+ },
+ "MOVE_LOCK_ON": {
+  "nome": "Lock-On",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Ensures the next attack will hit."
+ },
+ "MOVE_LOVELY_KISS": {
+  "nome": "Lovely Kiss",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 75,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "May cause the foe to fall asleep."
+ },
+ "MOVE_LOW_KICK": {
+  "nome": "Low Kick",
+  "tipo": "FIGHTING",
+  "poder": 50,
+  "precisao": 90,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "An attack that may cause flinching."
+ },
+ "MOVE_MACH_PUNCH": {
+  "nome": "Mach Punch",
+  "tipo": "FIGHTING",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "A fast punch that lands first."
+ },
+ "MOVE_MAGNITUDE": {
+  "nome": "Magnitude",
+  "tipo": "GROUND",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "A ground attack with random power."
+ },
+ "MOVE_MEAN_LOOK": {
+  "nome": "Mean Look",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Prevents fleeing or switching."
+ },
+ "MOVE_MEDITATE": {
+  "nome": "Meditate",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Raises the user's ATTACK."
+ },
+ "MOVE_MEGAHORN": {
+  "nome": "Megahorn",
+  "tipo": "BUG",
+  "poder": 120,
+  "precisao": 85,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "A powerful charge attack."
+ },
+ "MOVE_MEGA_DRAIN": {
+  "nome": "Mega Drain",
+  "tipo": "GRASS",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Steals 1/2 of the damage inflicted."
+ },
+ "MOVE_MEGA_KICK": {
+  "nome": "Mega Kick",
+  "tipo": "NORMAL",
+  "poder": 120,
+  "precisao": 75,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "A powerful kicking attack."
+ },
+ "MOVE_MEGA_PUNCH": {
+  "nome": "Mega Punch",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "A powerful punch thrown very hard."
+ },
+ "MOVE_METAL_CLAW": {
+  "nome": "Metal Claw",
+  "tipo": "STEEL",
+  "poder": 50,
+  "precisao": 95,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "An attack that may up user's ATTACK."
+ },
+ "MOVE_METRONOME": {
+  "nome": "Metronome",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Randomly uses any Pokémon move."
+ },
+ "MOVE_MILK_DRINK": {
+  "nome": "Milk Drink",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Restores HP by 1/2 the max HP."
+ },
+ "MOVE_MIMIC": {
+  "nome": "Mimic",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Copies a move used by the foe."
+ },
+ "MOVE_MIND_READER": {
+  "nome": "Mind Reader",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Ensures the next attack will hit."
+ },
+ "MOVE_MINIMIZE": {
+  "nome": "Minimize",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Heightens evasiveness."
+ },
+ "MOVE_MIRROR_COAT": {
+  "nome": "Mirror Coat",
+  "tipo": "PSYCHIC",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "Counters a SPCL. ATK move double."
+ },
+ "MOVE_MIRROR_MOVE": {
+  "nome": "Mirror Move",
+  "tipo": "FLYING",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Counters with the same move."
+ },
+ "MOVE_MIST": {
+  "nome": "Mist",
+  "tipo": "ICE",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Prevents stat reduction."
+ },
+ "MOVE_MOONLIGHT": {
+  "nome": "Moonlight",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Restores HP (varies by time)."
+ },
+ "MOVE_MORNING_SUN": {
+  "nome": "Morning Sun",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Restores HP (varies by time)."
+ },
+ "MOVE_MUD_SLAP": {
+  "nome": "Mud-Slap",
+  "tipo": "GROUND",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Reduces the foe's accuracy."
+ },
+ "MOVE_NIGHTMARE": {
+  "nome": "Nightmare",
+  "tipo": "GHOST",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "A sleeper loses 1/4 HP every turn."
+ },
+ "MOVE_NIGHT_SHADE": {
+  "nome": "Night Shade",
+  "tipo": "GHOST",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "The user's level equals damage HP."
+ },
+ "MOVE_OCTAZOOKA": {
+  "nome": "Octazooka",
+  "tipo": "WATER",
+  "poder": 65,
+  "precisao": 85,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "An attack that may reduce accuracy."
+ },
+ "MOVE_OUTRAGE": {
+  "nome": "Outrage",
+  "tipo": "DRAGON",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "Works 2-3 turns and confuses user."
+ },
+ "MOVE_PAIN_SPLIT": {
+  "nome": "Pain Split",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Adds user & foe's HPs. Shares total."
+ },
+ "MOVE_PAY_DAY": {
+  "nome": "Pay Day",
+  "tipo": "NORMAL",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Throws coins. Gets them back later."
+ },
+ "MOVE_PECK": {
+  "nome": "Peck",
+  "tipo": "FLYING",
+  "poder": 35,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "Jabs the foe with a beak, etc."
+ },
+ "MOVE_PERISH_SONG": {
+  "nome": "Perish Song",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Both user and foe faint in 3 turns."
+ },
+ "MOVE_PETAL_DANCE": {
+  "nome": "Petal Dance",
+  "tipo": "GRASS",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "Works 2-3 turns and confuses user."
+ },
+ "MOVE_PIN_MISSILE": {
+  "nome": "Pin Missile",
+  "tipo": "BUG",
+  "poder": 14,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Fires pins that strike 2-5 times."
+ },
+ "MOVE_POISONPOWDER": {
+  "nome": "Poisonpowder",
+  "tipo": "POISON",
+  "poder": 0,
+  "precisao": 75,
+  "pp": 35,
+  "categoria": "Status",
+  "descricao": "A move that may poison the foe."
+ },
+ "MOVE_POISON_GAS": {
+  "nome": "Poison Gas",
+  "tipo": "POISON",
+  "poder": 0,
+  "precisao": 55,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "A move that may poison the foe."
+ },
+ "MOVE_POISON_STING": {
+  "nome": "Poison Sting",
+  "tipo": "POISON",
+  "poder": 15,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "An attack that may poison the target."
+ },
+ "MOVE_POUND": {
+  "nome": "Pound",
+  "tipo": "NORMAL",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "Pounds with forelegs or tail."
+ },
+ "MOVE_POWDER_SNOW": {
+  "nome": "Powder Snow",
+  "tipo": "ICE",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Especial",
+  "descricao": "An attack that may cause freezing."
+ },
+ "MOVE_PRESENT": {
+  "nome": "Present",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 90,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "A bomb that may restore HP."
+ },
+ "MOVE_PROTECT": {
+  "nome": "Protect",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Foils attack that turn. It may fail."
+ },
+ "MOVE_PSYBEAM": {
+  "nome": "Psybeam",
+  "tipo": "PSYCHIC",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "An attack that may confuse the foe."
+ },
+ "MOVE_PSYCHIC_M": {
+  "nome": "Psychic",
+  "tipo": "PSYCHIC",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "An attack that may lower SPCL.DEF."
+ },
+ "MOVE_PSYCH_UP": {
+  "nome": "Psych Up",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Copies the foe's stat changes."
+ },
+ "MOVE_PSYWAVE": {
+  "nome": "Psywave",
+  "tipo": "PSYCHIC",
+  "poder": 1,
+  "precisao": 80,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "An attack with variable power."
+ },
+ "MOVE_PURSUIT": {
+  "nome": "Pursuit",
+  "tipo": "DARK",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "Heavily strikes switching Pokémon."
+ },
+ "MOVE_QUICK_ATTACK": {
+  "nome": "Quick Attack",
+  "tipo": "NORMAL",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "Lets the user get in the first hit."
+ },
+ "MOVE_RAGE": {
+  "nome": "Rage",
+  "tipo": "NORMAL",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Raises ATTACK if the user is hit."
+ },
+ "MOVE_RAIN_DANCE": {
+  "nome": "Rain Dance",
+  "tipo": "WATER",
+  "poder": 0,
+  "precisao": 90,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Boosts water-type moves for 5 turns."
+ },
+ "MOVE_RAPID_SPIN": {
+  "nome": "Rapid Spin",
+  "tipo": "NORMAL",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Físico",
+  "descricao": "A high-speed spinning attack."
+ },
+ "MOVE_RAZOR_LEAF": {
+  "nome": "Razor Leaf",
+  "tipo": "GRASS",
+  "poder": 55,
+  "precisao": 95,
+  "pp": 25,
+  "categoria": "Especial",
+  "descricao": "Has a high critical hit ratio."
+ },
+ "MOVE_RAZOR_WIND": {
+  "nome": "Razor Wind",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 75,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "1st turn: Prepare 2nd turn: Attack"
+ },
+ "MOVE_RECOVER": {
+  "nome": "Recover",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Restores HP by 1/2 the max HP."
+ },
+ "MOVE_REFLECT": {
+  "nome": "Reflect",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Raises DEFENSE with a barrier."
+ },
+ "MOVE_REST": {
+  "nome": "Rest",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Sleep for 2 turns to fully recover."
+ },
+ "MOVE_RETURN": {
+  "nome": "Return",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "An attack that is based on loyalty."
+ },
+ "MOVE_REVERSAL": {
+  "nome": "Reversal",
+  "tipo": "FIGHTING",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Stronger if the user's HP is low."
+ },
+ "MOVE_ROAR": {
+  "nome": "Roar",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Scares wild foes to end battle."
+ },
+ "MOVE_ROCK_SLIDE": {
+  "nome": "Rock Slide",
+  "tipo": "ROCK",
+  "poder": 75,
+  "precisao": 90,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "An attack that may cause flinching."
+ },
+ "MOVE_ROCK_SMASH": {
+  "nome": "Rock Smash",
+  "tipo": "FIGHTING",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "An attack that may lower DEFENSE."
+ },
+ "MOVE_ROCK_THROW": {
+  "nome": "Rock Throw",
+  "tipo": "ROCK",
+  "poder": 50,
+  "precisao": 90,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Drops rocks on the enemy."
+ },
+ "MOVE_ROLLING_KICK": {
+  "nome": "Rolling Kick",
+  "tipo": "FIGHTING",
+  "poder": 60,
+  "precisao": 85,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "A fast, spinning kick."
+ },
+ "MOVE_ROLLOUT": {
+  "nome": "Rollout",
+  "tipo": "ROCK",
+  "poder": 30,
+  "precisao": 90,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Attacks 5 turns with rising power."
+ },
+ "MOVE_SACRED_FIRE": {
+  "nome": "Sacred Fire",
+  "tipo": "FIRE",
+  "poder": 100,
+  "precisao": 95,
+  "pp": 5,
+  "categoria": "Especial",
+  "descricao": "An attack that may inflict a burn."
+ },
+ "MOVE_SAFEGUARD": {
+  "nome": "Safeguard",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Status",
+  "descricao": "Prevents all status problems."
+ },
+ "MOVE_SANDSTORM": {
+  "nome": "Sandstorm",
+  "tipo": "ROCK",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Inflicts damage every turn."
+ },
+ "MOVE_SAND_ATTACK": {
+  "nome": "Sand-Attack",
+  "tipo": "GROUND",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "Reduces accuracy by throwing sand."
+ },
+ "MOVE_SCARY_FACE": {
+  "nome": "Scary Face",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 90,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Sharply reduces the foe's SPEED."
+ },
+ "MOVE_SCRATCH": {
+  "nome": "Scratch",
+  "tipo": "NORMAL",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "Scratches with sharp claws."
+ },
+ "MOVE_SCREECH": {
+  "nome": "Screech",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 85,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Sharply reduces the foe's DEFENSE."
+ },
+ "MOVE_SEISMIC_TOSS": {
+  "nome": "Seismic Toss",
+  "tipo": "FIGHTING",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "The user's level equals damage HP."
+ },
+ "MOVE_SELFDESTRUCT": {
+  "nome": "Selfdestruct",
+  "tipo": "NORMAL",
+  "poder": 200,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "Powerful but makes the user faint."
+ },
+ "MOVE_SHADOW_BALL": {
+  "nome": "Shadow Ball",
+  "tipo": "GHOST",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "An attack that may lower SPCL.DEF."
+ },
+ "MOVE_SHARPEN": {
+  "nome": "Sharpen",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "A move that raises the user's ATTACK."
+ },
+ "MOVE_SING": {
+  "nome": "Sing",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 55,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "May cause the foe to fall asleep."
+ },
+ "MOVE_SKETCH": {
+  "nome": "Sketch",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 1,
+  "categoria": "Status",
+  "descricao": "Copies the foe's move permanently."
+ },
+ "MOVE_SKULL_BASH": {
+  "nome": "Skull Bash",
+  "tipo": "NORMAL",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "1st turn: Prepare 2nd turn: Attack"
+ },
+ "MOVE_SKY_ATTACK": {
+  "nome": "Sky Attack",
+  "tipo": "FLYING",
+  "poder": 140,
+  "precisao": 90,
+  "pp": 5,
+  "categoria": "Físico",
+  "descricao": "1st turn: Prepare 2nd turn: Attack"
+ },
+ "MOVE_SLAM": {
+  "nome": "Slam",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 75,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Slams the foe with a tail, vine, etc."
+ },
+ "MOVE_SLASH": {
+  "nome": "Slash",
+  "tipo": "NORMAL",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Has a high critical hit ratio."
+ },
+ "MOVE_SLEEP_POWDER": {
+  "nome": "Sleep Powder",
+  "tipo": "GRASS",
+  "poder": 0,
+  "precisao": 75,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "May cause the foe to fall asleep."
+ },
+ "MOVE_SLEEP_TALK": {
+  "nome": "Sleep Talk",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Randomly attacks while asleep."
+ },
+ "MOVE_SLUDGE": {
+  "nome": "Sludge",
+  "tipo": "POISON",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "An attack that may poison the foe."
+ },
+ "MOVE_SLUDGE_BOMB": {
+  "nome": "Sludge Bomb",
+  "tipo": "POISON",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "An attack that may poison the foe."
+ },
+ "MOVE_SMOG": {
+  "nome": "Smog",
+  "tipo": "POISON",
+  "poder": 20,
+  "precisao": 70,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "An attack that may poison the foe."
+ },
+ "MOVE_SMOKESCREEN": {
+  "nome": "Smokescreen",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Lowers the foe's accuracy."
+ },
+ "MOVE_SNORE": {
+  "nome": "Snore",
+  "tipo": "NORMAL",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "An attack useable only while asleep."
+ },
+ "MOVE_SOFTBOILED": {
+  "nome": "Softboiled",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Restores HP by 1/2 the user's max HP."
+ },
+ "MOVE_SOLARBEAM": {
+  "nome": "Solarbeam",
+  "tipo": "GRASS",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "1st turn: Prepare 2nd turn: Attack"
+ },
+ "MOVE_SONICBOOM": {
+  "nome": "Sonicboom",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 90,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Always inflicts 20HP damage."
+ },
+ "MOVE_SPARK": {
+  "nome": "Spark",
+  "tipo": "ELECTRIC",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "An attack that may cause paralysis."
+ },
+ "MOVE_SPIDER_WEB": {
+  "nome": "Spider Web",
+  "tipo": "BUG",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Prevents fleeing or switching."
+ },
+ "MOVE_SPIKES": {
+  "nome": "Spikes",
+  "tipo": "GROUND",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Hurts foes when they switch out."
+ },
+ "MOVE_SPIKE_CANNON": {
+  "nome": "Spike Cannon",
+  "tipo": "NORMAL",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "Fires spikes to hit 2-5 times."
+ },
+ "MOVE_SPITE": {
+  "nome": "Spite",
+  "tipo": "GHOST",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Cuts the PP of the foe's last move."
+ },
+ "MOVE_SPLASH": {
+  "nome": "Splash",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Has no effect whatsoever."
+ },
+ "MOVE_SPORE": {
+  "nome": "Spore",
+  "tipo": "GRASS",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "A move that induces sleep."
+ },
+ "MOVE_STEEL_WING": {
+  "nome": "Steel Wing",
+  "tipo": "STEEL",
+  "poder": 70,
+  "precisao": 90,
+  "pp": 25,
+  "categoria": "Físico",
+  "descricao": "Stiff wings strike the foe."
+ },
+ "MOVE_STOMP": {
+  "nome": "Stomp",
+  "tipo": "NORMAL",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "An attack that may cause flinching."
+ },
+ "MOVE_STRENGTH": {
+  "nome": "Strength",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Físico",
+  "descricao": "A powerful physical attack."
+ },
+ "MOVE_STRING_SHOT": {
+  "nome": "String Shot",
+  "tipo": "BUG",
+  "poder": 0,
+  "precisao": 95,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "A move that lowers the foe's SPEED."
+ },
+ "MOVE_STUN_SPORE": {
+  "nome": "Stun Spore",
+  "tipo": "GRASS",
+  "poder": 0,
+  "precisao": 75,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "A move that may paralyze the foe."
+ },
+ "MOVE_SUBMISSION": {
+  "nome": "Submission",
+  "tipo": "FIGHTING",
+  "poder": 80,
+  "precisao": 80,
+  "pp": 25,
+  "categoria": "Físico",
+  "descricao": "An attack that also hurts the user."
+ },
+ "MOVE_SUBSTITUTE": {
+  "nome": "Substitute",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "Makes a decoy with 1/4 user's max HP."
+ },
+ "MOVE_SUNNY_DAY": {
+  "nome": "Sunny Day",
+  "tipo": "FIRE",
+  "poder": 0,
+  "precisao": 90,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Boosts fire-type moves for 5 turns."
+ },
+ "MOVE_SUPERSONIC": {
+  "nome": "Supersonic",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 55,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Sound waves that cause confusion."
+ },
+ "MOVE_SUPER_FANG": {
+  "nome": "Super Fang",
+  "tipo": "NORMAL",
+  "poder": 1,
+  "precisao": 90,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Cuts the foe's HP by 1/2."
+ },
+ "MOVE_SURF": {
+  "nome": "Surf",
+  "tipo": "WATER",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "A strong watertype attack."
+ },
+ "MOVE_SWAGGER": {
+  "nome": "Swagger",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 90,
+  "pp": 15,
+  "categoria": "Status",
+  "descricao": "Causes confusion and raises ATTACK."
+ },
+ "MOVE_SWEET_KISS": {
+  "nome": "Sweet Kiss",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 75,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "A move that causes confusion."
+ },
+ "MOVE_SWEET_SCENT": {
+  "nome": "Sweet Scent",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Reduces the foe's evasiveness."
+ },
+ "MOVE_SWIFT": {
+  "nome": "Swift",
+  "tipo": "NORMAL",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "An attack that never misses."
+ },
+ "MOVE_SWORDS_DANCE": {
+  "nome": "Swords Dance",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "A dance that increases ATTACK."
+ },
+ "MOVE_SYNTHESIS": {
+  "nome": "Synthesis",
+  "tipo": "GRASS",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 5,
+  "categoria": "Status",
+  "descricao": "Restores HP (varies by time)."
+ },
+ "MOVE_TACKLE": {
+  "nome": "Tackle",
+  "tipo": "NORMAL",
+  "poder": 35,
+  "precisao": 95,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "A full-body charge attack."
+ },
+ "MOVE_TAIL_WHIP": {
+  "nome": "Tail Whip",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Status",
+  "descricao": "Lowers the foe's DEFENSE."
+ },
+ "MOVE_TAKE_DOWN": {
+  "nome": "Take Down",
+  "tipo": "NORMAL",
+  "poder": 90,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "A tackle that also hurts the user."
+ },
+ "MOVE_TELEPORT": {
+  "nome": "Teleport",
+  "tipo": "PSYCHIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "A move for fleeing from battle."
+ },
+ "MOVE_THIEF": {
+  "nome": "Thief",
+  "tipo": "DARK",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "An attack that may steal a held item."
+ },
+ "MOVE_THRASH": {
+  "nome": "Thrash",
+  "tipo": "NORMAL",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Works 2-3 turns and confuses user."
+ },
+ "MOVE_THUNDER": {
+  "nome": "Thunder",
+  "tipo": "ELECTRIC",
+  "poder": 120,
+  "precisao": 70,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "An attack that may cause paralysis."
+ },
+ "MOVE_THUNDERBOLT": {
+  "nome": "Thunderbolt",
+  "tipo": "ELECTRIC",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "An attack that may cause paralysis."
+ },
+ "MOVE_THUNDERPUNCH": {
+  "nome": "Thunderpunch",
+  "tipo": "ELECTRIC",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "An electric punch. It may paralyze."
+ },
+ "MOVE_THUNDERSHOCK": {
+  "nome": "Thundershock",
+  "tipo": "ELECTRIC",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Especial",
+  "descricao": "An attack that may cause paralysis."
+ },
+ "MOVE_THUNDER_WAVE": {
+  "nome": "Thunder Wave",
+  "tipo": "ELECTRIC",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "A move that may cause paralysis."
+ },
+ "MOVE_TOXIC": {
+  "nome": "Toxic",
+  "tipo": "POISON",
+  "poder": 0,
+  "precisao": 85,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "A poison move with increasing damage."
+ },
+ "MOVE_TRANSFORM": {
+  "nome": "Transform",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Status",
+  "descricao": "The user assumes the foe's guise."
+ },
+ "MOVE_TRIPLE_KICK": {
+  "nome": "Triple Kick",
+  "tipo": "FIGHTING",
+  "poder": 10,
+  "precisao": 90,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Hits three times with rising power."
+ },
+ "MOVE_TRI_ATTACK": {
+  "nome": "Tri Attack",
+  "tipo": "NORMAL",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "Fires three kinds of beams at once."
+ },
+ "MOVE_TWINEEDLE": {
+  "nome": "Twineedle",
+  "tipo": "BUG",
+  "poder": 25,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Jabs the foe twice using stingers."
+ },
+ "MOVE_TWISTER": {
+  "nome": "Twister",
+  "tipo": "DRAGON",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Especial",
+  "descricao": "Whips up a tornado to attack."
+ },
+ "MOVE_VICEGRIP": {
+  "nome": "Vicegrip",
+  "tipo": "NORMAL",
+  "poder": 55,
+  "precisao": 100,
+  "pp": 30,
+  "categoria": "Físico",
+  "descricao": "Grips with powerful pincers."
+ },
+ "MOVE_VINE_WHIP": {
+  "nome": "Vine Whip",
+  "tipo": "GRASS",
+  "poder": 35,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Especial",
+  "descricao": "Whips the foe with slender vines."
+ },
+ "MOVE_VITAL_THROW": {
+  "nome": "Vital Throw",
+  "tipo": "FIGHTING",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 10,
+  "categoria": "Físico",
+  "descricao": "A 2nd-strike move that never misses."
+ },
+ "MOVE_WATERFALL": {
+  "nome": "Waterfall",
+  "tipo": "WATER",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "An aquatic charge attack."
+ },
+ "MOVE_WATER_GUN": {
+  "nome": "Water Gun",
+  "tipo": "WATER",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 25,
+  "categoria": "Especial",
+  "descricao": "Squirts water to attack."
+ },
+ "MOVE_WHIRLPOOL": {
+  "nome": "Whirlpool",
+  "tipo": "WATER",
+  "poder": 15,
+  "precisao": 70,
+  "pp": 15,
+  "categoria": "Especial",
+  "descricao": "Traps the foe for 2-5 turns."
+ },
+ "MOVE_WHIRLWIND": {
+  "nome": "Whirlwind",
+  "tipo": "NORMAL",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 20,
+  "categoria": "Status",
+  "descricao": "Blows away the foe & ends battle."
+ },
+ "MOVE_WING_ATTACK": {
+  "nome": "Wing Attack",
+  "tipo": "FLYING",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 35,
+  "categoria": "Físico",
+  "descricao": "Strikes the target with wings."
+ },
+ "MOVE_WITHDRAW": {
+  "nome": "Withdraw",
+  "tipo": "WATER",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 40,
+  "categoria": "Status",
+  "descricao": "Heightens the user's DEFENSE."
+ },
+ "MOVE_WRAP": {
+  "nome": "Wrap",
+  "tipo": "NORMAL",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 20,
+  "categoria": "Físico",
+  "descricao": "Squeezes the foe for 2-5 turns."
+ },
+ "MOVE_ZAP_CANNON": {
+  "nome": "Zap Cannon",
+  "tipo": "ELECTRIC",
+  "poder": 100,
+  "precisao": 50,
+  "pp": 5,
+  "categoria": "Especial",
+  "descricao": "An attack that always paralyzes."
+ }
+}

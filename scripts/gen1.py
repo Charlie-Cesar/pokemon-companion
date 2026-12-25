@@ -4,6 +4,7 @@ from collections import defaultdict
 
 from PIL import Image
 
+from agua import da_para_pescar
 from asm import Fonte, num, tela_cgb
 from comum import FONTE, J, titulo
 
@@ -189,26 +190,7 @@ class Mapa:
         for x, y, destino in BURACOS.get(mid, ()):
             self.warps[y * self.w + x] = destino
 
-    def da_para_pescar(self):
-        """Há um lago de verdade encostado em chão. Uma casa solta de água é estátua de ginásio, onde o jogo deixa pescar por engano."""
-        visto, w = set(), self.w
-        viz = lambda a: [a + d for d in (-1, 1, -w, w) if 0 <= a + d < len(self.agua) and abs((a + d) % w - a % w) <= 1]
-        for i, molhada in enumerate(self.agua):
-            if not molhada or i in visto:
-                continue
-            lago, margem, fila = 0, False, [i]
-            visto.add(i)
-            while fila:
-                a = fila.pop()
-                lago += 1
-                for b in viz(a):
-                    margem |= self.livre[b]
-                    if self.agua[b] and b not in visto:
-                        visto.add(b)
-                        fila.append(b)
-            if margem and lago > 2:
-                return True
-        return False
+    da_para_pescar = da_para_pescar
 
     def _portas(self, lugares, hab, ids, bl, lw):
         for by, bx in {(int(a), int(b)) for a, b in lugares}:
@@ -229,7 +211,7 @@ class Mapa:
         x, y = i % self.w + d[0], i // self.w + d[1]
         return self.m["tileset"] == "OVERWORLD" and 0 <= x < self.w and 0 <= y < self.h and (d, self.pe[i], self.pe[y * self.w + x]) in DEGRAUS
 
-    def entra(self, i, j, d, agua, tem):
+    def entra(self, i, j, d, agua):
         """Diferença de altura entre dois ladrilhos do mesmo mapa."""
         return i is None or (self.pe[i], self.pe[j]) not in PARES["agua" if agua else "terra"][self.m["tileset"]]
 

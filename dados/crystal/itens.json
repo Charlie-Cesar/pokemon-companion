@@ -1,0 +1,5484 @@
+{
+ "ITEM_AMULET_COIN": {
+  "nome": "Amulet Coin",
+  "descricao": "Doubles monetary earnings. (HOLD)",
+  "onde": [
+   {
+    "local": "Goldenrod City (Dept Store B1F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_B1F",
+    "marcador": "BOLA_GOLDENRODDEPTSTOREB1F_POKE_BALL2",
+    "como": ""
+   }
+  ],
+  "img": "amulet_coin"
+ },
+ "ITEM_ANTIDOTE": {
+  "nome": "Antidote",
+  "descricao": "Cures poisoned Pokémon.",
+  "onde": [
+   {
+    "local": "Route 30",
+    "mapa": "MAP_ROUTE_30",
+    "marcador": "BOLA_ROUTE30_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Ilex Forest",
+    "mapa": "MAP_ILEX_FOREST",
+    "marcador": "BOLA_ILEXFOREST_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": "ESCONDIDO_GOLDENROD_UNDERGROUND_17_8",
+    "como": "escondido"
+   },
+   {
+    "local": "Mahogany Town (Mart 1F)",
+    "mapa": "MAP_MAHOGANY_MART_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Olivine City (Mart)",
+    "mapa": "MAP_OLIVINE_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Ecruteak City (Mart)",
+    "mapa": "MAP_ECRUTEAK_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Azalea Town (Mart)",
+    "mapa": "MAP_AZALEA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Violet City (Mart)",
+    "mapa": "MAP_VIOLET_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cherrygrove City (Mart)",
+    "mapa": "MAP_CHERRYGROVE_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "antidote"
+ },
+ "ITEM_AWAKENING": {
+  "nome": "Awakening",
+  "descricao": "Awakens sleeping Pokémon.",
+  "onde": [
+   {
+    "local": "Union Cave (1F)",
+    "mapa": "MAP_UNION_CAVE_1F",
+    "marcador": "BOLA_UNIONCAVE1F_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Olivine City (Mart)",
+    "mapa": "MAP_OLIVINE_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Ecruteak City (Mart)",
+    "mapa": "MAP_ECRUTEAK_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Violet City (Mart)",
+    "mapa": "MAP_VIOLET_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cherrygrove City (Mart)",
+    "mapa": "MAP_CHERRYGROVE_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "awakening"
+ },
+ "ITEM_BASEMENT_KEY": {
+  "nome": "Basement Key",
+  "descricao": "Opens doors.",
+  "onde": [
+   {
+    "local": "Radio Tower (5F)",
+    "mapa": "MAP_RADIO_TOWER_5F",
+    "marcador": "NPC_RADIO_TOWER_5F_BASEMENT_KEY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "basement_key"
+ },
+ "ITEM_BERRY": {
+  "nome": "Berry",
+  "descricao": "A self-restore item. (10HP, HOLD)",
+  "onde": [
+   {
+    "local": "Route 29",
+    "mapa": "MAP_ROUTE_29",
+    "marcador": "FRUTA_ROUTE_29",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 30",
+    "mapa": "MAP_ROUTE_30",
+    "marcador": "FRUTA_ROUTE_30_1",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 31",
+    "mapa": "MAP_ROUTE_31",
+    "marcador": "NPC_ROUTE_31_BERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 38",
+    "mapa": "MAP_ROUTE_38",
+    "marcador": "FRUTA_ROUTE_38",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 46",
+    "mapa": "MAP_ROUTE_46",
+    "marcador": "FRUTA_ROUTE_46_1",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 11",
+    "mapa": "MAP_ROUTE_11",
+    "marcador": "FRUTA_ROUTE_11",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Ruins of Alph (Kabuto Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_KABUTO_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHKABUTOITEMROOM_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Route 36 (National Park Gate)",
+    "mapa": "MAP_ROUTE_36_NATIONAL_PARK_GATE",
+    "marcador": "NPC_ROUTE_36_NATIONAL_PARK_GATE_BERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 30 (Berry House)",
+    "mapa": "MAP_ROUTE_30_BERRY_HOUSE",
+    "marcador": "NPC_ROUTE_30_BERRY_HOUSE_BERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Sentret",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SENTRET",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Furret",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_FURRET",
+    "como": "segurado, 23% dos selvagens"
+   },
+   {
+    "local": "Pikachu",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_PIKACHU",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Shuckle",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SHUCKLE",
+    "como": "segurado, 25% dos selvagens"
+   }
+  ],
+  "img": "berry"
+ },
+ "ITEM_BERSERK_GENE": {
+  "nome": "Berserk Gene",
+  "descricao": "Boosts ATTACK but causes confusion.",
+  "onde": [
+   {
+    "local": "Cerulean City",
+    "mapa": "MAP_CERULEAN_CITY",
+    "marcador": "ESCONDIDO_CERULEAN_CITY_2_12",
+    "como": "escondido"
+   }
+  ],
+  "img": "berserk_gene"
+ },
+ "ITEM_BICYCLE": {
+  "nome": "Bicycle",
+  "descricao": "A collapsible bike for fast movement.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Bike Shop)",
+    "mapa": "MAP_GOLDENROD_BIKE_SHOP",
+    "marcador": "NPC_GOLDENROD_BIKE_SHOP_BICYCLE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "bicycle"
+ },
+ "ITEM_BIG_MUSHROOM": {
+  "nome": "Big Mushroom",
+  "descricao": "A rare mushroom. Sell high.",
+  "onde": [
+   {
+    "local": "Paras",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_PARAS",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Parasect",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_PARASECT",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "big_mushroom"
+ },
+ "ITEM_BIG_PEARL": {
+  "nome": "Big Pearl",
+  "descricao": "A big, beautiful pearl. Sell high.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": null,
+    "como": "à venda, segunda de manhã"
+   },
+   {
+    "local": "Shellder",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SHELLDER",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "big_pearl"
+ },
+ "ITEM_BITTER_BERRY": {
+  "nome": "Bitter Berry",
+  "descricao": "A self-cure for confusion. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 31",
+    "mapa": "MAP_ROUTE_31",
+    "marcador": "FRUTA_ROUTE_31",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 31",
+    "mapa": "MAP_ROUTE_31",
+    "marcador": "NPC_ROUTE_31_BITTER_BERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 43",
+    "mapa": "MAP_ROUTE_43",
+    "marcador": "FRUTA_ROUTE_43",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 1",
+    "mapa": "MAP_ROUTE_1",
+    "marcador": "FRUTA_ROUTE_1",
+    "como": "numa árvore"
+   }
+  ],
+  "img": "bitter_berry"
+ },
+ "ITEM_BLACKBELT_I": {
+  "nome": "Blackbelt",
+  "descricao": "Boosts fightingtype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Lake of Rage",
+    "mapa": "MAP_LAKE_OF_RAGE",
+    "marcador": "NPC_LAKE_OF_RAGE_BLACKBELT_I",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "blackbelt_i"
+ },
+ "ITEM_BLACKGLASSES": {
+  "nome": "Blackglasses",
+  "descricao": "Powers up darktype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Dark Cave (Blackthorn Entrance)",
+    "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
+    "marcador": "NPC_DARK_CAVE_BLACKTHORN_ENTRANCE_BLACKGLASSES",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "blackglasses"
+ },
+ "ITEM_BLK_APRICORN": {
+  "nome": "Black Apricorn",
+  "descricao": "A black APRICORN.",
+  "onde": [
+   {
+    "local": "Route 37",
+    "mapa": "MAP_ROUTE_37",
+    "marcador": "FRUTA_ROUTE_37_3",
+    "como": "numa árvore"
+   }
+  ],
+  "img": "blk_apricorn"
+ },
+ "ITEM_BLUE_CARD": {
+  "nome": "Blue Card",
+  "descricao": "Card to save points.",
+  "onde": [
+   {
+    "local": "Radio Tower (2F)",
+    "mapa": "MAP_RADIO_TOWER_2F",
+    "marcador": "NPC_RADIO_TOWER_2F_BLUE_CARD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "blue_card"
+ },
+ "ITEM_BLU_APRICORN": {
+  "nome": "Blue Apricorn",
+  "descricao": "A blue APRICORN.",
+  "onde": [
+   {
+    "local": "Route 37",
+    "mapa": "MAP_ROUTE_37",
+    "marcador": "FRUTA_ROUTE_37_2",
+    "como": "numa árvore"
+   }
+  ],
+  "img": "blu_apricorn"
+ },
+ "ITEM_BURNT_BERRY": {
+  "nome": "Burnt Berry",
+  "descricao": "A self-cure for freezing. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 44",
+    "mapa": "MAP_ROUTE_44",
+    "marcador": "FRUTA_ROUTE_44",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Fuchsia City",
+    "mapa": "MAP_FUCHSIA_CITY",
+    "marcador": "FRUTA_FUCHSIA_CITY",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Growlithe",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_GROWLITHE",
+    "como": "segurado, 25% dos selvagens"
+   },
+   {
+    "local": "Magmar",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MAGMAR",
+    "como": "segurado, 25% dos selvagens"
+   }
+  ],
+  "img": "burnt_berry"
+ },
+ "ITEM_BURN_HEAL": {
+  "nome": "Burn Heal",
+  "descricao": "Heals burned Pokémon.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Dept Store B1F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_B1F",
+    "marcador": "BOLA_GOLDENRODDEPTSTOREB1F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Ecruteak City (Mart)",
+    "mapa": "MAP_ECRUTEAK_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "burn_heal"
+ },
+ "ITEM_CALCIUM": {
+  "nome": "Calcium",
+  "descricao": "Ups SPECIAL stats of one Pokémon.",
+  "onde": [
+   {
+    "local": "Route 46",
+    "mapa": "MAP_ROUTE_46",
+    "marcador": "NPC_ROUTE_46_CALCIUM",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 13",
+    "mapa": "MAP_ROUTE_13",
+    "marcador": "ESCONDIDO_ROUTE_13_30_13",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 12",
+    "mapa": "MAP_ROUTE_12",
+    "marcador": "BOLA_ROUTE12_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Whirl Islands (B1F)",
+    "mapa": "MAP_WHIRL_ISLAND_B1F",
+    "marcador": "BOLA_WHIRLISLANDB1F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Silver Cave (Room 2)",
+    "mapa": "MAP_SILVER_CAVE_ROOM_2",
+    "marcador": "BOLA_SILVERCAVEROOM2_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Dragon's Den (B1F)",
+    "mapa": "MAP_DRAGONS_DEN_B1F",
+    "marcador": "BOLA_DRAGONSDENB1F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Dept Store 4F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Radio Tower (2F)",
+    "mapa": "MAP_RADIO_TOWER_2F",
+    "marcador": null,
+    "como": "à venda por pontos do programa da Buena"
+   }
+  ],
+  "img": "calcium"
+ },
+ "ITEM_CARBOS": {
+  "nome": "Carbos",
+  "descricao": "Raises SPEED of one Pokémon.",
+  "onde": [
+   {
+    "local": "Route 44",
+    "mapa": "MAP_ROUTE_44",
+    "marcador": "NPC_ROUTE_44_CARBOS",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE_2",
+    "marcador": "BOLA_ROUTE2_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Tin Tower (5F)",
+    "mapa": "MAP_TIN_TOWER_5F",
+    "marcador": "ESCONDIDO_TIN_TOWER_5F_3_15",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Mortar (B1F)",
+    "mapa": "MAP_MOUNT_MORTAR_B1F",
+    "marcador": "BOLA_MOUNTMORTARB1F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Ice Path (B2F Mahogany Side)",
+    "mapa": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
+    "marcador": "ESCONDIDO_ICE_PATH_B2F_MAHOGANY_SIDE_0_17",
+    "como": "escondido"
+   },
+   {
+    "local": "Whirl Islands (B1F)",
+    "mapa": "MAP_WHIRL_ISLAND_B1F",
+    "marcador": "BOLA_WHIRLISLANDB1F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Dept Store 4F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Radio Tower (2F)",
+    "mapa": "MAP_RADIO_TOWER_2F",
+    "marcador": null,
+    "como": "à venda por pontos do programa da Buena"
+   }
+  ],
+  "img": "carbos"
+ },
+ "ITEM_CARD_KEY": {
+  "nome": "Card Key",
+  "descricao": "Opens shutters in the RADIO TOWER.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Underground Warehouse)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND_WAREHOUSE",
+    "marcador": "NPC_GOLDENROD_UNDERGROUND_WAREHOUSE_CARD_KEY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "card_key"
+ },
+ "ITEM_CHARCOAL": {
+  "nome": "Charcoal",
+  "descricao": "Powers up firetype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Ruins of Alph (Ho-Oh Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_HO_OH_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHHOOHITEMROOM_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Azalea Town (Charcoal Kiln)",
+    "mapa": "MAP_CHARCOAL_KILN",
+    "marcador": "NPC_CHARCOAL_KILN_CHARCOAL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Azalea Town (Mart)",
+    "mapa": "MAP_AZALEA_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "charcoal"
+ },
+ "ITEM_CLEANSE_TAG": {
+  "nome": "Cleanse Tag",
+  "descricao": "Helps repel wild Pokémon. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 5 (Cleanse Tag House)",
+    "mapa": "MAP_ROUTE_5_CLEANSE_TAG_HOUSE",
+    "marcador": "NPC_ROUTE_5_CLEANSE_TAG_HOUSE_CLEANSE_TAG",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "cleanse_tag"
+ },
+ "ITEM_CLEAR_BELL": {
+  "nome": "Clear Bell",
+  "descricao": "Makes a gentle ringing.",
+  "onde": [
+   {
+    "local": "Radio Tower (5F)",
+    "mapa": "MAP_RADIO_TOWER_5F",
+    "marcador": "NPC_RADIO_TOWER_5F_CLEAR_BELL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "clear_bell"
+ },
+ "ITEM_COIN_CASE": {
+  "nome": "Coin Case",
+  "descricao": "Holds up to 9,999 game coins.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": "BOLA_GOLDENRODUNDERGROUND_POKE_BALL",
+    "como": ""
+   }
+  ],
+  "img": "coin_case"
+ },
+ "ITEM_DIRE_HIT": {
+  "nome": "Dire Hit",
+  "descricao": "Ups critical hit ratio. (1 BTL)",
+  "onde": [
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE_2",
+    "marcador": "BOLA_ROUTE2_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Silver Cave (Room 1)",
+    "mapa": "MAP_SILVER_CAVE_ROOM_1",
+    "marcador": "ESCONDIDO_SILVER_CAVE_ROOM_1_16_23",
+    "como": "escondido"
+   },
+   {
+    "local": "Dark Cave (Violet Entrance)",
+    "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
+    "marcador": "BOLA_DARKCAVEVIOLETENTRANCE_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 3F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "dire_hit"
+ },
+ "ITEM_DRAGON_FANG": {
+  "nome": "Dragon Fang",
+  "descricao": "Powers up dragontype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Dragon's Den (B1F)",
+    "mapa": "MAP_DRAGONS_DEN_B1F",
+    "marcador": "NPC_DRAGONS_DEN_B1F_DRAGON_FANG",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "dragon_fang"
+ },
+ "ITEM_DRAGON_SCALE": {
+  "nome": "Dragon Scale",
+  "descricao": "A rare dragon-type item.",
+  "onde": [
+   {
+    "local": "Mt. Mortar (2F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR2FINSIDE_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Horsea",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_HORSEA",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Seadra",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SEADRA",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Dratini",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_DRATINI",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Dragonair",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_DRAGONAIR",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "dragon_scale"
+ },
+ "ITEM_ELIXER": {
+  "nome": "Elixer",
+  "descricao": "Restores PP of all moves by 10.",
+  "onde": [
+   {
+    "local": "Lake of Rage",
+    "mapa": "MAP_LAKE_OF_RAGE",
+    "marcador": "BOLA_LAKEOFRAGE_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Route 44",
+    "mapa": "MAP_ROUTE_44",
+    "marcador": "ESCONDIDO_ROUTE_44_32_9",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 45",
+    "mapa": "MAP_ROUTE_45",
+    "marcador": "BOLA_ROUTE45_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE_2",
+    "marcador": "BOLA_ROUTE2_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Route 12",
+    "mapa": "MAP_ROUTE_12",
+    "marcador": "ESCONDIDO_ROUTE_12_14_13",
+    "como": "escondido"
+   },
+   {
+    "local": "Union Cave (B2F)",
+    "mapa": "MAP_UNION_CAVE_B2F",
+    "marcador": "BOLA_UNIONCAVEB2F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (2F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR2FINSIDE_POKE_BALL5",
+    "como": ""
+   },
+   {
+    "local": "Dark Cave (Violet Entrance)",
+    "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
+    "marcador": "ESCONDIDO_DARK_CAVE_VIOLET_ENTRANCE_26_3",
+    "como": "escondido"
+   },
+   {
+    "local": "Rock Tunnel (1F)",
+    "mapa": "MAP_ROCK_TUNNEL_1F",
+    "marcador": "BOLA_ROCKTUNNEL1F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Lake of Rage (Magikarp House)",
+    "mapa": "MAP_LAKE_OF_RAGE_MAGIKARP_HOUSE",
+    "marcador": "NPC_LAKE_OF_RAGE_MAGIKARP_HOUSE_ELIXER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "elixer"
+ },
+ "ITEM_ENERGYPOWDER": {
+  "nome": "Energypowder",
+  "descricao": "Restores Pokémon HP by 50. Bitter.",
+  "onde": [
+   {
+    "local": "Ruins of Alph (Kabuto Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_KABUTO_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHKABUTOITEMROOM_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "energypowder"
+ },
+ "ITEM_ENERGY_ROOT": {
+  "nome": "Energy Root",
+  "descricao": "Restores Pokémon HP by 200. Bitter.",
+  "onde": [
+   {
+    "local": "Ruins of Alph (Aerodactyl Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHAERODACTYLITEMROOM_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "energy_root"
+ },
+ "ITEM_EON_MAIL": {
+  "nome": "Eon Mail",
+  "descricao": "EEVEE-print MAIL. (HOLD)",
+  "onde": [
+   {
+    "local": "Goldenrod City (Pokémon Center 1F)",
+    "mapa": "MAP_GOLDENROD_POKECENTER_1F",
+    "marcador": "NPC_GOLDENROD_POKECENTER_1F_EON_MAIL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "eon_mail"
+ },
+ "ITEM_ESCAPE_ROPE": {
+  "nome": "Escape Rope",
+  "descricao": "Use for escaping from caves, etc.",
+  "onde": [
+   {
+    "local": "Sprout Tower (3F)",
+    "mapa": "MAP_SPROUT_TOWER_3F",
+    "marcador": "BOLA_SPROUTTOWER3F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Tin Tower (4F)",
+    "mapa": "MAP_TIN_TOWER_4F",
+    "marcador": "BOLA_TINTOWER4F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (1F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR1FINSIDE_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (2F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR2FINSIDE_POKE_BALL6",
+    "como": ""
+   },
+   {
+    "local": "Whirl Islands (B1F)",
+    "mapa": "MAP_WHIRL_ISLAND_B1F",
+    "marcador": "BOLA_WHIRLISLANDB1F_POKE_BALL5",
+    "como": ""
+   },
+   {
+    "local": "Silver Cave (Room 1)",
+    "mapa": "MAP_SILVER_CAVE_ROOM_1",
+    "marcador": "BOLA_SILVERCAVEROOM1_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Azalea Town (Mart)",
+    "mapa": "MAP_AZALEA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Violet City (Mart)",
+    "mapa": "MAP_VIOLET_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "escape_rope"
+ },
+ "ITEM_ETHER": {
+  "nome": "Ether",
+  "descricao": "Restores PP of one move by 10.",
+  "onde": [
+   {
+    "local": "Route 37",
+    "mapa": "MAP_ROUTE_37",
+    "marcador": "ESCONDIDO_ROUTE_37_4_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 9",
+    "mapa": "MAP_ROUTE_9",
+    "marcador": "ESCONDIDO_ROUTE_9_41_15",
+    "como": "escondido"
+   },
+   {
+    "local": "Burned Tower (1F)",
+    "mapa": "MAP_BURNED_TOWER_1F",
+    "marcador": "ESCONDIDO_BURNED_TOWER_1F_8_7",
+    "como": "escondido"
+   },
+   {
+    "local": "Olivine Lighthouse (3F)",
+    "mapa": "MAP_OLIVINE_LIGHTHOUSE_3F",
+    "marcador": "BOLA_OLIVINELIGHTHOUSE3F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Ilex Forest",
+    "mapa": "MAP_ILEX_FOREST",
+    "marcador": "BOLA_ILEXFOREST_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Ilex Forest",
+    "mapa": "MAP_ILEX_FOREST",
+    "marcador": "ESCONDIDO_ILEX_FOREST_11_7",
+    "como": "escondido"
+   },
+   {
+    "local": "Goldenrod City (Dept Store B1F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_B1F",
+    "marcador": "BOLA_GOLDENRODDEPTSTOREB1F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (1F Outside)",
+    "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+    "marcador": "BOLA_MOUNTMORTAR1FOUTSIDE_POKE_BALL1",
+    "como": ""
+   }
+  ],
+  "img": "ether"
+ },
+ "ITEM_EVERSTONE": {
+  "nome": "Everstone",
+  "descricao": "Stops evolution. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 25 (Bill's House)",
+    "mapa": "MAP_BILLS_HOUSE",
+    "marcador": "NPC_BILLS_HOUSE_EVERSTONE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 36 (National Park Gate)",
+    "mapa": "MAP_ROUTE_36_NATIONAL_PARK_GATE",
+    "marcador": "NPC_ROUTE_36_NATIONAL_PARK_GATE_EVERSTONE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "New Bark Town (Elm's Lab)",
+    "mapa": "MAP_ELMS_LAB",
+    "marcador": "NPC_ELMS_LAB_EVERSTONE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Geodude",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_GEODUDE",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Graveler",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_GRAVELER",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "everstone"
+ },
+ "ITEM_EXP_SHARE": {
+  "nome": "Exp. Share",
+  "descricao": "Shares battle EXP. Points. (HOLD)",
+  "onde": [
+   {
+    "local": "Radio Tower (1F)",
+    "mapa": "MAP_RADIO_TOWER_1F",
+    "marcador": "NPC_RADIO_TOWER_1F_EXP_SHARE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 30 (Mr. Pokémon's House)",
+    "mapa": "MAP_MR_POKEMONS_HOUSE",
+    "marcador": "NPC_MR_POKEMONS_HOUSE_EXP_SHARE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "exp_share"
+ },
+ "ITEM_FAST_BALL": {
+  "nome": "Fast Ball",
+  "descricao": "A BALL for catching fast Pokémon.",
+  "onde": [
+   {
+    "local": "Azalea Town (Kurt's House)",
+    "mapa": "MAP_KURTS_HOUSE",
+    "marcador": "NPC_KURTS_HOUSE_FAST_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "fast_ball"
+ },
+ "ITEM_FIRE_STONE": {
+  "nome": "Fire Stone",
+  "descricao": "Evolves certain kinds of Pokémon.",
+  "onde": [
+   {
+    "local": "Route 36",
+    "mapa": "MAP_ROUTE_36",
+    "marcador": "NPC_ROUTE_36_FIRE_STONE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 25 (Bill's House)",
+    "mapa": "MAP_BILLS_HOUSE",
+    "marcador": "NPC_BILLS_HOUSE_FIRE_STONE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "fire_stone"
+ },
+ "ITEM_FOCUS_BAND": {
+  "nome": "Focus Band",
+  "descricao": "May prevent fainting. (HOLD)",
+  "onde": [
+   {
+    "local": "Saffron City (Fighting Dojo)",
+    "mapa": "MAP_FIGHTING_DOJO",
+    "marcador": "BOLA_FIGHTINGDOJO_POKE_BALL",
+    "como": ""
+   }
+  ],
+  "img": "focus_band"
+ },
+ "ITEM_FRIEND_BALL": {
+  "nome": "Friend Ball",
+  "descricao": "A BALL that makes Pokémon friendly.",
+  "onde": [
+   {
+    "local": "Azalea Town (Kurt's House)",
+    "mapa": "MAP_KURTS_HOUSE",
+    "marcador": "NPC_KURTS_HOUSE_FRIEND_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "friend_ball"
+ },
+ "ITEM_FULL_HEAL": {
+  "nome": "Full Heal",
+  "descricao": "Eliminates all status problems.",
+  "onde": [
+   {
+    "local": "Azalea Town",
+    "mapa": "MAP_AZALEA_TOWN",
+    "marcador": "ESCONDIDO_AZALEA_TOWN_31_6",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE_2",
+    "marcador": "ESCONDIDO_ROUTE_2_4_14",
+    "como": "escondido"
+   },
+   {
+    "local": "Vermilion City",
+    "mapa": "MAP_VERMILION_CITY",
+    "marcador": "ESCONDIDO_VERMILION_CITY_12_19",
+    "como": "escondido"
+   },
+   {
+    "local": "Tin Tower (3F)",
+    "mapa": "MAP_TIN_TOWER_3F",
+    "marcador": "BOLA_TINTOWER3F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "National Park",
+    "mapa": "MAP_NATIONAL_PARK",
+    "marcador": "ESCONDIDO_NATIONAL_PARK_6_47",
+    "como": "escondido"
+   },
+   {
+    "local": "Mahogany Town (Team Rocket Base B2F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B2F",
+    "marcador": "ESCONDIDO_TEAM_ROCKET_BASE_B2F_26_7",
+    "como": "escondido"
+   },
+   {
+    "local": "Mahogany Town (Team Rocket Base B3F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B3F",
+    "marcador": "BOLA_TEAMROCKETBASEB3F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Ilex Forest",
+    "mapa": "MAP_ILEX_FOREST",
+    "marcador": "ESCONDIDO_ILEX_FOREST_1_17",
+    "como": "escondido"
+   },
+   {
+    "local": "Goldenrod City (Underground Switch Room Entrances)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES",
+    "marcador": "BOLA_GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Ice Path (B2F Mahogany Side)",
+    "mapa": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
+    "marcador": "BOLA_ICEPATHB2FMAHOGANYSIDE_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Dark Cave (Violet Entrance)",
+    "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
+    "marcador": "BOLA_DARKCAVEVIOLETENTRANCE_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Victory Road",
+    "mapa": "MAP_VICTORY_ROAD",
+    "marcador": "BOLA_VICTORYROAD_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Victory Road",
+    "mapa": "MAP_VICTORY_ROAD",
+    "marcador": "ESCONDIDO_VICTORY_ROAD_3_65",
+    "como": "escondido"
+   },
+   {
+    "local": "Blackthorn City (Mart)",
+    "mapa": "MAP_BLACKTHORN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store Roof)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_ROOF",
+    "marcador": null,
+    "como": "à venda no bazar do terraço"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKECENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cianwood City (Pharmacy)",
+    "mapa": "MAP_CIANWOOD_PHARMACY",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "full_heal"
+ },
+ "ITEM_FULL_RESTORE": {
+  "nome": "Full Restore",
+  "descricao": "Fully restores HP & status.",
+  "onde": [
+   {
+    "local": "Lake of Rage",
+    "mapa": "MAP_LAKE_OF_RAGE",
+    "marcador": "ESCONDIDO_LAKE_OF_RAGE_11_28",
+    "como": "escondido"
+   },
+   {
+    "local": "Silver Cave (Outside)",
+    "mapa": "MAP_SILVER_CAVE_OUTSIDE",
+    "marcador": "ESCONDIDO_SILVER_CAVE_OUTSIDE_9_25",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE_2",
+    "marcador": "ESCONDIDO_ROUTE_2_4_27",
+    "como": "escondido"
+   },
+   {
+    "local": "Tin Tower (5F)",
+    "mapa": "MAP_TIN_TOWER_5F",
+    "marcador": "ESCONDIDO_TIN_TOWER_5F_16_14",
+    "como": "escondido"
+   },
+   {
+    "local": "Tin Tower (8F)",
+    "mapa": "MAP_TIN_TOWER_8F",
+    "marcador": "BOLA_TINTOWER8F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (2F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
+    "marcador": "ESCONDIDO_MOUNT_MORTAR_2F_INSIDE_24_8",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Mortar (B1F)",
+    "mapa": "MAP_MOUNT_MORTAR_B1F",
+    "marcador": "BOLA_MOUNTMORTARB1F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Whirl Islands (B1F)",
+    "mapa": "MAP_WHIRL_ISLAND_B1F",
+    "marcador": "BOLA_WHIRLISLANDB1F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Whirl Islands (B1F)",
+    "mapa": "MAP_WHIRL_ISLAND_B1F",
+    "marcador": "ESCONDIDO_WHIRL_ISLAND_B1F_2_23",
+    "como": "escondido"
+   },
+   {
+    "local": "Whirl Islands (B2F)",
+    "mapa": "MAP_WHIRL_ISLAND_B2F",
+    "marcador": "BOLA_WHIRLISLANDB2F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Silver Cave (Item Rooms)",
+    "mapa": "MAP_SILVER_CAVE_ITEM_ROOMS",
+    "marcador": "BOLA_SILVERCAVEITEMROOMS_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Underground Path",
+    "mapa": "MAP_UNDERGROUND_PATH",
+    "marcador": "ESCONDIDO_UNDERGROUND_PATH_3_9",
+    "como": "escondido"
+   },
+   {
+    "local": "Victory Road",
+    "mapa": "MAP_VICTORY_ROAD",
+    "marcador": "BOLA_VICTORYROAD_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Dept Store Roof)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_ROOF",
+    "marcador": null,
+    "como": "à venda no bazar do terraço"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKECENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Radio Tower (2F)",
+    "mapa": "MAP_RADIO_TOWER_2F",
+    "marcador": null,
+    "como": "à venda por pontos do programa da Buena"
+   }
+  ],
+  "img": "full_restore"
+ },
+ "ITEM_GOLD_BERRY": {
+  "nome": "Gold Berry",
+  "descricao": "A self-restore item. (30HP, HOLD)",
+  "onde": [
+   {
+    "local": "Ruins of Alph (Ho-Oh Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_HO_OH_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHHOOHITEMROOM_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Ruins of Alph (Aerodactyl Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHAERODACTYLITEMROOM_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Route 36 (National Park Gate)",
+    "mapa": "MAP_ROUTE_36_NATIONAL_PARK_GATE",
+    "marcador": "NPC_ROUTE_36_NATIONAL_PARK_GATE_GOLD_BERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Furret",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_FURRET",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "gold_berry"
+ },
+ "ITEM_GOOD_ROD": {
+  "nome": "Good Rod",
+  "descricao": "A good ROD for catching Pokémon.",
+  "onde": [
+   {
+    "local": "Olivine City (Good Rod House)",
+    "mapa": "MAP_OLIVINE_GOOD_ROD_HOUSE",
+    "marcador": "NPC_OLIVINE_GOOD_ROD_HOUSE_GOOD_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "good_rod"
+ },
+ "ITEM_GREAT_BALL": {
+  "nome": "Great Ball",
+  "descricao": "A BALL with a decent success rate.",
+  "onde": [
+   {
+    "local": "Route 32",
+    "mapa": "MAP_ROUTE_32",
+    "marcador": "BOLA_ROUTE32_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Route 32",
+    "mapa": "MAP_ROUTE_32",
+    "marcador": "ESCONDIDO_ROUTE_32_12_67",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 44",
+    "mapa": "MAP_ROUTE_44",
+    "marcador": "NPC_ROUTE_44_GREAT_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Union Cave (1F)",
+    "mapa": "MAP_UNION_CAVE_1F",
+    "marcador": "BOLA_UNIONCAVE1F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Mahogany Town (Mart 1F)",
+    "mapa": "MAP_MAHOGANY_MART_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Olivine City (Mart)",
+    "mapa": "MAP_OLIVINE_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Ecruteak City (Mart)",
+    "mapa": "MAP_ECRUTEAK_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Blackthorn City (Mart)",
+    "mapa": "MAP_BLACKTHORN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store Roof)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_ROOF",
+    "marcador": null,
+    "como": "à venda no bazar do terraço"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "great_ball"
+ },
+ "ITEM_GRN_APRICORN": {
+  "nome": "Green Apricorn",
+  "descricao": "A green APRICORN.",
+  "onde": [
+   {
+    "local": "Route 42",
+    "mapa": "MAP_ROUTE_42",
+    "marcador": "FRUTA_ROUTE_42_2",
+    "como": "numa árvore"
+   }
+  ],
+  "img": "grn_apricorn"
+ },
+ "ITEM_GS_BALL": {
+  "nome": "GS Ball",
+  "descricao": "The mysterious BALL.",
+  "onde": [
+   {
+    "local": "Azalea Town",
+    "mapa": "MAP_AZALEA_TOWN",
+    "marcador": "NPC_AZALEA_TOWN_GS_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Goldenrod City (Pokémon Center 1F)",
+    "mapa": "MAP_GOLDENROD_POKECENTER_1F",
+    "marcador": "NPC_GOLDENROD_POKECENTER_1F_GS_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "gs_ball"
+ },
+ "ITEM_GUARD_SPEC": {
+  "nome": "Guard Spec.",
+  "descricao": "Prevents stats reduction. (1 BTL)",
+  "onde": [
+   {
+    "local": "Mahogany Town (Team Rocket Base B1F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
+    "marcador": "BOLA_TEAMROCKETBASEB1F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Dept Store 3F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "guard_spec"
+ },
+ "ITEM_HARD_STONE": {
+  "nome": "Hard Stone",
+  "descricao": "Powers up rocktype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 36",
+    "mapa": "MAP_ROUTE_36",
+    "marcador": "NPC_ROUTE_36_HARD_STONE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hard_stone"
+ },
+ "ITEM_HEAL_POWDER": {
+  "nome": "Heal Powder",
+  "descricao": "Cures all status problems. Bitter.",
+  "onde": [
+   {
+    "local": "Ruins of Alph (Kabuto Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_KABUTO_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHKABUTOITEMROOM_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Ruins of Alph (Aerodactyl Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHAERODACTYLITEMROOM_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "heal_powder"
+ },
+ "ITEM_HEAVY_BALL": {
+  "nome": "Heavy Ball",
+  "descricao": "A BALL for catching heavy Pokémon.",
+  "onde": [
+   {
+    "local": "Azalea Town (Kurt's House)",
+    "mapa": "MAP_KURTS_HOUSE",
+    "marcador": "NPC_KURTS_HOUSE_HEAVY_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "heavy_ball"
+ },
+ "ITEM_HM_CUT": {
+  "nome": "HM01 Cut",
+  "descricao": "Ensina Cut. Cuts using claws, scythes, etc.",
+  "onde": [
+   {
+    "local": "Ilex Forest",
+    "mapa": "MAP_ILEX_FOREST",
+    "marcador": "NPC_ILEX_FOREST_HM_CUT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_cut"
+ },
+ "ITEM_HM_FLASH": {
+  "nome": "HM05 Flash",
+  "descricao": "Ensina Flash. Blinds the foe to reduce accuracy.",
+  "onde": [
+   {
+    "local": "Sprout Tower (3F)",
+    "mapa": "MAP_SPROUT_TOWER_3F",
+    "marcador": "NPC_SPROUT_TOWER_3F_HM_FLASH",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_flash"
+ },
+ "ITEM_HM_FLY": {
+  "nome": "HM02 Fly",
+  "descricao": "Ensina Fly. 1st turn: Fly 2nd turn: Attack",
+  "onde": [
+   {
+    "local": "Cianwood City",
+    "mapa": "MAP_CIANWOOD_CITY",
+    "marcador": "NPC_CIANWOOD_CITY_HM_FLY",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_fly"
+ },
+ "ITEM_HM_STRENGTH": {
+  "nome": "HM04 Strength",
+  "descricao": "Ensina Strength. A powerful physical attack.",
+  "onde": [
+   {
+    "local": "Olivine City (Cafe)",
+    "mapa": "MAP_OLIVINE_CAFE",
+    "marcador": "NPC_OLIVINE_CAFE_HM_STRENGTH",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_strength"
+ },
+ "ITEM_HM_SURF": {
+  "nome": "HM03 Surf",
+  "descricao": "Ensina Surf. A strong watertype attack.",
+  "onde": [
+   {
+    "local": "Ecruteak City (Dance Theater)",
+    "mapa": "MAP_DANCE_THEATER",
+    "marcador": "NPC_DANCE_THEATER_HM_SURF",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_surf"
+ },
+ "ITEM_HM_WATERFALL": {
+  "nome": "HM07 Waterfall",
+  "descricao": "Ensina Waterfall. An aquatic charge attack.",
+  "onde": [
+   {
+    "local": "Ice Path (1F)",
+    "mapa": "MAP_ICE_PATH_1F",
+    "marcador": "BOLA_ICEPATH1F_POKE_BALL1",
+    "como": ""
+   }
+  ],
+  "img": "hm_waterfall"
+ },
+ "ITEM_HM_WHIRLPOOL": {
+  "nome": "HM06 Whirlpool",
+  "descricao": "Ensina Whirlpool. Traps the foe for 2-5 turns.",
+  "onde": [
+   {
+    "local": "Mahogany Town (Team Rocket Base B2F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B2F",
+    "marcador": "NPC_TEAM_ROCKET_BASE_B2F_HM_WHIRLPOOL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "hm_whirlpool"
+ },
+ "ITEM_HP_UP": {
+  "nome": "HP Up",
+  "descricao": "Raises the HP of one Pokémon.",
+  "onde": [
+   {
+    "local": "Route 30",
+    "mapa": "MAP_ROUTE_30",
+    "marcador": "NPC_ROUTE_30_HP_UP",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Vermilion City",
+    "mapa": "MAP_VERMILION_CITY",
+    "marcador": "NPC_VERMILION_CITY_HP_UP",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 4",
+    "mapa": "MAP_ROUTE_4",
+    "marcador": "BOLA_ROUTE4_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Tin Tower (9F)",
+    "mapa": "MAP_TIN_TOWER_9F",
+    "marcador": "BOLA_TINTOWER9F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Burned Tower (1F)",
+    "mapa": "MAP_BURNED_TOWER_1F",
+    "marcador": "BOLA_BURNEDTOWER1F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Victory Road",
+    "mapa": "MAP_VICTORY_ROAD",
+    "marcador": "BOLA_VICTORYROAD_POKE_BALL5",
+    "como": ""
+   },
+   {
+    "local": "Route 35 (Goldenrod Gate)",
+    "mapa": "MAP_ROUTE_35_GOLDENROD_GATE",
+    "marcador": "NPC_ROUTE_35_GOLDENROD_GATE_HP_UP",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 4F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Radio Tower (2F)",
+    "mapa": "MAP_RADIO_TOWER_2F",
+    "marcador": null,
+    "como": "à venda por pontos do programa da Buena"
+   }
+  ],
+  "img": "hp_up"
+ },
+ "ITEM_HYPER_POTION": {
+  "nome": "Hyper Potion",
+  "descricao": "Restores Pokémon HP by 200.",
+  "onde": [
+   {
+    "local": "Violet City",
+    "mapa": "MAP_VIOLET_CITY",
+    "marcador": "ESCONDIDO_VIOLET_CITY_37_14",
+    "como": "escondido"
+   },
+   {
+    "local": "Ecruteak City",
+    "mapa": "MAP_ECRUTEAK_CITY",
+    "marcador": "ESCONDIDO_ECRUTEAK_CITY_23_14",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 40",
+    "mapa": "MAP_ROUTE_40",
+    "marcador": "ESCONDIDO_ROUTE_40_7_8",
+    "como": "escondido"
+   },
+   {
+    "local": "Union Cave (B2F)",
+    "mapa": "MAP_UNION_CAVE_B2F",
+    "marcador": "BOLA_UNIONCAVEB2F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Olivine Lighthouse (5F)",
+    "mapa": "MAP_OLIVINE_LIGHTHOUSE_5F",
+    "marcador": "ESCONDIDO_OLIVINE_LIGHTHOUSE_5F_3_13",
+    "como": "escondido"
+   },
+   {
+    "local": "Mahogany Town (Team Rocket Base B1F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
+    "marcador": "BOLA_TEAMROCKETBASEB1F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (1F Outside)",
+    "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+    "marcador": "ESCONDIDO_MOUNT_MORTAR_1F_OUTSIDE_25_22",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Mortar (1F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR1FINSIDE_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (B1F)",
+    "mapa": "MAP_MOUNT_MORTAR_B1F",
+    "marcador": "BOLA_MOUNTMORTARB1F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Dark Cave (Violet Entrance)",
+    "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
+    "marcador": "BOLA_DARKCAVEVIOLETENTRANCE_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Mahogany Town (Mart 1F)",
+    "mapa": "MAP_MAHOGANY_MART_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Olivine City (Mart)",
+    "mapa": "MAP_OLIVINE_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Blackthorn City (Mart)",
+    "mapa": "MAP_BLACKTHORN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store Roof)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_ROOF",
+    "marcador": null,
+    "como": "à venda no bazar do terraço"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKECENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cianwood City (Pharmacy)",
+    "mapa": "MAP_CIANWOOD_PHARMACY",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "hyper_potion"
+ },
+ "ITEM_ICE_BERRY": {
+  "nome": "Ice Berry",
+  "descricao": "A self-heal for a burn. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 26",
+    "mapa": "MAP_ROUTE_26",
+    "marcador": "FRUTA_ROUTE_26",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 36",
+    "mapa": "MAP_ROUTE_36",
+    "marcador": "FRUTA_ROUTE_36",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Pewter City",
+    "mapa": "MAP_PEWTER_CITY",
+    "marcador": "FRUTA_PEWTER_CITY_1",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Jynx",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_JYNX",
+    "como": "segurado, 25% dos selvagens"
+   }
+  ],
+  "img": "ice_berry"
+ },
+ "ITEM_ICE_HEAL": {
+  "nome": "Ice Heal",
+  "descricao": "Defrosts frozen Pokémon.",
+  "onde": [
+   {
+    "local": "Mahogany Town (Team Rocket Base B3F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B3F",
+    "marcador": "BOLA_TEAMROCKETBASEB3F_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Ice Path (B2F Blackthorn Side)",
+    "mapa": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE",
+    "marcador": "ESCONDIDO_ICE_PATH_B2F_BLACKTHORN_SIDE_2_10",
+    "como": "escondido"
+   },
+   {
+    "local": "Olivine City (Mart)",
+    "mapa": "MAP_OLIVINE_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Ecruteak City (Mart)",
+    "mapa": "MAP_ECRUTEAK_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "ice_heal"
+ },
+ "ITEM_IRON": {
+  "nome": "Iron",
+  "descricao": "Raises DEFENSE of one Pokémon.",
+  "onde": [
+   {
+    "local": "Route 45",
+    "mapa": "MAP_ROUTE_45",
+    "marcador": "NPC_ROUTE_45_IRON",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Mt. Mortar (1F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR1FINSIDE_POKE_BALL6",
+    "como": ""
+   },
+   {
+    "local": "Ice Path (B1F)",
+    "mapa": "MAP_ICE_PATH_B1F",
+    "marcador": "BOLA_ICEPATHB1F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Rock Tunnel (B1F)",
+    "mapa": "MAP_ROCK_TUNNEL_B1F",
+    "marcador": "BOLA_ROCKTUNNELB1F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Vermilion City (Port)",
+    "mapa": "MAP_VERMILION_PORT",
+    "marcador": "ESCONDIDO_VERMILION_PORT_16_13",
+    "como": "escondido"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 4F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Radio Tower (2F)",
+    "mapa": "MAP_RADIO_TOWER_2F",
+    "marcador": null,
+    "como": "à venda por pontos do programa da Buena"
+   }
+  ],
+  "img": "iron"
+ },
+ "ITEM_ITEMFINDER": {
+  "nome": "Itemfinder",
+  "descricao": "Checks for unseen items in the area.",
+  "onde": [
+   {
+    "local": "Ecruteak City (Itemfinder House)",
+    "mapa": "MAP_ECRUTEAK_ITEMFINDER_HOUSE",
+    "marcador": "NPC_ECRUTEAK_ITEMFINDER_HOUSE_ITEMFINDER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "itemfinder"
+ },
+ "ITEM_KINGS_ROCK": {
+  "nome": "King's Rock",
+  "descricao": "May make the foe flinch. (HOLD)",
+  "onde": [
+   {
+    "local": "Slowpoke Well (B2F)",
+    "mapa": "MAP_SLOWPOKE_WELL_B2F",
+    "marcador": "NPC_SLOWPOKE_WELL_B2F_KINGS_ROCK",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Poliwhirl",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_POLIWHIRL",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Slowpoke",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SLOWPOKE",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Slowbro",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SLOWBRO",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "kings_rock"
+ },
+ "ITEM_LEAF_STONE": {
+  "nome": "Leaf Stone",
+  "descricao": "Evolves certain kinds of Pokémon.",
+  "onde": [
+   {
+    "local": "Route 34",
+    "mapa": "MAP_ROUTE_34",
+    "marcador": "NPC_ROUTE_34_LEAF_STONE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 25 (Bill's House)",
+    "mapa": "MAP_BILLS_HOUSE",
+    "marcador": "NPC_BILLS_HOUSE_LEAF_STONE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "leaf_stone"
+ },
+ "ITEM_LEFTOVERS": {
+  "nome": "Leftovers",
+  "descricao": "Restores HP during battle. (HOLD)",
+  "onde": [
+   {
+    "local": "Celadon City (Cafe)",
+    "mapa": "MAP_CELADON_CAFE",
+    "marcador": "NPC_CELADON_CAFE_LEFTOVERS",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "leftovers"
+ },
+ "ITEM_LEVEL_BALL": {
+  "nome": "Level Ball",
+  "descricao": "A BALL for lowerlevel Pokémon.",
+  "onde": [
+   {
+    "local": "Azalea Town (Kurt's House)",
+    "mapa": "MAP_KURTS_HOUSE",
+    "marcador": "NPC_KURTS_HOUSE_LEVEL_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "level_ball"
+ },
+ "ITEM_LOST_ITEM": {
+  "nome": "Lost Item",
+  "descricao": "The Poké  DOLL lost by the COPYCAT.",
+  "onde": [
+   {
+    "local": "Vermilion City (Pokémon Fan Club)",
+    "mapa": "MAP_POKEMON_FAN_CLUB",
+    "marcador": "NPC_POKEMON_FAN_CLUB_LOST_ITEM",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "lost_item"
+ },
+ "ITEM_LOVE_BALL": {
+  "nome": "Love Ball",
+  "descricao": "For catching the opposite gender.",
+  "onde": [
+   {
+    "local": "Azalea Town (Kurt's House)",
+    "mapa": "MAP_KURTS_HOUSE",
+    "marcador": "NPC_KURTS_HOUSE_LOVE_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "love_ball"
+ },
+ "ITEM_LUCKY_EGG": {
+  "nome": "Lucky Egg",
+  "descricao": "Earns extra EXP. points. (HOLD)",
+  "onde": [
+   {
+    "local": "Chansey",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_CHANSEY",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "lucky_egg"
+ },
+ "ITEM_LURE_BALL": {
+  "nome": "Lure Ball",
+  "descricao": "A BALL for Pokémon hooked by a ROD.",
+  "onde": [
+   {
+    "local": "Azalea Town (Kurt's House)",
+    "mapa": "MAP_KURTS_HOUSE",
+    "marcador": "NPC_KURTS_HOUSE_LURE_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "lure_ball"
+ },
+ "ITEM_MACHINE_PART": {
+  "nome": "Machine Part",
+  "descricao": "A machine part for the POWER PLANT.",
+  "onde": [
+   {
+    "local": "Cerulean City (Gym)",
+    "mapa": "MAP_CERULEAN_GYM",
+    "marcador": "ESCONDIDO_CERULEAN_GYM_3_8",
+    "como": "escondido"
+   }
+  ],
+  "img": "machine_part"
+ },
+ "ITEM_MAGNET": {
+  "nome": "Magnet",
+  "descricao": "Boosts electrictype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 37",
+    "mapa": "MAP_ROUTE_37",
+    "marcador": "NPC_ROUTE_37_MAGNET",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "magnet"
+ },
+ "ITEM_MASTER_BALL": {
+  "nome": "Master Ball",
+  "descricao": "The best BALL. It never misses.",
+  "onde": [
+   {
+    "local": "Radio Tower (1F)",
+    "mapa": "MAP_RADIO_TOWER_1F",
+    "marcador": "NPC_RADIO_TOWER_1F_MASTER_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "New Bark Town (Elm's Lab)",
+    "mapa": "MAP_ELMS_LAB",
+    "marcador": "NPC_ELMS_LAB_MASTER_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "master_ball"
+ },
+ "ITEM_MAX_ELIXER": {
+  "nome": "Max Elixer",
+  "descricao": "Fully restores the PP of one Pokémon.",
+  "onde": [
+   {
+    "local": "Route 26",
+    "mapa": "MAP_ROUTE_26",
+    "marcador": "BOLA_ROUTE26_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE_17",
+    "marcador": "ESCONDIDO_ROUTE_17_8_77",
+    "como": "escondido"
+   },
+   {
+    "local": "Tin Tower (8F)",
+    "mapa": "MAP_TIN_TOWER_8F",
+    "marcador": "BOLA_TINTOWER8F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Whirl Islands (B2F)",
+    "mapa": "MAP_WHIRL_ISLAND_B2F",
+    "marcador": "BOLA_WHIRLISLANDB2F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Silver Cave (Room 1)",
+    "mapa": "MAP_SILVER_CAVE_ROOM_1",
+    "marcador": "BOLA_SILVERCAVEROOM1_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Dragon's Den (B1F)",
+    "mapa": "MAP_DRAGONS_DEN_B1F",
+    "marcador": "BOLA_DRAGONSDENB1F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Dragon's Den (B1F)",
+    "mapa": "MAP_DRAGONS_DEN_B1F",
+    "marcador": "ESCONDIDO_DRAGONS_DEN_B1F_31_15",
+    "como": "escondido"
+   }
+  ],
+  "img": "max_elixer"
+ },
+ "ITEM_MAX_ETHER": {
+  "nome": "Max Ether",
+  "descricao": "Fully restores PP of one move.",
+  "onde": [
+   {
+    "local": "Cianwood City",
+    "mapa": "MAP_CIANWOOD_CITY",
+    "marcador": "ESCONDIDO_CIANWOOD_CITY_5_29",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 41",
+    "mapa": "MAP_ROUTE_41",
+    "marcador": "ESCONDIDO_ROUTE_41_9_35",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 43",
+    "mapa": "MAP_ROUTE_43",
+    "marcador": "BOLA_ROUTE43_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE_2",
+    "marcador": "ESCONDIDO_ROUTE_2_7_23",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 17",
+    "mapa": "MAP_ROUTE_17",
+    "marcador": "ESCONDIDO_ROUTE_17_9_54",
+    "como": "escondido"
+   },
+   {
+    "local": "Goldenrod City (Underground Warehouse)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND_WAREHOUSE",
+    "marcador": "BOLA_GOLDENRODUNDERGROUNDWAREHOUSE_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (B1F)",
+    "mapa": "MAP_MOUNT_MORTAR_B1F",
+    "marcador": "BOLA_MOUNTMORTARB1F_POKE_BALL4",
+    "como": ""
+   }
+  ],
+  "img": "max_ether"
+ },
+ "ITEM_MAX_POTION": {
+  "nome": "Max Potion",
+  "descricao": "Fully restores Pokémon HP.",
+  "onde": [
+   {
+    "local": "Lake of Rage",
+    "mapa": "MAP_LAKE_OF_RAGE",
+    "marcador": "ESCONDIDO_LAKE_OF_RAGE_35_5",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 42",
+    "mapa": "MAP_ROUTE_42",
+    "marcador": "ESCONDIDO_ROUTE_42_16_11",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 45",
+    "mapa": "MAP_ROUTE_45",
+    "marcador": "BOLA_ROUTE45_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE_2",
+    "marcador": "BOLA_ROUTE2_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Tin Tower (4F)",
+    "mapa": "MAP_TIN_TOWER_4F",
+    "marcador": "ESCONDIDO_TIN_TOWER_4F_11_6",
+    "como": "escondido"
+   },
+   {
+    "local": "Tin Tower (6F)",
+    "mapa": "MAP_TIN_TOWER_6F",
+    "marcador": "BOLA_TINTOWER6F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Underground Switch Room Entrances)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES",
+    "marcador": "ESCONDIDO_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES_8_9",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Mortar (1F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR1FINSIDE_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (2F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR2FINSIDE_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Ice Path (B1F)",
+    "mapa": "MAP_ICE_PATH_B1F",
+    "marcador": "ESCONDIDO_ICE_PATH_B1F_17_30",
+    "como": "escondido"
+   },
+   {
+    "local": "Ice Path (B2F Mahogany Side)",
+    "mapa": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
+    "marcador": "BOLA_ICEPATHB2FMAHOGANYSIDE_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Silver Cave (Room 2)",
+    "mapa": "MAP_SILVER_CAVE_ROOM_2",
+    "marcador": "ESCONDIDO_SILVER_CAVE_ROOM_2_14_31",
+    "como": "escondido"
+   },
+   {
+    "local": "Dragon's Den (B1F)",
+    "mapa": "MAP_DRAGONS_DEN_B1F",
+    "marcador": "ESCONDIDO_DRAGONS_DEN_B1F_21_17",
+    "como": "escondido"
+   },
+   {
+    "local": "Rock Tunnel (B1F)",
+    "mapa": "MAP_ROCK_TUNNEL_B1F",
+    "marcador": "ESCONDIDO_ROCK_TUNNEL_B1F_4_14",
+    "como": "escondido"
+   },
+   {
+    "local": "Victory Road",
+    "mapa": "MAP_VICTORY_ROAD",
+    "marcador": "ESCONDIDO_VICTORY_ROAD_3_29",
+    "como": "escondido"
+   },
+   {
+    "local": "Blackthorn City (Mart)",
+    "mapa": "MAP_BLACKTHORN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKECENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "max_potion"
+ },
+ "ITEM_MAX_REPEL": {
+  "nome": "Max Repel",
+  "descricao": "Repels weak Poké - MON for 250 steps.",
+  "onde": [
+   {
+    "local": "Route 44",
+    "mapa": "MAP_ROUTE_44",
+    "marcador": "BOLA_ROUTE44_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (1F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
+    "marcador": "ESCONDIDO_MOUNT_MORTAR_1F_INSIDE_30_11",
+    "como": "escondido"
+   },
+   {
+    "local": "Blackthorn City (Mart)",
+    "mapa": "MAP_BLACKTHORN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKECENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "max_repel"
+ },
+ "ITEM_MAX_REVIVE": {
+  "nome": "Max Revive",
+  "descricao": "Fully restores a fainted Pokémon.",
+  "onde": [
+   {
+    "local": "Route 44",
+    "mapa": "MAP_ROUTE_44",
+    "marcador": "BOLA_ROUTE44_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Tin Tower (7F)",
+    "mapa": "MAP_TIN_TOWER_7F",
+    "marcador": "BOLA_TINTOWER7F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (1F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR1FINSIDE_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (B1F)",
+    "mapa": "MAP_MOUNT_MORTAR_B1F",
+    "marcador": "ESCONDIDO_MOUNT_MORTAR_B1F_4_6",
+    "como": "escondido"
+   },
+   {
+    "local": "Whirl Islands (B2F)",
+    "mapa": "MAP_WHIRL_ISLAND_B2F",
+    "marcador": "BOLA_WHIRLISLANDB2F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Silver Cave (Item Rooms)",
+    "mapa": "MAP_SILVER_CAVE_ITEM_ROOMS",
+    "marcador": "BOLA_SILVERCAVEITEMROOMS_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Diglett's Cave",
+    "mapa": "MAP_DIGLETTS_CAVE",
+    "marcador": "ESCONDIDO_DIGLETTS_CAVE_6_11",
+    "como": "escondido"
+   },
+   {
+    "local": "Victory Road",
+    "mapa": "MAP_VICTORY_ROAD",
+    "marcador": "BOLA_VICTORYROAD_POKE_BALL2",
+    "como": ""
+   }
+  ],
+  "img": "max_revive"
+ },
+ "ITEM_METAL_COAT": {
+  "nome": "Metal Coat",
+  "descricao": "Powers up steeltype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "S.S. Aqua (Cabins SE SSE Captain's Cabin)",
+    "mapa": "MAP_FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN",
+    "marcador": "NPC_FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN_METAL_COAT",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Magnemite",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MAGNEMITE",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "metal_coat"
+ },
+ "ITEM_MINT_BERRY": {
+  "nome": "Mint Berry",
+  "descricao": "A self-awakening for sleep. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 39",
+    "mapa": "MAP_ROUTE_39",
+    "marcador": "FRUTA_ROUTE_39",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Pewter City",
+    "mapa": "MAP_PEWTER_CITY",
+    "marcador": "FRUTA_PEWTER_CITY_2",
+    "como": "numa árvore"
+   }
+  ],
+  "img": "mint_berry"
+ },
+ "ITEM_MIRACLEBERRY": {
+  "nome": "Miracleberry",
+  "descricao": "Cures all status problems. (HOLD)",
+  "onde": [],
+  "img": "miracleberry"
+ },
+ "ITEM_MIRACLE_SEED": {
+  "nome": "Miracle Seed",
+  "descricao": "Powers up grasstype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 32",
+    "mapa": "MAP_ROUTE_32",
+    "marcador": "NPC_ROUTE_32_MIRACLE_SEED",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "miracle_seed"
+ },
+ "ITEM_MOOMOO_MILK": {
+  "nome": "Moomoo Milk",
+  "descricao": "Restores Pokémon HP by 100.",
+  "onde": [
+   {
+    "local": "Route 39 (Farmhouse)",
+    "mapa": "MAP_ROUTE_39_FARMHOUSE",
+    "marcador": "NPC_ROUTE_39_FARMHOUSE_MOOMOO_MILK",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Miltank",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MILTANK",
+    "como": "segurado, 25% dos selvagens"
+   }
+  ],
+  "img": "moomoo_milk"
+ },
+ "ITEM_MOON_BALL": {
+  "nome": "Moon Ball",
+  "descricao": "A BALL for MOON STONE evolvers.",
+  "onde": [
+   {
+    "local": "Azalea Town (Kurt's House)",
+    "mapa": "MAP_KURTS_HOUSE",
+    "marcador": "NPC_KURTS_HOUSE_MOON_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "moon_ball"
+ },
+ "ITEM_MOON_STONE": {
+  "nome": "Moon Stone",
+  "descricao": "Evolves certain kinds of Pokémon.",
+  "onde": [
+   {
+    "local": "Ruins of Alph (Aerodactyl Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHAERODACTYLITEMROOM_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Tohjo Falls",
+    "mapa": "MAP_TOHJO_FALLS",
+    "marcador": "BOLA_TOHJOFALLS_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Mt. Moon (Square)",
+    "mapa": "MAP_MOUNT_MOON_SQUARE",
+    "marcador": "ESCONDIDO_MOUNT_MOON_SQUARE_7_7",
+    "como": "escondido"
+   },
+   {
+    "local": "Clefairy",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_CLEFAIRY",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "moon_stone"
+ },
+ "ITEM_MYSTERYBERRY": {
+  "nome": "Mysteryberry",
+  "descricao": "A self-restore for PP. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 35",
+    "mapa": "MAP_ROUTE_35",
+    "marcador": "FRUTA_ROUTE_35",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 45",
+    "mapa": "MAP_ROUTE_45",
+    "marcador": "FRUTA_ROUTE_45",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Ruins of Alph (Ho-Oh Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_HO_OH_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHHOOHITEMROOM_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Ruins of Alph (Omanyte Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHOMANYTEITEMROOM_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Clefairy",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_CLEFAIRY",
+    "como": "segurado, 23% dos selvagens"
+   },
+   {
+    "local": "Mr. Mime",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MR_MIME",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "mysteryberry"
+ },
+ "ITEM_MYSTERY_EGG": {
+  "nome": "Mystery Egg",
+  "descricao": "An EGG obtained from MR.Pokémon.",
+  "onde": [
+   {
+    "local": "Route 30 (Mr. Pokémon's House)",
+    "mapa": "MAP_MR_POKEMONS_HOUSE",
+    "marcador": "NPC_MR_POKEMONS_HOUSE_MYSTERY_EGG",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "mystery_egg"
+ },
+ "ITEM_MYSTIC_WATER": {
+  "nome": "Mystic Water",
+  "descricao": "Powers up watertype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Cherrygrove City",
+    "mapa": "MAP_CHERRYGROVE_CITY",
+    "marcador": "NPC_CHERRYGROVE_CITY_MYSTIC_WATER",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Ruins of Alph (Omanyte Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHOMANYTEITEMROOM_POKE_BALL2",
+    "como": ""
+   }
+  ],
+  "img": "mystic_water"
+ },
+ "ITEM_NEVERMELTICE": {
+  "nome": "Nevermeltice",
+  "descricao": "Powers up ice-type moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Ice Path (B3F)",
+    "mapa": "MAP_ICE_PATH_B3F",
+    "marcador": "BOLA_ICEPATHB3F_POKE_BALL",
+    "como": ""
+   }
+  ],
+  "img": "nevermeltice"
+ },
+ "ITEM_NUGGET": {
+  "nome": "Nugget",
+  "descricao": "Made of pure gold. Sell high.",
+  "onde": [
+   {
+    "local": "Route 34",
+    "mapa": "MAP_ROUTE_34",
+    "marcador": "BOLA_ROUTE34_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Route 39",
+    "mapa": "MAP_ROUTE_39",
+    "marcador": "ESCONDIDO_ROUTE_39_5_13",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 39",
+    "mapa": "MAP_ROUTE_39",
+    "marcador": "NPC_ROUTE_39_NUGGET",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 45",
+    "mapa": "MAP_ROUTE_45",
+    "marcador": "BOLA_ROUTE45_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Route 12",
+    "mapa": "MAP_ROUTE_12",
+    "marcador": "BOLA_ROUTE12_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Route 25",
+    "mapa": "MAP_ROUTE_25",
+    "marcador": "NPC_ROUTE_25_NUGGET",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Tin Tower (8F)",
+    "mapa": "MAP_TIN_TOWER_8F",
+    "marcador": "BOLA_TINTOWER8F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "National Park",
+    "mapa": "MAP_NATIONAL_PARK",
+    "marcador": "NPC_NATIONAL_PARK_NUGGET",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Mahogany Town (Team Rocket Base B1F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
+    "marcador": "BOLA_TEAMROCKETBASEB1F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (1F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR1FINSIDE_POKE_BALL5",
+    "como": ""
+   },
+   {
+    "local": "Whirl Islands (B1F)",
+    "mapa": "MAP_WHIRL_ISLAND_B1F",
+    "marcador": "BOLA_WHIRLISLANDB1F_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Route 2 (Nugget House)",
+    "mapa": "MAP_ROUTE_2_NUGGET_HOUSE",
+    "marcador": "NPC_ROUTE_2_NUGGET_HOUSE_NUGGET",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": null,
+    "como": "à venda, segunda de manhã"
+   },
+   {
+    "local": "Radio Tower (2F)",
+    "mapa": "MAP_RADIO_TOWER_2F",
+    "marcador": null,
+    "como": "à venda por pontos do programa da Buena"
+   },
+   {
+    "local": "Grimer",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_GRIMER",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Muk",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MUK",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "nugget"
+ },
+ "ITEM_OLD_ROD": {
+  "nome": "Old Rod",
+  "descricao": "Use by water to fish for Pokémon.",
+  "onde": [
+   {
+    "local": "Route 32 (Pokémon Center 1F)",
+    "mapa": "MAP_ROUTE_32_POKECENTER_1F",
+    "marcador": "NPC_ROUTE_32_POKECENTER_1F_OLD_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "old_rod"
+ },
+ "ITEM_PARLYZ_HEAL": {
+  "nome": "Parlyz Heal",
+  "descricao": "Heals paralyzed Pokémon.",
+  "onde": [
+   {
+    "local": "Sprout Tower (1F)",
+    "mapa": "MAP_SPROUT_TOWER_1F",
+    "marcador": "BOLA_SPROUTTOWER1F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "National Park",
+    "mapa": "MAP_NATIONAL_PARK",
+    "marcador": "BOLA_NATIONALPARK_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": "ESCONDIDO_GOLDENROD_UNDERGROUND_6_13",
+    "como": "escondido"
+   },
+   {
+    "local": "Mahogany Town (Mart 1F)",
+    "mapa": "MAP_MAHOGANY_MART_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Olivine City (Mart)",
+    "mapa": "MAP_OLIVINE_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Ecruteak City (Mart)",
+    "mapa": "MAP_ECRUTEAK_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Azalea Town (Mart)",
+    "mapa": "MAP_AZALEA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Violet City (Mart)",
+    "mapa": "MAP_VIOLET_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cherrygrove City (Mart)",
+    "mapa": "MAP_CHERRYGROVE_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "parlyz_heal"
+ },
+ "ITEM_PASS": {
+  "nome": "Pass",
+  "descricao": "A ticket for the MAGNET TRAIN.",
+  "onde": [
+   {
+    "local": "Saffron City (Copycat's House 2F)",
+    "mapa": "MAP_COPYCATS_HOUSE_2F",
+    "marcador": "NPC_COPYCATS_HOUSE_2F_PASS",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "pass"
+ },
+ "ITEM_PEARL": {
+  "nome": "Pearl",
+  "descricao": "A beautiful pearl. Sell low.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": null,
+    "como": "à venda, segunda de manhã"
+   },
+   {
+    "local": "Shellder",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SHELLDER",
+    "como": "segurado, 23% dos selvagens"
+   }
+  ],
+  "img": "pearl"
+ },
+ "ITEM_PINK_BOW": {
+  "nome": "Pink Bow",
+  "descricao": "Powers up normaltype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 29",
+    "mapa": "MAP_ROUTE_29",
+    "marcador": "NPC_ROUTE_29_PINK_BOW",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 43",
+    "mapa": "MAP_ROUTE_43",
+    "marcador": "NPC_ROUTE_43_PINK_BOW",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Radio Tower (4F)",
+    "mapa": "MAP_RADIO_TOWER_4F",
+    "marcador": "NPC_RADIO_TOWER_4F_PINK_BOW",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "pink_bow"
+ },
+ "ITEM_PNK_APRICORN": {
+  "nome": "Pink Apricorn",
+  "descricao": "A pink APRICORN.",
+  "onde": [
+   {
+    "local": "Route 42",
+    "mapa": "MAP_ROUTE_42",
+    "marcador": "FRUTA_ROUTE_42_1",
+    "como": "numa árvore"
+   }
+  ],
+  "img": "pnk_apricorn"
+ },
+ "ITEM_POISON_BARB": {
+  "nome": "Poison Barb",
+  "descricao": "Powers up poisontype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 32",
+    "mapa": "MAP_ROUTE_32",
+    "marcador": "NPC_ROUTE_32_POISON_BARB",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Beedrill",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_BEEDRILL",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "poison_barb"
+ },
+ "ITEM_POKE_BALL": {
+  "nome": "Poké Ball",
+  "descricao": "An item for catching Pokémon.",
+  "onde": [
+   {
+    "local": "Route 31",
+    "mapa": "MAP_ROUTE_31",
+    "marcador": "BOLA_ROUTE31_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Route 44",
+    "mapa": "MAP_ROUTE_44",
+    "marcador": "NPC_ROUTE_44_POKE_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "New Bark Town (Elm's Lab)",
+    "mapa": "MAP_ELMS_LAB",
+    "marcador": "NPC_ELMS_LAB_POKE_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Mahogany Town (Mart 1F)",
+    "mapa": "MAP_MAHOGANY_MART_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Ecruteak City (Mart)",
+    "mapa": "MAP_ECRUTEAK_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Azalea Town (Mart)",
+    "mapa": "MAP_AZALEA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Violet City (Mart)",
+    "mapa": "MAP_VIOLET_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store Roof)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_ROOF",
+    "marcador": null,
+    "como": "à venda no bazar do terraço"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cherrygrove City (Mart)",
+    "mapa": "MAP_CHERRYGROVE_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "poke_ball"
+ },
+ "ITEM_POTION": {
+  "nome": "Potion",
+  "descricao": "Restores Pokémon HP by 20.",
+  "onde": [
+   {
+    "local": "Route 29",
+    "mapa": "MAP_ROUTE_29",
+    "marcador": "BOLA_ROUTE29_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Route 30",
+    "mapa": "MAP_ROUTE_30",
+    "marcador": "ESCONDIDO_ROUTE_30_14_9",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 31",
+    "mapa": "MAP_ROUTE_31",
+    "marcador": "BOLA_ROUTE31_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Route 25",
+    "mapa": "MAP_ROUTE_25",
+    "marcador": "ESCONDIDO_ROUTE_25_4_5",
+    "como": "escondido"
+   },
+   {
+    "local": "Sprout Tower (3F)",
+    "mapa": "MAP_SPROUT_TOWER_3F",
+    "marcador": "BOLA_SPROUTTOWER3F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Union Cave (1F)",
+    "mapa": "MAP_UNION_CAVE_1F",
+    "marcador": "BOLA_UNIONCAVE1F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Dark Cave (Violet Entrance)",
+    "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
+    "marcador": "BOLA_DARKCAVEVIOLETENTRANCE_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "New Bark Town (Elm's Lab)",
+    "mapa": "MAP_ELMS_LAB",
+    "marcador": "NPC_ELMS_LAB_POTION",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Mahogany Town (Mart 1F)",
+    "mapa": "MAP_MAHOGANY_MART_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Ecruteak City (Mart)",
+    "mapa": "MAP_ECRUTEAK_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Azalea Town (Mart)",
+    "mapa": "MAP_AZALEA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Violet City (Mart)",
+    "mapa": "MAP_VIOLET_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cianwood City (Pharmacy)",
+    "mapa": "MAP_CIANWOOD_PHARMACY",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cherrygrove City (Mart)",
+    "mapa": "MAP_CHERRYGROVE_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "potion"
+ },
+ "ITEM_PP_UP": {
+  "nome": "PP Up",
+  "descricao": "Raises max PP of a selected move.",
+  "onde": [
+   {
+    "local": "Violet City",
+    "mapa": "MAP_VIOLET_CITY",
+    "marcador": "BOLA_VIOLETCITY_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Route 45",
+    "mapa": "MAP_ROUTE_45",
+    "marcador": "ESCONDIDO_ROUTE_45_13_80",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 45",
+    "mapa": "MAP_ROUTE_45",
+    "marcador": "NPC_ROUTE_45_PP_UP",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Celadon City",
+    "mapa": "MAP_CELADON_CITY",
+    "marcador": "ESCONDIDO_CELADON_CITY_37_21",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 15",
+    "mapa": "MAP_ROUTE_15",
+    "marcador": "BOLA_ROUTE15_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Tin Tower (4F)",
+    "mapa": "MAP_TIN_TOWER_4F",
+    "marcador": "BOLA_TINTOWER4F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Radio Tower (1F)",
+    "mapa": "MAP_RADIO_TOWER_1F",
+    "marcador": "NPC_RADIO_TOWER_1F_PP_UP",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Mt. Mortar (B1F)",
+    "mapa": "MAP_MOUNT_MORTAR_B1F",
+    "marcador": "BOLA_MOUNTMORTARB1F_POKE_BALL5",
+    "como": ""
+   },
+   {
+    "local": "Ice Path (1F)",
+    "mapa": "MAP_ICE_PATH_1F",
+    "marcador": "BOLA_ICEPATH1F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Silver Cave (Room 2)",
+    "mapa": "MAP_SILVER_CAVE_ROOM_2",
+    "marcador": "BOLA_SILVERCAVEROOM2_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Rock Tunnel (B1F)",
+    "mapa": "MAP_ROCK_TUNNEL_B1F",
+    "marcador": "BOLA_ROCKTUNNELB1F_POKE_BALL2",
+    "como": ""
+   }
+  ],
+  "img": "pp_up"
+ },
+ "ITEM_PROTEIN": {
+  "nome": "Protein",
+  "descricao": "Raises ATTACK of one Pokémon.",
+  "onde": [
+   {
+    "local": "Route 25",
+    "mapa": "MAP_ROUTE_25",
+    "marcador": "BOLA_ROUTE25_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Olivine Lighthouse (2F)",
+    "mapa": "MAP_OLIVINE_LIGHTHOUSE_2F",
+    "marcador": "NPC_OLIVINE_LIGHTHOUSE_2F_PROTEIN",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Mahogany Town (Team Rocket Base B3F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B3F",
+    "marcador": "BOLA_TEAMROCKETBASEB3F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Ice Path (1F)",
+    "mapa": "MAP_ICE_PATH_1F",
+    "marcador": "BOLA_ICEPATH1F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Silver Cave (Room 1)",
+    "mapa": "MAP_SILVER_CAVE_ROOM_1",
+    "marcador": "BOLA_SILVERCAVEROOM1_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Olivine City (Port)",
+    "mapa": "MAP_OLIVINE_PORT",
+    "marcador": "ESCONDIDO_OLIVINE_PORT_1_22",
+    "como": "escondido"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 4F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_4F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store Roof)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_ROOF",
+    "marcador": null,
+    "como": "à venda no bazar do terraço"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Radio Tower (2F)",
+    "mapa": "MAP_RADIO_TOWER_2F",
+    "marcador": null,
+    "como": "à venda por pontos do programa da Buena"
+   }
+  ],
+  "img": "protein"
+ },
+ "ITEM_PRZCUREBERRY": {
+  "nome": "PRZCureBerry",
+  "descricao": "A self-cure for paralysis. (HOLD)",
+  "onde": [
+   {
+    "local": "Violet City",
+    "mapa": "MAP_VIOLET_CITY",
+    "marcador": "FRUTA_VIOLET_CITY",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 31",
+    "mapa": "MAP_ROUTE_31",
+    "marcador": "NPC_ROUTE_31_PRZCUREBERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 46",
+    "mapa": "MAP_ROUTE_46",
+    "marcador": "FRUTA_ROUTE_46_2",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 8",
+    "mapa": "MAP_ROUTE_8",
+    "marcador": "FRUTA_ROUTE_8",
+    "como": "numa árvore"
+   }
+  ],
+  "img": "przcureberry"
+ },
+ "ITEM_PSNCUREBERRY": {
+  "nome": "PSNCureBerry",
+  "descricao": "A self-cure for poison. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 30",
+    "mapa": "MAP_ROUTE_30",
+    "marcador": "FRUTA_ROUTE_30_2",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 31",
+    "mapa": "MAP_ROUTE_31",
+    "marcador": "NPC_ROUTE_31_PSNCUREBERRY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 33",
+    "mapa": "MAP_ROUTE_33",
+    "marcador": "FRUTA_ROUTE_33",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE_2",
+    "marcador": "FRUTA_ROUTE_2",
+    "como": "numa árvore"
+   },
+   {
+    "local": "Ruins of Alph (Kabuto Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_KABUTO_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHKABUTOITEMROOM_POKE_BALL2",
+    "como": ""
+   }
+  ],
+  "img": "psncureberry"
+ },
+ "ITEM_QUICK_CLAW": {
+  "nome": "Quick Claw",
+  "descricao": "Raises 1st strike ratio. (HOLD)",
+  "onde": [
+   {
+    "local": "National Park",
+    "mapa": "MAP_NATIONAL_PARK",
+    "marcador": "NPC_NATIONAL_PARK_QUICK_CLAW",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Sneasel",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_SNEASEL",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "quick_claw"
+ },
+ "ITEM_RAGECANDYBAR": {
+  "nome": "RageCandyBar",
+  "descricao": "Restores Pokémon HP by 20.",
+  "onde": [
+   {
+    "local": "Mahogany Town",
+    "mapa": "MAP_MAHOGANY_TOWN",
+    "marcador": "NPC_MAHOGANY_TOWN_RAGECANDYBAR",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Mahogany Town (Mart 1F)",
+    "mapa": "MAP_MAHOGANY_MART_1F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "ragecandybar"
+ },
+ "ITEM_RAINBOW_WING": {
+  "nome": "Rainbow Wing",
+  "descricao": "A mystical feather of rainbow colors.",
+  "onde": [
+   {
+    "local": "Tin Tower (1F)",
+    "mapa": "MAP_TIN_TOWER_1F",
+    "marcador": "NPC_TIN_TOWER_1F_RAINBOW_WING",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "rainbow_wing"
+ },
+ "ITEM_RARE_CANDY": {
+  "nome": "Rare Candy",
+  "descricao": "Raises level of a Pokémon by one.",
+  "onde": [
+   {
+    "local": "Violet City",
+    "mapa": "MAP_VIOLET_CITY",
+    "marcador": "BOLA_VIOLETCITY_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Lake of Rage",
+    "mapa": "MAP_LAKE_OF_RAGE",
+    "marcador": "ESCONDIDO_LAKE_OF_RAGE_4_4",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 27",
+    "mapa": "MAP_ROUTE_27",
+    "marcador": "BOLA_ROUTE27_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Route 28",
+    "mapa": "MAP_ROUTE_28",
+    "marcador": "ESCONDIDO_ROUTE_28_25_2",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 34",
+    "mapa": "MAP_ROUTE_34",
+    "marcador": "ESCONDIDO_ROUTE_34_8_32",
+    "como": "escondido"
+   },
+   {
+    "local": "Cinnabar Island",
+    "mapa": "MAP_CINNABAR_ISLAND",
+    "marcador": "ESCONDIDO_CINNABAR_ISLAND_9_1",
+    "como": "escondido"
+   },
+   {
+    "local": "Tin Tower (5F)",
+    "mapa": "MAP_TIN_TOWER_5F",
+    "marcador": "BOLA_TINTOWER5F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Olivine Lighthouse (5F)",
+    "mapa": "MAP_OLIVINE_LIGHTHOUSE_5F",
+    "marcador": "BOLA_OLIVINELIGHTHOUSE5F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (2F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR2FINSIDE_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Whirl Islands (B1F)",
+    "mapa": "MAP_WHIRL_ISLAND_B1F",
+    "marcador": "ESCONDIDO_WHIRL_ISLAND_B1F_30_4",
+    "como": "escondido"
+   },
+   {
+    "local": "Vermilion City (Pokémon Fan Club)",
+    "mapa": "MAP_POKEMON_FAN_CLUB",
+    "marcador": "NPC_POKEMON_FAN_CLUB_RARE_CANDY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Radio Tower (2F)",
+    "mapa": "MAP_RADIO_TOWER_2F",
+    "marcador": null,
+    "como": "à venda por pontos do programa da Buena"
+   }
+  ],
+  "img": "rare_candy"
+ },
+ "ITEM_RED_APRICORN": {
+  "nome": "Red Apricorn",
+  "descricao": "A red APRICORN.",
+  "onde": [
+   {
+    "local": "Route 37",
+    "mapa": "MAP_ROUTE_37",
+    "marcador": "FRUTA_ROUTE_37_1",
+    "como": "numa árvore"
+   }
+  ],
+  "img": "red_apricorn"
+ },
+ "ITEM_RED_SCALE": {
+  "nome": "Red Scale",
+  "descricao": "A scale from the red GYARADOS.",
+  "onde": [
+   {
+    "local": "Lake of Rage",
+    "mapa": "MAP_LAKE_OF_RAGE",
+    "marcador": "NPC_LAKE_OF_RAGE_RED_SCALE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "red_scale"
+ },
+ "ITEM_REPEL": {
+  "nome": "Repel",
+  "descricao": "Repels weak Poké - MON for 100 steps.",
+  "onde": [
+   {
+    "local": "Route 32",
+    "mapa": "MAP_ROUTE_32",
+    "marcador": "BOLA_ROUTE32_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Azalea Town (Mart)",
+    "mapa": "MAP_AZALEA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Mt. Moon (Gift Shop)",
+    "mapa": "MAP_MOUNT_MOON_GIFT_SHOP",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "repel"
+ },
+ "ITEM_REVIVAL_HERB": {
+  "nome": "Revival Herb",
+  "descricao": "Revives fainted Pokémon. Bitter.",
+  "onde": [
+   {
+    "local": "Ruins of Alph (Ho-Oh Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_HO_OH_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHHOOHITEMROOM_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "revival_herb"
+ },
+ "ITEM_REVIVE": {
+  "nome": "Revive",
+  "descricao": "Restores a fainted Pokémon to 1/2 HP.",
+  "onde": [
+   {
+    "local": "Cianwood City",
+    "mapa": "MAP_CIANWOOD_CITY",
+    "marcador": "ESCONDIDO_CIANWOOD_CITY_4_19",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 45",
+    "mapa": "MAP_ROUTE_45",
+    "marcador": "BOLA_ROUTE45_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Route 2",
+    "mapa": "MAP_ROUTE_2",
+    "marcador": "ESCONDIDO_ROUTE_2_11_30",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 11",
+    "mapa": "MAP_ROUTE_11",
+    "marcador": "ESCONDIDO_ROUTE_11_32_5",
+    "como": "escondido"
+   },
+   {
+    "local": "Mahogany Town (Team Rocket Base B1F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
+    "marcador": "ESCONDIDO_TEAM_ROCKET_BASE_B1F_3_11",
+    "como": "escondido"
+   },
+   {
+    "local": "Ilex Forest",
+    "mapa": "MAP_ILEX_FOREST",
+    "marcador": "BOLA_ILEXFOREST_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Underground Switch Room Entrances)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES",
+    "marcador": "ESCONDIDO_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES_1_8",
+    "como": "escondido"
+   },
+   {
+    "local": "Mt. Mortar (1F Outside)",
+    "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+    "marcador": "BOLA_MOUNTMORTAR1FOUTSIDE_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Dark Cave (Blackthorn Entrance)",
+    "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
+    "marcador": "BOLA_DARKCAVEBLACKTHORNENTRANCE_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Dragon's Den (B1F)",
+    "mapa": "MAP_DRAGONS_DEN_B1F",
+    "marcador": "ESCONDIDO_DRAGONS_DEN_B1F_33_29",
+    "como": "escondido"
+   },
+   {
+    "local": "Rock Tunnel (B1F)",
+    "mapa": "MAP_ROCK_TUNNEL_B1F",
+    "marcador": "BOLA_ROCKTUNNELB1F_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Pokémon Center 1F)",
+    "mapa": "MAP_GOLDENROD_POKECENTER_1F",
+    "marcador": "NPC_GOLDENROD_POKECENTER_1F_REVIVE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Mahogany Town (Mart 1F)",
+    "mapa": "MAP_MAHOGANY_MART_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Ecruteak City (Mart)",
+    "mapa": "MAP_ECRUTEAK_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Blackthorn City (Mart)",
+    "mapa": "MAP_BLACKTHORN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store Roof)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_ROOF",
+    "marcador": null,
+    "como": "à venda no bazar do terraço"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKECENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cianwood City (Pharmacy)",
+    "mapa": "MAP_CIANWOOD_PHARMACY",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "revive"
+ },
+ "ITEM_SACRED_ASH": {
+  "nome": "Sacred Ash",
+  "descricao": "Fully revives all fainted Pokémon.",
+  "onde": [],
+  "img": "sacred_ash"
+ },
+ "ITEM_SECRETPOTION": {
+  "nome": "Secretpotion",
+  "descricao": "Fully heals any Pokémon.",
+  "onde": [
+   {
+    "local": "Cianwood City (Pharmacy)",
+    "mapa": "MAP_CIANWOOD_PHARMACY",
+    "marcador": "NPC_CIANWOOD_PHARMACY_SECRETPOTION",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "secretpotion"
+ },
+ "ITEM_SHARP_BEAK": {
+  "nome": "Sharp Beak",
+  "descricao": "Powers up flyingtype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 40",
+    "mapa": "MAP_ROUTE_40",
+    "marcador": "NPC_ROUTE_40_SHARP_BEAK",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Fearow",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_FEAROW",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Dodrio",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_DODRIO",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "sharp_beak"
+ },
+ "ITEM_SILVERPOWDER": {
+  "nome": "Silverpowder",
+  "descricao": "Powers up bug-type moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Butterfree",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_BUTTERFREE",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "silverpowder"
+ },
+ "ITEM_SILVER_WING": {
+  "nome": "Silver Wing",
+  "descricao": "A strange, silvercolored feather.",
+  "onde": [
+   {
+    "local": "Pewter City",
+    "mapa": "MAP_PEWTER_CITY",
+    "marcador": "NPC_PEWTER_CITY_SILVER_WING",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "silver_wing"
+ },
+ "ITEM_SMOKE_BALL": {
+  "nome": "Smoke Ball",
+  "descricao": "Escape from wild Pokémon. (HOLD)",
+  "onde": [
+   {
+    "local": "Goldenrod City (Underground Switch Room Entrances)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES",
+    "marcador": "BOLA_GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_POKE_BALL1",
+    "como": ""
+   }
+  ],
+  "img": "smoke_ball"
+ },
+ "ITEM_SOFT_SAND": {
+  "nome": "Soft Sand",
+  "descricao": "Powers up groundtype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Route 34",
+    "mapa": "MAP_ROUTE_34",
+    "marcador": "NPC_ROUTE_34_SOFT_SAND",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "soft_sand"
+ },
+ "ITEM_SPELL_TAG": {
+  "nome": "Spell Tag",
+  "descricao": "Powers up ghosttype moves. (HOLD)",
+  "onde": [
+   {
+    "local": "Blackthorn City",
+    "mapa": "MAP_BLACKTHORN_CITY",
+    "marcador": "NPC_BLACKTHORN_CITY_SPELL_TAG",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Misdreavus",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MISDREAVUS",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "spell_tag"
+ },
+ "ITEM_SQUIRTBOTTLE": {
+  "nome": "Squirtbottle",
+  "descricao": "A bottle used for watering plants.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Flower Shop)",
+    "mapa": "MAP_GOLDENROD_FLOWER_SHOP",
+    "marcador": "NPC_GOLDENROD_FLOWER_SHOP_SQUIRTBOTTLE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "squirtbottle"
+ },
+ "ITEM_STARDUST": {
+  "nome": "Stardust",
+  "descricao": "Pretty, red sand. Sell high.",
+  "onde": [
+   {
+    "local": "Ruins of Alph (Omanyte Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHOMANYTEITEMROOM_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": null,
+    "como": "à venda, segunda de manhã"
+   },
+   {
+    "local": "Staryu",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_STARYU",
+    "como": "segurado, 23% dos selvagens"
+   }
+  ],
+  "img": "stardust"
+ },
+ "ITEM_STAR_PIECE": {
+  "nome": "Star Piece",
+  "descricao": "A hunk of red gem. Sell very high.",
+  "onde": [
+   {
+    "local": "Route 27",
+    "mapa": "MAP_ROUTE_27",
+    "marcador": "NPC_ROUTE_27_STAR_PIECE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Ruins of Alph (Omanyte Item Room)",
+    "mapa": "MAP_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM",
+    "marcador": "BOLA_RUINSOFALPHOMANYTEITEMROOM_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": null,
+    "como": "à venda, segunda de manhã"
+   },
+   {
+    "local": "Staryu",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_STARYU",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "star_piece"
+ },
+ "ITEM_STICK": {
+  "nome": "Stick",
+  "descricao": "An ordinary stick. Sell low.",
+  "onde": [
+   {
+    "local": "Farfetch'd",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_FARFETCHD",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "stick"
+ },
+ "ITEM_SUN_STONE": {
+  "nome": "Sun Stone",
+  "descricao": "Evolves certain kinds of Pokémon.",
+  "onde": [
+   {
+    "local": "Route 36 (National Park Gate)",
+    "mapa": "MAP_ROUTE_36_NATIONAL_PARK_GATE",
+    "marcador": "NPC_ROUTE_36_NATIONAL_PARK_GATE_SUN_STONE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "sun_stone"
+ },
+ "ITEM_SUPER_POTION": {
+  "nome": "Super Potion",
+  "descricao": "Restores Pokémon HP by 50.",
+  "onde": [
+   {
+    "local": "Route 32",
+    "mapa": "MAP_ROUTE_32",
+    "marcador": "ESCONDIDO_ROUTE_32_11_40",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 34",
+    "mapa": "MAP_ROUTE_34",
+    "marcador": "ESCONDIDO_ROUTE_34_17_19",
+    "como": "escondido"
+   },
+   {
+    "local": "Route 42",
+    "mapa": "MAP_ROUTE_42",
+    "marcador": "BOLA_ROUTE42_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Slowpoke Well (B1F)",
+    "mapa": "MAP_SLOWPOKE_WELL_B1F",
+    "marcador": "BOLA_SLOWPOKEWELLB1F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Olivine Lighthouse (6F)",
+    "mapa": "MAP_OLIVINE_LIGHTHOUSE_6F",
+    "marcador": "BOLA_OLIVINELIGHTHOUSE6F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Ilex Forest",
+    "mapa": "MAP_ILEX_FOREST",
+    "marcador": "ESCONDIDO_ILEX_FOREST_22_14",
+    "como": "escondido"
+   },
+   {
+    "local": "Goldenrod City (Underground)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND",
+    "marcador": "ESCONDIDO_GOLDENROD_UNDERGROUND_4_18",
+    "como": "escondido"
+   },
+   {
+    "local": "Mahogany Town (Mart 1F)",
+    "mapa": "MAP_MAHOGANY_MART_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Olivine City (Mart)",
+    "mapa": "MAP_OLIVINE_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Ecruteak City (Mart)",
+    "mapa": "MAP_ECRUTEAK_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Azalea Town (Mart)",
+    "mapa": "MAP_AZALEA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 2F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store Roof)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_ROOF",
+    "marcador": null,
+    "como": "à venda no bazar do terraço"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Lavender Town (Mart)",
+    "mapa": "MAP_LAVENDER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cianwood City (Pharmacy)",
+    "mapa": "MAP_CIANWOOD_PHARMACY",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "super_potion"
+ },
+ "ITEM_SUPER_REPEL": {
+  "nome": "Super Repel",
+  "descricao": "Repels weak Poké - MON for 200 steps.",
+  "onde": [
+   {
+    "local": "Olivine Lighthouse (5F)",
+    "mapa": "MAP_OLIVINE_LIGHTHOUSE_5F",
+    "marcador": "BOLA_OLIVINELIGHTHOUSE5F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Mahogany Town (Mart 1F)",
+    "mapa": "MAP_MAHOGANY_MART_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Olivine City (Mart)",
+    "mapa": "MAP_OLIVINE_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Pewter City (Mart)",
+    "mapa": "MAP_PEWTER_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "super_repel"
+ },
+ "ITEM_SUPER_ROD": {
+  "nome": "Super Rod",
+  "descricao": "The best ROD for catching Pokémon.",
+  "onde": [
+   {
+    "local": "Route 12 (Super Rod House)",
+    "mapa": "MAP_ROUTE_12_SUPER_ROD_HOUSE",
+    "marcador": "NPC_ROUTE_12_SUPER_ROD_HOUSE_SUPER_ROD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "super_rod"
+ },
+ "ITEM_S_S_TICKET": {
+  "nome": "S.S. Ticket",
+  "descricao": "A ticket for the S.S.AQUA.",
+  "onde": [
+   {
+    "local": "New Bark Town (Elm's Lab)",
+    "mapa": "MAP_ELMS_LAB",
+    "marcador": "NPC_ELMS_LAB_S_S_TICKET",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "s_s_ticket"
+ },
+ "ITEM_THICK_CLUB": {
+  "nome": "Thick Club",
+  "descricao": "A bone of some sort. Sell low.",
+  "onde": [
+   {
+    "local": "Cubone",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_CUBONE",
+    "como": "segurado, 2% dos selvagens"
+   },
+   {
+    "local": "Marowak",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_MAROWAK",
+    "como": "segurado, 2% dos selvagens"
+   }
+  ],
+  "img": "thick_club"
+ },
+ "ITEM_THUNDERSTONE": {
+  "nome": "Thunderstone",
+  "descricao": "Evolves certain kinds of Pokémon.",
+  "onde": [
+   {
+    "local": "Route 38",
+    "mapa": "MAP_ROUTE_38",
+    "marcador": "NPC_ROUTE_38_THUNDERSTONE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 25 (Bill's House)",
+    "mapa": "MAP_BILLS_HOUSE",
+    "marcador": "NPC_BILLS_HOUSE_THUNDERSTONE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "thunderstone"
+ },
+ "ITEM_TINYMUSHROOM": {
+  "nome": "Tinymushroom",
+  "descricao": "An ordinary mushroom. Sell low.",
+  "onde": [
+   {
+    "local": "Mahogany Town (Mart 1F)",
+    "mapa": "MAP_MAHOGANY_MART_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Paras",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_PARAS",
+    "como": "segurado, 23% dos selvagens"
+   },
+   {
+    "local": "Parasect",
+    "mapa": null,
+    "marcador": null,
+    "especie": "SPECIES_PARASECT",
+    "como": "segurado, 23% dos selvagens"
+   }
+  ],
+  "img": "tinymushroom"
+ },
+ "ITEM_TM_ATTRACT": {
+  "nome": "TM45 Attract",
+  "descricao": "Ensina Attract. Makes the opposite gender infatuated.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Gym)",
+    "mapa": "MAP_GOLDENROD_GYM",
+    "marcador": "NPC_GOLDENROD_GYM_TM_ATTRACT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_attract"
+ },
+ "ITEM_TM_BLIZZARD": {
+  "nome": "TM14 Blizzard",
+  "descricao": "Ensina Blizzard. An attack that may freeze the foe.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Game Corner)",
+    "mapa": "MAP_GOLDENROD_GAME_CORNER",
+    "marcador": "NPC_GOLDENROD_GAME_CORNER_TM_BLIZZARD",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_blizzard"
+ },
+ "ITEM_TM_CURSE": {
+  "nome": "TM03 Curse",
+  "descricao": "Ensina Curse. Works differently for ghost-types.",
+  "onde": [
+   {
+    "local": "Celadon City (Mansion Roof House)",
+    "mapa": "MAP_CELADON_MANSION_ROOF_HOUSE",
+    "marcador": "NPC_CELADON_MANSION_ROOF_HOUSE_TM_CURSE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_curse"
+ },
+ "ITEM_TM_DEFENSE_CURL": {
+  "nome": "TM40 Defense Curl",
+  "descricao": "Ensina Defense Curl. Heightens the user's DEFENSE.",
+  "onde": [
+   {
+    "local": "Mt. Mortar (2F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR2FINSIDE_POKE_BALL3",
+    "como": ""
+   }
+  ],
+  "img": "tm_defense_curl"
+ },
+ "ITEM_TM_DETECT": {
+  "nome": "TM43 Detect",
+  "descricao": "Ensina Detect. Evades attack that turn. It may fail.",
+  "onde": [
+   {
+    "local": "Lake of Rage",
+    "mapa": "MAP_LAKE_OF_RAGE",
+    "marcador": "BOLA_LAKEOFRAGE_POKE_BALL2",
+    "como": ""
+   }
+  ],
+  "img": "tm_detect"
+ },
+ "ITEM_TM_DIG": {
+  "nome": "TM28 Dig",
+  "descricao": "Ensina Dig. 1st turn: Burrow 2nd turn: Attack",
+  "onde": [
+   {
+    "local": "National Park",
+    "mapa": "MAP_NATIONAL_PARK",
+    "marcador": "BOLA_NATIONALPARK_POKE_BALL2",
+    "como": ""
+   }
+  ],
+  "img": "tm_dig"
+ },
+ "ITEM_TM_DOUBLE_TEAM": {
+  "nome": "TM32 Double Team",
+  "descricao": "Ensina Double Team. Heightens evasiveness.",
+  "onde": [
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_GAME_CORNER_PRIZE_ROOM",
+    "marcador": "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_TM_DOUBLE_TEAM",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_double_team"
+ },
+ "ITEM_TM_DRAGONBREATH": {
+  "nome": "TM24 Dragonbreath",
+  "descricao": "Ensina Dragonbreath. A strong breath attack.",
+  "onde": [
+   {
+    "local": "Dragon's Den (B1F)",
+    "mapa": "MAP_DRAGONS_DEN_B1F",
+    "marcador": "NPC_DRAGONS_DEN_B1F_TM_DRAGONBREATH",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Blackthorn City (Gym 1F)",
+    "mapa": "MAP_BLACKTHORN_GYM_1F",
+    "marcador": "NPC_BLACKTHORN_GYM_1F_TM_DRAGONBREATH",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_dragonbreath"
+ },
+ "ITEM_TM_DREAM_EATER": {
+  "nome": "TM42 Dream Eater",
+  "descricao": "Ensina Dream Eater. Steals HP from a sleeping victim.",
+  "onde": [
+   {
+    "local": "Viridian City",
+    "mapa": "MAP_VIRIDIAN_CITY",
+    "marcador": "NPC_VIRIDIAN_CITY_TM_DREAM_EATER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_dream_eater"
+ },
+ "ITEM_TM_DYNAMICPUNCH": {
+  "nome": "TM01 Dynamicpunch",
+  "descricao": "Ensina Dynamicpunch. An attack that always confuses.",
+  "onde": [
+   {
+    "local": "Cianwood City (Gym)",
+    "mapa": "MAP_CIANWOOD_GYM",
+    "marcador": "NPC_CIANWOOD_GYM_TM_DYNAMICPUNCH",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_dynamicpunch"
+ },
+ "ITEM_TM_EARTHQUAKE": {
+  "nome": "TM26 Earthquake",
+  "descricao": "Ensina Earthquake. Tough but useless vs. flying foes.",
+  "onde": [
+   {
+    "local": "Victory Road",
+    "mapa": "MAP_VICTORY_ROAD",
+    "marcador": "BOLA_VICTORYROAD_POKE_BALL1",
+    "como": ""
+   }
+  ],
+  "img": "tm_earthquake"
+ },
+ "ITEM_TM_ENDURE": {
+  "nome": "TM20 Endure",
+  "descricao": "Ensina Endure. Always leaves at least 1HP.",
+  "onde": [
+   {
+    "local": "Burned Tower (B1F)",
+    "mapa": "MAP_BURNED_TOWER_B1F",
+    "marcador": "BOLA_BURNEDTOWERB1F_POKE_BALL",
+    "como": ""
+   }
+  ],
+  "img": "tm_endure"
+ },
+ "ITEM_TM_FIRE_BLAST": {
+  "nome": "TM38 Fire Blast",
+  "descricao": "Ensina Fire Blast. An attack that may cause a burn.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Game Corner)",
+    "mapa": "MAP_GOLDENROD_GAME_CORNER",
+    "marcador": "NPC_GOLDENROD_GAME_CORNER_TM_FIRE_BLAST",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_fire_blast"
+ },
+ "ITEM_TM_FIRE_PUNCH": {
+  "nome": "TM48 Fire Punch",
+  "descricao": "Ensina Fire Punch. A fiery punch. May cause a burn.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Dept Store 5F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_fire_punch"
+ },
+ "ITEM_TM_FRUSTRATION": {
+  "nome": "TM21 Frustration",
+  "descricao": "Ensina Frustration. An attack based on lack of loyalty.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Dept Store 5F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_5F",
+    "marcador": "NPC_GOLDENROD_DEPT_STORE_5F_TM_FRUSTRATION",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_frustration"
+ },
+ "ITEM_TM_FURY_CUTTER": {
+  "nome": "TM49 Fury Cutter",
+  "descricao": "Ensina Fury Cutter. Successive hits raise power.",
+  "onde": [
+   {
+    "local": "Azalea Town (Gym)",
+    "mapa": "MAP_AZALEA_GYM",
+    "marcador": "NPC_AZALEA_GYM_TM_FURY_CUTTER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_fury_cutter"
+ },
+ "ITEM_TM_GIGA_DRAIN": {
+  "nome": "TM19 Giga Drain",
+  "descricao": "Ensina Giga Drain. Steals 1/2 of the damage inflicted.",
+  "onde": [
+   {
+    "local": "Celadon City (Gym)",
+    "mapa": "MAP_CELADON_GYM",
+    "marcador": "NPC_CELADON_GYM_TM_GIGA_DRAIN",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_giga_drain"
+ },
+ "ITEM_TM_HEADBUTT": {
+  "nome": "TM02 Headbutt",
+  "descricao": "Ensina Headbutt. An attack that may make foe flinch.",
+  "onde": [
+   {
+    "local": "Ilex Forest",
+    "mapa": "MAP_ILEX_FOREST",
+    "marcador": "NPC_ILEX_FOREST_TM_HEADBUTT",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 5F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_headbutt"
+ },
+ "ITEM_TM_HIDDEN_POWER": {
+  "nome": "TM10 Hidden Power",
+  "descricao": "Ensina Hidden Power. The power varies with the Pokémon.",
+  "onde": [
+   {
+    "local": "Lake of Rage (Hidden Power House)",
+    "mapa": "MAP_LAKE_OF_RAGE_HIDDEN_POWER_HOUSE",
+    "marcador": "NPC_LAKE_OF_RAGE_HIDDEN_POWER_HOUSE_TM_HIDDEN_POWER",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Celadon City (Dept Store 3F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_hidden_power"
+ },
+ "ITEM_TM_HYPER_BEAM": {
+  "nome": "TM15 Hyper Beam",
+  "descricao": "Ensina Hyper Beam. 1st turn: Attack 2nd turn: Rest",
+  "onde": [
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_GAME_CORNER_PRIZE_ROOM",
+    "marcador": "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_TM_HYPER_BEAM",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_hyper_beam"
+ },
+ "ITEM_TM_ICE_PUNCH": {
+  "nome": "TM33 Ice Punch",
+  "descricao": "Ensina Ice Punch. An icy punch. May cause freezing.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Dept Store 5F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_ice_punch"
+ },
+ "ITEM_TM_ICY_WIND": {
+  "nome": "TM16 Icy Wind",
+  "descricao": "Ensina Icy Wind. An icy attack that lowers SPEED.",
+  "onde": [
+   {
+    "local": "Mahogany Town (Gym)",
+    "mapa": "MAP_MAHOGANY_GYM",
+    "marcador": "NPC_MAHOGANY_GYM_TM_ICY_WIND",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_icy_wind"
+ },
+ "ITEM_TM_IRON_TAIL": {
+  "nome": "TM23 Iron Tail",
+  "descricao": "Ensina Iron Tail. An attack that may reduce DEFENSE.",
+  "onde": [
+   {
+    "local": "Olivine City (Gym)",
+    "mapa": "MAP_OLIVINE_GYM",
+    "marcador": "NPC_OLIVINE_GYM_TM_IRON_TAIL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_iron_tail"
+ },
+ "ITEM_TM_MUD_SLAP": {
+  "nome": "TM31 Mud-Slap",
+  "descricao": "Ensina Mud-Slap. Reduces the foe's accuracy.",
+  "onde": [
+   {
+    "local": "Violet City (Gym)",
+    "mapa": "MAP_VIOLET_GYM",
+    "marcador": "NPC_VIOLET_GYM_TM_MUD_SLAP",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_mud_slap"
+ },
+ "ITEM_TM_NIGHTMARE": {
+  "nome": "TM50 Nightmare",
+  "descricao": "Ensina Nightmare. A sleeper loses 1/4 HP every turn.",
+  "onde": [
+   {
+    "local": "Route 31",
+    "mapa": "MAP_ROUTE_31",
+    "marcador": "NPC_ROUTE_31_TM_NIGHTMARE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_nightmare"
+ },
+ "ITEM_TM_PROTECT": {
+  "nome": "TM17 Protect",
+  "descricao": "Ensina Protect. Foils attack that turn. It may fail.",
+  "onde": [
+   {
+    "local": "Celadon City (Dept Store 3F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_protect"
+ },
+ "ITEM_TM_PSYCHIC_M": {
+  "nome": "TM29 Psychic",
+  "descricao": "Ensina Psychic. An attack that may lower SPCL.DEF.",
+  "onde": [
+   {
+    "local": "Celadon City (Game Corner Prize Room)",
+    "mapa": "MAP_CELADON_GAME_CORNER_PRIZE_ROOM",
+    "marcador": "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_TM_PSYCHIC_M",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Saffron City (Mr. Psychic's House)",
+    "mapa": "MAP_MR_PSYCHICS_HOUSE",
+    "marcador": "NPC_MR_PSYCHICS_HOUSE_TM_PSYCHIC_M",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_psychic_m"
+ },
+ "ITEM_TM_RAIN_DANCE": {
+  "nome": "TM18 Rain Dance",
+  "descricao": "Ensina Rain Dance. Boosts water-type moves for 5 turns.",
+  "onde": [
+   {
+    "local": "Slowpoke Well (B2F)",
+    "mapa": "MAP_SLOWPOKE_WELL_B2F",
+    "marcador": "BOLA_SLOWPOKEWELLB2F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Celadon City (Dept Store 3F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_rain_dance"
+ },
+ "ITEM_TM_REST": {
+  "nome": "TM44 Rest",
+  "descricao": "Ensina Rest. Sleep for 2 turns to fully recover.",
+  "onde": [
+   {
+    "local": "Ice Path (B2F Blackthorn Side)",
+    "mapa": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE",
+    "marcador": "BOLA_ICEPATHB2FBLACKTHORNSIDE_POKE_BALL",
+    "como": ""
+   }
+  ],
+  "img": "tm_rest"
+ },
+ "ITEM_TM_RETURN": {
+  "nome": "TM27 Return",
+  "descricao": "Ensina Return. An attack that is based on loyalty.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Dept Store 5F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_5F",
+    "marcador": "NPC_GOLDENROD_DEPT_STORE_5F_TM_RETURN",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_return"
+ },
+ "ITEM_TM_ROAR": {
+  "nome": "TM05 Roar",
+  "descricao": "Ensina Roar. Scares wild foes to end battle.",
+  "onde": [
+   {
+    "local": "Route 32",
+    "mapa": "MAP_ROUTE_32",
+    "marcador": "NPC_ROUTE_32_TM_ROAR",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_roar"
+ },
+ "ITEM_TM_ROCK_SMASH": {
+  "nome": "TM08 Rock Smash",
+  "descricao": "Ensina Rock Smash. An attack that may lower DEFENSE.",
+  "onde": [
+   {
+    "local": "Route 36",
+    "mapa": "MAP_ROUTE_36",
+    "marcador": "NPC_ROUTE_36_TM_ROCK_SMASH",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 5F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_rock_smash"
+ },
+ "ITEM_TM_ROLLOUT": {
+  "nome": "TM04 Rollout",
+  "descricao": "Ensina Rollout. Attacks 5 turns with rising power.",
+  "onde": [
+   {
+    "local": "Route 35",
+    "mapa": "MAP_ROUTE_35",
+    "marcador": "BOLA_ROUTE35_POKE_BALL",
+    "como": ""
+   }
+  ],
+  "img": "tm_rollout"
+ },
+ "ITEM_TM_SANDSTORM": {
+  "nome": "TM37 Sandstorm",
+  "descricao": "Ensina Sandstorm. Inflicts damage every turn.",
+  "onde": [
+   {
+    "local": "Route 27 (Sandstorm House)",
+    "mapa": "MAP_ROUTE_27_SANDSTORM_HOUSE",
+    "marcador": "NPC_ROUTE_27_SANDSTORM_HOUSE_TM_SANDSTORM",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Celadon City (Dept Store 3F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_sandstorm"
+ },
+ "ITEM_TM_SHADOW_BALL": {
+  "nome": "TM30 Shadow Ball",
+  "descricao": "Ensina Shadow Ball. An attack that may lower SPCL.DEF.",
+  "onde": [
+   {
+    "local": "Ecruteak City (Gym)",
+    "mapa": "MAP_ECRUTEAK_GYM",
+    "marcador": "NPC_ECRUTEAK_GYM_TM_SHADOW_BALL",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_shadow_ball"
+ },
+ "ITEM_TM_SLEEP_TALK": {
+  "nome": "TM35 Sleep Talk",
+  "descricao": "Ensina Sleep Talk. Randomly attacks while asleep.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Underground Warehouse)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND_WAREHOUSE",
+    "marcador": "BOLA_GOLDENRODUNDERGROUNDWAREHOUSE_POKE_BALL2",
+    "como": ""
+   }
+  ],
+  "img": "tm_sleep_talk"
+ },
+ "ITEM_TM_SLUDGE_BOMB": {
+  "nome": "TM36 Sludge Bomb",
+  "descricao": "Ensina Sludge Bomb. An attack that may poison the foe.",
+  "onde": [
+   {
+    "local": "Route 43 (Gate)",
+    "mapa": "MAP_ROUTE_43_GATE",
+    "marcador": "NPC_ROUTE_43_GATE_TM_SLUDGE_BOMB",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_sludge_bomb"
+ },
+ "ITEM_TM_SNORE": {
+  "nome": "TM13 Snore",
+  "descricao": "Ensina Snore. An attack useable only while asleep.",
+  "onde": [
+   {
+    "local": "Dark Cave (Blackthorn Entrance)",
+    "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
+    "marcador": "BOLA_DARKCAVEBLACKTHORNENTRANCE_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Route 39 (Farmhouse)",
+    "mapa": "MAP_ROUTE_39_FARMHOUSE",
+    "marcador": "NPC_ROUTE_39_FARMHOUSE_TM_SNORE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_snore"
+ },
+ "ITEM_TM_SOLARBEAM": {
+  "nome": "TM22 Solarbeam",
+  "descricao": "Ensina Solarbeam. 1st turn: Prepare 2nd turn: Attack",
+  "onde": [
+   {
+    "local": "Route 27",
+    "mapa": "MAP_ROUTE_27",
+    "marcador": "BOLA_ROUTE27_POKE_BALL1",
+    "como": ""
+   }
+  ],
+  "img": "tm_solarbeam"
+ },
+ "ITEM_TM_STEEL_WING": {
+  "nome": "TM47 Steel Wing",
+  "descricao": "Ensina Steel Wing. Stiff wings strike the foe.",
+  "onde": [
+   {
+    "local": "Rock Tunnel (1F)",
+    "mapa": "MAP_ROCK_TUNNEL_1F",
+    "marcador": "BOLA_ROCKTUNNEL1F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Route 28 (Steel Wing House)",
+    "mapa": "MAP_ROUTE_28_STEEL_WING_HOUSE",
+    "marcador": "NPC_ROUTE_28_STEEL_WING_HOUSE_TM_STEEL_WING",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_steel_wing"
+ },
+ "ITEM_TM_SUNNY_DAY": {
+  "nome": "TM11 Sunny Day",
+  "descricao": "Ensina Sunny Day. Boosts fire-type moves for 5 turns.",
+  "onde": [
+   {
+    "local": "Radio Tower (3F)",
+    "mapa": "MAP_RADIO_TOWER_3F",
+    "marcador": "NPC_RADIO_TOWER_3F_TM_SUNNY_DAY",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Celadon City (Dept Store 3F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_sunny_day"
+ },
+ "ITEM_TM_SWAGGER": {
+  "nome": "TM34 Swagger",
+  "descricao": "Ensina Swagger. Causes confusion and raises ATTACK.",
+  "onde": [
+   {
+    "local": "Olivine Lighthouse (5F)",
+    "mapa": "MAP_OLIVINE_LIGHTHOUSE_5F",
+    "marcador": "BOLA_OLIVINELIGHTHOUSE5F_POKE_BALL3",
+    "como": ""
+   }
+  ],
+  "img": "tm_swagger"
+ },
+ "ITEM_TM_SWEET_SCENT": {
+  "nome": "TM12 Sweet Scent",
+  "descricao": "Ensina Sweet Scent. Reduces the foe's evasiveness.",
+  "onde": [
+   {
+    "local": "Route 34 (Ilex Forest Gate)",
+    "mapa": "MAP_ROUTE_34_ILEX_FOREST_GATE",
+    "marcador": "NPC_ROUTE_34_ILEX_FOREST_GATE_TM_SWEET_SCENT",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_sweet_scent"
+ },
+ "ITEM_TM_SWIFT": {
+  "nome": "TM39 Swift",
+  "descricao": "Ensina Swift. An attack that never misses.",
+  "onde": [
+   {
+    "local": "Union Cave (B1F)",
+    "mapa": "MAP_UNION_CAVE_B1F",
+    "marcador": "BOLA_UNIONCAVEB1F_POKE_BALL1",
+    "como": ""
+   }
+  ],
+  "img": "tm_swift"
+ },
+ "ITEM_TM_THIEF": {
+  "nome": "TM46 Thief",
+  "descricao": "Ensina Thief. An attack that may steal a held item.",
+  "onde": [
+   {
+    "local": "Mahogany Town (Team Rocket Base B2F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B2F",
+    "marcador": "BOLA_TEAMROCKETBASEB2F_POKE_BALL",
+    "como": ""
+   }
+  ],
+  "img": "tm_thief"
+ },
+ "ITEM_TM_THUNDER": {
+  "nome": "TM25 Thunder",
+  "descricao": "Ensina Thunder. An attack that may cause paralysis.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Game Corner)",
+    "mapa": "MAP_GOLDENROD_GAME_CORNER",
+    "marcador": "NPC_GOLDENROD_GAME_CORNER_TM_THUNDER",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_thunder"
+ },
+ "ITEM_TM_THUNDERPUNCH": {
+  "nome": "TM41 Thunderpunch",
+  "descricao": "Ensina Thunderpunch. An electric punch. It may paralyze.",
+  "onde": [
+   {
+    "local": "Goldenrod City (Dept Store 5F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "tm_thunderpunch"
+ },
+ "ITEM_TM_TOXIC": {
+  "nome": "TM06 Toxic",
+  "descricao": "Ensina Toxic. A poison move with increasing damage.",
+  "onde": [
+   {
+    "local": "Fuchsia City (Gym)",
+    "mapa": "MAP_FUCHSIA_GYM",
+    "marcador": "NPC_FUCHSIA_GYM_TM_TOXIC",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_toxic"
+ },
+ "ITEM_TM_ZAP_CANNON": {
+  "nome": "TM07 Zap Cannon",
+  "descricao": "Ensina Zap Cannon. An attack that always paralyzes.",
+  "onde": [
+   {
+    "local": "Power Plant",
+    "mapa": "MAP_POWER_PLANT",
+    "marcador": "NPC_POWER_PLANT_TM_ZAP_CANNON",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "tm_zap_cannon"
+ },
+ "ITEM_ULTRA_BALL": {
+  "nome": "Ultra Ball",
+  "descricao": "A BALL with a high rate of success.",
+  "onde": [
+   {
+    "local": "Route 42",
+    "mapa": "MAP_ROUTE_42",
+    "marcador": "BOLA_ROUTE42_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Route 44",
+    "mapa": "MAP_ROUTE_44",
+    "marcador": "BOLA_ROUTE44_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Route 44",
+    "mapa": "MAP_ROUTE_44",
+    "marcador": "NPC_ROUTE_44_ULTRA_BALL",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 4",
+    "mapa": "MAP_ROUTE_4",
+    "marcador": "ESCONDIDO_ROUTE_4_10_3",
+    "como": "escondido"
+   },
+   {
+    "local": "Tin Tower (4F)",
+    "mapa": "MAP_TIN_TOWER_4F",
+    "marcador": "BOLA_TINTOWER4F_POKE_BALL1",
+    "como": ""
+   },
+   {
+    "local": "Burned Tower (1F)",
+    "mapa": "MAP_BURNED_TOWER_1F",
+    "marcador": "ESCONDIDO_BURNED_TOWER_1F_13_11",
+    "como": "escondido"
+   },
+   {
+    "local": "Radio Tower (5F)",
+    "mapa": "MAP_RADIO_TOWER_5F",
+    "marcador": "BOLA_RADIOTOWER5F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Mahogany Town (Team Rocket Base B3F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B3F",
+    "marcador": "BOLA_TEAMROCKETBASEB3F_POKE_BALL5",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Dept Store B1F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_B1F",
+    "marcador": "BOLA_GOLDENRODDEPTSTOREB1F_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Goldenrod City (Underground Warehouse)",
+    "mapa": "MAP_GOLDENROD_UNDERGROUND_WAREHOUSE",
+    "marcador": "BOLA_GOLDENRODUNDERGROUNDWAREHOUSE_POKE_BALL3",
+    "como": ""
+   },
+   {
+    "local": "Mt. Mortar (1F Inside)",
+    "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
+    "marcador": "BOLA_MOUNTMORTAR1FINSIDE_POKE_BALL7",
+    "como": ""
+   },
+   {
+    "local": "Whirl Islands (Island NE)",
+    "mapa": "MAP_WHIRL_ISLAND_NE",
+    "marcador": "BOLA_WHIRLISLANDNE_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Whirl Islands (Island SW)",
+    "mapa": "MAP_WHIRL_ISLAND_SW",
+    "marcador": "BOLA_WHIRLISLANDSW_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Whirl Islands (B1F)",
+    "mapa": "MAP_WHIRL_ISLAND_B1F",
+    "marcador": "ESCONDIDO_WHIRL_ISLAND_B1F_36_18",
+    "como": "escondido"
+   },
+   {
+    "local": "Silver Cave (Room 1)",
+    "mapa": "MAP_SILVER_CAVE_ROOM_1",
+    "marcador": "BOLA_SILVERCAVEROOM1_POKE_BALL4",
+    "como": ""
+   },
+   {
+    "local": "Silver Cave (Room 1)",
+    "mapa": "MAP_SILVER_CAVE_ROOM_1",
+    "marcador": "ESCONDIDO_SILVER_CAVE_ROOM_1_17_12",
+    "como": "escondido"
+   },
+   {
+    "local": "Silver Cave (Room 2)",
+    "mapa": "MAP_SILVER_CAVE_ROOM_2",
+    "marcador": "BOLA_SILVERCAVEROOM2_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Blackthorn City (Mart)",
+    "mapa": "MAP_BLACKTHORN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store Roof)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_ROOF",
+    "marcador": null,
+    "como": "à venda no bazar do terraço"
+   },
+   {
+    "local": "Vermilion City (Mart)",
+    "mapa": "MAP_VERMILION_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Indigo Plateau (Pokémon Center 1F)",
+    "mapa": "MAP_INDIGO_PLATEAU_POKECENTER_1F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Fuchsia City (Mart)",
+    "mapa": "MAP_FUCHSIA_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 2F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_2F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Viridian City (Mart)",
+    "mapa": "MAP_VIRIDIAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Radio Tower (2F)",
+    "mapa": "MAP_RADIO_TOWER_2F",
+    "marcador": null,
+    "como": "à venda por pontos do programa da Buena"
+   }
+  ],
+  "img": "ultra_ball"
+ },
+ "ITEM_UP_GRADE": {
+  "nome": "Up-Grade",
+  "descricao": "A mysterious box made by SILPH CO.",
+  "onde": [
+   {
+    "local": "Saffron City (Silph Co 1F)",
+    "mapa": "MAP_SILPH_CO_1F",
+    "marcador": "NPC_SILPH_CO_1F_UP_GRADE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "up_grade"
+ },
+ "ITEM_WATER_STONE": {
+  "nome": "Water Stone",
+  "descricao": "Evolves certain kinds of Pokémon.",
+  "onde": [
+   {
+    "local": "Route 42",
+    "mapa": "MAP_ROUTE_42",
+    "marcador": "NPC_ROUTE_42_WATER_STONE",
+    "como": "com um personagem"
+   },
+   {
+    "local": "Route 25 (Bill's House)",
+    "mapa": "MAP_BILLS_HOUSE",
+    "marcador": "NPC_BILLS_HOUSE_WATER_STONE",
+    "como": "com um personagem"
+   }
+  ],
+  "img": "water_stone"
+ },
+ "ITEM_WHT_APRICORN": {
+  "nome": "White Apricorn",
+  "descricao": "A white APRICORN.",
+  "onde": [
+   {
+    "local": "Azalea Town",
+    "mapa": "MAP_AZALEA_TOWN",
+    "marcador": "FRUTA_AZALEA_TOWN",
+    "como": "numa árvore"
+   }
+  ],
+  "img": "wht_apricorn"
+ },
+ "ITEM_X_ACCURACY": {
+  "nome": "X Accuracy",
+  "descricao": "Raises accuracy. (1 BTL)",
+  "onde": [
+   {
+    "local": "Sprout Tower (2F)",
+    "mapa": "MAP_SPROUT_TOWER_2F",
+    "marcador": "BOLA_SPROUTTOWER2F_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Rock Tunnel (1F)",
+    "mapa": "MAP_ROCK_TUNNEL_1F",
+    "marcador": "ESCONDIDO_ROCK_TUNNEL_1F_24_4",
+    "como": "escondido"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 3F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_accuracy"
+ },
+ "ITEM_X_ATTACK": {
+  "nome": "X Attack",
+  "descricao": "Raises ATTACK. (1 BTL)",
+  "onde": [
+   {
+    "local": "Union Cave (1F)",
+    "mapa": "MAP_UNION_CAVE_1F",
+    "marcador": "BOLA_UNIONCAVE1F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Ilex Forest",
+    "mapa": "MAP_ILEX_FOREST",
+    "marcador": "BOLA_ILEXFOREST_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Blackthorn City (Mart)",
+    "mapa": "MAP_BLACKTHORN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Violet City (Mart)",
+    "mapa": "MAP_VIOLET_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 3F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_attack"
+ },
+ "ITEM_X_DEFEND": {
+  "nome": "X Defend",
+  "descricao": "Raises DEFENSE. (1 BTL)",
+  "onde": [
+   {
+    "local": "Union Cave (B1F)",
+    "mapa": "MAP_UNION_CAVE_B1F",
+    "marcador": "BOLA_UNIONCAVEB1F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Rock Tunnel (1F)",
+    "mapa": "MAP_ROCK_TUNNEL_1F",
+    "marcador": "ESCONDIDO_ROCK_TUNNEL_1F_21_15",
+    "como": "escondido"
+   },
+   {
+    "local": "Blackthorn City (Mart)",
+    "mapa": "MAP_BLACKTHORN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Cerulean City (Mart)",
+    "mapa": "MAP_CERULEAN_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Violet City (Mart)",
+    "mapa": "MAP_VIOLET_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 3F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Saffron City (Mart)",
+    "mapa": "MAP_SAFFRON_MART",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_defend"
+ },
+ "ITEM_X_SPECIAL": {
+  "nome": "X Special",
+  "descricao": "Raises SPECIAL ATTACK. (1 BTL)",
+  "onde": [
+   {
+    "local": "Mahogany Town (Team Rocket Base B3F)",
+    "mapa": "MAP_TEAM_ROCKET_BASE_B3F",
+    "marcador": "BOLA_TEAMROCKETBASEB3F_POKE_BALL2",
+    "como": ""
+   },
+   {
+    "local": "Underground Path",
+    "mapa": "MAP_UNDERGROUND_PATH",
+    "marcador": "ESCONDIDO_UNDERGROUND_PATH_1_19",
+    "como": "escondido"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 3F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_special"
+ },
+ "ITEM_X_SPEED": {
+  "nome": "X Speed",
+  "descricao": "Raises SPEED. (1 BTL)",
+  "onde": [
+   {
+    "local": "Route 46",
+    "mapa": "MAP_ROUTE_46",
+    "marcador": "BOLA_ROUTE46_POKE_BALL",
+    "como": ""
+   },
+   {
+    "local": "Violet City (Mart)",
+    "mapa": "MAP_VIOLET_MART",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Goldenrod City (Dept Store 3F)",
+    "mapa": "MAP_GOLDENROD_DEPT_STORE_3F",
+    "marcador": null,
+    "como": "à venda"
+   },
+   {
+    "local": "Celadon City (Dept Store 5F)",
+    "mapa": "MAP_CELADON_DEPT_STORE_5F",
+    "marcador": null,
+    "como": "à venda"
+   }
+  ],
+  "img": "x_speed"
+ },
+ "ITEM_YLW_APRICORN": {
+  "nome": "Yellow Apricorn",
+  "descricao": "A yellow APRICORN.",
+  "onde": [
+   {
+    "local": "Route 42",
+    "mapa": "MAP_ROUTE_42",
+    "marcador": "FRUTA_ROUTE_42_3",
+    "como": "numa árvore"
+   }
+  ],
+  "img": "ylw_apricorn"
+ }
+}

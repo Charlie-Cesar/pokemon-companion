@@ -7,7 +7,7 @@ from comum import FONTE, gravar
 
 CACHE = FONTE / "pokeapi"
 RENOMEADOS = {"faint-attack": "feint-attack", "smelling-salt": "smelling-salts", "hi-jump-kick": "high-jump-kick", "softboiled": "soft-boiled", "selfdestruct": "self-destruct",
-              "psychic-m": "psychic", "bubblebeam": "bubble-beam", "thundershock": "thunder-shock", "thunderpunch": "thunder-punch", "dynamicpunch": "dynamic-punch",
+              "conversion2": "conversion-2", "psychic-m": "psychic", "bubblebeam": "bubble-beam", "thundershock": "thunder-shock", "thunderpunch": "thunder-punch", "dynamicpunch": "dynamic-punch",
               "dragonbreath": "dragon-breath", "extremespeed": "extreme-speed", "ancientpower": "ancient-power", "sonicboom": "sonic-boom", "poisonpowder": "poison-powder",
               "doubleslap": "double-slap", "solarbeam": "solar-beam", "vicegrip": "vice-grip", "smokescreen": "smokescreen"}
 

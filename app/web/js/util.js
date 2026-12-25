@@ -21,7 +21,7 @@ export const semAcento = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowe
 export const numero = (n) => `#${String(n).padStart(3, "0")}`;
 export const niveis = (l) => (l.min === l.max ? `Nv. ${l.min}` : `Nv. ${l.min} a ${l.max}`);
 export const pct = (n) => `${String(n).replace(".", ",")}%`;
-export const nomeTipo = (t) => t[0] + t.slice(1).toLowerCase();
+export const nomeTipo = (t) => (t === "CURSE" ? "???" : t[0] + t.slice(1).toLowerCase());
 
 export const tipoTag = (t) => h("span", { class: `tipo t-${t.toLowerCase()}` }, nomeTipo(t));
 

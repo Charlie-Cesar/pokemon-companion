@@ -31,19 +31,19 @@
     "id": "gold",
     "nome": "Pokémon Gold",
     "capa": "gold.webp",
-    "pronto": false
+    "pronto": true
    },
    {
     "id": "silver",
     "nome": "Pokémon Silver",
     "capa": "silver.webp",
-    "pronto": false
+    "pronto": true
    },
    {
     "id": "crystal",
     "nome": "Pokémon Crystal",
     "capa": "crystal.webp",
-    "pronto": false
+    "pronto": true
    }
   ]
  },

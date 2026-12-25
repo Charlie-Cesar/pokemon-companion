@@ -14,7 +14,8 @@ DADOS = RAIZ / "dados"
 
 # o jogo vem do nome dado na linha de comando; os processos auxiliares recebem pelo ambiente
 JOGOS = {"emerald": "jogo_emerald", "firered": "jogo_frlg", "leafgreen": "jogo_frlg", "ruby": "jogo_rs", "sapphire": "jogo_rs",
-         "red": "jogo_rby", "blue": "jogo_rby", "yellow": "jogo_rby"}
+         "red": "jogo_rby", "blue": "jogo_rby", "yellow": "jogo_rby",
+         "gold": "jogo_gsc", "silver": "jogo_gsc", "crystal": "jogo_gsc"}
 JOGO = next((a for a in sys.argv[1:] if a in JOGOS), os.environ.get("COMPANION_JOGO", "emerald"))
 os.environ["COMPANION_JOGO"] = JOGO
 J = importlib.import_module(JOGOS[JOGO])

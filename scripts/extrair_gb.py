@@ -1,6 +1,6 @@
 """Gera dados/<jogo> para os jogos de Game Boy e Game Boy Color. Pode ser rodado de novo a qualquer momento.
 
-Uso: python extrair_gb.py red | blue | yellow [--so-dados]
+Uso: python extrair_gb.py red | blue | yellow | gold | silver | crystal [--so-dados]
 """
 import importlib
 import json
@@ -92,6 +92,17 @@ def alcancaveis(versao, diretos):
         fila += novos - tem
         tem |= novos
     return tem
+
+
+def de_antes(fam):
+    """Quem não existe em nenhuma versão desta geração, mas vem dos jogos anteriores por troca."""
+    saida = []
+    for jogo in getattr(J, "DE_ANTES", []):
+        for p in json.loads((DADOS / jogo / "pokemon.json").read_text(encoding="utf8"))["lista"]:
+            locais = sorted({l["local"] for l in p["locais"]} | {f["local"] for f in p["fixos"]})
+            if p["id"] in fam and locais:
+                saida.append({"de": p["id"], "nome": p["nome"], "versao": jogo.capitalize(), "locais": locais})
+    return saida
 
 
 def golpes_no_nivel(sp, nivel):
@@ -193,7 +204,7 @@ def main():
     dados = []
     for s in sorted(lista, key=lambda s: (D.regional.get(s[8:], 999), D.nacional[s[8:]])):
         i, fam = D.info[s], familia(s)
-        locais = sorted(por_especie.get(s, []), key=lambda l: (l["posGame"], -l["chance"], l["min"]))
+        locais = sorted(por_especie.get(s, []), key=lambda l: (l["posGame"], -l["chance"] * D.facilidade(l["metodo"]), l["min"]))
         t1, t2 = i["tipos"][0], i["tipos"][-1]
         d = {"id": s, "nome": D.nomes[s], "nacional": D.nacional[s[8:]], "regional": D.regional.get(s[8:]), "tipos": i["tipos"], "habilidades": [], "stats": i["stats"], "locais": locais, "fixos": fixos.get(s, []),
              "anterior": anterior.get(s), "evolui": evolui(s), "familia": fam, "versoes": [v for v in J.VERSOES if s in tem[v]],
@@ -203,6 +214,8 @@ def main():
              "img": D.imagem(s), "fase": fase.get(s, "fora")}
         if d["fase"] == "fora":
             d["trazer"] = [{"de": x, "nome": D.nomes[x], "versao": v, "locais": sorted({o for vv, o in em_outras[x] if vv == v})} for x in fam for v in J.VERSOES if v != J.VERSAO and (s in alcancaveis(v, {x})) and any(vv == v for vv, _ in em_outras[x])]
+            if not d["trazer"]:
+                d["trazer"] = de_antes(fam)
         d["secao"] = "regional" if d["regional"] else "historia" if d["fase"] == "historia" else "posgame"
         dados.append(d)
     parentes = {s for d in dados for s in d["familia"]} - lista

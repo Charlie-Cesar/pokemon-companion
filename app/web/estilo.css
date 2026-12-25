@@ -183,7 +183,7 @@ tr.melhor { background: #fff0b3; }
 .quadro .botao.pequeno { padding: .15rem .6rem; border-color: var(--verde); color: #14593a; font-weight: 600; white-space: nowrap; }
 .quadro .botao:hover { background: var(--papel2); }
 .breve { color: var(--suave); font-size: .85rem; white-space: nowrap; }
-.golpes td small { display: block; color: var(--suave); }
+.golpes td small, .quando { display: block; color: var(--suave); }
 details { margin-top: 10px; }
 summary { cursor: pointer; font-weight: 600; }
 .arvore, .arvore ul { display: flex; flex-direction: column; gap: 6px; }

@@ -6,7 +6,7 @@ App para acompanhar os jogos Pokémon enquanto você joga, em uma segunda tela. 
 - **Pokédex** dividida entre a região, a história e o pós-game, com marcação de capturado e evoluído.
 - **Página de cada Pokémon** com como obter, exclusividade de versão, evolução, golpes e dicas de captura.
 
-Prontos: **Red, Blue, Yellow, Ruby, Sapphire, Emerald, FireRed e LeafGreen**. Os outros jogos aparecem no menu como "Em breve".
+Prontos: **Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed e LeafGreen**. Os outros jogos aparecem no menu como "Em breve".
 
 ## Instalar
 

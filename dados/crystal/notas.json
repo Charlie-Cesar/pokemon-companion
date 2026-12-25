@@ -1,0 +1,1227 @@
+{
+ "marcadores": {
+  "NPC_CHERRYGROVE_CITY_MYSTIC_WATER": "O homem na ilhota a oeste entrega de graça.",
+  "NPC_CIANWOOD_CITY_HM_FLY": "A esposa do Chuck entrega depois que você vence o marido no ginásio.",
+  "NPC_MAHOGANY_TOWN_RAGECANDYBAR": "Vendido na barraca da cidade até você resolver o Rocket Hideout.",
+  "NPC_LAKE_OF_RAGE_GYARADOS": "É o Gyarados vermelho, sempre shiny. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
+  "NPC_LAKE_OF_RAGE_RED_SCALE": "Fica com você depois da batalha com o Gyarados vermelho, capturando ou não. O Mr. Pokémon, na Route 30, troca por um Exp. Share.",
+  "NPC_LAKE_OF_RAGE_BLACKBELT_I": "Wesley só aparece às quartas e dá uma vez só.",
+  "NPC_BLACKTHORN_CITY_SPELL_TAG": "Santos só aparece aos sábados e dá uma vez só.",
+  "NPC_ROUTE_29_PINK_BOW": "Tuscany só aparece às terças e dá uma vez só. Só depois da Zephyr Badge.",
+  "NPC_ROUTE_32_POISON_BARB": "Frieda só aparece às sextas e dá uma vez só.",
+  "NPC_ROUTE_36_HARD_STONE": "Arthur só aparece às quintas e dá uma vez só.",
+  "NPC_ROUTE_37_MAGNET": "Sunny só aparece aos domingos e dá uma vez só.",
+  "NPC_ROUTE_40_SHARP_BEAK": "Monica só aparece às segundas e dá uma vez só.",
+  "NPC_ROUTE_31_TM_NIGHTMARE": "Leve o Spearow com a carta, que o Randy entrega no portão da Route 35, ao homem dorminhoco. Ele fica com o Spearow.",
+  "NPC_ROUTE_32_MIRACLE_SEED": "O treinador entrega depois da Zephyr Badge e de você pegar o ovo com o ajudante do Elm.",
+  "NPC_ROUTE_32_TM_ROAR": "O homem que ruge entrega de graça.",
+  "NPC_ROUTE_34_SOFT_SAND": "Vença a Kate, depois da árvore cortável, e fale com ela de novo.",
+  "NPC_ROUTE_36_SUDOWOODO": "Use a SquirtBottle na árvore estranha. Se você perder a batalha, ela continua lá; se vencer, capturar ou fugir, some. Salve antes.",
+  "NPC_ROUTE_36_TM_ROCK_SMASH": "O homem entrega depois que você tira o Sudowoodo do caminho.",
+  "NPC_PEWTER_CITY_SILVER_WING": "O velho da cidade entrega de graça. É o que libera o Lugia nas Whirl Islands.",
+  "NPC_VIRIDIAN_CITY_TM_DREAM_EATER": "O homem perto do lago entrega de graça.",
+  "NPC_VERMILION_CITY_SNORLAX": "Sintonize a Poké Flute no rádio, ao lado dele. O rádio de Kanto pede a EXPN Card, da Lavender Radio Tower. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
+  "NPC_VERMILION_CITY_HP_UP": "O homem entrega quando você tem as 16 insígnias.",
+  "NPC_ROUTE_25_NUGGET": "Vença os treinadores do caminho e depois o Kevin, no fim.",
+  "NPC_SPROUT_TOWER_3F_HM_FLASH": "O Sage Li entrega ao ser derrotado, no topo da torre.",
+  "NPC_TIN_TOWER_1F_SUICUNE": "Leve o Clear Bell. A batalha começa assim que você entra. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
+  "NPC_TIN_TOWER_1F_RAINBOW_WING": "Os sábios entregam depois que você vence a Elite Four e captura Raikou, Entei e Suicune.",
+  "NPC_NATIONAL_PARK_QUICK_CLAW": "A professora entrega de graça.",
+  "NPC_RADIO_TOWER_1F_MASTER_BALL": "Lucky Number Show: prêmio quando os 5 números do ID de um dos seus Pokémon batem com o sorteado da semana.",
+  "NPC_RADIO_TOWER_1F_EXP_SHARE": "Lucky Number Show: prêmio para 3 ou 4 números finais iguais aos do ID de um Pokémon seu.",
+  "NPC_RADIO_TOWER_1F_PP_UP": "Lucky Number Show: prêmio para 2 números finais iguais aos do ID de um Pokémon seu.",
+  "NPC_RADIO_TOWER_2F_BLUE_CARD": "A Buena entrega de noite, a partir das 18h. Diga a senha do programa de rádio para juntar pontos.",
+  "NPC_RADIO_TOWER_3F_TM_SUNNY_DAY": "A moça entrega depois que você expulsa a Team Rocket da torre.",
+  "NPC_RADIO_TOWER_4F_PINK_BOW": "A DJ Mary entrega depois que você expulsa a Team Rocket da torre.",
+  "NPC_RADIO_TOWER_5F_BASEMENT_KEY": "Vença o falso diretor. A chave abre a porta do Goldenrod Underground.",
+  "NPC_RADIO_TOWER_5F_CLEAR_BELL": "O diretor entrega depois que você vence os chefes da Team Rocket.",
+  "NPC_UNION_CAVE_B2F_LAPRAS": "Só aparece às sextas-feiras, no lago do fundo, e volta toda sexta.",
+  "NPC_SLOWPOKE_WELL_B2F_KINGS_ROCK": "O homem do fundo entrega de graça.",
+  "NPC_TEAM_ROCKET_BASE_B2F_HM_WHIRLPOOL": "Lance entrega depois que você derruba os três Electrodes do gerador.",
+  "NPC_ILEX_FOREST_HM_CUT": "O mestre do carvão entrega depois que você leva o Farfetch'd de volta.",
+  "NPC_ILEX_FOREST_TM_HEADBUTT": "O homem que bate nas árvores entrega de graça.",
+  "NPC_ILEX_FOREST_CELEBI": "Use a GS Ball no santuário. Ela só saía por um evento do celular japonês. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
+  "NPC_GOLDENROD_UNDERGROUND_WAREHOUSE_CARD_KEY": "O diretor preso entrega. A chave abre a porta do 3F da Radio Tower.",
+  "NPC_MOUNT_MORTAR_B1F_TYROGUE": "Vença o Kiyo, no fundo da caverna, com um espaço no time. É um só.",
+  "NPC_WHIRL_ISLAND_LUGIA_CHAMBER_LUGIA": "Leve a Silver Wing. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
+  "NPC_TIN_TOWER_ROOF_HO_OH": "Leve a Rainbow Wing. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
+  "NPC_DARK_CAVE_BLACKTHORN_ENTRANCE_BLACKGLASSES": "O homem no escuro entrega de graça.",
+  "NPC_DRAGONS_DEN_B1F_DRAGON_FANG": "Está no altar. ",
+  "NPC_DRAGON_SHRINE_DRATINI": "O ancião entrega depois da Rising Badge, quando você volta ao santuário com espaço no time. Se você acertou todas as perguntas dele de primeira, este Dratini sabe ExtremeSpeed.",
+  "NPC_OLIVINE_GYM_TM_IRON_TAIL": "Jasmine entrega ao ser derrotada. Ela só volta ao ginásio depois de você curar o Ampharos do farol.",
+  "NPC_OLIVINE_GOOD_ROD_HOUSE_GOOD_ROD": "O pescador entrega de graça.",
+  "NPC_ROUTE_32_POKECENTER_1F_OLD_ROD": "O pescador entrega de graça.",
+  "NPC_ROUTE_12_SUPER_ROD_HOUSE_SUPER_ROD": "O pescador entrega de graça.",
+  "NPC_OLIVINE_CAFE_HM_STRENGTH": "O marinheiro entrega de graça.",
+  "NPC_ROUTE_39_FARMHOUSE_MOOMOO_MILK": "O fazendeiro vende depois que você cura a Miltank do celeiro. Só vende outro quando você não tem nenhum na mochila.",
+  "NPC_ROUTE_39_FARMHOUSE_TM_SNORE": "Dê 7 Berries à Miltank doente do celeiro ao lado e fale com a fazendeira.",
+  "NPC_MAHOGANY_GYM_TM_ICY_WIND": "Pryce entrega ao ser derrotado.",
+  "NPC_DANCE_THEATER_HM_SURF": "Vença as cinco Kimono Girls. O homem da plateia entrega.",
+  "NPC_ECRUTEAK_GYM_TM_SHADOW_BALL": "Morty entrega ao ser derrotado.",
+  "NPC_ECRUTEAK_ITEMFINDER_HOUSE_ITEMFINDER": "Diga sim ao aventureiro. Ele entrega de graça.",
+  "NPC_BLACKTHORN_GYM_1F_TM_DRAGONBREATH": "Só se a mochila estava cheia quando a Clair ofereceu a TM no Dragon's Den.",
+  "NPC_DRAGONS_DEN_B1F_TM_DRAGONBREATH": "A Clair entrega depois que você passa nas perguntas do ancião do santuário.",
+  "NPC_POWER_PLANT_TM_ZAP_CANNON": "O gerente entrega quando você devolve a Machine Part, escondida no ginásio de Cerulean City.",
+  "NPC_BILLS_HOUSE_EVERSTONE": "Avô do Bill: mostre um Lickitung depois que ele pedir. Os pedidos vêm em ordem (1º de 5).",
+  "NPC_BILLS_HOUSE_LEAF_STONE": "Avô do Bill: mostre um Oddish depois que ele pedir. Os pedidos vêm em ordem (2º de 5).",
+  "NPC_BILLS_HOUSE_WATER_STONE": "Avô do Bill: mostre um Staryu depois que ele pedir. Os pedidos vêm em ordem (3º de 5).",
+  "NPC_BILLS_HOUSE_FIRE_STONE": "Avô do Bill: mostre um Growlithe depois que ele pedir. Os pedidos vêm em ordem (4º de 5).",
+  "NPC_BILLS_HOUSE_THUNDERSTONE": "Avô do Bill: mostre um Pichu depois que ele pedir. Os pedidos vêm em ordem (5º de 5).",
+  "NPC_CHARCOAL_KILN_CHARCOAL": "O aprendiz entrega depois que você devolve o Farfetch'd e recebe a HM01.",
+  "NPC_KURTS_HOUSE_LURE_BALL": "A primeira é presente por salvar os Slowpokes. Depois, leve um Blue Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_LEVEL_BALL": "Leve um Red Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_MOON_BALL": "Leve um Yellow Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_FRIEND_BALL": "Leve um Green Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_FAST_BALL": "Leve um White Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_HEAVY_BALL": "Leve um Black Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_LOVE_BALL": "Leve um Pink Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
+  "NPC_AZALEA_GYM_TM_FURY_CUTTER": "Bugsy entrega ao ser derrotado.",
+  "NPC_LAKE_OF_RAGE_HIDDEN_POWER_HOUSE_TM_HIDDEN_POWER": "O homem que medita entrega de graça.",
+  "NPC_LAKE_OF_RAGE_MAGIKARP_HOUSE_ELIXER": "Depois do Rocket Hideout, mostre um Magikarp maior que o recorde dele.",
+  "NPC_ROUTE_43_GATE_TM_SLUDGE_BOMB": "O guarda entrega depois que você resolve o Rocket Hideout.",
+  "NPC_VIOLET_GYM_TM_MUD_SLAP": "Falkner entrega ao ser derrotado.",
+  "NPC_VIOLET_POKECENTER_1F_TOGEPI": "O ajudante do Elm entrega o ovo depois da Zephyr Badge. Leve um espaço no time.",
+  "NPC_ROUTE_35_GOLDENROD_GATE_SPEAROW": "O Randy pede para levar este Spearow, com uma carta, ao amigo da Route 31. Se você entregar, ele não volta para você.",
+  "NPC_ROUTE_35_GOLDENROD_GATE_HP_UP": "O Randy entrega depois que a carta chega ao amigo da Route 31.",
+  "NPC_ROUTE_36_NATIONAL_PARK_GATE_SUN_STONE": "Prêmio de 1º lugar do Bug-Catching Contest, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
+  "NPC_ROUTE_36_NATIONAL_PARK_GATE_EVERSTONE": "Prêmio de 2º lugar do Bug-Catching Contest, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
+  "NPC_ROUTE_36_NATIONAL_PARK_GATE_GOLD_BERRY": "Prêmio de 3º lugar do Bug-Catching Contest, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
+  "NPC_ROUTE_36_NATIONAL_PARK_GATE_BERRY": "Prêmio de consolação do Bug-Catching Contest, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
+  "NPC_GOLDENROD_GYM_TM_ATTRACT": "Vença a Whitney, fale com a menina que vem até você e volte a falar com a líder.",
+  "NPC_GOLDENROD_BIKE_SHOP_BICYCLE": "O dono empresta de graça, para você fazer propaganda.",
+  "NPC_BILLS_FAMILYS_HOUSE_EEVEE": "O Bill entrega depois que você fala com ele no Pokémon Center de Ecruteak City. É um só.",
+  "NPC_GOLDENROD_FLOWER_SHOP_SQUIRTBOTTLE": "A dona entrega depois da Plain Badge e de você falar com a Floria, que está na Route 36 e depois volta à loja.",
+  "NPC_GOLDENROD_DEPT_STORE_5F_TM_RETURN": "Só aos domingos, se o primeiro Pokémon do time tem amizade 150 ou mais.",
+  "NPC_GOLDENROD_DEPT_STORE_5F_TM_FRUSTRATION": "Só aos domingos, se o primeiro Pokémon do time tem amizade abaixo de 50.",
+  "NPC_GOLDENROD_POKECENTER_1F_GS_BALL": "Só saía por um evento do celular japonês. Leve ao Kurt, em Azalea Town, para abrir o Celebi.",
+  "NPC_AZALEA_TOWN_GS_BALL": "O Kurt devolve no dia seguinte. Depois, use no santuário da Ilex Forest.",
+  "NPC_GOLDENROD_POKECENTER_1F_REVIVE": "Em troca da Eon Mail, que dependia do celular japonês.",
+  "NPC_GOLDENROD_POKECENTER_1F_EON_MAIL": "Dependia do celular japonês. Não dá para pegar jogando normalmente.",
+  "NPC_ROUTE_34_ILEX_FOREST_GATE_TM_SWEET_SCENT": "A mulher entrega de graça.",
+  "NPC_POKEMON_FAN_CLUB_RARE_CANDY": "Ouça até o fim a história do presidente do clube.",
+  "NPC_POKEMON_FAN_CLUB_LOST_ITEM": "Devolva a Machine Part, fale com a Copycat em Saffron City e volte ao homem da Clefairy. Ela troca a boneca pelo Pass do trem.",
+  "NPC_FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN_METAL_COAT": "Na primeira viagem do S.S. Aqua, encontre a neta perdida. O avô entrega.",
+  "NPC_FUCHSIA_GYM_TM_TOXIC": "Janine entrega ao ser derrotada.",
+  "NPC_ROUTE_28_STEEL_WING_HOUSE_TM_STEEL_WING": "A celebridade escondida entrega para você guardar segredo. A casa fica atrás de uma árvore que pede Cut.",
+  "NPC_CELADON_MANSION_ROOF_HOUSE_TM_CURSE": "O homem só conta a história, e entrega a TM, de noite.",
+  "NPC_CELADON_GYM_TM_GIGA_DRAIN": "Erika entrega ao ser derrotada.",
+  "NPC_CELADON_CAFE_LEFTOVERS": "Está dentro da lixeira.",
+  "NPC_CIANWOOD_GYM_TM_DYNAMICPUNCH": "Chuck entrega ao ser derrotado. Para chegar até ele, empurre as pedras com Strength.",
+  "NPC_CIANWOOD_PHARMACY_SECRETPOTION": "O farmacêutico entrega depois que a Jasmine, no topo do farol de Olivine, explica a doença do Ampharos.",
+  "NPC_ROUTE_2_NUGGET_HOUSE_NUGGET": "O homem entrega de graça.",
+  "NPC_ELMS_LAB_EVERSTONE": "O Elm entrega quando você mostra o Togepi (ou Togetic) que nasceu do ovo.",
+  "NPC_ELMS_LAB_MASTER_BALL": "O Elm entrega depois da Rising Badge, de Blackthorn City.",
+  "NPC_ELMS_LAB_S_S_TICKET": "O Elm entrega depois que você vence a Elite Four. É o que abre Kanto.",
+  "NPC_ELMS_LAB_POTION": "O ajudante entrega quando você sai com o seu inicial.",
+  "NPC_ELMS_LAB_POKE_BALL": "O ajudante entrega 5 depois que você traz o Mystery Egg.",
+  "NPC_ROUTE_27_SANDSTORM_HOUSE_TM_SANDSTORM": "A mulher entrega se o primeiro Pokémon do time tem amizade 150 ou mais.",
+  "NPC_MR_PSYCHICS_HOUSE_TM_PSYCHIC_M": "O homem entrega de graça.",
+  "NPC_SILPH_CO_1F_UP_GRADE": "O funcionário entrega de graça.",
+  "NPC_COPYCATS_HOUSE_2F_PASS": "Devolva a boneca da Copycat, que está no Pokémon Fan Club de Vermilion City.",
+  "NPC_ROUTE_5_CLEANSE_TAG_HOUSE_CLEANSE_TAG": "A avó entrega de graça.",
+  "NPC_ROUTE_30_BERRY_HOUSE_BERRY": "O homem entrega de graça.",
+  "NPC_MR_POKEMONS_HOUSE_MYSTERY_EGG": "O Mr. Pokémon entrega no começo da história. Leve ao Professor Elm.",
+  "NPC_MR_POKEMONS_HOUSE_EXP_SHARE": "Troque pela Red Scale do Gyarados vermelho.",
+  "NPC_ROUTE_30_HP_UP": "O Joey entrega depois da última revanche, que só abre depois da Elite Four. Registre o telefone para saber quando há revanche.",
+  "NPC_ROUTE_44_CARBOS": "O Vance entrega depois da última revanche, que só abre depois que você devolve a energia à Power Plant, em Kanto. Registre o telefone para saber quando há revanche.",
+  "NPC_ROUTE_45_IRON": "O Parry entrega depois da última revanche, que só abre depois que você devolve a energia à Power Plant, em Kanto. Registre o telefone para saber quando há revanche.",
+  "NPC_ROUTE_46_CALCIUM": "A Erin entrega depois da última revanche, que só abre depois que você devolve a energia à Power Plant, em Kanto. Registre o telefone para saber quando há revanche.",
+  "NPC_OLIVINE_LIGHTHOUSE_2F_PROTEIN": "O Huey entrega depois da última revanche, que só abre depois que você devolve a energia à Power Plant, em Kanto. Registre o telefone para saber quando há revanche.",
+  "NPC_ROUTE_27_STAR_PIECE": "O Jose liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone.",
+  "NPC_ROUTE_34_LEAF_STONE": "A Gina liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone.",
+  "NPC_ROUTE_36_FIRE_STONE": "O Alan liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone.",
+  "NPC_ROUTE_38_THUNDERSTONE": "A Dana liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone.",
+  "NPC_ROUTE_39_NUGGET": "O Derek liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone. Ele só dá o número se você mostrar um Pikachu.",
+  "NPC_ROUTE_42_WATER_STONE": "O Tully liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone.",
+  "NPC_ROUTE_43_PINK_BOW": "A Tiffany liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone. Ela só dá o número se você mostrar uma Clefairy.",
+  "NPC_NATIONAL_PARK_NUGGET": "A Beverly liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone. Ela só dá o número se você mostrar um Marill.",
+  "NPC_ROUTE_45_PP_UP": "O Kenji, com o telefone registrado, avisa quando está descansando. Vá de dia.",
+  "NPC_ROUTE_31_BERRY": "O Wade liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone. É uma das quatro, por sorteio.",
+  "NPC_ROUTE_31_PSNCUREBERRY": "O Wade liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone. É uma das quatro, por sorteio.",
+  "NPC_ROUTE_31_PRZCUREBERRY": "O Wade liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone. É uma das quatro, por sorteio.",
+  "NPC_ROUTE_31_BITTER_BERRY": "O Wade liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone. É uma das quatro, por sorteio.",
+  "NPC_ROUTE_44_ULTRA_BALL": "O Wilton liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone. É uma das três, por sorteio.",
+  "NPC_ROUTE_44_GREAT_BALL": "O Wilton liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone. É uma das três, por sorteio.",
+  "NPC_ROUTE_44_POKE_BALL": "O Wilton liga de vez em quando para avisar que tem um presente. Antes, vença a batalha e registre o telefone. É uma das três, por sorteio.",
+  "NPC_ELMS_LAB_CYNDAQUIL": "Escolha um dos três na mesa do Professor Elm. Os outros dois só vêm por troca.",
+  "NPC_ELMS_LAB_TOTODILE": "Escolha um dos três na mesa do Professor Elm. Os outros dois só vêm por troca.",
+  "NPC_ELMS_LAB_CHIKORITA": "Escolha um dos três na mesa do Professor Elm. Os outros dois só vêm por troca.",
+  "NPC_DAY_CARE_PICHU": "Se você ainda não pegou, o homem do Day Care dá o Odd Egg de graça, uma vez. É sorteio: 9% de sair Pichu, e 1% de sair ele já shiny. Nasce sabendo Dizzy Punch.",
+  "NPC_DAY_CARE_CLEFFA": "Se você ainda não pegou, o homem do Day Care dá o Odd Egg de graça, uma vez. É sorteio: 19% de sair Cleffa, e 3% de sair ele já shiny. Nasce sabendo Dizzy Punch.",
+  "NPC_DAY_CARE_IGGLYBUFF": "Se você ainda não pegou, o homem do Day Care dá o Odd Egg de graça, uma vez. É sorteio: 19% de sair Igglybuff, e 3% de sair ele já shiny. Nasce sabendo Dizzy Punch.",
+  "NPC_DAY_CARE_SMOOCHUM": "Se você ainda não pegou, o homem do Day Care dá o Odd Egg de graça, uma vez. É sorteio: 16% de sair Smoochum, e 2% de sair ele já shiny. Nasce sabendo Dizzy Punch.",
+  "NPC_DAY_CARE_MAGBY": "Se você ainda não pegou, o homem do Day Care dá o Odd Egg de graça, uma vez. É sorteio: 12% de sair Magby, e 2% de sair ele já shiny. Nasce sabendo Dizzy Punch.",
+  "NPC_DAY_CARE_ELEKID": "Se você ainda não pegou, o homem do Day Care dá o Odd Egg de graça, uma vez. É sorteio: 14% de sair Elekid, e 2% de sair ele já shiny. Nasce sabendo Dizzy Punch.",
+  "NPC_DAY_CARE_TYROGUE": "Se você ainda não pegou, o homem do Day Care dá o Odd Egg de graça, uma vez. É sorteio: 11% de sair Tyrogue, e 1% de sair ele já shiny. Nasce sabendo Dizzy Punch.",
+  "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_5": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_2": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_3": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_4": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_6": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_5": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_3": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_5": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_2": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_4": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B2F_ELECTRODE": "É um dos três que alimentam o gerador: a história pede para derrubar ou capturar todos. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
+  "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_3": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_6": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_7": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_7": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_8": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_7": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B2F_ELECTRODE_3": "É um dos três que alimentam o gerador: a história pede para derrubar ou capturar todos. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
+  "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_6": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_4": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B2F_ELECTRODE_2": "É um dos três que alimentam o gerador: a história pede para derrubar ou capturar todos. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
+  "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_2": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_TEAM_ROCKET_BASE_B1F_KOFFING": "Armadilha no chão: ao pisar, a batalha começa. Cada uma dispara uma vez.",
+  "NPC_VIOLET_KYLES_HOUSE_ONIX": "Entregue um Bellsprout. A troca acontece uma vez só.",
+  "NPC_POWER_PLANT_MAGNETON": "Entregue um Dugtrio. A troca acontece uma vez só.",
+  "NPC_OLIVINE_TIMS_HOUSE_VOLTORB": "Entregue um Krabby. A troca acontece uma vez só.",
+  "NPC_GOLDENROD_DEPT_STORE_5F_MACHOP": "Entregue um Abra. A troca acontece uma vez só.",
+  "NPC_PEWTER_POKECENTER_1F_XATU": "Entregue um Haunter. A troca acontece uma vez só.",
+  "NPC_BLACKTHORN_EMYS_HOUSE_DODRIO": "Entregue um Dragonair. A troca acontece uma vez só.",
+  "NPC_ROUTE_14_AERODACTYL": "Entregue um Chansey. A troca acontece uma vez só.",
+  "NPC_GOLDENROD_GAME_CORNER_ABRA": "Custa 100 fichas. Leve a Coin Case. Dá para comprar mais de um.",
+  "NPC_GOLDENROD_GAME_CORNER_CUBONE": "Custa 800 fichas. Leve a Coin Case. Dá para comprar mais de um.",
+  "NPC_GOLDENROD_GAME_CORNER_WOBBUFFET": "Custa 1500 fichas. Leve a Coin Case. Dá para comprar mais de um.",
+  "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_PIKACHU": "Custa 2222 fichas. Leve a Coin Case. Dá para comprar mais de um.",
+  "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_PORYGON": "Custa 5555 fichas. Leve a Coin Case. Dá para comprar mais de um.",
+  "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_LARVITAR": "Custa 8888 fichas. Leve a Coin Case. Dá para comprar mais de um.",
+  "NPC_GOLDENROD_GAME_CORNER_TM_THUNDER": "Custa 5500 fichas. Leve a Coin Case. Dá para comprar mais de uma.",
+  "NPC_GOLDENROD_GAME_CORNER_TM_BLIZZARD": "Custa 5500 fichas. Leve a Coin Case. Dá para comprar mais de uma.",
+  "NPC_GOLDENROD_GAME_CORNER_TM_FIRE_BLAST": "Custa 5500 fichas. Leve a Coin Case. Dá para comprar mais de uma.",
+  "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_TM_DOUBLE_TEAM": "Custa 1500 fichas. Leve a Coin Case. Dá para comprar mais de uma.",
+  "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_TM_PSYCHIC_M": "Custa 3500 fichas. Leve a Coin Case. Dá para comprar mais de uma.",
+  "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_TM_HYPER_BEAM": "Custa 7500 fichas. Leve a Coin Case. Dá para comprar mais de uma."
+ },
+ "pokemon": {
+  "SPECIES_CHIKORITA": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: você fica com um dos três iniciais. Os outros dois só vêm por troca."
+    }
+   ]
+  },
+  "SPECIES_CYNDAQUIL": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: você fica com um dos três iniciais. Os outros dois só vêm por troca."
+    }
+   ]
+  },
+  "SPECIES_TOTODILE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Escolha única: você fica com um dos três iniciais. Os outros dois só vêm por troca."
+    }
+   ]
+  },
+  "SPECIES_TOGEPI": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "O ovo é um só."
+    },
+    {
+     "tipo": "info",
+     "texto": "Mostre o Togepi ao Professor Elm: ele dá uma Everstone."
+    }
+   ]
+  },
+  "SPECIES_SUDOWOODO": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "É um só no jogo, na Route 36. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Precisa da SquirtBottle, da floricultura de Goldenrod City."
+    }
+   ],
+   "itens": [
+    "ITEM_SQUIRTBOTTLE"
+   ]
+  },
+  "SPECIES_GYARADOS": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "O do Lake of Rage é o Gyarados vermelho, sempre shiny e encontro único. Salve antes. Precisa de Surf."
+    }
+   ]
+  },
+  "SPECIES_LAPRAS": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só às sextas-feiras, no fundo da Union Cave. Volta toda sexta, então não há pressa. Precisa de Surf."
+    }
+   ]
+  },
+  "SPECIES_SNORLAX": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "É um só no jogo, em Vermilion City. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Precisa da EXPN Card para sintonizar a Poké Flute no rádio."
+    }
+   ]
+  },
+  "SPECIES_LUGIA": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Precisa da Silver Wing, de Surf, de Whirlpool e de Strength. Aqui a asa só sai em Pewter City, no pós-game."
+    }
+   ],
+   "itens": [
+    "ITEM_SILVER_WING"
+   ]
+  },
+  "SPECIES_HO_OH": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Precisa da Rainbow Wing. Os sábios da Tin Tower só entregam depois da Elite Four e com Raikou, Entei e Suicune capturados."
+    }
+   ],
+   "itens": [
+    "ITEM_RAINBOW_WING"
+   ]
+  },
+  "SPECIES_RAIKOU": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "É um só. Se você derrotar, ele não volta."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Só começa a andar depois que você cai no porão da Burned Tower, em Ecruteak City. Ele foge logo no primeiro turno e muda de rota a cada passagem sua. O dano que você causa fica guardado. Depois de encontrar uma vez, a Pokédex mostra onde ele está."
+    }
+   ]
+  },
+  "SPECIES_ENTEI": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "É um só. Se você derrotar, ele não volta."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Só começa a andar depois que você cai no porão da Burned Tower, em Ecruteak City. Ele foge logo no primeiro turno e muda de rota a cada passagem sua. O dano que você causa fica guardado. Depois de encontrar uma vez, a Pokédex mostra onde ele está."
+    }
+   ]
+  },
+  "SPECIES_SUICUNE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Fica na Tin Tower, quando você leva o Clear Bell. Nos outros dois jogos ele foge pelo mapa. Aqui, não."
+    }
+   ],
+   "itens": [
+    "ITEM_CLEAR_BELL"
+   ]
+  },
+  "SPECIES_UNOWN": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só aparece nas Ruins of Alph depois que você resolve um quebra-cabeça de pedra. Cada um dos quatro libera um grupo de letras: A a K, L a R, S a W e X a Z."
+    }
+   ]
+  },
+  "SPECIES_TYROGUE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "O do Kiyo, em Mt. Mortar, é um só. Outro pode sair do Odd Egg."
+    },
+    {
+     "tipo": "especial",
+     "texto": "Vira Hitmonlee, Hitmonchan ou Hitmontop no nível 20, conforme o Attack é maior, menor ou igual ao Defense."
+    }
+   ]
+  },
+  "SPECIES_EEVEE": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "O do Bill é um só."
+    },
+    {
+     "tipo": "info",
+     "texto": "São cinco evoluções. Para ter todas, gere ovos no Day Care."
+    }
+   ]
+  },
+  "SPECIES_DRATINI": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "O do Dragon Shrine sabe ExtremeSpeed se você acertar todas as perguntas do ancião de primeira."
+    }
+   ]
+  },
+  "SPECIES_SPEAROW": {
+   "avisos": [
+    {
+     "tipo": "info",
+     "texto": "O do portão da Route 35 é emprestado: leva uma carta para a Route 31. Não conte com ele."
+    }
+   ]
+  },
+  "SPECIES_CELEBI": {
+   "avisos": [
+    {
+     "tipo": "evento",
+     "texto": "Só pela GS Ball, que dependia de um evento do celular japonês. Não dá para pegar jogando normalmente."
+    }
+   ]
+  },
+  "SPECIES_MEW": {
+   "avisos": [
+    {
+     "tipo": "evento",
+     "texto": "Só por evento dos jogos anteriores. Não dá para pegar jogando normalmente."
+    }
+   ]
+  },
+  "SPECIES_PIDGEOTTO": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SENTRET": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_FURRET": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_PIKACHU": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_LEDIAN": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Só de manhã: das 4h às 10h."
+    }
+   ]
+  },
+  "SPECIES_ARIADOS": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SANDSHREW": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SANDSLASH": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_ARBOK": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_GASTLY": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_HAUNTER": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_HOPPIP": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SKIPLOOM": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_ODDISH": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_GLOOM": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_DROWZEE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_HYPNO": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_PINECO": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só sai de árvores, com Headbutt. A TM02 é entregue na Ilex Forest."
+    }
+   ]
+  },
+  "SPECIES_NIDORAN_F": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_NIDORINA": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_NIDORAN_M": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_NIDORINO": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SUNKERN": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_EXEGGCUTE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só sai de árvores, com Headbutt. A TM02 é entregue na Ilex Forest."
+    }
+   ]
+  },
+  "SPECIES_WOBBUFFET": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_VENOMOTH": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SCYTHER": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só no Bug-Catching Contest do National Park, terça, quinta e sábado. Você fica com um só por concurso."
+    }
+   ]
+  },
+  "SPECIES_PINSIR": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só no Bug-Catching Contest do National Park, terça, quinta e sábado. Você fica com um só por concurso."
+    }
+   ]
+  },
+  "SPECIES_HERACROSS": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só sai de árvores, com Headbutt. A TM02 é entregue na Ilex Forest."
+    }
+   ]
+  },
+  "SPECIES_AIPOM": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só sai de árvores, com Headbutt. A TM02 é entregue na Ilex Forest."
+    }
+   ]
+  },
+  "SPECIES_SNUBBULL": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_GRANBULL": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_GROWLITHE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_STANTLER": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_MEOWTH": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_PERSIAN": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_MACHOP": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_MACHOKE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_TAUROS": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_MILTANK": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_MAGMAR": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_JYNX": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_MR_MIME": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SMEARGLE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_FARFETCHD": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SHUCKLE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Só sai de pedras quebradas com Rock Smash."
+    }
+   ]
+  },
+  "SPECIES_STARYU": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_CORSOLA": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SEEL": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_LICKITUNG": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_DELIBIRD": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SWINUB": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_TEDDIURSA": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Só de manhã: das 4h às 10h."
+    }
+   ]
+  },
+  "SPECIES_PHANPY": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Só de manhã: das 4h às 10h."
+    }
+   ]
+  },
+  "SPECIES_SKARMORY": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_DODUO": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_DODRIO": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_PONYTA": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_RAPIDASH": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_CUBONE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_MAROWAK": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_KANGASKHAN": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_RHYHORN": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_RHYDON": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_MURKROW": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_HOUNDOUR": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SLUGMA": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_SNEASEL": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_MISDREAVUS": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, só aparece de noite: das 18h às 4h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_OMANYTE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_OMASTAR": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_KABUTO": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_KABUTOPS": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_AERODACTYL": {
+   "avisos": [
+    {
+     "tipo": "atencao",
+     "texto": "A troca acontece uma vez só, e ele não aparece selvagem. O NPC pede um Chansey."
+    }
+   ]
+  },
+  "SPECIES_BULBASAUR": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_IVYSAUR": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_VENUSAUR": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_CHARMANDER": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_CHARMELEON": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_CHARIZARD": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_SQUIRTLE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_WARTORTLE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_BLASTOISE": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_ARTICUNO": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_ZAPDOS": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_MOLTRES": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  },
+  "SPECIES_LARVITAR": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_PUPITAR": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Selvagem, não aparece de noite. Procure entre 4h e 18h do relógio do jogo."
+    }
+   ]
+  },
+  "SPECIES_MEWTWO": {
+   "avisos": [
+    {
+     "tipo": "especial",
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+    }
+   ]
+  }
+ },
+ "itens": {},
+ "secoes": {
+  "regional": {
+   "titulo": "Pokédex de Johto",
+   "texto": "Os que dá para ter no Crystal. Os que não saem na história levam uma etiqueta."
+  },
+  "historia": {
+   "titulo": "Outras regiões, durante a história",
+   "texto": "",
+   "vazia": "Não existe nenhum. A Pokédex de Johto já inclui os 251 Pokémon que existiam nesta geração."
+  },
+  "posgame": {
+   "titulo": "Pós-game",
+   "texto": "",
+   "vazia": "Não existe nenhum. A Pokédex de Johto já inclui os 251 Pokémon que existiam nesta geração. Os que só aparecem depois da Elite Four estão lá com a etiqueta de pós-game."
+  }
+ },
+ "areas": [
+  [
+   "^MAP_NATIONAL_PARK$",
+   "Terça, quinta e sábado há o Bug-Catching Contest. Fale com o guarda no portão."
+  ],
+  [
+   "^MAP_UNION_CAVE_B2F",
+   "Às sextas-feiras aparece um Lapras no lago."
+  ],
+  [
+   "^MAP_RUINS_OF_ALPH_INNER_CHAMBER",
+   "Os Unown só aparecem depois que você resolve pelo menos um dos quatro quebra-cabeças de pedra."
+  ],
+  [
+   "^MAP_RUINS_OF_ALPH_\\w+_CHAMBER",
+   "Monte o quebra-cabeça da parede para liberar um grupo de letras do Unown."
+  ],
+  [
+   "^MAP_RUINS_OF_ALPH_\\w+_ITEM_ROOM",
+   "A parede do fundo da câmara só abre com uma pista especial, escrita em letras Unown. Depois dela, os itens ficam aqui."
+  ],
+  [
+   "^MAP_TEAM_ROCKET_BASE",
+   "A entrada fica atrás da estante da loja de Mahogany Town. Abre depois do Gyarados vermelho do Lake of Rage."
+  ],
+  [
+   "^MAP_RADIO_TOWER_[345]F",
+   "A Team Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
+  ],
+  [
+   "^MAP_GOLDENROD_UNDERGROUND_(SWITCH|WAREHOUSE)",
+   "A porta pede a Basement Key, do falso diretor da Radio Tower. Os interruptores abrem e fecham as passagens."
+  ],
+  [
+   "^MAP_WHIRL_ISLAND",
+   "Cada entrada leva a uma parte diferente. Para chegar às ilhas, use Whirlpool na Route 41."
+  ],
+  [
+   "^MAP_TIN_TOWER_([2-9]F|ROOF)",
+   "Só sobe quem tem a Rainbow Wing."
+  ],
+  [
+   "^MAP_FAST_SHIP",
+   "O S.S. Aqua liga Olivine City a Vermilion City. Precisa do S.S. Ticket."
+  ],
+  [
+   "^MAP_SILVER_CAVE",
+   "O monte só abre com as 16 insígnias."
+  ],
+  [
+   "^MAP_MOUNT_MOON_SQUARE",
+   "Às segundas-feiras à noite, as Clefairy dançam aqui."
+  ]
+ ],
+ "requisitos": {
+  "Flash": "HM05, com a Zephyr Badge",
+  "Cut": "HM01, com a Hive Badge",
+  "Rock Smash": "TM08, na Route 36",
+  "Surf": "HM03, com a Fog Badge",
+  "Strength": "HM04, com a Plain Badge",
+  "Fly": "HM02, com a Storm Badge",
+  "Whirlpool": "HM06, com a Glacier Badge",
+  "Waterfall": "HM07, com a Rising Badge",
+  "Zephyr Badge": "com Falkner, em Violet City",
+  "Fog Badge": "com Morty, em Ecruteak City",
+  "SquirtBottle": "na floricultura de Goldenrod City, depois da Plain Badge",
+  "Bicycle": "na Bike Shop de Goldenrod City",
+  "Rocket Hideout resolvido": "derrube os Electrodes na base de Mahogany Town",
+  "7 insígnias": "todas menos a Rising Badge",
+  "Basement Key": "com o falso diretor, no 5F da Radio Tower",
+  "Card Key": "com o diretor, no Goldenrod Underground Warehouse",
+  "Radio Tower resolvida": "expulse a Team Rocket da torre de Goldenrod City",
+  "Clear Bell": "com o diretor da Radio Tower",
+  "Vencer Clair": "no ginásio de Blackthorn City",
+  "8 insígnias": "todas as de Johto",
+  "S.S. Ticket": "com o Professor Elm, depois da Elite Four",
+  "Machine Part": "escondida no ginásio de Cerulean City; leve à Power Plant",
+  "Pass": "com a Copycat, em Saffron City",
+  "EXPN Card": "na Lavender Radio Tower, depois da Power Plant",
+  "Rainbow Wing": "com os sábios da Tin Tower, depois da Elite Four e das três feras",
+  "Silver Wing": "com um velho, em Pewter City",
+  "16 insígnias": "todas as de Johto e de Kanto"
+ }
+}

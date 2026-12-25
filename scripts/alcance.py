@@ -7,6 +7,9 @@ from comum import J
 HABILIDADES = J.HABILIDADES
 
 
+CEDO = getattr(J, "SO_O_MAIS_CEDO", False)  # jogo com muitas chaves de história: vale o jeito que dá para fazer primeiro
+
+
 def antes(habs):
     """As habilidades dadas e tudo que se consegue obrigatoriamente antes delas."""
     saida, fila = set(habs), list(habs)
@@ -34,6 +37,7 @@ class Alcance:
             self._grupos.update(zip(grupos, ex.map(self.andar, grupos)))
         self.tudo = self.com(HABILIDADES)
         self.sem = {h: self.com(set(HABILIDADES) - {h}) for h in HABILIDADES}
+        self.sem_nem_depois = {h: self.com({k for k in HABILIDADES if k != h and h not in antes([k])}) for h in HABILIDADES} if CEDO else {}
         self.entrada = {}
 
     def com(self, habs):
@@ -89,6 +93,15 @@ class Alcance:
         if not self._perto(self.tudo, mid, x, y):
             return (*self.precisa(mid)[:2], False) if x is not None and self._perto(self.tudo, mid, None, None) else ([], [], False)
         obrig = [h for h in HABILIDADES if not self._perto(self.sem[h], mid, x, y)]
+        if CEDO:  # o que falta por si só, mais a última chave de história antes dele
+            chaves = [h for h in HABILIDADES if not self._perto(self.sem_nem_depois[h], mid, x, y)]
+            if not self._perto(self.com(chaves), mid, x, y):
+                chaves = set(HABILIDADES)  # há mais de um caminho: fica o que se abre primeiro na história
+                for h in reversed(HABILIDADES):
+                    if not any(k != h and h in antes([k]) for k in chaves) and self._perto(self.com(chaves - {h}), mid, x, y):
+                        chaves.remove(h)
+                obrig = [h for h in chaves if not self._perto(self.com(chaves - {h}), mid, x, y)]
+            return sem_repetir([h for h in HABILIDADES if h in obrig or h in chaves and not any(k != h and h in antes([k]) for k in chaves)]), [], True
         if self._perto(self.com(obrig), mid, x, y):
             return sem_repetir(obrig), [], True
         outras = [h for h in HABILIDADES if h not in obrig]

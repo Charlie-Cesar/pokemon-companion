@@ -10,6 +10,14 @@ const CORES = { item: "#d8412f", escondido: "#7a4fc4", tm: "#2f7fd0", berry: "#3
 const ZOOM = [0.06, 8];
 const ESCALA_VISAO = 0.4; // abaixo disso o mapa da região usa a imagem reduzida
 const PERTO = 0.25; // abaixo disso os marcadores viram pontos
+const DICAS = [ // o que cada jeito de encontrar tem de diferente
+  [/^Pesca especial/, "Só em 6 casas de água sorteadas, com qualquer vara."],
+  [/^Headbutt, árvore rara/, "Poucas árvores são raras, e quais são depende do número do seu treinador (ID). Nelas, sai Pokémon em 80% das vezes."],
+  [/^Headbutt/, "Use Headbutt de frente para uma árvore. Nas comuns sai Pokémon em 10% ou em 50% das vezes, conforme a árvore."],
+  [/^Rock Smash/, "Ao quebrar uma pedra, sai Pokémon em 40% das vezes."],
+  [/em enxame/, "Só nos dias de enxame, quando um treinador liga avisando."],
+  [/^Bug-Catching/, "Terça, quinta e sábado, com as Park Balls do concurso. Você fica com um só."],
+];
 const desligados = new Set();
 const imagens = new Map();
 const cameras = {}; // cada cena continua de onde parou
@@ -292,12 +300,12 @@ export function telaMapa(corpo, jogo, alvo, foco) {
             h("small", {}, coletado(jogo.id, k.id) ? "feito" : k.tipo === "fixo" ? k.forma : SINGULAR[k.tipo])))))] : []),
       ...(metodos.size ? [h("h3", {}, "Pokémon selvagens")] : lista.length ? [] : [h("p", {}, "Aqui não há itens nem Pokémon selvagens.")]),
       ...[...metodos].map(([met, l]) => h("section", { class: "metodo" }, h("h4", {}, met),
-        met === "Pesca especial" ? h("p", {}, "Só em 6 casas de água sorteadas, com qualquer vara.") : null,
+        DICAS.find(([r]) => r.test(met)) ? h("p", {}, DICAS.find(([r]) => r.test(met))[1]) : null,
         h("ul", {}, l.toSorted((a, b) => b.chance - a.chance).map((e) => {
           const p = jogo.porId[e.especie];
           return h("li", {}, h("a", { href: `#/${jogo.id}/pokemon/${p.id}`, class: p.id === destaque ? "destaque" : null },
             h("img", { src: url(`icones/${p.img}.png`), alt: "", width: 32, height: 32 }), h("span", {}, p.nome),
-            h("i", { class: "chance" }, h("i", { style: { width: `${e.chance}%` } })), h("b", {}, pct(e.chance)), h("small", {}, niveis(e))));
+            h("i", { class: "chance" }, h("i", { style: { width: `${e.chance}%` } })), h("b", {}, pct(e.chance)), h("small", {}, niveis(e), e.quando ? `, ${e.quando}` : null)));
         })))),
       ...(portas.length ? [h("h3", {}, "Passagens"), h("ul", { class: "lista-itens" }, portas.map((m) => h("li", {},
         h("button", { type: "button", onclick: () => irArea(m) }, m.nome, m.marcadores.length ? h("small", {}, `${m.marcadores.filter((k) => coletado(jogo.id, k.id)).length} / ${m.marcadores.length}`) : null))))] : []));

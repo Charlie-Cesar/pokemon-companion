@@ -2,10 +2,9 @@
 import re
 from collections import defaultdict
 
-from PIL import Image, ImageDraw
-
 import gen1 as G
 import icones
+import sprite_gb
 from asm import num
 from comum import J, titulo
 from gen1 import F, mapas, usados
@@ -354,23 +353,8 @@ def imagem(sp):
 
 def sprites(sp, img):
     im = G.tons(F.pasta / f"gfx/pokemon/front/{info[sp]['pic']}.png")
-    fundo = Image.new("L", (im.width + 2, im.height + 2), 0)  # o branco de fora vira transparente; o de dentro do desenho fica
-    fundo.paste(im, (1, 1))
-    ImageDraw.floodfill(fundo, (0, 0), 9)
-    cores, quadro = G.CORES[_paletas[sp]], Image.new("RGBA", (64, 64))
-    for y in range(im.height):
-        for x in range(im.width):
-            c = fundo.getpixel((x + 1, y + 1))
-            if c != 9:
-                quadro.putpixel((x + (64 - im.width) // 2, y + 60 - im.height), (*cores[c], 255))
-    (img / "pokemon").mkdir(parents=True, exist_ok=True)
-    (img / "icones").mkdir(parents=True, exist_ok=True)
-    quadro.save(img / "pokemon" / f"{imagem(sp)}_normal.png", optimize=True)
-    caixa = quadro.getbbox()
-    lado = max(caixa[2] - caixa[0], caixa[3] - caixa[1])
-    recorte = Image.new("RGBA", (lado, lado))
-    recorte.paste(quadro.crop(caixa), ((lado - caixa[2] + caixa[0]) // 2, lado - caixa[3] + caixa[1]))
-    recorte.resize((32, 32), Image.Resampling.LANCZOS).save(img / "icones" / f"{imagem(sp)}.png", optimize=True)
+    sprite_gb.salvar(sprite_gb.quadro(im, G.CORES[_paletas[sp]]), imagem(sp), img)
+
 
 # ---------------------------------------------------------------- o que esta geração não tem
 EVOLUI_POR_TROCA, FASE_OVO, COMO_BERRY = {"EVOLVE_TRADE"}, 0, ""
@@ -390,6 +374,11 @@ def errantes(versao=None):
 
 def tipo_item(ident, alvo):
     return "item" if ident.startswith("BOLA_") or "FOSSIL" in alvo else "npc"
+
+
+def facilidade(metodo):
+    """Peso do método na hora de escolher o melhor lugar."""
+    return 1
 
 
 def cuidados_extras(sp, locais):
