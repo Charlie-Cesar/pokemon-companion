@@ -85,11 +85,12 @@ function montar(jogo, tela, alvo, extra) {
     app.append(telaMenu(grupos));
     return;
   }
+  if (tela === "pokemon" && !jogo.porId[alvo]) tela = "pokedex"; // não existe neste jogo
   document.title = `${jogo.info.nome} · Pokémon Companion`;
   const corpo = h("main", { class: tela === "mapa" ? "tela-mapa" : "tela" });
   app.append(topo(jogo, tela === "pokemon" ? "pokedex" : tela), corpo);
   if (tela === "pokedex") telaPokedex(corpo, jogo);
-  else if (tela === "pokemon" && jogo.porId[alvo]) telaPokemon(corpo, jogo, jogo.porId[alvo]);
+  else if (tela === "pokemon") telaPokemon(corpo, jogo, jogo.porId[alvo]);
   else limpar = telaMapa(corpo, jogo, alvo, extra);
 }
 

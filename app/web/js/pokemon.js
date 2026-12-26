@@ -16,12 +16,14 @@ function linhaEvolutiva(jogo, atual) {
   const no = (id) => {
     const p = jogo.arvore[id];
     const naLista = jogo.porId[id]; // quem não está na lista do jogo não tem página
-    return h("li", {},
-      h(naLista ? "a" : "span", naLista ? { href: `#/${jogo.id}/pokemon/${id}`, "aria-current": id === atual.id ? "page" : null } : { class: "sem-pagina", title: `Não faz parte da lista do ${jogo.versao}` },
-        h("img", { src: `${jogo.img}pokemon/${p.img}_normal.png`, alt: "", width: 64, height: 64 }), p.nome),
-      p.evolui.length ? h("ul", {}, p.evolui.map((e) => h("li", { class: "ramo" }, h("span", { class: "como" }, e.item ? icone(jogo, e.item) : null, e.como), h("ul", {}, no(e.para))))) : null);
+    const forma = h(naLista ? "a" : "span", naLista ? { class: "forma", href: `#/${jogo.id}/pokemon/${id}`, "aria-current": id === atual.id ? "page" : null } : { class: "forma sem-pagina", title: `Não faz parte da lista do ${jogo.versao}` },
+      h("img", { src: `${jogo.img}pokemon/${p.img}_normal.png`, alt: "", width: 64, height: 64 }), p.nome);
+    if (!p.evolui.length) return [forma];
+    return [forma, h("ul", { class: "ramos" }, p.evolui.map((e) => h("li", {},
+      h("span", { class: "como" }, h("span", {}, e.item ? icone(jogo, e.item) : null, e.como)), no(e.para))))];
   };
-  return h("ul", { class: "arvore" }, no(atual.familia[0]));
+  const base = atual.familia[0];
+  return h("div", { class: jogo.arvore[base].evolui.length > 2 ? "arvore muitos" : "arvore" }, no(base));
 }
 
 function ondeItem(jogo, id) {
@@ -156,7 +158,8 @@ export function telaPokemon(corpo, jogo, p) {
   texto.addEventListener("input", () => { estado.textContent = "Salvando…"; clearTimeout(relogio); relogio = setTimeout(salvar, 500); });
   texto.addEventListener("blur", salvar);
 
-  corpo.append(
+  const evolui = jogo.arvore[p.familia[0]].evolui.length > 0;
+  corpo.append(...[
     h("nav", { class: "vizinhos" }, viz(-1, (n) => `← ${n}`), h("a", { href: `#/${jogo.id}/pokedex` }, "Pokédex"), viz(1, (n) => `${n} →`)),
     h("section", { class: "quadro ficha", style: corTipos(p.tipos) },
       h("div", { class: "sprites" }, sprite("normal", "Normal"), jogo.geracao > 1 ? sprite("shiny", "Shiny") : null),
@@ -167,14 +170,16 @@ export function telaPokemon(corpo, jogo, p) {
       h("div", { class: "stats" }, stats.map(([k, n]) => [h("span", {}, n), h("b", {}, p.stats[k]), h("div", { class: "stat" }, h("i", { style: { width: `${Math.min(100, p.stats[k] / 1.6)}%`, "--v": p.stats[k] } }))]),
         h("span", {}, "Total"), h("b", {}, total), h("span"))),
     ...avisos.map((a) => h("p", { class: `alerta ${a.tipo}` }, a.texto)),
+    evolui ? h("section", { class: "quadro evolucao" }, h("h2", {}, "Linha evolutiva"), linhaEvolutiva(jogo, p)) : null,
     h("div", { class: "colunas" },
       h("div", {}, comoObter(jogo, p), golpes(jogo, p)),
-      h("div", {}, quadro("Linha evolutiva", linhaEvolutiva(jogo, p)), captura(jogo, p), defesas(p),
+      h("div", {}, evolui ? null : quadro("Linha evolutiva", linhaEvolutiva(jogo, p), h("p", { class: "vazio" }, `${p.nome} não evolui.`)), captura(jogo, p), defesas(p),
         jogo.geracao > 1 ? quadro("Itens que carrega selvagem", p.itensSelvagem.length
           ? h("ul", { class: "carrega" }, p.itensSelvagem.map((x) => h("li", {}, icone(jogo, x.item), jogo.itens[x.item].nome, h("b", {}, pct(x.chance)))))
           : h("p", {}, "Nenhum.")) : null,
-        quadro("Minhas anotações", texto, estado))));
+        quadro("Minhas anotações", texto, estado)))].filter(Boolean));
   surgir(corpo.querySelectorAll(".dados > *"), { passo: 45, x: 18, y: 0 });
-  surgir(corpo.querySelectorAll(".alerta, .colunas .quadro"), { passo: 50, y: 20 });
+  surgir(corpo.querySelectorAll(".alerta, .evolucao, .colunas .quadro"), { passo: 50, y: 20 });
+  surgir(corpo.querySelectorAll(".evolucao :is(.forma, .como)"), { passo: 70, x: -16, y: 0 });
   encher(corpo.querySelectorAll(".stat i"));
 }
