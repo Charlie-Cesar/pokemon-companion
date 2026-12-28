@@ -220,7 +220,8 @@ def converter(define):
     gravar("src/starter_choose.c", f"sStarterMon[STARTER_MON_COUNT] =\n{{\n    {ini}\n}};\n")
     a, b = re.search(r"gWildFeebasRoute119Data = \{(\d+), (\d+), SPECIES_FEEBAS\}", ler("src/wild_encounter.c")).groups()
     assert "Random() % 100 > 49" in ler("src/wild_encounter.c")
-    gravar("src/wild_encounter.c", f"sWildFeebas = {{{a}, {b}, SPECIES_FEEBAS}}\n")
+    maximo = re.search(r"#define MAX_ENCOUNTER_RATE \d+", ler("src/wild_encounter.c")).group()
+    gravar("src/wild_encounter.c", f"{maximo}\nsWildFeebas = {{{a}, {b}, SPECIES_FEEBAS}}\n")
     gravar("src/tv.c", re.sub(r"\.location = MAPSEC_ROUTE_(\d+)", r".location = MAP_NUM(MAP_ROUTE\1)", ler("src/tv.c")))
     tr = ler("src/trade.c").split("gIngameTrades[] = {")[1].split("\n};")[0]
     trocas = re.findall(r'_\("\w+"\),\s*(SPECIES_\w+),.*?_\("\w+"\), \w+, \d+,\s*(SPECIES_\w+)', tr, re.S)

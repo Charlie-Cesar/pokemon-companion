@@ -21198,42 +21198,6 @@
    },
    "locais": [
     {
-     "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
-     "posGame": false,
-     "metodo": "Rock Smash",
-     "chance": 95,
-     "min": 5,
-     "max": 30
-    },
-    {
-     "mapa": "MAP_MT_EMBER_EXTERIOR",
-     "local": "Mt. Ember (Exterior)",
-     "posGame": false,
-     "metodo": "Rock Smash",
-     "chance": 95,
-     "min": 5,
-     "max": 30
-    },
-    {
-     "mapa": "MAP_MT_EMBER_SUMMIT_PATH_2F",
-     "local": "Mt. Ember (Summit Path 2F)",
-     "posGame": false,
-     "metodo": "Rock Smash",
-     "chance": 95,
-     "min": 5,
-     "max": 30
-    },
-    {
-     "mapa": "MAP_ONE_ISLAND_KINDLE_ROAD",
-     "local": "Kindle Road",
-     "posGame": false,
-     "metodo": "Rock Smash",
-     "chance": 95,
-     "min": 5,
-     "max": 30
-    },
-    {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_1F",
      "local": "Mt. Ember (Summit Path 1F)",
      "posGame": false,
@@ -21250,6 +21214,36 @@
      "chance": 50,
      "min": 29,
      "max": 37
+    },
+    {
+     "mapa": "MAP_ROCK_TUNNEL_B1F",
+     "local": "Rock Tunnel (B1F)",
+     "posGame": false,
+     "metodo": "Rock Smash",
+     "chance": 95,
+     "min": 5,
+     "max": 30,
+     "pedras": 50
+    },
+    {
+     "mapa": "MAP_MT_EMBER_EXTERIOR",
+     "local": "Mt. Ember (Exterior)",
+     "posGame": false,
+     "metodo": "Rock Smash",
+     "chance": 95,
+     "min": 5,
+     "max": 30,
+     "pedras": 50
+    },
+    {
+     "mapa": "MAP_MT_EMBER_SUMMIT_PATH_2F",
+     "local": "Mt. Ember (Summit Path 2F)",
+     "posGame": false,
+     "metodo": "Rock Smash",
+     "chance": 95,
+     "min": 5,
+     "max": 30,
+     "pedras": 50
     },
     {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_2F",
@@ -21295,6 +21289,16 @@
      "chance": 25,
      "min": 7,
      "max": 9
+    },
+    {
+     "mapa": "MAP_ONE_ISLAND_KINDLE_ROAD",
+     "local": "Kindle Road",
+     "posGame": false,
+     "metodo": "Rock Smash",
+     "chance": 95,
+     "min": 5,
+     "max": 30,
+     "pedras": 25
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
@@ -21363,87 +21367,6 @@
      "mapa": "MAP_MT_EMBER_RUBY_PATH_1F",
      "local": "Mt. Ember (Ruby Path 1F)",
      "posGame": true,
-     "metodo": "Rock Smash",
-     "chance": 65,
-     "min": 25,
-     "max": 40
-    },
-    {
-     "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F",
-     "local": "Mt. Ember (Ruby Path B1F)",
-     "posGame": true,
-     "metodo": "Rock Smash",
-     "chance": 65,
-     "min": 25,
-     "max": 40
-    },
-    {
-     "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F",
-     "local": "Mt. Ember (Ruby Path B2F)",
-     "posGame": true,
-     "metodo": "Rock Smash",
-     "chance": 65,
-     "min": 25,
-     "max": 40
-    },
-    {
-     "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F_STAIRS",
-     "local": "Mt. Ember (Ruby Path B1F Stairs)",
-     "posGame": true,
-     "metodo": "Rock Smash",
-     "chance": 65,
-     "min": 25,
-     "max": 40
-    },
-    {
-     "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F_STAIRS",
-     "local": "Mt. Ember (Ruby Path B2F Stairs)",
-     "posGame": true,
-     "metodo": "Rock Smash",
-     "chance": 65,
-     "min": 25,
-     "max": 40
-    },
-    {
-     "mapa": "MAP_SEVEN_ISLAND_SEVAULT_CANYON",
-     "local": "Sevault Canyon",
-     "posGame": true,
-     "metodo": "Rock Smash",
-     "chance": 65,
-     "min": 25,
-     "max": 40
-    },
-    {
-     "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
-     "posGame": true,
-     "metodo": "Rock Smash",
-     "chance": 65,
-     "min": 30,
-     "max": 50
-    },
-    {
-     "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
-     "posGame": true,
-     "metodo": "Rock Smash",
-     "chance": 65,
-     "min": 35,
-     "max": 55
-    },
-    {
-     "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
-     "posGame": true,
-     "metodo": "Rock Smash",
-     "chance": 65,
-     "min": 40,
-     "max": 60
-    },
-    {
-     "mapa": "MAP_MT_EMBER_RUBY_PATH_1F",
-     "local": "Mt. Ember (Ruby Path 1F)",
-     "posGame": true,
      "metodo": "Andando",
      "chance": 50,
      "min": 32,
@@ -21468,6 +21391,86 @@
      "max": 44
     },
     {
+     "mapa": "MAP_MT_EMBER_RUBY_PATH_1F",
+     "local": "Mt. Ember (Ruby Path 1F)",
+     "posGame": true,
+     "metodo": "Rock Smash",
+     "chance": 65,
+     "min": 25,
+     "max": 40,
+     "pedras": 50
+    },
+    {
+     "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F",
+     "local": "Mt. Ember (Ruby Path B1F)",
+     "posGame": true,
+     "metodo": "Rock Smash",
+     "chance": 65,
+     "min": 25,
+     "max": 40,
+     "pedras": 50
+    },
+    {
+     "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F",
+     "local": "Mt. Ember (Ruby Path B2F)",
+     "posGame": true,
+     "metodo": "Rock Smash",
+     "chance": 65,
+     "min": 25,
+     "max": 40,
+     "pedras": 50
+    },
+    {
+     "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F_STAIRS",
+     "local": "Mt. Ember (Ruby Path B1F Stairs)",
+     "posGame": true,
+     "metodo": "Rock Smash",
+     "chance": 65,
+     "min": 25,
+     "max": 40,
+     "pedras": 50
+    },
+    {
+     "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F_STAIRS",
+     "local": "Mt. Ember (Ruby Path B2F Stairs)",
+     "posGame": true,
+     "metodo": "Rock Smash",
+     "chance": 65,
+     "min": 25,
+     "max": 40,
+     "pedras": 50
+    },
+    {
+     "mapa": "MAP_CERULEAN_CAVE_1F",
+     "local": "Cerulean Cave (1F)",
+     "posGame": true,
+     "metodo": "Rock Smash",
+     "chance": 65,
+     "min": 30,
+     "max": 50,
+     "pedras": 50
+    },
+    {
+     "mapa": "MAP_CERULEAN_CAVE_2F",
+     "local": "Cerulean Cave (2F)",
+     "posGame": true,
+     "metodo": "Rock Smash",
+     "chance": 65,
+     "min": 35,
+     "max": 55,
+     "pedras": 50
+    },
+    {
+     "mapa": "MAP_CERULEAN_CAVE_B1F",
+     "local": "Cerulean Cave (B1F)",
+     "posGame": true,
+     "metodo": "Rock Smash",
+     "chance": 65,
+     "min": 40,
+     "max": 60,
+     "pedras": 50
+    },
+    {
      "mapa": "MAP_SEVEN_ISLAND_SEVAULT_CANYON",
      "local": "Sevault Canyon",
      "posGame": true,
@@ -21475,6 +21478,16 @@
      "chance": 20,
      "min": 46,
      "max": 46
+    },
+    {
+     "mapa": "MAP_SEVEN_ISLAND_SEVAULT_CANYON",
+     "local": "Sevault Canyon",
+     "posGame": true,
+     "metodo": "Rock Smash",
+     "chance": 65,
+     "min": 25,
+     "max": 40,
+     "pedras": 25
     }
    ],
    "fixos": [],
@@ -21731,7 +21744,8 @@
      "metodo": "Rock Smash",
      "chance": 5,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 50
     },
     {
      "mapa": "MAP_MT_EMBER_EXTERIOR",
@@ -21740,7 +21754,8 @@
      "metodo": "Rock Smash",
      "chance": 5,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 50
     },
     {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_2F",
@@ -21749,7 +21764,8 @@
      "metodo": "Rock Smash",
      "chance": 5,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 50
     },
     {
      "mapa": "MAP_ONE_ISLAND_KINDLE_ROAD",
@@ -21758,7 +21774,8 @@
      "metodo": "Rock Smash",
      "chance": 5,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 25
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_1F",
@@ -21767,7 +21784,8 @@
      "metodo": "Rock Smash",
      "chance": 35,
      "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 50
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F",
@@ -21776,7 +21794,8 @@
      "metodo": "Rock Smash",
      "chance": 35,
      "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 50
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F",
@@ -21785,7 +21804,8 @@
      "metodo": "Rock Smash",
      "chance": 35,
      "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 50
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F_STAIRS",
@@ -21794,7 +21814,8 @@
      "metodo": "Rock Smash",
      "chance": 35,
      "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 50
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F_STAIRS",
@@ -21803,16 +21824,8 @@
      "metodo": "Rock Smash",
      "chance": 35,
      "min": 30,
-     "max": 50
-    },
-    {
-     "mapa": "MAP_SEVEN_ISLAND_SEVAULT_CANYON",
-     "local": "Sevault Canyon",
-     "posGame": true,
-     "metodo": "Rock Smash",
-     "chance": 35,
-     "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 50
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
@@ -21821,7 +21834,8 @@
      "metodo": "Rock Smash",
      "chance": 35,
      "min": 40,
-     "max": 55
+     "max": 55,
+     "pedras": 50
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
@@ -21830,7 +21844,8 @@
      "metodo": "Rock Smash",
      "chance": 35,
      "min": 45,
-     "max": 60
+     "max": 60,
+     "pedras": 50
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
@@ -21839,7 +21854,18 @@
      "metodo": "Rock Smash",
      "chance": 35,
      "min": 50,
-     "max": 65
+     "max": 65,
+     "pedras": 50
+    },
+    {
+     "mapa": "MAP_SEVEN_ISLAND_SEVAULT_CANYON",
+     "local": "Sevault Canyon",
+     "posGame": true,
+     "metodo": "Rock Smash",
+     "chance": 35,
+     "min": 30,
+     "max": 50,
+     "pedras": 25
     }
    ],
    "fixos": [],
@@ -34454,15 +34480,6 @@
     {
      "mapa": "MAP_ROUTE21_NORTH",
      "local": "Route 21 (North)",
-     "posGame": false,
-     "metodo": "Grama",
-     "chance": 100,
-     "min": 17,
-     "max": 28
-    },
-    {
-     "mapa": "MAP_ROUTE21_SOUTH",
-     "local": "Route 21 (South)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 100,
@@ -52624,15 +52641,6 @@
      "max": 36
     },
     {
-     "mapa": "MAP_MT_EMBER_RUBY_PATH_B3F",
-     "local": "Mt. Ember (Ruby Path B3F)",
-     "posGame": true,
-     "metodo": "Rock Smash",
-     "chance": 90,
-     "min": 15,
-     "max": 35
-    },
-    {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F",
      "local": "Mt. Ember (Ruby Path B2F)",
      "posGame": true,
@@ -52649,6 +52657,16 @@
      "chance": 60,
      "min": 22,
      "max": 32
+    },
+    {
+     "mapa": "MAP_MT_EMBER_RUBY_PATH_B3F",
+     "local": "Mt. Ember (Ruby Path B3F)",
+     "posGame": true,
+     "metodo": "Rock Smash",
+     "chance": 90,
+     "min": 15,
+     "max": 35,
+     "pedras": 50
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F",
@@ -52889,7 +52907,8 @@
      "metodo": "Rock Smash",
      "chance": 10,
      "min": 25,
-     "max": 45
+     "max": 45,
+     "pedras": 50
     }
    ],
    "fixos": [],

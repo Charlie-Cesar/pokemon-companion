@@ -15,10 +15,14 @@ const DICAS = [ // o que cada jeito de encontrar tem de diferente
   [/^Pesca especial/, "Só em 6 casas de água sorteadas, com qualquer vara."],
   [/^Headbutt, árvore rara/, "Poucas árvores são raras, e quais são depende do número do seu treinador (ID). Nelas, sai Pokémon em 80% das vezes."],
   [/^Headbutt/, "Use Headbutt de frente para uma árvore. Nas comuns sai Pokémon em 10% ou em 50% das vezes, conforme a árvore."],
-  [/^Rock Smash/, "Ao quebrar uma pedra, sai Pokémon em 40% das vezes."],
+  [/^Rock Smash/, (l) => `Ao quebrar uma pedra, sai Pokémon em cerca de ${pct(l[0].pedras ?? 40)} das vezes. As chances abaixo são de qual aparece.`],
   [/em enxame/, "Só nos dias de enxame, quando um treinador liga avisando."],
   [/^Bug-Catching/, "Terça, quinta e sábado, com as Park Balls do concurso. Você fica com um só."],
 ];
+function explicar(metodo, lista) {
+  const texto = DICAS.find(([r]) => r.test(metodo))?.[1];
+  return texto ? h("p", {}, typeof texto === "function" ? texto(lista) : texto) : null;
+}
 const desligados = new Set();
 const imagens = new Map();
 const cameras = {}; // cada cena continua de onde parou
@@ -354,8 +358,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
             h("img", { src: figura(k), alt: "", width: 24, height: 24 }), nome(k),
             h("small", {}, coletado(jogo.id, k.id) ? "feito" : k.tipo === "fixo" ? k.forma : SINGULAR[k.tipo])))))] : []),
       ...(metodos.size ? [h("h3", {}, "Pokémon selvagens")] : lista.length ? [] : [h("p", {}, "Aqui não há itens nem Pokémon selvagens.")]),
-      ...[...metodos].map(([met, l]) => h("section", { class: "metodo" }, h("h4", {}, met),
-        DICAS.find(([r]) => r.test(met)) ? h("p", {}, DICAS.find(([r]) => r.test(met))[1]) : null,
+      ...[...metodos].map(([met, l]) => h("section", { class: "metodo" }, h("h4", {}, met), explicar(met, l),
         h("ul", {}, l.toSorted((a, b) => b.chance - a.chance).map((e) => {
           const p = jogo.porId[e.especie];
           return h("li", {}, h("a", { href: `#/${jogo.id}/pokemon/${p.id}`, class: p.id === destaque ? "destaque" : null },

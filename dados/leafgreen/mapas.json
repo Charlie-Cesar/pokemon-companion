@@ -1706,14 +1706,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 65,
      "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 35,
      "min": 40,
-     "max": 55
+     "max": 55,
+     "pedras": 50
     },
     {
      "metodo": "Old Rod",
@@ -1934,14 +1936,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 65,
      "min": 35,
-     "max": 55
+     "max": 55,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 35,
      "min": 45,
-     "max": 60
+     "max": 60,
+     "pedras": 50
     }
    ],
    "passagens": [
@@ -2109,14 +2113,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 65,
      "min": 40,
-     "max": 60
+     "max": 60,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 35,
      "min": 50,
-     "max": 65
+     "max": 65,
+     "pedras": 50
     },
     {
      "metodo": "Old Rod",
@@ -7068,14 +7074,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 95,
      "min": 5,
-     "max": 30
+     "max": 30,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 5,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 50
     }
    ],
    "passagens": [
@@ -7147,14 +7155,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 65,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 35,
      "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 50
     }
    ],
    "passagens": [
@@ -7209,14 +7219,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 65,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 35,
      "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 50
     }
    ],
    "passagens": [
@@ -7266,14 +7278,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 65,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 35,
      "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 50
     }
    ],
    "passagens": [
@@ -7323,14 +7337,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 65,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 35,
      "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 50
     }
    ],
    "passagens": [
@@ -7380,14 +7396,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 65,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 35,
      "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 50
     }
    ],
    "passagens": [
@@ -7430,14 +7448,16 @@
      "especie": "SPECIES_SLUGMA",
      "chance": 90,
      "min": 15,
-     "max": 35
+     "max": 35,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_MAGCARGO",
      "chance": 10,
      "min": 25,
-     "max": 45
+     "max": 45,
+     "pedras": 50
     }
    ],
    "passagens": [
@@ -7650,14 +7670,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 95,
      "min": 5,
-     "max": 30
+     "max": 30,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 5,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 50
     }
    ],
    "passagens": [
@@ -9131,14 +9153,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 95,
      "min": 5,
-     "max": 30
+     "max": 30,
+     "pedras": 25
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 5,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 25
     },
     {
      "metodo": "Old Rod",
@@ -12081,14 +12105,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 95,
      "min": 5,
-     "max": 30
+     "max": 30,
+     "pedras": 50
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 5,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 50
     }
    ],
    "passagens": [
@@ -14216,13 +14242,6 @@
    "escuro": false,
    "marcadores": [],
    "encontros": [
-    {
-     "metodo": "Grama",
-     "especie": "SPECIES_TANGELA",
-     "chance": 100,
-     "min": 17,
-     "max": 28
-    },
     {
      "metodo": "Surf",
      "especie": "SPECIES_TENTACOOL",
@@ -18846,14 +18865,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 65,
      "min": 25,
-     "max": 40
+     "max": 40,
+     "pedras": 25
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GRAVELER",
      "chance": 35,
      "min": 30,
-     "max": 50
+     "max": 50,
+     "pedras": 25
     }
    ],
    "passagens": [

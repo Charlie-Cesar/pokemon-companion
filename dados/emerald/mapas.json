@@ -4561,14 +4561,16 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 70,
      "min": 5,
-     "max": 20
+     "max": 20,
+     "pedras": 11.1
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_NOSEPASS",
      "chance": 30,
      "min": 10,
-     "max": 20
+     "max": 20,
+     "pedras": 11.1
     }
    ],
    "passagens": [
@@ -14016,7 +14018,8 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 100,
      "min": 5,
-     "max": 20
+     "max": 20,
+     "pedras": 11.1
     },
     {
      "metodo": "Old Rod",
@@ -14856,7 +14859,8 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 100,
      "min": 5,
-     "max": 20
+     "max": 20,
+     "pedras": 11.1
     },
     {
      "metodo": "Old Rod",
@@ -20266,7 +20270,8 @@
      "especie": "SPECIES_GEODUDE",
      "chance": 100,
      "min": 5,
-     "max": 30
+     "max": 30,
+     "pedras": 13.9
     }
    ],
    "passagens": [],
@@ -20387,7 +20392,8 @@
      "especie": "SPECIES_SHUCKLE",
      "chance": 100,
      "min": 20,
-     "max": 40
+     "max": 40,
+     "pedras": 13.9
     }
    ],
    "passagens": [],
@@ -24379,21 +24385,21 @@
    ],
    "encontros": [
     {
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "especie": "SPECIES_CLAMPERL",
      "chance": 65,
      "min": 20,
      "max": 35
     },
     {
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "especie": "SPECIES_CHINCHOU",
      "chance": 30,
      "min": 20,
      "max": 30
     },
     {
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "especie": "SPECIES_RELICANTH",
      "chance": 5,
      "min": 30,
@@ -24570,21 +24576,21 @@
    ],
    "encontros": [
     {
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "especie": "SPECIES_CLAMPERL",
      "chance": 65,
      "min": 20,
      "max": 35
     },
     {
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "especie": "SPECIES_CHINCHOU",
      "chance": 30,
      "min": 20,
      "max": 30
     },
     {
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "especie": "SPECIES_RELICANTH",
      "chance": 5,
      "min": 30,
@@ -25327,14 +25333,16 @@
      "especie": "SPECIES_GRAVELER",
      "chance": 70,
      "min": 30,
-     "max": 40
+     "max": 40,
+     "pedras": 11.1
     },
     {
      "metodo": "Rock Smash",
      "especie": "SPECIES_GEODUDE",
      "chance": 30,
      "min": 30,
-     "max": 40
+     "max": 40,
+     "pedras": 11.1
     }
    ],
    "passagens": [

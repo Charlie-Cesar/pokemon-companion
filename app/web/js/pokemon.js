@@ -63,7 +63,7 @@ function comoObter(jogo, p) {
   if (campanha.length) {
     const melhor = campanha[0];
     const cedo = campanha.reduce((a, b) => (b.min < a.min ? b : a));
-    passos.push(h("li", {}, h("b", {}, "Captura. "), `O melhor lugar é ${melhor.local}: ${melhor.metodo}, ${pct(melhor.chance)} de chance${melhor.quando ? ` (${melhor.quando})` : ""}, ${niveis(melhor)}. `, melhor.posGame ? selo("posgame") : null,
+    passos.push(h("li", {}, h("b", {}, "Captura. "), `O melhor lugar é ${melhor.local}: ${melhor.metodo}, ${pct(melhor.chance)} de chance${melhor.pedras ? ` nas pedras com Pokémon, que são cerca de ${pct(melhor.pedras)}` : ""}${melhor.quando ? ` (${melhor.quando})` : ""}, ${niveis(melhor)}. `, melhor.posGame ? selo("posgame") : null,
       cedo.min < melhor.min ? ` Em nível mais baixo: ${cedo.local} (${cedo.metodo}, ${pct(cedo.chance)}, ${niveis(cedo)}).` : ""));
   }
   if (ant) {
@@ -81,7 +81,7 @@ function comoObter(jogo, p) {
   const melhor = campanha[0];
   const linhas = p.locais.map((l) => h("tr", { class: l === melhor ? "melhor" : null },
     h("td", {}, l.local, l === melhor ? h("span", { class: "selo" }, "Melhor lugar") : null, l.posGame ? selo("posgame") : null),
-    h("td", {}, l.metodo, l.quando ? h("small", { class: "quando" }, l.quando) : null), h("td", { class: "n" }, pct(l.chance)), h("td", { class: "n" }, niveis(l)), h("td", {}, botaoMapa(jogo, l.mapa, p.id))));
+    h("td", {}, l.metodo, l.quando ? h("small", { class: "quando" }, l.quando) : null, l.pedras ? h("small", { class: "quando" }, `só ${pct(l.pedras)} das pedras têm Pokémon`) : null), h("td", { class: "n" }, pct(l.chance)), h("td", { class: "n" }, niveis(l)), h("td", {}, botaoMapa(jogo, l.mapa, p.id))));
   const tabela = (ls) => h("div", { class: "rolavel" }, h("table", {},
     h("thead", {}, h("tr", {}, ["Local", "Método", "Chance", "Nível", ""].map((t) => h("th", {}, t)))), h("tbody", {}, ls)));
   return quadro(`Como obter no ${jogo.versao}`, h("ul", { class: "passos" }, passos),

@@ -15943,13 +15943,24 @@
    },
    "locais": [
     {
+     "mapa": "MAP_SAFARI_ZONE_NORTHEAST",
+     "local": "Safari Zone (Northeast)",
+     "posGame": false,
+     "metodo": "Rock Smash",
+     "chance": 100,
+     "min": 5,
+     "max": 30,
+     "pedras": 13.9
+    },
+    {
      "mapa": "MAP_ROUTE111",
      "local": "Route 111",
      "posGame": false,
      "metodo": "Rock Smash",
      "chance": 100,
      "min": 5,
-     "max": 20
+     "max": 20,
+     "pedras": 11.1
     },
     {
      "mapa": "MAP_ROUTE114",
@@ -15958,34 +15969,8 @@
      "metodo": "Rock Smash",
      "chance": 100,
      "min": 5,
-     "max": 20
-    },
-    {
-     "mapa": "MAP_SAFARI_ZONE_NORTHEAST",
-     "local": "Safari Zone (Northeast)",
-     "posGame": false,
-     "metodo": "Rock Smash",
-     "chance": 100,
-     "min": 5,
-     "max": 30
-    },
-    {
-     "mapa": "MAP_GRANITE_CAVE_B2F",
-     "local": "Granite Cave (B2F)",
-     "posGame": false,
-     "metodo": "Rock Smash",
-     "chance": 70,
-     "min": 5,
-     "max": 20
-    },
-    {
-     "mapa": "MAP_VICTORY_ROAD_B1F",
-     "local": "Victory Road (B1F)",
-     "posGame": false,
-     "metodo": "Rock Smash",
-     "chance": 30,
-     "min": 30,
-     "max": 40
+     "max": 20,
+     "pedras": 11.1
     },
     {
      "mapa": "MAP_GRANITE_CAVE_1F",
@@ -15995,6 +15980,26 @@
      "chance": 10,
      "min": 6,
      "max": 9
+    },
+    {
+     "mapa": "MAP_GRANITE_CAVE_B2F",
+     "local": "Granite Cave (B2F)",
+     "posGame": false,
+     "metodo": "Rock Smash",
+     "chance": 70,
+     "min": 5,
+     "max": 20,
+     "pedras": 11.1
+    },
+    {
+     "mapa": "MAP_VICTORY_ROAD_B1F",
+     "local": "Victory Road (B1F)",
+     "posGame": false,
+     "metodo": "Rock Smash",
+     "chance": 30,
+     "min": 30,
+     "max": 40,
+     "pedras": 11.1
     }
    ],
    "fixos": [],
@@ -16245,7 +16250,8 @@
      "metodo": "Rock Smash",
      "chance": 70,
      "min": 30,
-     "max": 40
+     "max": 40,
+     "pedras": 11.1
     }
    ],
    "fixos": [],
@@ -16752,7 +16758,8 @@
      "metodo": "Rock Smash",
      "chance": 30,
      "min": 10,
-     "max": 20
+     "max": 20,
+     "pedras": 11.1
     }
    ],
    "fixos": [],
@@ -48545,7 +48552,7 @@
      "mapa": "MAP_UNDERWATER_ROUTE124",
      "local": "Route 124 (debaixo d'água)",
      "posGame": false,
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "chance": 65,
      "min": 20,
      "max": 35
@@ -48554,7 +48561,7 @@
      "mapa": "MAP_UNDERWATER_ROUTE126",
      "local": "Route 126 (debaixo d'água)",
      "posGame": false,
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "chance": 65,
      "min": 20,
      "max": 35
@@ -49218,7 +49225,7 @@
      "mapa": "MAP_UNDERWATER_ROUTE124",
      "local": "Route 124 (debaixo d'água)",
      "posGame": false,
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "chance": 5,
      "min": 30,
      "max": 35
@@ -49227,7 +49234,7 @@
      "mapa": "MAP_UNDERWATER_ROUTE126",
      "local": "Route 126 (debaixo d'água)",
      "posGame": false,
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "chance": 5,
      "min": 30,
      "max": 35
@@ -49791,7 +49798,7 @@
      "mapa": "MAP_UNDERWATER_ROUTE124",
      "local": "Route 124 (debaixo d'água)",
      "posGame": false,
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "chance": 30,
      "min": 20,
      "max": 30
@@ -49800,7 +49807,7 @@
      "mapa": "MAP_UNDERWATER_ROUTE126",
      "local": "Route 126 (debaixo d'água)",
      "posGame": false,
-     "metodo": "Surf",
+     "metodo": "Mergulho, nas algas",
      "chance": 30,
      "min": 20,
      "max": 30

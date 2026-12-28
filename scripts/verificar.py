@@ -34,7 +34,7 @@ bolas = set(re.findall(r"(\w+)::\s*\n\s*finditem", (BASE / "data/scripts/item_ba
 enc = {}
 for e in json.loads((BASE / "src/data/wild_encounters.json").read_text(encoding="utf8"))["wild_encounter_groups"][0]["encounters"]:
     if JOGO == "emerald" or e["base_label"].endswith("_" + J.VERSAO):
-        enc.setdefault(e["map"], e)
+        enc.setdefault(e["map"], {k: v for k, v in e.items() if k != "land_mons" or e["map"] not in getattr(J, "SEM_GRAMA", ())})
 porId = {p["id"]: p for p in pokemon}
 VAGAS = {"land_mons": 1, "water_mons": 1, "rock_smash_mons": 1, "fishing_mons": 3}
 ids_mapas = {m["id"] for m in mapas["mapas"]}
@@ -108,7 +108,7 @@ if "--sem-api" not in sys.argv:
         validos = [x for x in lista or [] if ORDEM.index(x["generation"]["name"].split("-")[1]) >= 2]
         return min(validos, key=lambda x: ORDEM.index(x["generation"]["name"].split("-")[1]))[chave] if validos else None
 
-    METODO = {"Grama": "walk", "Andando": "walk", "Surf": "surf", "Old Rod": "old-rod", "Good Rod": "good-rod", "Super Rod": "super-rod", "Rock Smash": "rock-smash"}
+    METODO = {"Grama": "walk", "Andando": "walk", "Surf": "surf", "Mergulho, nas algas": "surf", "Old Rod": "old-rod", "Good Rod": "good-rod", "Super Rod": "super-rod", "Rock Smash": "rock-smash"}
     from collections import defaultdict
     deles, falhas_area = defaultdict(dict), []
     with ThreadPoolExecutor(4) as ex:

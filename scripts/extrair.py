@@ -214,11 +214,25 @@ def metodo_terra(mid):
     return "Grama" if mapas[mid]["map_type"] in ("MAP_TYPE_ROUTE", "MAP_TYPE_CITY", "MAP_TYPE_TOWN", "MAP_TYPE_OCEAN_ROUTE") else "Andando"
 
 
+FREQ_MAXIMA = int(re.search(r"#define MAX_ENCOUNTER_RATE (\d+)", ler("src/wild_encounter.c")).group(1))
+
+
+def das_pedras(taxa):
+    """De cada 100 pedras quebradas, quantas têm Pokémon: a conta do jogo é taxa * 16 em FREQ_MAXIMA."""
+    c = round(taxa * 1600 / FREQ_MAXIMA, 1)
+    return int(c) if c == int(c) else c
+
+
+def facilidade(l):
+    """Chance de verdade na hora de escolher o melhor lugar: a maioria das pedras não tem nada."""
+    return (l["chance"] or 0) * l.get("pedras", 100) / 100
+
+
 def tabela(e):
     """Um registro por (método, espécie), somando as vagas repetidas."""
     linhas = {}
     for tipo, taxas in TAXAS.items():
-        if tipo not in e:
+        if tipo not in e or tipo == "land_mons" and e["map"] in getattr(J, "SEM_GRAMA", ()):
             continue
         for i, mon in enumerate(e[tipo]["mons"]):
             if tipo == "land_mons":
@@ -226,9 +240,11 @@ def tabela(e):
             elif tipo == "fishing_mons":
                 met = {"old_rod": "Old Rod", "good_rod": "Good Rod", "super_rod": "Super Rod"}[next(k for k, v in VARAS.items() if i in v)]
             else:
-                met = {"water_mons": "Surf", "rock_smash_mons": "Rock Smash"}[tipo]
+                met = "Rock Smash" if tipo == "rock_smash_mons" else "Mergulho, nas algas" if "UNDERWATER" in e["map"] else "Surf"
             r = linhas.setdefault((met, mon["species"]), {"metodo": met, "especie": mon["species"], "chance": 0, "min": 100, "max": 0})
             r["chance"] += taxas[i]
+            if tipo == "rock_smash_mons":
+                r["pedras"] = das_pedras(e[tipo]["encounter_rate"])
             r["min"], r["max"] = min(r["min"], mon["min_level"]), max(r["max"], mon["max_level"])
     return list(linhas.values())
 
@@ -239,7 +255,7 @@ for e in encontros:
     por_mapa[e["map"]] = t
     for r in t:
         por_especie[r["especie"]].append({"mapa": e["map"], "local": nome_mapa(e["map"]), "posGame": fase_mapa(e["map"]) == "posgame",
-                                          **{k: r[k] for k in ("metodo", "chance", "min", "max")}})
+                                          **{k: r[k] for k in ("metodo", "chance", "min", "max", "pedras") if k in r}})
 R.encontros_extras(por_especie, por_mapa, nome_mapa)
 
 # trocas dentro do jogo
@@ -379,7 +395,7 @@ def especie(sp):
         itens_selv = [{"item": comum_, "chance": 100}]
     else:
         itens_selv = [{"item": i, "chance": p} for i, p in ((comum_, 50), (raro, 5)) if i != "ITEM_NONE"]
-    locais = sorted(por_especie.get(sp, []), key=lambda l: (l["posGame"], -(l["chance"] or 0), l["min"]))
+    locais = sorted(por_especie.get(sp, []), key=lambda l: (l["posGame"], -facilidade(l), l["min"]))
     fam = familia(sp)
     vs = set().union(*(versoes[s] for s in fam))
     return {

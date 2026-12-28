@@ -66,6 +66,7 @@ HAB_POSGAME = {"Waterfall", "Rainbow Pass"}  # só se consegue depois da Elite F
 EXIGE_MARCADOR = {"NPC_SEAFOAM_ISLANDS_B4F_ARTICUNO": ["Strength"]}  # o mapa é lido com a correnteza já parada, e só Strength a para
 TARDE = re.compile(r"_RAINBOW_PASS$|DUNSPARCE_TUNNEL_NUGGET$")
 ITENS_EVENTO = set()
+SEM_GRAMA = {"MAP_ROUTE21_SOUTH"}  # tem tabela de grama, mas nenhuma casa de grama: a grama fica toda na parte norte
 
 # ---------------------------------------------------------------- presentes
 IGNORAR = re.compile(r"MysteryGift|MysteryEvent|CableClub|Std_|TrainerTower|Questlog")
