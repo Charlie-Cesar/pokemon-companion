@@ -253,6 +253,7 @@ def abrir_janela():
     processo = subprocess.Popen([str(exe), f"--app={ENDERECO}/", f"--user-data-dir={perfil}", "--no-first-run",
                                  "--no-default-browser-check", "--disable-background-mode", "--disable-sync", "--window-size=1500,950"])
     threading.Thread(target=janela.acompanhar, args=(processo,), daemon=True).start()
+    threading.Thread(target=janela.consertar_atalhos, daemon=True).start()
     processo.wait()
     return True
 
