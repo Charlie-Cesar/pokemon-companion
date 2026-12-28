@@ -13,6 +13,7 @@ from concurrent.futures import ProcessPoolExecutor
 from PIL import Image
 
 from cenas import Caminhos, externos, fase_mapa, ilhas, montar, nome_curto, nome_mapa, passagens, tamanho
+from traduzir import traduzir
 from comum import DADOS, JOGO, J, gravar
 
 D = importlib.import_module(f"dados_{J.MOTOR}")
@@ -245,6 +246,7 @@ def main():
     gravar(SAIDA / "pokemon.json", {"lista": dados, "parentes": [{"id": s, "nome": D.nomes[s], "img": D.imagem(s), "nacional": D.nacional[s[8:]], "evolui": evolui(s, usados_i)} for s in sorted(parentes)]})
     gravar(SAIDA / "golpes.json", {m: D.golpes[m] for m in sorted(mv)})
     gravar(SAIDA / "itens.json", {i: {**D.itens[i], "onde": onde[i], "img": i[5:].lower()} for i in sorted(usados_i)})
+    print("sem tradução:", traduzir(SAIDA) or "nada")
     print(len(cenas), "cenas,", len(lista_mapas), "mapas,", len(dados), "Pokémon,", len(mv), "golpes,", len(usados_i), "itens")
     print(Counter(k["tipo"] for l in marcas.values() for k in l), Counter((d["secao"], d["fase"]) for d in dados), "parentes:", sorted(parentes))
     print("fora:", [(d["nome"], bool(d["trazer"])) for d in dados if d["fase"] == "fora"], "troca:", [d["nome"] for d in dados if d["fase"] == "troca"])

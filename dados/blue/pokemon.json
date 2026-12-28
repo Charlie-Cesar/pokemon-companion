@@ -21,7 +21,7 @@
    "fixos": [
     {
      "mapa": "MAP_OAKS_LAB",
-     "local": "Pallet Town (Oak's Lab)",
+     "local": "Pallet Town (Laboratório do Professor Oak)",
      "marcador": "NPC_OAKS_LAB_BULBASAUR",
      "forma": "Inicial",
      "nivel": 5,
@@ -600,7 +600,7 @@
    "fixos": [
     {
      "mapa": "MAP_OAKS_LAB",
-     "local": "Pallet Town (Oak's Lab)",
+     "local": "Pallet Town (Laboratório do Professor Oak)",
      "marcador": "NPC_OAKS_LAB_CHARMANDER",
      "forma": "Inicial",
      "nivel": 5,
@@ -1282,7 +1282,7 @@
    "fixos": [
     {
      "mapa": "MAP_OAKS_LAB",
-     "local": "Pallet Town (Oak's Lab)",
+     "local": "Pallet Town (Laboratório do Professor Oak)",
      "marcador": "NPC_OAKS_LAB_SQUIRTLE",
      "forma": "Inicial",
      "nivel": 5,
@@ -4847,8 +4847,8 @@
      "nome": "Arbok",
      "versao": "Red",
      "locais": [
-      "Cerulean Cave (1F)",
-      "Cerulean Cave (B1F)",
+      "Cerulean Cave (1º andar)",
+      "Cerulean Cave (Subsolo 1)",
       "Route 23"
      ]
     }
@@ -5107,7 +5107,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 64,
@@ -5116,7 +5116,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 53,
@@ -5572,7 +5572,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 52,
@@ -5581,7 +5581,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 57,
@@ -5798,7 +5798,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "min": 22,
@@ -5807,7 +5807,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "min": 22,
@@ -5816,7 +5816,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 24,
@@ -5825,7 +5825,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 25,
@@ -6028,7 +6028,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "min": 30,
@@ -6037,7 +6037,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "min": 31,
@@ -6046,7 +6046,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 33,
@@ -6055,7 +6055,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 33,
@@ -6066,7 +6066,7 @@
    "fixos": [
     {
      "mapa": "MAP_ROUTE_11_GATE_2F",
-     "local": "Route 11 (Gate 2F)",
+     "local": "Route 11 (Portão, 2º andar)",
      "marcador": "NPC_ROUTE_11_GATE_2F_NIDORINA",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -6528,7 +6528,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 24,
@@ -6537,7 +6537,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 25,
@@ -6733,7 +6733,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "min": 30,
@@ -6742,7 +6742,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "min": 31,
@@ -6753,7 +6753,7 @@
    "fixos": [
     {
      "mapa": "MAP_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_GAME_CORNER_PRIZE_ROOM_NIDORINO",
      "forma": "Presente",
      "nivel": 17,
@@ -7204,7 +7204,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_MOON_B2F",
-     "local": "Mt. Moon (B2F)",
+     "local": "Mt. Moon (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 10,
@@ -7213,7 +7213,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_B1F",
-     "local": "Mt. Moon (B1F)",
+     "local": "Mt. Moon (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 9,
@@ -7222,7 +7222,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_1F",
-     "local": "Mt. Moon (1F)",
+     "local": "Mt. Moon (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 8,
@@ -7233,7 +7233,7 @@
    "fixos": [
     {
      "mapa": "MAP_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_GAME_CORNER_PRIZE_ROOM_CLEFAIRY",
      "forma": "Presente",
      "nivel": 12,
@@ -7738,7 +7738,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 32,
@@ -7747,7 +7747,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 33,
@@ -7756,7 +7756,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 35,
@@ -7774,7 +7774,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 34,
@@ -8383,7 +8383,7 @@
    "locais": [
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 54,
@@ -8625,7 +8625,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_MOON_1F",
-     "local": "Mt. Moon (1F)",
+     "local": "Mt. Moon (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 6,
@@ -8634,7 +8634,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_B1F",
-     "local": "Mt. Moon (B1F)",
+     "local": "Mt. Moon (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 7,
@@ -8643,7 +8643,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 15,
@@ -8652,7 +8652,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 16,
@@ -8661,7 +8661,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_B2F",
-     "local": "Mt. Moon (B2F)",
+     "local": "Mt. Moon (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 9,
@@ -8670,7 +8670,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -8679,7 +8679,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -8688,7 +8688,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 26,
@@ -8697,7 +8697,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_1F",
-     "local": "Seafoam Islands (1F)",
+     "local": "Seafoam Islands (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 21,
@@ -8873,7 +8873,7 @@
    "locais": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_1F",
-     "local": "Seafoam Islands (1F)",
+     "local": "Seafoam Islands (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 29,
@@ -8882,7 +8882,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 40,
@@ -8891,7 +8891,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 41,
@@ -8900,7 +8900,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 41,
@@ -8909,7 +8909,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -8918,7 +8918,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Andando",
      "min": 32,
@@ -8927,7 +8927,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 46,
@@ -9520,8 +9520,8 @@
      "nome": "Gloom",
      "versao": "Yellow",
      "locais": [
-      "Cerulean Cave (1F)",
-      "Cerulean Cave (2F)",
+      "Cerulean Cave (1º andar)",
+      "Cerulean Cave (2º andar)",
       "Route 12",
       "Route 13",
       "Route 14",
@@ -9751,8 +9751,8 @@
      "nome": "Gloom",
      "versao": "Yellow",
      "locais": [
-      "Cerulean Cave (1F)",
-      "Cerulean Cave (2F)",
+      "Cerulean Cave (1º andar)",
+      "Cerulean Cave (2º andar)",
       "Route 12",
       "Route 13",
       "Route 14",
@@ -9782,7 +9782,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 22,
@@ -9791,7 +9791,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "min": 23,
@@ -9800,7 +9800,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_B2F",
-     "local": "Mt. Moon (B2F)",
+     "local": "Mt. Moon (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 10,
@@ -9809,7 +9809,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_B1F",
-     "local": "Mt. Moon (B1F)",
+     "local": "Mt. Moon (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 10,
@@ -9818,7 +9818,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_1F",
-     "local": "Mt. Moon (1F)",
+     "local": "Mt. Moon (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 8,
@@ -10010,7 +10010,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 25,
@@ -10019,7 +10019,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "min": 30,
@@ -10028,7 +10028,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 64,
@@ -10037,7 +10037,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 52,
@@ -10271,7 +10271,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "min": 22,
@@ -10280,7 +10280,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 23,
@@ -10468,7 +10468,7 @@
    "locais": [
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 40,
@@ -10477,7 +10477,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 31,
@@ -10486,7 +10486,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "min": 32,
@@ -10495,7 +10495,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 51,
@@ -10504,7 +10504,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 49,
@@ -11486,7 +11486,7 @@
    "locais": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 31,
@@ -11522,7 +11522,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_GYM",
-     "local": "Cerulean City (Gym)",
+     "local": "Cerulean City (Ginásio)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -11531,7 +11531,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -11540,7 +11540,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -11549,7 +11549,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -11558,7 +11558,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -11567,7 +11567,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -11576,7 +11576,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_1F",
-     "local": "Seafoam Islands (1F)",
+     "local": "Seafoam Islands (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -11585,7 +11585,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -11594,7 +11594,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Andando",
      "min": 29,
@@ -11817,7 +11817,7 @@
    "locais": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Andando",
      "min": 39,
@@ -11826,7 +11826,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 37,
@@ -12706,10 +12706,10 @@
      "nome": "Growlithe",
      "versao": "Red",
      "locais": [
-      "Pokémon Mansion (1F)",
-      "Pokémon Mansion (2F)",
-      "Pokémon Mansion (3F)",
-      "Pokémon Mansion (B1F)",
+      "Pokémon Mansion (1º andar)",
+      "Pokémon Mansion (2º andar)",
+      "Pokémon Mansion (3º andar)",
+      "Pokémon Mansion (Subsolo 1)",
       "Route 7",
       "Route 8"
      ]
@@ -12719,7 +12719,7 @@
      "nome": "Growlithe",
      "versao": "Yellow",
      "locais": [
-      "Pokémon Mansion (1F)"
+      "Pokémon Mansion (1º andar)"
      ]
     }
    ],
@@ -12899,10 +12899,10 @@
      "nome": "Growlithe",
      "versao": "Red",
      "locais": [
-      "Pokémon Mansion (1F)",
-      "Pokémon Mansion (2F)",
-      "Pokémon Mansion (3F)",
-      "Pokémon Mansion (B1F)",
+      "Pokémon Mansion (1º andar)",
+      "Pokémon Mansion (2º andar)",
+      "Pokémon Mansion (3º andar)",
+      "Pokémon Mansion (Subsolo 1)",
       "Route 7",
       "Route 8"
      ]
@@ -12912,7 +12912,7 @@
      "nome": "Growlithe",
      "versao": "Yellow",
      "locais": [
-      "Pokémon Mansion (1F)"
+      "Pokémon Mansion (1º andar)"
      ]
     }
    ],
@@ -13126,7 +13126,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_GYM",
-     "local": "Cerulean City (Gym)",
+     "local": "Cerulean City (Ginásio)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -13135,7 +13135,7 @@
     },
     {
      "mapa": "MAP_VERMILION_DOCK",
-     "local": "Vermilion City (Dock)",
+     "local": "Vermilion City (Cais)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -13144,7 +13144,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -13153,7 +13153,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -13162,7 +13162,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -13171,7 +13171,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -13180,7 +13180,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -13189,7 +13189,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -13225,7 +13225,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 10,
@@ -13234,7 +13234,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 10,
@@ -13928,7 +13928,7 @@
    "fixos": [
     {
      "mapa": "MAP_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_GAME_CORNER_PRIZE_ROOM_ABRA",
      "forma": "Presente",
      "nivel": 6,
@@ -14128,7 +14128,7 @@
    "locais": [
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 51,
@@ -14137,7 +14137,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 49,
@@ -14597,7 +14597,7 @@
    "locais": [
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -14606,7 +14606,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -14615,7 +14615,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -14624,7 +14624,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 15,
@@ -14633,7 +14633,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 15,
@@ -14849,7 +14849,7 @@
    "locais": [
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 42,
@@ -14858,7 +14858,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 41,
@@ -14867,7 +14867,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 42,
@@ -16459,7 +16459,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_MOON_B2F",
-     "local": "Mt. Moon (B2F)",
+     "local": "Mt. Moon (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 9,
@@ -16468,7 +16468,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_B1F",
-     "local": "Mt. Moon (B1F)",
+     "local": "Mt. Moon (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 7,
@@ -16477,7 +16477,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 16,
@@ -16486,7 +16486,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 16,
@@ -16495,7 +16495,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -16504,7 +16504,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 26,
@@ -16513,7 +16513,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 26,
@@ -16522,7 +16522,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_1F",
-     "local": "Mt. Moon (1F)",
+     "local": "Mt. Moon (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 8,
@@ -16745,7 +16745,7 @@
    "locais": [
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 41,
@@ -16754,7 +16754,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 43,
@@ -16763,7 +16763,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 43,
@@ -17207,7 +17207,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -17216,7 +17216,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -17225,7 +17225,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 32,
@@ -17234,7 +17234,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 32,
@@ -17627,7 +17627,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -17636,7 +17636,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -17645,7 +17645,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -17654,7 +17654,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -17663,7 +17663,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_1F",
-     "local": "Seafoam Islands (1F)",
+     "local": "Seafoam Islands (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -17920,7 +17920,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_1F",
-     "local": "Seafoam Islands (1F)",
+     "local": "Seafoam Islands (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 38,
@@ -17929,7 +17929,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 23,
@@ -17938,7 +17938,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 23,
@@ -18415,7 +18415,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 46,
@@ -18614,7 +18614,7 @@
    "fixos": [
     {
      "mapa": "MAP_VERMILION_TRADE_HOUSE",
-     "local": "Vermilion City (Trade House)",
+     "local": "Vermilion City (Casa da troca)",
      "marcador": "NPC_VERMILION_TRADE_HOUSE_FARFETCHD",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -18834,7 +18834,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 26,
@@ -18843,7 +18843,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 26,
@@ -19035,7 +19035,7 @@
    "locais": [
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 51,
@@ -19044,7 +19044,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 49,
@@ -19241,7 +19241,7 @@
    "locais": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -19250,7 +19250,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 31,
@@ -19259,7 +19259,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_1F",
-     "local": "Seafoam Islands (1F)",
+     "local": "Seafoam Islands (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -19268,7 +19268,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -19277,7 +19277,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Andando",
      "min": 29,
@@ -19288,7 +19288,7 @@
    "fixos": [
     {
      "mapa": "MAP_CINNABAR_LAB_FOSSIL_ROOM",
-     "local": "Cinnabar Island (Lab Fossil Room)",
+     "local": "Cinnabar Island (Laboratório, sala dos fósseis)",
      "marcador": "NPC_CINNABAR_LAB_FOSSIL_ROOM_SEEL",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -19488,7 +19488,7 @@
    "locais": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 38,
@@ -19497,7 +19497,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 37,
@@ -19702,7 +19702,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 31,
@@ -19711,7 +19711,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -19720,7 +19720,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -19729,7 +19729,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 31,
@@ -19916,7 +19916,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 38,
@@ -19925,7 +19925,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 40,
@@ -19934,7 +19934,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 37,
@@ -19943,7 +19943,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 39,
@@ -20159,7 +20159,7 @@
     },
     {
      "mapa": "MAP_VERMILION_DOCK",
-     "local": "Vermilion City (Dock)",
+     "local": "Vermilion City (Cais)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -20204,7 +20204,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -20213,7 +20213,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -20222,7 +20222,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -20231,7 +20231,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -20627,7 +20627,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_TOWER_3F",
-     "local": "Pokémon Tower (3F)",
+     "local": "Pokémon Tower (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 18,
@@ -20636,7 +20636,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_4F",
-     "local": "Pokémon Tower (4F)",
+     "local": "Pokémon Tower (4º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 18,
@@ -20645,7 +20645,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_5F",
-     "local": "Pokémon Tower (5F)",
+     "local": "Pokémon Tower (5º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 18,
@@ -20654,7 +20654,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_6F",
-     "local": "Pokémon Tower (6F)",
+     "local": "Pokémon Tower (6º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 19,
@@ -20663,7 +20663,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_7F",
-     "local": "Pokémon Tower (7F)",
+     "local": "Pokémon Tower (7º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 20,
@@ -20844,7 +20844,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_TOWER_7F",
-     "local": "Pokémon Tower (7F)",
+     "local": "Pokémon Tower (7º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -20853,7 +20853,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_6F",
-     "local": "Pokémon Tower (6F)",
+     "local": "Pokémon Tower (6º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 26,
@@ -20862,7 +20862,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_4F",
-     "local": "Pokémon Tower (4F)",
+     "local": "Pokémon Tower (4º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 25,
@@ -20871,7 +20871,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_5F",
-     "local": "Pokémon Tower (5F)",
+     "local": "Pokémon Tower (5º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 25,
@@ -20880,7 +20880,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_3F",
-     "local": "Pokémon Tower (3F)",
+     "local": "Pokémon Tower (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 25,
@@ -21274,7 +21274,7 @@
    "locais": [
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 36,
@@ -21283,7 +21283,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 36,
@@ -21292,7 +21292,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 42,
@@ -21301,7 +21301,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 13,
@@ -21310,7 +21310,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 13,
@@ -21733,7 +21733,7 @@
    "locais": [
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 46,
@@ -21997,7 +21997,7 @@
     },
     {
      "mapa": "MAP_VERMILION_DOCK",
-     "local": "Vermilion City (Dock)",
+     "local": "Vermilion City (Cais)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -22006,7 +22006,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Andando",
      "min": 31,
@@ -22042,7 +22042,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_GYM",
-     "local": "Cerulean City (Gym)",
+     "local": "Cerulean City (Ginásio)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -22051,7 +22051,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -22105,7 +22105,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -22114,7 +22114,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -22123,7 +22123,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -22132,7 +22132,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -22141,7 +22141,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_1F",
-     "local": "Seafoam Islands (1F)",
+     "local": "Seafoam Islands (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -22150,7 +22150,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -22159,7 +22159,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 29,
@@ -22367,7 +22367,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 39,
@@ -22376,7 +22376,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 37,
@@ -22385,7 +22385,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 23,
@@ -22394,7 +22394,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 23,
@@ -22850,7 +22850,7 @@
    "locais": [
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 55,
@@ -22859,7 +22859,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 52,
@@ -22886,7 +22886,7 @@
     },
     {
      "mapa": "MAP_CINNABAR_LAB_TRADE_ROOM",
-     "local": "Cinnabar Island (Lab Trade Room)",
+     "local": "Cinnabar Island (Laboratório, sala das trocas)",
      "marcador": "NPC_CINNABAR_LAB_TRADE_ROOM_ELECTRODE",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -23091,7 +23091,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 23,
@@ -23100,7 +23100,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 24,
@@ -23109,7 +23109,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "min": 24,
@@ -23118,7 +23118,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "min": 25,
@@ -23489,7 +23489,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_TOWER_7F",
-     "local": "Pokémon Tower (7F)",
+     "local": "Pokémon Tower (7º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -23498,7 +23498,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_3F",
-     "local": "Pokémon Tower (3F)",
+     "local": "Pokémon Tower (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 20,
@@ -23507,7 +23507,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_4F",
-     "local": "Pokémon Tower (4F)",
+     "local": "Pokémon Tower (4º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 20,
@@ -23516,7 +23516,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_5F",
-     "local": "Pokémon Tower (5F)",
+     "local": "Pokémon Tower (5º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 20,
@@ -23525,7 +23525,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_6F",
-     "local": "Pokémon Tower (6F)",
+     "local": "Pokémon Tower (6º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -23752,7 +23752,7 @@
    "locais": [
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 40,
@@ -23761,7 +23761,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 43,
@@ -23770,7 +23770,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 55,
@@ -23779,7 +23779,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 52,
@@ -24013,7 +24013,7 @@
    "fixos": [
     {
      "mapa": "MAP_FIGHTING_DOJO",
-     "local": "Saffron City (Fighting Dojo)",
+     "local": "Saffron City (Dojô de luta)",
      "marcador": "NPC_FIGHTING_DOJO_HITMONLEE",
      "forma": "Presente",
      "nivel": 30,
@@ -24208,7 +24208,7 @@
    "fixos": [
     {
      "mapa": "MAP_FIGHTING_DOJO",
-     "local": "Saffron City (Fighting Dojo)",
+     "local": "Saffron City (Dojô de luta)",
      "marcador": "NPC_FIGHTING_DOJO_HITMONCHAN",
      "forma": "Presente",
      "nivel": 30,
@@ -24403,7 +24403,7 @@
    "fixos": [
     {
      "mapa": "MAP_ROUTE_18_GATE_2F",
-     "local": "Route 18 (Gate 2F)",
+     "local": "Route 18 (Portão, 2º andar)",
      "marcador": "NPC_ROUTE_18_GATE_2F_LICKITUNG",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -24643,7 +24643,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -24652,7 +24652,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -24661,7 +24661,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 34,
@@ -24670,7 +24670,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 35,
@@ -24844,7 +24844,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 37,
@@ -24853,7 +24853,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 39,
@@ -24862,7 +24862,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 42,
@@ -24871,7 +24871,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 42,
@@ -25048,7 +25048,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "min": 25,
@@ -25057,7 +25057,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "min": 26,
@@ -25265,7 +25265,7 @@
    "locais": [
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 55,
@@ -25274,7 +25274,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 52,
@@ -25535,7 +25535,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "min": 26,
@@ -25544,7 +25544,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "min": 23,
@@ -25553,7 +25553,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 64,
@@ -25562,7 +25562,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 56,
@@ -25841,7 +25841,7 @@
    "fixos": [
     {
      "mapa": "MAP_CINNABAR_LAB_TRADE_ROOM",
-     "local": "Cinnabar Island (Lab Trade Room)",
+     "local": "Cinnabar Island (Laboratório, sala das trocas)",
      "marcador": "NPC_CINNABAR_LAB_TRADE_ROOM_TANGELA",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -26029,7 +26029,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 25,
@@ -26038,7 +26038,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 28,
@@ -26310,7 +26310,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -26319,7 +26319,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -26515,7 +26515,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 23,
@@ -26524,7 +26524,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 23,
@@ -26902,7 +26902,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_GYM",
-     "local": "Cerulean City (Gym)",
+     "local": "Cerulean City (Ginásio)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -26911,7 +26911,7 @@
     },
     {
      "mapa": "MAP_VERMILION_DOCK",
-     "local": "Vermilion City (Dock)",
+     "local": "Vermilion City (Cais)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -26920,7 +26920,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -26929,7 +26929,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -26938,7 +26938,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -26947,7 +26947,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -26956,7 +26956,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -26965,7 +26965,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 10,
@@ -27010,7 +27010,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_GYM",
-     "local": "Cerulean City (Gym)",
+     "local": "Cerulean City (Ginásio)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -27100,7 +27100,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -27109,7 +27109,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -27118,7 +27118,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 10,
@@ -27127,7 +27127,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 10,
@@ -27344,7 +27344,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 23,
@@ -27353,7 +27353,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 23,
@@ -27554,7 +27554,7 @@
    "locais": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Andando",
      "min": 31,
@@ -27599,7 +27599,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -27608,7 +27608,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -27617,7 +27617,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_1F",
-     "local": "Seafoam Islands (1F)",
+     "local": "Seafoam Islands (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -27626,7 +27626,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 32,
@@ -27635,7 +27635,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 29,
@@ -27644,7 +27644,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -28076,7 +28076,7 @@
    "fixos": [
     {
      "mapa": "MAP_ROUTE_2_TRADE_HOUSE",
-     "local": "Route 2 (Trade House)",
+     "local": "Route 2 (Casa da troca)",
      "marcador": "NPC_ROUTE_2_TRADE_HOUSE_MR_MIME",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -28455,9 +28455,9 @@
      "nome": "Scyther",
      "versao": "Red",
      "locais": [
-      "Celadon City (Game Corner Prize Room)",
-      "Safari Zone (Center)",
-      "Safari Zone (East)"
+      "Celadon City (Salão de jogos, sala dos prêmios)",
+      "Safari Zone (Centro)",
+      "Safari Zone (Leste)"
      ]
     },
     {
@@ -28465,9 +28465,9 @@
      "nome": "Scyther",
      "versao": "Yellow",
      "locais": [
-      "Celadon City (Game Corner Prize Room)",
-      "Safari Zone (East)",
-      "Safari Zone (North)"
+      "Celadon City (Salão de jogos, sala dos prêmios)",
+      "Safari Zone (Leste)",
+      "Safari Zone (Norte)"
      ]
     }
    ],
@@ -28494,7 +28494,7 @@
    "fixos": [
     {
      "mapa": "MAP_CERULEAN_TRADE_HOUSE",
-     "local": "Cerulean City (Trade House)",
+     "local": "Cerulean City (Casa da troca)",
      "marcador": "NPC_CERULEAN_TRADE_HOUSE_JYNX",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -28951,7 +28951,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 34,
@@ -28960,7 +28960,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 38,
@@ -29170,7 +29170,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "min": 23,
@@ -29179,7 +29179,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 28,
@@ -29190,7 +29190,7 @@
    "fixos": [
     {
      "mapa": "MAP_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_GAME_CORNER_PRIZE_ROOM_PINSIR",
      "forma": "Presente",
      "nivel": 20,
@@ -29371,7 +29371,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "min": 26,
@@ -29380,7 +29380,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "min": 28,
@@ -29769,7 +29769,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_GYM",
-     "local": "Cerulean City (Gym)",
+     "local": "Cerulean City (Ginásio)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 5,
@@ -29778,7 +29778,7 @@
     },
     {
      "mapa": "MAP_VERMILION_DOCK",
-     "local": "Vermilion City (Dock)",
+     "local": "Vermilion City (Cais)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 5,
@@ -29787,7 +29787,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 5,
@@ -29796,7 +29796,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 5,
@@ -29805,7 +29805,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 5,
@@ -29814,7 +29814,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 5,
@@ -29823,7 +29823,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 5,
@@ -29832,7 +29832,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 5,
@@ -29886,7 +29886,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Old Rod",
      "min": 5,
@@ -29895,7 +29895,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Old Rod",
      "min": 5,
@@ -29906,7 +29906,7 @@
    "fixos": [
     {
      "mapa": "MAP_MT_MOON_POKECENTER",
-     "local": "Route 4 (Pokémon Center)",
+     "local": "Route 4 (Centro Pokémon)",
      "marcador": "NPC_MT_MOON_POKECENTER_MAGIKARP",
      "forma": "Presente",
      "nivel": 5,
@@ -30224,7 +30224,7 @@
    "fixos": [
     {
      "mapa": "MAP_SILPH_CO_7F",
-     "local": "Silph Co. (7F)",
+     "local": "Silph Co. (7º andar)",
      "marcador": "NPC_SILPH_CO_7F_LAPRAS",
      "forma": "Presente",
      "nivel": 15,
@@ -30486,7 +30486,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 63,
@@ -30495,7 +30495,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 55,
@@ -30504,7 +30504,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 53,
@@ -30600,7 +30600,7 @@
    "fixos": [
     {
      "mapa": "MAP_CELADON_MANSION_ROOF_HOUSE",
-     "local": "Celadon City (Mansion Roof House)",
+     "local": "Celadon City (Prédio, casa no terraço)",
      "marcador": "NPC_CELADON_MANSION_ROOF_HOUSE_EEVEE",
      "forma": "Presente",
      "nivel": 25,
@@ -31393,7 +31393,7 @@
    "fixos": [
     {
      "mapa": "MAP_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_GAME_CORNER_PRIZE_ROOM_PORYGON",
      "forma": "Presente",
      "nivel": 18,
@@ -31605,7 +31605,7 @@
    "fixos": [
     {
      "mapa": "MAP_CINNABAR_LAB_FOSSIL_ROOM",
-     "local": "Cinnabar Island (Lab Fossil Room)",
+     "local": "Cinnabar Island (Laboratório, sala dos fósseis)",
      "marcador": "NPC_CINNABAR_LAB_FOSSIL_ROOM_OMANYTE",
      "forma": "Presente",
      "nivel": 30,
@@ -31988,7 +31988,7 @@
    "fixos": [
     {
      "mapa": "MAP_CINNABAR_LAB_FOSSIL_ROOM",
-     "local": "Cinnabar Island (Lab Fossil Room)",
+     "local": "Cinnabar Island (Laboratório, sala dos fósseis)",
      "marcador": "NPC_CINNABAR_LAB_FOSSIL_ROOM_KABUTO",
      "forma": "Presente",
      "nivel": 30,
@@ -32379,7 +32379,7 @@
    "fixos": [
     {
      "mapa": "MAP_CINNABAR_LAB_FOSSIL_ROOM",
-     "local": "Cinnabar Island (Lab Fossil Room)",
+     "local": "Cinnabar Island (Laboratório, sala dos fósseis)",
      "marcador": "NPC_CINNABAR_LAB_FOSSIL_ROOM_AERODACTYL",
      "forma": "Presente",
      "nivel": 30,
@@ -32838,7 +32838,7 @@
    "fixos": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "marcador": "NPC_SEAFOAM_ISLANDS_B4F_ARTICUNO",
      "forma": "Batalha única",
      "nivel": 50,
@@ -33222,7 +33222,7 @@
    "fixos": [
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "marcador": "NPC_VICTORY_ROAD_2F_MOLTRES",
      "forma": "Batalha única",
      "nivel": 50,
@@ -33400,7 +33400,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -33409,7 +33409,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -33418,7 +33418,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -33427,7 +33427,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 15,
@@ -33438,7 +33438,7 @@
    "fixos": [
     {
      "mapa": "MAP_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_GAME_CORNER_PRIZE_ROOM_DRATINI",
      "forma": "Presente",
      "nivel": 24,
@@ -34104,7 +34104,7 @@
    "fixos": [
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "marcador": "NPC_CERULEAN_CAVE_B1F_MEWTWO",
      "forma": "Batalha única",
      "nivel": 70,

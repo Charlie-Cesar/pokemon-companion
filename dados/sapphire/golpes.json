@@ -6,7 +6,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "An attack that absorbs half the damage inflicted."
+  "descricao": "Recupera metade do dano causado."
  },
  "MOVE_ACID": {
   "nome": "Acid",
@@ -15,7 +15,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Físico",
-  "descricao": "Sprays a hide-melting acid. May lower DEFENSE."
+  "descricao": "Joga ácido. Pode baixar a Defesa do alvo."
  },
  "MOVE_ACID_ARMOR": {
   "nome": "Acid Armor",
@@ -24,7 +24,7 @@
   "precisao": 0,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Liquifies the user's body to sharply raise DEFENSE."
+  "descricao": "Derrete o próprio corpo e sobe muito a Defesa."
  },
  "MOVE_AERIAL_ACE": {
   "nome": "Aerial Ace",
@@ -33,7 +33,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "An extremely speedy and unavoidable attack."
+  "descricao": "Ataque muito rápido, impossível de evitar."
  },
  "MOVE_AGILITY": {
   "nome": "Agility",
@@ -42,7 +42,7 @@
   "precisao": 0,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Relaxes the body to sharply boost SPEED."
+  "descricao": "Relaxa o corpo e sobe muito a Velocidade."
  },
  "MOVE_AIR_CUTTER": {
   "nome": "Air Cutter",
@@ -51,7 +51,7 @@
   "precisao": 95,
   "pp": 25,
   "categoria": "Físico",
-  "descricao": "Hacks with razorlike wind. High critical-hit ratio."
+  "descricao": "Corta com um vento afiado. Tem chance alta de acerto crítico."
  },
  "MOVE_AMNESIA": {
   "nome": "Amnesia",
@@ -60,7 +60,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Forgets about something and sharply raises SP. DEF."
+  "descricao": "Esquece as preocupações e sobe muito a Defesa Especial."
  },
  "MOVE_ANCIENT_POWER": {
   "nome": "Ancientpower",
@@ -69,7 +69,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "An attack that may raise all stats."
+  "descricao": "Ataca com uma força antiga. Pode subir todos os atributos de quem usa."
  },
  "MOVE_ARM_THRUST": {
   "nome": "Arm Thrust",
@@ -78,7 +78,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Straight-arm punches that strike the foe 2 to 5 times."
+  "descricao": "Empurra com a palma da mão de 2 a 5 vezes seguidas."
  },
  "MOVE_AROMATHERAPY": {
   "nome": "Aromatherapy",
@@ -87,7 +87,7 @@
   "precisao": 0,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Heals all status problems with a soothing scent."
+  "descricao": "Um aroma relaxante cura o status de toda a equipe."
  },
  "MOVE_ASSIST": {
   "nome": "Assist",
@@ -96,7 +96,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Attacks randomly with one of the partner's moves."
+  "descricao": "Usa um golpe sorteado entre os dos seus aliados."
  },
  "MOVE_ASTONISH": {
   "nome": "Astonish",
@@ -105,7 +105,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "An attack that may shock the foe into flinching."
+  "descricao": "Grita para assustar. Pode fazer o alvo recuar."
  },
  "MOVE_ATTRACT": {
   "nome": "Attract",
@@ -114,7 +114,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Makes the opposite gender less likely to attack."
+  "descricao": "Faz um alvo do sexo oposto se apaixonar e atacar menos."
  },
  "MOVE_AURORA_BEAM": {
   "nome": "Aurora Beam",
@@ -123,7 +123,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "Fires a rainbow-colored beam that may lower ATTACK."
+  "descricao": "Raio nas cores do arco-íris. Pode baixar o Ataque do alvo."
  },
  "MOVE_BARRIER": {
   "nome": "Barrier",
@@ -132,7 +132,7 @@
   "precisao": 0,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Creates a barrier that sharply raises DEFENSE."
+  "descricao": "Cria uma barreira e sobe muito a Defesa."
  },
  "MOVE_BATON_PASS": {
   "nome": "Baton Pass",
@@ -141,7 +141,7 @@
   "precisao": 0,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Switches out the user while keeping effects in play."
+  "descricao": "Troca de Pokémon e passa as mudanças de atributos para quem entra."
  },
  "MOVE_BEAT_UP": {
   "nome": "Beat Up",
@@ -150,7 +150,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "Summons party POKéMON to join in the attack."
+  "descricao": "Todos os Pokémon da equipe ajudam no ataque."
  },
  "MOVE_BELLY_DRUM": {
   "nome": "Belly Drum",
@@ -159,7 +159,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Maximizes ATTACK while sacrificing HP."
+  "descricao": "Gasta metade do HP máximo e leva o Ataque ao limite."
  },
  "MOVE_BIDE": {
   "nome": "Bide",
@@ -168,7 +168,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Endures attack for 2 turns to retaliate double."
+  "descricao": "Aguenta os ataques por alguns turnos e devolve o dobro do dano."
  },
  "MOVE_BIND": {
   "nome": "Bind",
@@ -177,7 +177,7 @@
   "precisao": 75,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Binds and squeezes the foe for 2 to 5 turns."
+  "descricao": "Aperta o alvo por 2 a 5 turnos."
  },
  "MOVE_BITE": {
   "nome": "Bite",
@@ -186,7 +186,7 @@
   "precisao": 100,
   "pp": 25,
   "categoria": "Especial",
-  "descricao": "Bites with vicious fangs. May cause flinching."
+  "descricao": "Morde com presas afiadas. Pode fazer o alvo recuar."
  },
  "MOVE_BLAZE_KICK": {
   "nome": "Blaze Kick",
@@ -195,7 +195,7 @@
   "precisao": 90,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "A kick with a high critical-hit ratio. May cause a burn."
+  "descricao": "Chute em chamas com chance alta de acerto crítico. Pode queimar o alvo."
  },
  "MOVE_BLIZZARD": {
   "nome": "Blizzard",
@@ -204,7 +204,7 @@
   "precisao": 70,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "Hits the foe with an icy storm that may freeze it."
+  "descricao": "Tempestade de neve. Pode congelar o alvo."
  },
  "MOVE_BLOCK": {
   "nome": "Block",
@@ -213,7 +213,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Blocks the foe's way to prevent escape."
+  "descricao": "Fecha o caminho do alvo e impede que ele fuja."
  },
  "MOVE_BODY_SLAM": {
   "nome": "Body Slam",
@@ -222,7 +222,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "A full-body slam that may cause paralysis."
+  "descricao": "Cai com o corpo todo em cima do alvo. Pode paralisar."
  },
  "MOVE_BOUNCE": {
   "nome": "Bounce",
@@ -231,7 +231,7 @@
   "precisao": 85,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "Bounces up, then down the next turn. May paralyze."
+  "descricao": "Salta no primeiro turno e cai no alvo no segundo. Pode paralisar."
  },
  "MOVE_BRICK_BREAK": {
   "nome": "Brick Break",
@@ -240,7 +240,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Destroys barriers such as REFLECT and causes damage."
+  "descricao": "Causa dano e quebra barreiras como Light Screen e Reflect."
  },
  "MOVE_BUBBLE": {
   "nome": "Bubble",
@@ -249,7 +249,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Especial",
-  "descricao": "An attack using bubbles. May lower the foe's SPEED."
+  "descricao": "Jato de bolhas. Pode baixar a Velocidade do alvo."
  },
  "MOVE_BUBBLE_BEAM": {
   "nome": "Bubblebeam",
@@ -258,7 +258,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "Forcefully sprays bubbles that may lower SPEED."
+  "descricao": "Jato forte de bolhas. Pode baixar a Velocidade do alvo."
  },
  "MOVE_BULK_UP": {
   "nome": "Bulk Up",
@@ -267,7 +267,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Bulks up the body to boost both ATTACK and DEFENSE."
+  "descricao": "Incha os músculos e sobe o Ataque e a Defesa."
  },
  "MOVE_BULLET_SEED": {
   "nome": "Bullet Seed",
@@ -276,7 +276,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Especial",
-  "descricao": "Shoots 2 to 5 seeds in a row to strike the foe."
+  "descricao": "Dispara de 2 a 5 sementes seguidas."
  },
  "MOVE_CALM_MIND": {
   "nome": "Calm Mind",
@@ -285,7 +285,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Raises SP. ATK and SP. DEF by focusing the mind."
+  "descricao": "Concentra a mente e sobe o Ataque Especial e a Defesa Especial."
  },
  "MOVE_CAMOUFLAGE": {
   "nome": "Camouflage",
@@ -294,7 +294,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Alters the POKéMON's type depending on the location."
+  "descricao": "Muda o próprio tipo conforme o lugar da batalha."
  },
  "MOVE_CHARGE": {
   "nome": "Charge",
@@ -303,7 +303,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Charges power to boost the electric move used next."
+  "descricao": "Carrega energia para fortalecer o próximo golpe do tipo Elétrico."
  },
  "MOVE_CHARM": {
   "nome": "Charm",
@@ -312,7 +312,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Charms the foe and sharply reduces its ATTACK."
+  "descricao": "Encanta o alvo e baixa muito o Ataque dele."
  },
  "MOVE_CLAMP": {
   "nome": "Clamp",
@@ -321,7 +321,7 @@
   "precisao": 75,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "Traps and squeezes the foe for 2 to 5 turns."
+  "descricao": "Prende e aperta o alvo com a concha por 2 a 5 turnos."
  },
  "MOVE_CONFUSE_RAY": {
   "nome": "Confuse Ray",
@@ -330,7 +330,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "A sinister ray that confuses the foe."
+  "descricao": "Raio sinistro que deixa o alvo confuso."
  },
  "MOVE_CONFUSION": {
   "nome": "Confusion",
@@ -339,7 +339,7 @@
   "precisao": 100,
   "pp": 25,
   "categoria": "Especial",
-  "descricao": "A psychic attack that may cause confusion."
+  "descricao": "Ataque psíquico fraco. Pode deixar o alvo confuso."
  },
  "MOVE_CONSTRICT": {
   "nome": "Constrict",
@@ -348,7 +348,7 @@
   "precisao": 100,
   "pp": 35,
   "categoria": "Físico",
-  "descricao": "Constricts to inflict pain. May lower SPEED."
+  "descricao": "Aperta com tentáculos ou cipós. Pode baixar a Velocidade do alvo."
  },
  "MOVE_COSMIC_POWER": {
   "nome": "Cosmic Power",
@@ -357,7 +357,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Raises DEFENSE and SP. DEF with a mystic power."
+  "descricao": "Absorve uma força mística e sobe a Defesa e a Defesa Especial."
  },
  "MOVE_COTTON_SPORE": {
   "nome": "Cotton Spore",
@@ -366,7 +366,7 @@
   "precisao": 85,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Spores cling to the foe, sharply reducing SPEED."
+  "descricao": "Esporos de algodão grudam no alvo e baixam muito a Velocidade dele."
  },
  "MOVE_COUNTER": {
   "nome": "Counter",
@@ -375,7 +375,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Retaliates any physical hit with double the power."
+  "descricao": "Devolve em dobro o dano de um golpe físico."
  },
  "MOVE_COVET": {
   "nome": "Covet",
@@ -384,7 +384,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Físico",
-  "descricao": "Cutely begs to obtain an item held by the foe."
+  "descricao": "Pede com jeitinho e fica com o item que o alvo segura."
  },
  "MOVE_CRABHAMMER": {
   "nome": "Crabhammer",
@@ -393,7 +393,7 @@
   "precisao": 85,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "Hammers with a pincer. Has a high critical-hit ratio."
+  "descricao": "Martela com uma pinça grande. Tem chance alta de acerto crítico."
  },
  "MOVE_CROSS_CHOP": {
   "nome": "Cross Chop",
@@ -402,7 +402,7 @@
   "precisao": 80,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "A double-chopping attack. High critical-hit ratio."
+  "descricao": "Golpe duplo em cruz. Tem chance alta de acerto crítico."
  },
  "MOVE_CRUNCH": {
   "nome": "Crunch",
@@ -411,7 +411,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "Crunches with sharp fangs. May lower SP. DEF."
+  "descricao": "Mastiga com presas afiadas. Pode baixar a Defesa Especial do alvo."
  },
  "MOVE_CRUSH_CLAW": {
   "nome": "Crush Claw",
@@ -420,7 +420,7 @@
   "precisao": 95,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Tears at the foe with sharp claws. May lower DEFENSE."
+  "descricao": "Rasga com garras afiadas. Pode baixar a Defesa do alvo."
  },
  "MOVE_CURSE": {
   "nome": "Curse",
@@ -429,7 +429,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "A move that functions differently for GHOSTS."
+  "descricao": "Funciona de um jeito para o tipo Fantasma e de outro para os demais tipos."
  },
  "MOVE_CUT": {
   "nome": "Cut",
@@ -438,7 +438,7 @@
   "precisao": 95,
   "pp": 30,
   "categoria": "Físico",
-  "descricao": "Cuts the foe with sharp scythes, claws, etc."
+  "descricao": "Corta com garras ou lâminas. Fora da batalha, corta árvores finas."
  },
  "MOVE_DEFENSE_CURL": {
   "nome": "Defense Curl",
@@ -447,7 +447,7 @@
   "precisao": 0,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Curls up to conceal weak spots and raise DEFENSE."
+  "descricao": "Encolhe o corpo para esconder os pontos fracos e sobe a Defesa."
  },
  "MOVE_DESTINY_BOND": {
   "nome": "Destiny Bond",
@@ -456,7 +456,7 @@
   "precisao": 0,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "If the user faints, the foe is also made to faint."
+  "descricao": "Se quem usa desmaiar, o adversário que o derrubou desmaia também."
  },
  "MOVE_DETECT": {
   "nome": "Detect",
@@ -465,7 +465,7 @@
   "precisao": 0,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Evades attack, but may fail if used in succession."
+  "descricao": "Escapa de qualquer ataque no turno. Pode falhar se usado em seguida."
  },
  "MOVE_DIG": {
   "nome": "Dig",
@@ -474,7 +474,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Digs underground the first turn and strikes next turn."
+  "descricao": "Cava no primeiro turno e ataca no segundo. Fora da batalha, serve para sair de cavernas."
  },
  "MOVE_DISABLE": {
   "nome": "Disable",
@@ -483,7 +483,7 @@
   "precisao": 55,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Psychically disables one of the foe's moves."
+  "descricao": "Impede por alguns turnos que o alvo use o último golpe que usou."
  },
  "MOVE_DIVE": {
   "nome": "Dive",
@@ -492,7 +492,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "Dives underwater the first turn and strikes next turn."
+  "descricao": "Mergulha no primeiro turno e ataca no segundo."
  },
  "MOVE_DIZZY_PUNCH": {
   "nome": "Dizzy Punch",
@@ -501,7 +501,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "A rhythmic punch that may confuse the foe."
+  "descricao": "Soco ritmado. Pode deixar o alvo confuso."
  },
  "MOVE_DOOM_DESIRE": {
   "nome": "Doom Desire",
@@ -510,7 +510,7 @@
   "precisao": 85,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "Summons strong sunlight to attack 2 turns later."
+  "descricao": "Reúne a luz do sol e ataca 2 turnos depois."
  },
  "MOVE_DOUBLE_EDGE": {
   "nome": "Double-Edge",
@@ -519,7 +519,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "A life-risking tackle that also hurts the user."
+  "descricao": "Investida arriscada que também machuca quem usa."
  },
  "MOVE_DOUBLE_KICK": {
   "nome": "Double Kick",
@@ -528,7 +528,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Físico",
-  "descricao": "A double-kicking attack that strikes the foe twice."
+  "descricao": "Dá dois chutes no mesmo turno."
  },
  "MOVE_DOUBLE_SLAP": {
   "nome": "Doubleslap",
@@ -537,7 +537,7 @@
   "precisao": 85,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Repeatedly slaps the foe 2 to 5 times."
+  "descricao": "Dá de 2 a 5 tapas seguidos."
  },
  "MOVE_DOUBLE_TEAM": {
   "nome": "Double Team",
@@ -546,7 +546,7 @@
   "precisao": 0,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Creates illusory copies to raise evasiveness."
+  "descricao": "Cria cópias ilusórias de si e sobe a evasão."
  },
  "MOVE_DRAGON_BREATH": {
   "nome": "Dragonbreath",
@@ -555,7 +555,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "Strikes the foe with an incredible blast of breath."
+  "descricao": "Sopro muito forte. Pode paralisar o alvo."
  },
  "MOVE_DRAGON_CLAW": {
   "nome": "Dragon Claw",
@@ -564,7 +564,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "Slashes the foe with sharp claws."
+  "descricao": "Corta o alvo com garras enormes e afiadas."
  },
  "MOVE_DRAGON_DANCE": {
   "nome": "Dragon Dance",
@@ -573,7 +573,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "A mystical dance that ups ATTACK and SPEED."
+  "descricao": "Dança mística que sobe o Ataque e a Velocidade."
  },
  "MOVE_DRAGON_RAGE": {
   "nome": "Dragon Rage",
@@ -582,7 +582,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "Launches shock waves that always inflict 40 HP damage."
+  "descricao": "Onda de choque que sempre tira 40 de HP."
  },
  "MOVE_DREAM_EATER": {
   "nome": "Dream Eater",
@@ -591,7 +591,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "Takes one half the damage inflicted on a sleeping foe."
+  "descricao": "Só funciona em alvo dormindo. Recupera metade do dano causado."
  },
  "MOVE_DRILL_PECK": {
   "nome": "Drill Peck",
@@ -600,7 +600,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "A corkscrewing attack with the beak acting as a drill."
+  "descricao": "Bica girando o bico como uma broca."
  },
  "MOVE_DYNAMIC_PUNCH": {
   "nome": "Dynamicpunch",
@@ -609,7 +609,7 @@
   "precisao": 50,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "Powerful and sure to cause confusion, but inaccurate."
+  "descricao": "Soco com toda a força. Erra bastante, mas sempre confunde quando acerta."
  },
  "MOVE_EARTHQUAKE": {
   "nome": "Earthquake",
@@ -618,7 +618,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "A powerful quake, but has no effect on flying foes."
+  "descricao": "Terremoto forte. Não atinge quem é do tipo Voador."
  },
  "MOVE_EMBER": {
   "nome": "Ember",
@@ -627,7 +627,7 @@
   "precisao": 100,
   "pp": 25,
   "categoria": "Especial",
-  "descricao": "A weak fire attack that may inflict a burn."
+  "descricao": "Ataque fraco de fogo. Pode queimar o alvo."
  },
  "MOVE_ENCORE": {
   "nome": "Encore",
@@ -636,7 +636,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Makes the foe repeat its last move over 2 to 6 turns."
+  "descricao": "Faz o alvo repetir o último golpe por 2 a 6 turnos."
  },
  "MOVE_ENDEAVOR": {
   "nome": "Endeavor",
@@ -645,7 +645,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "Gains power if the user's HP is lower than the foe's HP."
+  "descricao": "Funciona quando quem usa tem menos HP que o alvo. Quanto menor o HP, mais forte."
  },
  "MOVE_ENDURE": {
   "nome": "Endure",
@@ -654,7 +654,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Endures any attack for 1 turn, leaving at least 1HP."
+  "descricao": "Aguenta qualquer ataque no turno e fica com pelo menos 1 de HP. Pode falhar se usado em seguida."
  },
  "MOVE_ERUPTION": {
   "nome": "Eruption",
@@ -663,7 +663,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "The higher the user's HP, the more damage caused."
+  "descricao": "Quanto mais HP quem usa tiver, maior o dano."
  },
  "MOVE_EXPLOSION": {
   "nome": "Explosion",
@@ -672,7 +672,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "Inflicts severe damage but makes the user faint."
+  "descricao": "Causa um dano enorme, mas quem usa desmaia."
  },
  "MOVE_EXTRASENSORY": {
   "nome": "Extrasensory",
@@ -681,7 +681,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Especial",
-  "descricao": "Attacks with a peculiar power. May cause flinching."
+  "descricao": "Ataca com um poder estranho. Pode fazer o alvo recuar."
  },
  "MOVE_EXTREME_SPEED": {
   "nome": "Extremespeed",
@@ -690,7 +690,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "An extremely fast and powerful attack."
+  "descricao": "Investida rapidíssima e forte, que sai antes."
  },
  "MOVE_FACADE": {
   "nome": "Facade",
@@ -699,7 +699,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Boosts ATTACK when burned, paralyzed, or poisoned."
+  "descricao": "Fica mais forte se quem usa estiver queimado, paralisado ou envenenado."
  },
  "MOVE_FAINT_ATTACK": {
   "nome": "Faint Attack",
@@ -708,7 +708,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "Draws the foe close, then strikes without fail."
+  "descricao": "Chega perto do alvo sem levantar suspeita e bate sem errar."
  },
  "MOVE_FAKE_OUT": {
   "nome": "Fake Out",
@@ -717,7 +717,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "A 1st-turn, 1st-strike move that causes flinching."
+  "descricao": "Ataca primeiro e faz o alvo recuar. Só funciona no primeiro turno."
  },
  "MOVE_FAKE_TEARS": {
   "nome": "Fake Tears",
@@ -726,7 +726,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Feigns crying to sharply lower the foe's SP. DEF."
+  "descricao": "Finge chorar e baixa muito a Defesa Especial do alvo."
  },
  "MOVE_FALSE_SWIPE": {
   "nome": "False Swipe",
@@ -735,7 +735,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Físico",
-  "descricao": "An attack that leaves the foe with at least 1 HP."
+  "descricao": "Sempre deixa o alvo com pelo menos 1 de HP. Ótimo para capturar."
  },
  "MOVE_FEATHER_DANCE": {
   "nome": "Featherdance",
@@ -744,7 +744,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Envelops the foe with down to sharply reduce ATTACK."
+  "descricao": "Cobre o alvo de penas e baixa muito o Ataque dele."
  },
  "MOVE_FIRE_BLAST": {
   "nome": "Fire Blast",
@@ -753,7 +753,7 @@
   "precisao": 85,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "A fiery blast that scorches all. May cause a burn."
+  "descricao": "Explosão de fogo intensa. Pode queimar o alvo."
  },
  "MOVE_FIRE_PUNCH": {
   "nome": "Fire Punch",
@@ -762,7 +762,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "A fiery punch that may burn the foe."
+  "descricao": "Soco em chamas. Pode queimar o alvo."
  },
  "MOVE_FIRE_SPIN": {
   "nome": "Fire Spin",
@@ -771,7 +771,7 @@
   "precisao": 70,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "Traps the foe in a ring of fire for 2 to 5 turns."
+  "descricao": "Prende o alvo num redemoinho de fogo por 2 a 5 turnos."
  },
  "MOVE_FISSURE": {
   "nome": "Fissure",
@@ -780,7 +780,7 @@
   "precisao": 30,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "A one-hit KO move that drops the foe in a fissure."
+  "descricao": "Joga o alvo numa fenda. Se acertar, ele desmaia na hora."
  },
  "MOVE_FLAIL": {
   "nome": "Flail",
@@ -789,7 +789,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Inflicts more damage when the user's HP is down."
+  "descricao": "Fica mais forte quanto menos HP quem usa tiver."
  },
  "MOVE_FLAMETHROWER": {
   "nome": "Flamethrower",
@@ -798,7 +798,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "A powerful fire attack that may inflict a burn."
+  "descricao": "Labareda forte. Pode queimar o alvo."
  },
  "MOVE_FLASH": {
   "nome": "Flash",
@@ -807,7 +807,7 @@
   "precisao": 70,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Looses a powerful blast of light that cuts accuracy."
+  "descricao": "Clarão que baixa a precisão do alvo. Fora da batalha, ilumina cavernas."
  },
  "MOVE_FLATTER": {
   "nome": "Flatter",
@@ -816,7 +816,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Confuses the foe, but raises its SP. ATK."
+  "descricao": "Bajula o alvo: ele fica confuso, mas o Ataque Especial dele sobe."
  },
  "MOVE_FLY": {
   "nome": "Fly",
@@ -825,7 +825,7 @@
   "precisao": 95,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Flies up on the first turn, then strikes the next turn."
+  "descricao": "Voa no primeiro turno e ataca no segundo. Fora da batalha, leva a cidades já visitadas."
  },
  "MOVE_FOCUS_ENERGY": {
   "nome": "Focus Energy",
@@ -834,7 +834,7 @@
   "precisao": 0,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Focuses power to raise the critical-hit ratio."
+  "descricao": "Concentra a força e aumenta a chance de acerto crítico."
  },
  "MOVE_FOCUS_PUNCH": {
   "nome": "Focus Punch",
@@ -843,7 +843,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "A powerful loyalty attack. The user flinches if hit."
+  "descricao": "Soco muito forte que sai por último. Falha se quem usa for atingido antes."
  },
  "MOVE_FORESIGHT": {
   "nome": "Foresight",
@@ -852,7 +852,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Negates the foe's efforts to heighten evasiveness."
+  "descricao": "Anula os aumentos de evasão do alvo."
  },
  "MOVE_FRUSTRATION": {
   "nome": "Frustration",
@@ -861,7 +861,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "An attack that is stronger if the TRAINER is disliked."
+  "descricao": "Fica mais forte quanto menos o Pokémon gosta do treinador."
  },
  "MOVE_FURY_ATTACK": {
   "nome": "Fury Attack",
@@ -870,7 +870,7 @@
   "precisao": 85,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Jabs the foe 2 to 5 times with sharp horns, etc."
+  "descricao": "Espeta com chifre ou bico de 2 a 5 vezes seguidas."
  },
  "MOVE_FURY_CUTTER": {
   "nome": "Fury Cutter",
@@ -879,7 +879,7 @@
   "precisao": 95,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "An attack that intensifies on each successive hit."
+  "descricao": "Fica mais forte a cada acerto seguido."
  },
  "MOVE_FURY_SWIPES": {
   "nome": "Fury Swipes",
@@ -888,7 +888,7 @@
   "precisao": 80,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Rakes the foe with sharp claws, etc., 2 to 5 times."
+  "descricao": "Arranha de 2 a 5 vezes seguidas."
  },
  "MOVE_FUTURE_SIGHT": {
   "nome": "Future Sight",
@@ -897,7 +897,7 @@
   "precisao": 90,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "Heightens inner power to strike 2 turns later."
+  "descricao": "O ataque psíquico acerta 2 turnos depois de usado."
  },
  "MOVE_GIGA_DRAIN": {
   "nome": "Giga Drain",
@@ -906,7 +906,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "An attack that steals half the damage inflicted."
+  "descricao": "Recupera metade do dano causado."
  },
  "MOVE_GLARE": {
   "nome": "Glare",
@@ -915,7 +915,7 @@
   "precisao": 75,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Intimidates and frightens the foe into paralysis."
+  "descricao": "Assusta o alvo com o olhar e o paralisa."
  },
  "MOVE_GRASS_WHISTLE": {
   "nome": "Grasswhistle",
@@ -924,7 +924,7 @@
   "precisao": 55,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Lulls the foe into sleep with a pleasant melody."
+  "descricao": "Uma melodia agradável faz o alvo dormir."
  },
  "MOVE_GROWL": {
   "nome": "Growl",
@@ -933,7 +933,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Growls cutely to reduce the foe's ATTACK."
+  "descricao": "Rosna de um jeito fofo e baixa o Ataque do alvo."
  },
  "MOVE_GROWTH": {
   "nome": "Growth",
@@ -942,7 +942,7 @@
   "precisao": 0,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Forces the body to grow and heightens SP. ATK."
+  "descricao": "Faz o corpo crescer e sobe o Ataque Especial."
  },
  "MOVE_GRUDGE": {
   "nome": "Grudge",
@@ -951,7 +951,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "If the user faints, deletes the PP of the final move."
+  "descricao": "Se quem usa desmaiar, o golpe que o derrubou perde todo o PP."
  },
  "MOVE_GUILLOTINE": {
   "nome": "Guillotine",
@@ -960,7 +960,7 @@
   "precisao": 30,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "A powerful pincer attack that may cause fainting."
+  "descricao": "Ataque violento com pinças. Se acertar, o alvo desmaia na hora."
  },
  "MOVE_GUST": {
   "nome": "Gust",
@@ -969,7 +969,7 @@
   "precisao": 100,
   "pp": 35,
   "categoria": "Físico",
-  "descricao": "Strikes the foe with a gust of wind whipped up by wings."
+  "descricao": "Rajada de vento levantada pelas asas."
  },
  "MOVE_HAIL": {
   "nome": "Hail",
@@ -978,7 +978,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Summons a hailstorm that strikes every turn."
+  "descricao": "Granizo por 5 turnos. Fere todos, menos o tipo Gelo."
  },
  "MOVE_HARDEN": {
   "nome": "Harden",
@@ -987,7 +987,7 @@
   "precisao": 0,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Stiffens the body's  muscles to raise DEFENSE."
+  "descricao": "Enrijece os músculos e sobe a Defesa."
  },
  "MOVE_HAZE": {
   "nome": "Haze",
@@ -996,7 +996,7 @@
   "precisao": 0,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Creates a black haze that eliminates all stat changes."
+  "descricao": "Névoa que desfaz todas as mudanças de atributos em batalha."
  },
  "MOVE_HEADBUTT": {
   "nome": "Headbutt",
@@ -1005,7 +1005,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "A ramming attack that may cause flinching."
+  "descricao": "Cabeçada. Pode fazer o alvo recuar."
  },
  "MOVE_HEAL_BELL": {
   "nome": "Heal Bell",
@@ -1014,7 +1014,7 @@
   "precisao": 0,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Chimes soothingly to heal all status abnormalities."
+  "descricao": "O som de um sino cura o status de todos os aliados."
  },
  "MOVE_HEAT_WAVE": {
   "nome": "Heat Wave",
@@ -1023,7 +1023,7 @@
   "precisao": 90,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "Exhales a hot breath on the foe. May inflict a burn."
+  "descricao": "Sopra um ar escaldante. Pode queimar o alvo."
  },
  "MOVE_HELPING_HAND": {
   "nome": "Helping Hand",
@@ -1032,7 +1032,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Boosts the power of the recipient's moves."
+  "descricao": "Aumenta a força do ataque de um aliado."
  },
  "MOVE_HIDDEN_POWER": {
   "nome": "Hidden Power",
@@ -1041,7 +1041,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "The effectiveness varies with the user."
+  "descricao": "O tipo e a força variam conforme o Pokémon que usa."
  },
  "MOVE_HI_JUMP_KICK": {
   "nome": "Hi Jump Kick",
@@ -1050,7 +1050,7 @@
   "precisao": 90,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "A jumping knee kick. If it misses, the user is hurt."
+  "descricao": "Joelhada com salto. Se errar, quem usa se machuca."
  },
  "MOVE_HORN_ATTACK": {
   "nome": "Horn Attack",
@@ -1059,7 +1059,7 @@
   "precisao": 100,
   "pp": 25,
   "categoria": "Físico",
-  "descricao": "Jabs the foe with sharp horns."
+  "descricao": "Espeta o alvo com um chifre afiado."
  },
  "MOVE_HORN_DRILL": {
   "nome": "Horn Drill",
@@ -1068,7 +1068,7 @@
   "precisao": 30,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "A one-hit KO attack that uses a horn like a drill."
+  "descricao": "Usa o chifre como broca. Se acertar, o alvo desmaia na hora."
  },
  "MOVE_HOWL": {
   "nome": "Howl",
@@ -1077,7 +1077,7 @@
   "precisao": 0,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Howls to raise the spirit and boosts ATTACK."
+  "descricao": "Uiva para se animar e sobe o Ataque."
  },
  "MOVE_HYDRO_PUMP": {
   "nome": "Hydro Pump",
@@ -1086,7 +1086,7 @@
   "precisao": 80,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "Blasts water at high power to strike the foe."
+  "descricao": "Lança muita água com grande pressão."
  },
  "MOVE_HYPER_BEAM": {
   "nome": "Hyper Beam",
@@ -1095,7 +1095,7 @@
   "precisao": 90,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "Powerful, but leaves the user immobile the next turn."
+  "descricao": "Causa um dano enorme, mas quem usa descansa no turno seguinte."
  },
  "MOVE_HYPER_VOICE": {
   "nome": "Hyper Voice",
@@ -1104,7 +1104,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "A loud attack that uses sound waves to injure."
+  "descricao": "Grito tão alto que as ondas sonoras causam dano."
  },
  "MOVE_HYPNOSIS": {
   "nome": "Hypnosis",
@@ -1113,7 +1113,7 @@
   "precisao": 60,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "A hypnotizing move that may induce sleep."
+  "descricao": "Hipnotiza o alvo para fazê-lo dormir."
  },
  "MOVE_ICE_BALL": {
   "nome": "Ice Ball",
@@ -1122,7 +1122,7 @@
   "precisao": 90,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "A 5-turn attack that gains power on successive hits."
+  "descricao": "Rola por 5 turnos e fica mais forte a cada acerto."
  },
  "MOVE_ICE_BEAM": {
   "nome": "Ice Beam",
@@ -1131,7 +1131,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "Blasts the foe with an icy beam that may freeze it."
+  "descricao": "Raio de gelo. Pode congelar o alvo."
  },
  "MOVE_ICE_PUNCH": {
   "nome": "Ice Punch",
@@ -1140,7 +1140,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "An icy punch that may freeze the foe."
+  "descricao": "Soco gelado. Pode congelar o alvo."
  },
  "MOVE_ICICLE_SPEAR": {
   "nome": "Icicle Spear",
@@ -1149,7 +1149,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Especial",
-  "descricao": "Attacks the foe by firing 2 to 5 icicles in a row."
+  "descricao": "Dispara de 2 a 5 pontas de gelo seguidas."
  },
  "MOVE_ICY_WIND": {
   "nome": "Icy Wind",
@@ -1158,7 +1158,7 @@
   "precisao": 95,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "A chilling attack that lowers the foe's SPEED."
+  "descricao": "Vento gelado que baixa a Velocidade do alvo."
  },
  "MOVE_IMPRISON": {
   "nome": "Imprison",
@@ -1167,7 +1167,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Prevents foes from using moves known by the user."
+  "descricao": "Impede que os adversários usem golpes que quem usa também conhece."
  },
  "MOVE_INGRAIN": {
   "nome": "Ingrain",
@@ -1176,7 +1176,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Lays roots that restore HP. The user can't switch out."
+  "descricao": "Cria raízes que recuperam HP a cada turno, mas quem usa não pode ser trocado."
  },
  "MOVE_IRON_DEFENSE": {
   "nome": "Iron Defense",
@@ -1185,7 +1185,7 @@
   "precisao": 0,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Hardens the body's surface to sharply raise DEFENSE."
+  "descricao": "Endurece o corpo e sobe muito a Defesa."
  },
  "MOVE_IRON_TAIL": {
   "nome": "Iron Tail",
@@ -1194,7 +1194,7 @@
   "precisao": 75,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Attacks with a rock-hard tail. May lower DEFENSE."
+  "descricao": "Bate com a cauda dura como aço. Pode baixar a Defesa do alvo."
  },
  "MOVE_KARATE_CHOP": {
   "nome": "Karate Chop",
@@ -1203,7 +1203,7 @@
   "precisao": 100,
   "pp": 25,
   "categoria": "Físico",
-  "descricao": "A chopping attack with a high critical-hit ratio."
+  "descricao": "Golpe com a lateral da mão. Tem chance alta de acerto crítico."
  },
  "MOVE_KINESIS": {
   "nome": "Kinesis",
@@ -1212,7 +1212,7 @@
   "precisao": 80,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Distracts the foe. May lower accuracy."
+  "descricao": "Entorta uma colher para distrair o alvo. Pode baixar a precisão dele."
  },
  "MOVE_KNOCK_OFF": {
   "nome": "Knock Off",
@@ -1221,7 +1221,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "Knocks down the foe's held item to prevent its use."
+  "descricao": "Derruba o item do alvo, que não pode mais usá-lo na batalha."
  },
  "MOVE_LEAF_BLADE": {
   "nome": "Leaf Blade",
@@ -1230,7 +1230,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "Slashes with a sharp leaf. High critical-hit ratio."
+  "descricao": "Corta com uma folha afiada. Tem chance alta de acerto crítico."
  },
  "MOVE_LEECH_LIFE": {
   "nome": "Leech Life",
@@ -1239,7 +1239,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "An attack that steals half the damage inflicted."
+  "descricao": "Recupera metade do dano causado."
  },
  "MOVE_LEECH_SEED": {
   "nome": "Leech Seed",
@@ -1248,7 +1248,7 @@
   "precisao": 90,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Plants a seed on the foe to steal HP on every turn."
+  "descricao": "Planta uma semente que rouba um pouco do HP do alvo a cada turno."
  },
  "MOVE_LEER": {
   "nome": "Leer",
@@ -1257,7 +1257,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Frightens the foe with a leer to lower DEFENSE."
+  "descricao": "Olhar ameaçador que baixa a Defesa do alvo."
  },
  "MOVE_LICK": {
   "nome": "Lick",
@@ -1266,7 +1266,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Físico",
-  "descricao": "Licks with a long tongue to injure. May also paralyze."
+  "descricao": "Lambe com uma língua comprida. Pode paralisar."
  },
  "MOVE_LIGHT_SCREEN": {
   "nome": "Light Screen",
@@ -1275,7 +1275,7 @@
   "precisao": 0,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Creates a wall of light that lowers SP. ATK damage."
+  "descricao": "Parede de luz que reduz o dano dos golpes especiais por 5 turnos."
  },
  "MOVE_LOCK_ON": {
   "nome": "Lock-On",
@@ -1284,7 +1284,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Locks on to the foe to ensure the next move hits."
+  "descricao": "Mira no alvo e garante que o próximo golpe acerte."
  },
  "MOVE_LOW_KICK": {
   "nome": "Low Kick",
@@ -1293,7 +1293,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "A kick that inflicts more damage on heavier foes."
+  "descricao": "Rasteira que causa mais dano em alvos mais pesados."
  },
  "MOVE_LUSTER_PURGE": {
   "nome": "Luster Purge",
@@ -1302,7 +1302,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "Attacks with a burst of light. May lower SP. DEF."
+  "descricao": "Ataca com uma explosão de luz. Pode baixar a Defesa Especial do alvo."
  },
  "MOVE_MACH_PUNCH": {
   "nome": "Mach Punch",
@@ -1311,7 +1311,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Físico",
-  "descricao": "A punch is thrown at wicked speed to strike first."
+  "descricao": "Soco rapidíssimo, que sempre sai primeiro."
  },
  "MOVE_MAGICAL_LEAF": {
   "nome": "Magical Leaf",
@@ -1320,7 +1320,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "Attacks with a strange leaf that cannot be evaded."
+  "descricao": "Ataca com uma folha estranha, impossível de evitar."
  },
  "MOVE_MAGIC_COAT": {
   "nome": "Magic Coat",
@@ -1329,7 +1329,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Reflects special effects back to the attacker."
+  "descricao": "Devolve os golpes de efeito para quem atacou."
  },
  "MOVE_MAGNITUDE": {
   "nome": "Magnitude",
@@ -1338,7 +1338,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Físico",
-  "descricao": "A ground-shaking attack of random intensity."
+  "descricao": "Tremor de terra com força sorteada a cada uso."
  },
  "MOVE_MEAN_LOOK": {
   "nome": "Mean Look",
@@ -1347,7 +1347,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Fixes the foe with a mean look that prevents escape."
+  "descricao": "Encara o alvo e impede que ele fuja ou seja trocado."
  },
  "MOVE_MEDITATE": {
   "nome": "Meditate",
@@ -1356,7 +1356,7 @@
   "precisao": 0,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Meditates in a peaceful fashion to raise ATTACK."
+  "descricao": "Medita para despertar a força e sobe o Ataque."
  },
  "MOVE_MEGAHORN": {
   "nome": "Megahorn",
@@ -1365,7 +1365,7 @@
   "precisao": 85,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "A brutal ramming attack using out-thrust horns."
+  "descricao": "Investida brutal com um chifre enorme."
  },
  "MOVE_MEGA_DRAIN": {
   "nome": "Mega Drain",
@@ -1374,7 +1374,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "An attack that absorbs half the damage inflicted."
+  "descricao": "Recupera metade do dano causado."
  },
  "MOVE_MEGA_PUNCH": {
   "nome": "Mega Punch",
@@ -1383,7 +1383,7 @@
   "precisao": 85,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "A strong punch thrown with incredible power."
+  "descricao": "Soco muito forte."
  },
  "MOVE_MEMENTO": {
   "nome": "Memento",
@@ -1392,7 +1392,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "The user faints and lowers the foe's abilities."
+  "descricao": "Quem usa desmaia, mas baixa muito o Ataque e o Ataque Especial do alvo."
  },
  "MOVE_METAL_CLAW": {
   "nome": "Metal Claw",
@@ -1401,7 +1401,7 @@
   "precisao": 95,
   "pp": 35,
   "categoria": "Físico",
-  "descricao": "A claw attack that may raise the user's ATTACK."
+  "descricao": "Ataca com garras de aço. Pode subir o Ataque de quem usa."
  },
  "MOVE_METAL_SOUND": {
   "nome": "Metal Sound",
@@ -1410,7 +1410,7 @@
   "precisao": 85,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Emits a horrible screech that sharply lowers SP. DEF."
+  "descricao": "Som metálico horrível que baixa muito a Defesa Especial do alvo."
  },
  "MOVE_METEOR_MASH": {
   "nome": "Meteor Mash",
@@ -1419,7 +1419,7 @@
   "precisao": 85,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Fires a meteor-like punch. May raise ATTACK."
+  "descricao": "Soco duro e rápido como um meteoro. Pode subir o Ataque de quem usa."
  },
  "MOVE_MIMIC": {
   "nome": "Mimic",
@@ -1428,7 +1428,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Copies a move used by the foe during one battle."
+  "descricao": "Copia o último golpe usado pelo alvo, até o fim da batalha."
  },
  "MOVE_MIND_READER": {
   "nome": "Mind Reader",
@@ -1437,7 +1437,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Senses the foe's action to ensure the next move's hit."
+  "descricao": "Prevê o movimento do alvo e garante que o próximo golpe acerte."
  },
  "MOVE_MINIMIZE": {
   "nome": "Minimize",
@@ -1446,7 +1446,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Minimizes the user's size to raise evasiveness."
+  "descricao": "Encolhe o corpo e sobe a evasão."
  },
  "MOVE_MIRROR_COAT": {
   "nome": "Mirror Coat",
@@ -1455,7 +1455,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "Counters the foe's special attack at double the power."
+  "descricao": "Devolve em dobro o dano de um golpe especial."
  },
  "MOVE_MIRROR_MOVE": {
   "nome": "Mirror Move",
@@ -1464,7 +1464,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Counters the foe's attack with the same move."
+  "descricao": "Responde com o mesmo golpe que o adversário usou por último."
  },
  "MOVE_MIST": {
   "nome": "Mist",
@@ -1473,7 +1473,7 @@
   "precisao": 0,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Creates a mist that stops reduction of abilities."
+  "descricao": "Névoa que impede que seus atributos sejam baixados."
  },
  "MOVE_MIST_BALL": {
   "nome": "Mist Ball",
@@ -1482,7 +1482,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "Attacks with a flurry of down. May lower SP. ATK."
+  "descricao": "Ataca com uma nuvem de penas. Pode baixar o Ataque Especial do alvo."
  },
  "MOVE_MOONLIGHT": {
   "nome": "Moonlight",
@@ -1491,7 +1491,7 @@
   "precisao": 0,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Restores HP. The amount varies with the weather."
+  "descricao": "Recupera HP. A quantidade varia com o clima."
  },
  "MOVE_MORNING_SUN": {
   "nome": "Morning Sun",
@@ -1500,7 +1500,7 @@
   "precisao": 0,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Restores HP. The amount varies with the weather."
+  "descricao": "Recupera HP. A quantidade varia com o clima."
  },
  "MOVE_MUDDY_WATER": {
   "nome": "Muddy Water",
@@ -1509,7 +1509,7 @@
   "precisao": 85,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "Attacks with muddy water. May lower accuracy."
+  "descricao": "Ataca com água lamacenta. Pode baixar a precisão do alvo."
  },
  "MOVE_MUD_SHOT": {
   "nome": "Mud Shot",
@@ -1518,7 +1518,7 @@
   "precisao": 95,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Hurls mud at the foe and reduces SPEED."
+  "descricao": "Joga lama no alvo e baixa a Velocidade dele."
  },
  "MOVE_MUD_SLAP": {
   "nome": "Mud-Slap",
@@ -1527,7 +1527,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Hurls mud in the foe's face to reduce its accuracy."
+  "descricao": "Joga lama no rosto do alvo e baixa a precisão dele."
  },
  "MOVE_MUD_SPORT": {
   "nome": "Mud Sport",
@@ -1536,7 +1536,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Covers the user in mud to raise electrical resistance."
+  "descricao": "Enfraquece os ataques do tipo Elétrico enquanto quem usa estiver na batalha."
  },
  "MOVE_NATURE_POWER": {
   "nome": "Nature Power",
@@ -1545,7 +1545,7 @@
   "precisao": 95,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "The type of attack varies depending on the location."
+  "descricao": "O golpe muda conforme o lugar da batalha."
  },
  "MOVE_NEEDLE_ARM": {
   "nome": "Needle Arm",
@@ -1554,7 +1554,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "Attacks with thorny arms. May cause flinching."
+  "descricao": "Ataca com braços cheios de espinhos. Pode fazer o alvo recuar."
  },
  "MOVE_NIGHT_SHADE": {
   "nome": "Night Shade",
@@ -1563,7 +1563,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Inflicts damage identical to the user's level."
+  "descricao": "Miragem que tira de HP o mesmo número do nível de quem usa."
  },
  "MOVE_OCTAZOOKA": {
   "nome": "Octazooka",
@@ -1572,7 +1572,7 @@
   "precisao": 85,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "Fires a lump of ink to damage and cut accuracy."
+  "descricao": "Dispara tinta no rosto do alvo. Pode baixar a precisão dele."
  },
  "MOVE_ODOR_SLEUTH": {
   "nome": "Odor Sleuth",
@@ -1581,7 +1581,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Negates the foe's efforts to heighten evasiveness."
+  "descricao": "Anula os aumentos de evasão do alvo."
  },
  "MOVE_OUTRAGE": {
   "nome": "Outrage",
@@ -1590,7 +1590,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "A rampage of 2 to 3 turns that confuses the user."
+  "descricao": "Ataca sem parar por 2 a 3 turnos e depois fica confuso."
  },
  "MOVE_OVERHEAT": {
   "nome": "Overheat",
@@ -1599,7 +1599,7 @@
   "precisao": 90,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "Allows a full-power attack, but sharply lowers SP. ATK."
+  "descricao": "Ataque com força total, mas baixa muito o Ataque Especial de quem usa."
  },
  "MOVE_PAIN_SPLIT": {
   "nome": "Pain Split",
@@ -1608,7 +1608,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Adds the user and foe's HP, then shares them equally."
+  "descricao": "Soma o HP dos dois e divide em partes iguais."
  },
  "MOVE_PECK": {
   "nome": "Peck",
@@ -1617,7 +1617,7 @@
   "precisao": 100,
   "pp": 35,
   "categoria": "Físico",
-  "descricao": "Attacks the foe with a jabbing beak, etc."
+  "descricao": "Bica o alvo com um bico ou chifre afiado."
  },
  "MOVE_PERISH_SONG": {
   "nome": "Perish Song",
@@ -1626,7 +1626,7 @@
   "precisao": 0,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Any POKéMON hearing this song faints in 3 turns."
+  "descricao": "Quem ouvir a canção desmaia em 3 turnos, a menos que saia da batalha."
  },
  "MOVE_PETAL_DANCE": {
   "nome": "Petal Dance",
@@ -1635,7 +1635,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "A rampage of 2 to 3 turns that confuses the user."
+  "descricao": "Ataca com pétalas por 2 a 3 turnos e depois fica confuso."
  },
  "MOVE_PIN_MISSILE": {
   "nome": "Pin Missile",
@@ -1644,7 +1644,7 @@
   "precisao": 85,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Sharp pins are fired to strike 2 to 5 times."
+  "descricao": "Dispara espinhos que acertam de 2 a 5 vezes."
  },
  "MOVE_POISON_FANG": {
   "nome": "Poison Fang",
@@ -1653,7 +1653,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "A sharp-fanged attack. May badly poison the foe."
+  "descricao": "Morde com presas tóxicas. Pode envenenar gravemente."
  },
  "MOVE_POISON_GAS": {
   "nome": "Poison Gas",
@@ -1662,7 +1662,7 @@
   "precisao": 55,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Envelops the foe in a toxic gas that may poison."
+  "descricao": "Envolve o alvo num gás tóxico que envenena."
  },
  "MOVE_POISON_POWDER": {
   "nome": "Poisonpowder",
@@ -1671,7 +1671,7 @@
   "precisao": 75,
   "pp": 35,
   "categoria": "Status",
-  "descricao": "Scatters a toxic powder that may poison the foe."
+  "descricao": "Espalha um pó tóxico que envenena o alvo."
  },
  "MOVE_POISON_STING": {
   "nome": "Poison Sting",
@@ -1680,7 +1680,7 @@
   "precisao": 100,
   "pp": 35,
   "categoria": "Físico",
-  "descricao": "A toxic attack with barbs, etc., that may poison."
+  "descricao": "Ataca com um ferrão tóxico. Pode envenenar."
  },
  "MOVE_POISON_TAIL": {
   "nome": "Poison Tail",
@@ -1689,7 +1689,7 @@
   "precisao": 100,
   "pp": 25,
   "categoria": "Físico",
-  "descricao": "Has a high critical-hit ratio. May also poison."
+  "descricao": "Tem chance alta de acerto crítico. Também pode envenenar."
  },
  "MOVE_POUND": {
   "nome": "Pound",
@@ -1698,7 +1698,7 @@
   "precisao": 100,
   "pp": 35,
   "categoria": "Físico",
-  "descricao": "Pounds the foe with forelegs or tail."
+  "descricao": "Bate com as patas ou com a cauda."
  },
  "MOVE_POWDER_SNOW": {
   "nome": "Powder Snow",
@@ -1707,7 +1707,7 @@
   "precisao": 100,
   "pp": 25,
   "categoria": "Especial",
-  "descricao": "Blasts the foe with a snowy gust. May cause freezing."
+  "descricao": "Sopra neve no alvo. Pode congelar."
  },
  "MOVE_PRESENT": {
   "nome": "Present",
@@ -1716,7 +1716,7 @@
   "precisao": 90,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "A gift in the form of a bomb. May restore HP."
+  "descricao": "Um presente que é uma bomba. Às vezes, em vez de ferir, recupera HP."
  },
  "MOVE_PROTECT": {
   "nome": "Protect",
@@ -1725,7 +1725,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Evades attack, but may fail if used in succession."
+  "descricao": "Escapa de qualquer ataque no turno. Pode falhar se usado em seguida."
  },
  "MOVE_PSYBEAM": {
   "nome": "Psybeam",
@@ -1734,7 +1734,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "Fires a peculiar ray that may confuse the foe."
+  "descricao": "Dispara um raio estranho. Pode deixar o alvo confuso."
  },
  "MOVE_PSYCHIC": {
   "nome": "Psychic",
@@ -1743,7 +1743,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "A powerful psychic attack that may lower SP. DEF."
+  "descricao": "Ataque psíquico forte. Pode baixar a Defesa Especial do alvo."
  },
  "MOVE_PSYCHO_BOOST": {
   "nome": "Psycho Boost",
@@ -1752,7 +1752,7 @@
   "precisao": 90,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "Allows a full-power attack, but sharply lowers SP. ATK."
+  "descricao": "Ataque com força total, mas baixa muito o Ataque Especial de quem usa."
  },
  "MOVE_PSYCH_UP": {
   "nome": "Psych Up",
@@ -1761,7 +1761,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Copies the foe's effect(s) and gives to the user."
+  "descricao": "Copia as mudanças de atributos do alvo."
  },
  "MOVE_PSYWAVE": {
   "nome": "Psywave",
@@ -1770,7 +1770,7 @@
   "precisao": 80,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "Attacks with a psychic wave of varying intensity."
+  "descricao": "Onda psíquica com dano que varia a cada uso."
  },
  "MOVE_PURSUIT": {
   "nome": "Pursuit",
@@ -1779,7 +1779,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "Inflicts bad damage if used on a foe switching out."
+  "descricao": "Causa bem mais dano se o alvo estiver saindo da batalha."
  },
  "MOVE_QUICK_ATTACK": {
   "nome": "Quick Attack",
@@ -1788,7 +1788,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Físico",
-  "descricao": "An extremely fast attack that always strikes first."
+  "descricao": "Ataque rapidíssimo, que sempre sai primeiro."
  },
  "MOVE_RAGE": {
   "nome": "Rage",
@@ -1797,7 +1797,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Raises the user's ATTACK every time it is hit."
+  "descricao": "O Ataque de quem usa sobe cada vez que leva um golpe."
  },
  "MOVE_RAIN_DANCE": {
   "nome": "Rain Dance",
@@ -1806,7 +1806,7 @@
   "precisao": 0,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Boosts the power of WATER-type moves for 5 turns."
+  "descricao": "Chove por 5 turnos, e os golpes do tipo Água ficam mais fortes."
  },
  "MOVE_RAPID_SPIN": {
   "nome": "Rapid Spin",
@@ -1815,7 +1815,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Físico",
-  "descricao": "Spins the body at high speed to strike the foe."
+  "descricao": "Gira em alta velocidade e se livra de Bind, Wrap, Leech Seed e Spikes."
  },
  "MOVE_RAZOR_LEAF": {
   "nome": "Razor Leaf",
@@ -1824,7 +1824,7 @@
   "precisao": 95,
   "pp": 25,
   "categoria": "Especial",
-  "descricao": "Cuts the enemy with leaves. High critical-hit ratio."
+  "descricao": "Corta com folhas afiadas. Tem chance alta de acerto crítico."
  },
  "MOVE_RAZOR_WIND": {
   "nome": "Razor Wind",
@@ -1833,7 +1833,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "A 2-turn move that strikes the foe on the 2nd turn."
+  "descricao": "Prepara no primeiro turno e corta com lâminas de vento no segundo."
  },
  "MOVE_RECOVER": {
   "nome": "Recover",
@@ -1842,7 +1842,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Recovers up to half the user's maximum HP."
+  "descricao": "Recupera até metade do HP máximo."
  },
  "MOVE_REFLECT": {
   "nome": "Reflect",
@@ -1851,7 +1851,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Creates a wall of light that weakens physical attacks."
+  "descricao": "Parede de luz que reduz o dano dos golpes físicos por 5 turnos."
  },
  "MOVE_REFRESH": {
   "nome": "Refresh",
@@ -1860,7 +1860,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Heals poisoning, paralysis, or a burn."
+  "descricao": "Cura o próprio envenenamento, queimadura ou paralisia."
  },
  "MOVE_REST": {
   "nome": "Rest",
@@ -1869,7 +1869,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "The user sleeps for 2 turns, restoring HP and status."
+  "descricao": "Dorme por 2 turnos, recupera todo o HP e cura qualquer status."
  },
  "MOVE_RETURN": {
   "nome": "Return",
@@ -1878,7 +1878,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "An attack that increases in power with friendship."
+  "descricao": "Fica mais forte quanto mais o Pokémon gosta do treinador."
  },
  "MOVE_REVENGE": {
   "nome": "Revenge",
@@ -1887,7 +1887,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "An attack that gains power if injured by the foe."
+  "descricao": "Fica mais forte se o alvo tiver ferido quem usa no mesmo turno."
  },
  "MOVE_REVERSAL": {
   "nome": "Reversal",
@@ -1896,7 +1896,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Inflicts more damage when the user's HP is down."
+  "descricao": "Fica mais forte quanto menos HP quem usa tiver."
  },
  "MOVE_ROAR": {
   "nome": "Roar",
@@ -1905,7 +1905,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Makes the foe flee to end the battle."
+  "descricao": "Faz o adversário trocar de Pokémon. Contra um selvagem, encerra a batalha."
  },
  "MOVE_ROCK_BLAST": {
   "nome": "Rock Blast",
@@ -1914,7 +1914,7 @@
   "precisao": 80,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Hurls boulders at the foe 2 to 5 times in a row."
+  "descricao": "Joga de 2 a 5 pedras seguidas."
  },
  "MOVE_ROCK_SLIDE": {
   "nome": "Rock Slide",
@@ -1923,7 +1923,7 @@
   "precisao": 90,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Large boulders are hurled. May cause flinching."
+  "descricao": "Joga pedras grandes no alvo. Pode fazê-lo recuar."
  },
  "MOVE_ROCK_SMASH": {
   "nome": "Rock Smash",
@@ -1932,7 +1932,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "A rock-crushing attack that may lower DEFENSE."
+  "descricao": "Pode baixar a Defesa do alvo. Fora da batalha, quebra pedras rachadas."
  },
  "MOVE_ROCK_THROW": {
   "nome": "Rock Throw",
@@ -1941,7 +1941,7 @@
   "precisao": 90,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Throws small rocks to strike the foe."
+  "descricao": "Joga pedras pequenas no alvo."
  },
  "MOVE_ROCK_TOMB": {
   "nome": "Rock Tomb",
@@ -1950,7 +1950,7 @@
   "precisao": 80,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Stops the foe from moving with rocks and cuts SPEED."
+  "descricao": "Joga pedras que atrapalham o alvo e baixam a Velocidade dele."
  },
  "MOVE_ROLE_PLAY": {
   "nome": "Role Play",
@@ -1959,7 +1959,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Mimics the target and copies its special ability."
+  "descricao": "Imita o alvo e copia a habilidade dele."
  },
  "MOVE_ROLLING_KICK": {
   "nome": "Rolling Kick",
@@ -1968,7 +1968,7 @@
   "precisao": 85,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "A fast kick delivered from a rapid spin."
+  "descricao": "Chute rápido com giro. Pode fazer o alvo recuar."
  },
  "MOVE_ROLLOUT": {
   "nome": "Rollout",
@@ -1977,7 +1977,7 @@
   "precisao": 90,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "An attack lasting 5 turns with rising intensity."
+  "descricao": "Rola por 5 turnos e fica mais forte a cada acerto."
  },
  "MOVE_SAFEGUARD": {
   "nome": "Safeguard",
@@ -1986,7 +1986,7 @@
   "precisao": 0,
   "pp": 25,
   "categoria": "Status",
-  "descricao": "A mystical force prevents all status problems."
+  "descricao": "Protege sua equipe de qualquer status por 5 turnos."
  },
  "MOVE_SANDSTORM": {
   "nome": "Sandstorm",
@@ -1995,7 +1995,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Causes a sandstorm that rages for several turns."
+  "descricao": "Tempestade de areia de 5 turnos. Fere todos, menos os tipos Pedra, Terrestre e Aço."
  },
  "MOVE_SAND_ATTACK": {
   "nome": "Sand-Attack",
@@ -2004,7 +2004,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Reduces the foe's accuracy by hurling sand in its face."
+  "descricao": "Joga areia no rosto do alvo e baixa a precisão dele."
  },
  "MOVE_SAND_TOMB": {
   "nome": "Sand Tomb",
@@ -2013,7 +2013,7 @@
   "precisao": 70,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Traps and hurts the foe in quicksand for 2 to 5 turns."
+  "descricao": "Prende o alvo em areia movediça por 2 a 5 turnos."
  },
  "MOVE_SCARY_FACE": {
   "nome": "Scary Face",
@@ -2022,7 +2022,7 @@
   "precisao": 90,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Frightens with a scary face to sharply reduce SPEED."
+  "descricao": "Faz uma cara assustadora e baixa muito a Velocidade do alvo."
  },
  "MOVE_SCRATCH": {
   "nome": "Scratch",
@@ -2031,7 +2031,7 @@
   "precisao": 100,
   "pp": 35,
   "categoria": "Físico",
-  "descricao": "Scratches the foe with sharp claws."
+  "descricao": "Arranha com garras afiadas."
  },
  "MOVE_SCREECH": {
   "nome": "Screech",
@@ -2040,7 +2040,7 @@
   "precisao": 85,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Emits a screech to sharply reduce the foe's DEFENSE."
+  "descricao": "Grito estridente que baixa muito a Defesa do alvo."
  },
  "MOVE_SECRET_POWER": {
   "nome": "Secret Power",
@@ -2049,7 +2049,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "An attack with effects that vary by location."
+  "descricao": "Pode ter um efeito extra, que varia com o lugar da batalha."
  },
  "MOVE_SEISMIC_TOSS": {
   "nome": "Seismic Toss",
@@ -2058,7 +2058,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Inflicts damage identical to the user's level."
+  "descricao": "Arremesso que tira de HP o mesmo número do nível de quem usa."
  },
  "MOVE_SELF_DESTRUCT": {
   "nome": "Selfdestruct",
@@ -2067,7 +2067,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "Inflicts severe damage but makes the user faint."
+  "descricao": "Causa um dano muito alto, mas quem usa desmaia."
  },
  "MOVE_SHADOW_BALL": {
   "nome": "Shadow Ball",
@@ -2076,7 +2076,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Hurls a black blob that may lower the foe's SP. DEF."
+  "descricao": "Joga uma bola de sombras. Pode baixar a Defesa Especial do alvo."
  },
  "MOVE_SHADOW_PUNCH": {
   "nome": "Shadow Punch",
@@ -2085,7 +2085,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "An unavoidable punch that is thrown from shadows."
+  "descricao": "Soco que sai das sombras, impossível de evitar."
  },
  "MOVE_SHEER_COLD": {
   "nome": "Sheer Cold",
@@ -2094,7 +2094,7 @@
   "precisao": 30,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "A chilling attack that causes fainting if it hits."
+  "descricao": "Frio absoluto. Se acertar, o alvo desmaia na hora."
  },
  "MOVE_SHOCK_WAVE": {
   "nome": "Shock Wave",
@@ -2103,7 +2103,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "A fast and unavoidable electric attack."
+  "descricao": "Choque elétrico rápido, impossível de evitar."
  },
  "MOVE_SIGNAL_BEAM": {
   "nome": "Signal Beam",
@@ -2112,7 +2112,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "A strange beam attack that may confuse the foe."
+  "descricao": "Raio de luz estranho. Pode deixar o alvo confuso."
  },
  "MOVE_SILVER_WIND": {
   "nome": "Silver Wind",
@@ -2121,7 +2121,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "A powdery attack that may raise abilities."
+  "descricao": "Ataca com um pó prateado. Pode subir todos os atributos de quem usa."
  },
  "MOVE_SING": {
   "nome": "Sing",
@@ -2130,7 +2130,7 @@
   "precisao": 55,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "A soothing song lulls the foe into a deep slumber."
+  "descricao": "Canção de ninar que faz o alvo dormir."
  },
  "MOVE_SKILL_SWAP": {
   "nome": "Skill Swap",
@@ -2139,7 +2139,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "The user swaps special abilities with the target."
+  "descricao": "Troca de habilidade com o alvo."
  },
  "MOVE_SKULL_BASH": {
   "nome": "Skull Bash",
@@ -2148,7 +2148,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Tucks in the head, then attacks on the next turn."
+  "descricao": "Encolhe a cabeça e sobe a Defesa no primeiro turno. Ataca no segundo."
  },
  "MOVE_SKY_ATTACK": {
   "nome": "Sky Attack",
@@ -2157,7 +2157,7 @@
   "precisao": 90,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "Searches out weak spots, then strikes the next turn."
+  "descricao": "Prepara no primeiro turno e ataca no segundo. Tem chance alta de acerto crítico e pode fazer o alvo recuar."
  },
  "MOVE_SKY_UPPERCUT": {
   "nome": "Sky Uppercut",
@@ -2166,7 +2166,7 @@
   "precisao": 90,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "An uppercut thrown as if leaping into the sky."
+  "descricao": "Gancho dado como num salto para o céu."
  },
  "MOVE_SLACK_OFF": {
   "nome": "Slack Off",
@@ -2175,7 +2175,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Slacks off and restores half the maximum HP."
+  "descricao": "Descansa e recupera metade do HP máximo."
  },
  "MOVE_SLAM": {
   "nome": "Slam",
@@ -2184,7 +2184,7 @@
   "precisao": 75,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Slams the foe with a long tail, vine, etc."
+  "descricao": "Bate com uma cauda comprida, cipós ou algo parecido."
  },
  "MOVE_SLASH": {
   "nome": "Slash",
@@ -2193,7 +2193,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Slashes with claws, etc. Has a high critical-hit ratio."
+  "descricao": "Corta com as garras. Tem chance alta de acerto crítico."
  },
  "MOVE_SLEEP_POWDER": {
   "nome": "Sleep Powder",
@@ -2202,7 +2202,7 @@
   "precisao": 75,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Scatters a powder that may cause the foe to sleep."
+  "descricao": "Espalha um pó que faz o alvo dormir."
  },
  "MOVE_SLEEP_TALK": {
   "nome": "Sleep Talk",
@@ -2211,7 +2211,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Uses an own move randomly while asleep."
+  "descricao": "Dormindo, usa um dos próprios golpes, sorteado."
  },
  "MOVE_SLUDGE": {
   "nome": "Sludge",
@@ -2220,7 +2220,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Sludge is hurled to inflict damage. May also poison."
+  "descricao": "Joga lodo tóxico. Pode envenenar o alvo."
  },
  "MOVE_SLUDGE_BOMB": {
   "nome": "Sludge Bomb",
@@ -2229,7 +2229,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Sludge is hurled to inflict damage. May also poison."
+  "descricao": "Joga lodo imundo. Pode envenenar o alvo."
  },
  "MOVE_SMELLING_SALT": {
   "nome": "Smellingsalt",
@@ -2238,7 +2238,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Powerful against paralyzed foes, but also heals them."
+  "descricao": "Causa o dobro de dano em alvo paralisado, mas cura a paralisia dele."
  },
  "MOVE_SMOG": {
   "nome": "Smog",
@@ -2247,7 +2247,7 @@
   "precisao": 70,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "An exhaust-gas attack that may also poison."
+  "descricao": "Ataca com gases poluídos. Pode envenenar o alvo."
  },
  "MOVE_SMOKESCREEN": {
   "nome": "Smokescreen",
@@ -2256,7 +2256,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Lowers the foe's accuracy using smoke, ink, etc."
+  "descricao": "Fumaça ou tinta que baixa a precisão do alvo."
  },
  "MOVE_SNATCH": {
   "nome": "Snatch",
@@ -2265,7 +2265,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Steals the effects of the move the foe uses next."
+  "descricao": "Rouba o efeito do golpe de cura ou de melhoria que o alvo tentar usar."
  },
  "MOVE_SNORE": {
   "nome": "Snore",
@@ -2274,7 +2274,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "A loud attack that can be used only while asleep."
+  "descricao": "Só pode ser usado dormindo. O barulho pode fazer o alvo recuar."
  },
  "MOVE_SOLAR_BEAM": {
   "nome": "Solarbeam",
@@ -2283,7 +2283,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "Absorbs light in one turn, then attacks next turn."
+  "descricao": "Absorve luz no primeiro turno e ataca no segundo."
  },
  "MOVE_SONIC_BOOM": {
   "nome": "Sonicboom",
@@ -2292,7 +2292,7 @@
   "precisao": 90,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Launches shock waves that always inflict 20 HP damage."
+  "descricao": "Onda de choque que sempre tira 20 de HP."
  },
  "MOVE_SPARK": {
   "nome": "Spark",
@@ -2301,7 +2301,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "An electrified tackle that may paralyze the foe."
+  "descricao": "Investida elétrica. Pode paralisar o alvo."
  },
  "MOVE_SPIKES": {
   "nome": "Spikes",
@@ -2310,7 +2310,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Sets spikes that hurt a  foe switching out."
+  "descricao": "Espalha espinhos que ferem os Pokémon adversários quando entram na batalha."
  },
  "MOVE_SPIKE_CANNON": {
   "nome": "Spike Cannon",
@@ -2319,7 +2319,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Launches sharp spikes that strike 2 to 5 times."
+  "descricao": "Dispara espinhos afiados que acertam de 2 a 5 vezes."
  },
  "MOVE_SPITE": {
   "nome": "Spite",
@@ -2328,7 +2328,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Spitefully cuts the PP of the foe's last move."
+  "descricao": "Tira PP do último golpe que o alvo usou, de 2 a 5 pontos."
  },
  "MOVE_SPIT_UP": {
   "nome": "Spit Up",
@@ -2337,7 +2337,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Releases stockpiled power (the more the better)."
+  "descricao": "Solta de uma vez a força guardada com Stockpile. Quanto mais, melhor."
  },
  "MOVE_SPLASH": {
   "nome": "Splash",
@@ -2346,7 +2346,7 @@
   "precisao": 0,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "It's just a splash... Has no effect whatsoever."
+  "descricao": "Só se debate na água. Não tem efeito nenhum."
  },
  "MOVE_SPORE": {
   "nome": "Spore",
@@ -2355,7 +2355,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Scatters a cloud of spores that always induce sleep."
+  "descricao": "Espalha esporos que fazem o alvo dormir."
  },
  "MOVE_STEEL_WING": {
   "nome": "Steel Wing",
@@ -2364,7 +2364,7 @@
   "precisao": 90,
   "pp": 25,
   "categoria": "Físico",
-  "descricao": "Strikes the foe with hard wings spread wide."
+  "descricao": "Bate com asas de aço. Pode subir a Defesa de quem usa."
  },
  "MOVE_STOCKPILE": {
   "nome": "Stockpile",
@@ -2373,7 +2373,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Charges up power for up to 3 turns."
+  "descricao": "Guarda força para usar depois. Dá para usar até 3 vezes."
  },
  "MOVE_STOMP": {
   "nome": "Stomp",
@@ -2382,7 +2382,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Stomps the enemy with a big foot. May cause flinching."
+  "descricao": "Pisa com um pé enorme. Pode fazer o alvo recuar."
  },
  "MOVE_STRENGTH": {
   "nome": "Strength",
@@ -2391,7 +2391,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Físico",
-  "descricao": "Builds enormous power, then slams the foe."
+  "descricao": "Junta muita força e bate no alvo. Fora da batalha, empurra pedras grandes."
  },
  "MOVE_STRING_SHOT": {
   "nome": "String Shot",
@@ -2400,7 +2400,7 @@
   "precisao": 95,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Binds the foe with string to reduce its SPEED."
+  "descricao": "Prende o alvo com fios e baixa a Velocidade dele."
  },
  "MOVE_STUN_SPORE": {
   "nome": "Stun Spore",
@@ -2409,7 +2409,7 @@
   "precisao": 75,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Scatters a powder that may paralyze the foe."
+  "descricao": "Espalha um pó que paralisa o alvo."
  },
  "MOVE_SUBMISSION": {
   "nome": "Submission",
@@ -2418,7 +2418,7 @@
   "precisao": 80,
   "pp": 25,
   "categoria": "Físico",
-  "descricao": "A reckless body slam that also hurts the user."
+  "descricao": "Arremesso de corpo inteiro que também machuca quem usa."
  },
  "MOVE_SUBSTITUTE": {
   "nome": "Substitute",
@@ -2427,7 +2427,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Creates a decoy using 1/4 of the user's maximum HP."
+  "descricao": "Gasta 1/4 do HP máximo para criar um boneco que recebe os ataques."
  },
  "MOVE_SUNNY_DAY": {
   "nome": "Sunny Day",
@@ -2436,7 +2436,7 @@
   "precisao": 0,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Boosts the power of FIRE-type moves for 5 turns."
+  "descricao": "Sol forte por 5 turnos, e os golpes do tipo Fogo ficam mais fortes."
  },
  "MOVE_SUPERPOWER": {
   "nome": "Superpower",
@@ -2445,7 +2445,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "Boosts strength sharply, but lowers abilities."
+  "descricao": "Ataque muito forte, mas baixa o Ataque e a Defesa de quem usa."
  },
  "MOVE_SUPERSONIC": {
   "nome": "Supersonic",
@@ -2454,7 +2454,7 @@
   "precisao": 55,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Emits bizarre sound waves that may confuse the foe."
+  "descricao": "Ondas sonoras estranhas que deixam o alvo confuso."
  },
  "MOVE_SURF": {
   "nome": "Surf",
@@ -2463,7 +2463,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "Creates a huge wave, then crashes it down on the foe."
+  "descricao": "Cria uma onda enorme e a derruba no alvo. Fora da batalha, atravessa a água."
  },
  "MOVE_SWAGGER": {
   "nome": "Swagger",
@@ -2472,7 +2472,7 @@
   "precisao": 90,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Confuses the foe, but also sharply raises ATTACK."
+  "descricao": "Deixa o alvo confuso, mas sobe muito o Ataque dele."
  },
  "MOVE_SWALLOW": {
   "nome": "Swallow",
@@ -2481,7 +2481,7 @@
   "precisao": 0,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Absorbs stockpiled power and restores HP."
+  "descricao": "Absorve a força guardada com Stockpile e recupera HP."
  },
  "MOVE_SWEET_KISS": {
   "nome": "Sweet Kiss",
@@ -2490,7 +2490,7 @@
   "precisao": 75,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Demands a kiss with a cute look. May cause confusion."
+  "descricao": "Um beijo fofo que deixa o alvo confuso."
  },
  "MOVE_SWEET_SCENT": {
   "nome": "Sweet Scent",
@@ -2499,7 +2499,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Allures the foe to reduce evasiveness."
+  "descricao": "Cheiro doce que baixa a evasão do alvo. Fora da batalha, atrai Pokémon selvagens."
  },
  "MOVE_SWIFT": {
   "nome": "Swift",
@@ -2508,7 +2508,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Sprays star-shaped rays that never miss."
+  "descricao": "Raios em forma de estrela que nunca erram."
  },
  "MOVE_SWORDS_DANCE": {
   "nome": "Swords Dance",
@@ -2517,7 +2517,7 @@
   "precisao": 0,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "A fighting dance that sharply raises ATTACK."
+  "descricao": "Dança de luta que sobe muito o Ataque."
  },
  "MOVE_SYNTHESIS": {
   "nome": "Synthesis",
@@ -2526,7 +2526,7 @@
   "precisao": 0,
   "pp": 5,
   "categoria": "Status",
-  "descricao": "Restores HP. The amount varies with the weather."
+  "descricao": "Recupera HP. A quantidade varia com o clima."
  },
  "MOVE_TACKLE": {
   "nome": "Tackle",
@@ -2535,7 +2535,7 @@
   "precisao": 95,
   "pp": 35,
   "categoria": "Físico",
-  "descricao": "Charges the foe with a full-body tackle."
+  "descricao": "Investida com o corpo todo."
  },
  "MOVE_TAIL_GLOW": {
   "nome": "Tail Glow",
@@ -2544,7 +2544,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Flashes a light that sharply raises SP. ATK."
+  "descricao": "Pisca uma luz e sobe muito o Ataque Especial."
  },
  "MOVE_TAIL_WHIP": {
   "nome": "Tail Whip",
@@ -2553,7 +2553,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Wags the tail to lower the foe's DEFENSE."
+  "descricao": "Balança a cauda e baixa a Defesa do alvo."
  },
  "MOVE_TAKE_DOWN": {
   "nome": "Take Down",
@@ -2562,7 +2562,7 @@
   "precisao": 85,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "A reckless charge attack that also hurts the user."
+  "descricao": "Investida sem cuidado, que também machuca quem usa."
  },
  "MOVE_TAUNT": {
   "nome": "Taunt",
@@ -2571,7 +2571,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Taunts the foe into only using attack moves."
+  "descricao": "Provoca o alvo, que só consegue usar golpes de ataque."
  },
  "MOVE_TEETER_DANCE": {
   "nome": "Teeter Dance",
@@ -2580,7 +2580,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Confuses all POKéMON on the scene."
+  "descricao": "Deixa confusos todos os outros Pokémon em batalha."
  },
  "MOVE_TELEPORT": {
   "nome": "Teleport",
@@ -2589,7 +2589,7 @@
   "precisao": 0,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "A psychic move for fleeing from battle instantly."
+  "descricao": "Foge da batalha contra um Pokémon selvagem. Fora dela, volta ao último Centro Pokémon."
  },
  "MOVE_THIEF": {
   "nome": "Thief",
@@ -2598,7 +2598,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "While attacking, it may steal the foe's held item."
+  "descricao": "Pode roubar o item do alvo, se quem usa não estiver segurando nenhum."
  },
  "MOVE_THRASH": {
   "nome": "Thrash",
@@ -2607,7 +2607,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "A rampage of 2 to 3 turns that confuses the user."
+  "descricao": "Ataca sem parar por 2 a 3 turnos e depois fica confuso."
  },
  "MOVE_THUNDER": {
   "nome": "Thunder",
@@ -2616,7 +2616,7 @@
   "precisao": 70,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "A lightning attack that may cause paralysis."
+  "descricao": "Raio violento. Pode paralisar o alvo."
  },
  "MOVE_THUNDERBOLT": {
   "nome": "Thunderbolt",
@@ -2625,7 +2625,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "A strong electrical attack that may paralyze the foe."
+  "descricao": "Descarga elétrica forte. Pode paralisar o alvo."
  },
  "MOVE_THUNDER_PUNCH": {
   "nome": "Thunderpunch",
@@ -2634,7 +2634,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "An electrified punch that may paralyze the foe."
+  "descricao": "Soco elétrico. Pode paralisar o alvo."
  },
  "MOVE_THUNDER_SHOCK": {
   "nome": "Thundershock",
@@ -2643,7 +2643,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Especial",
-  "descricao": "An electrical attack that may paralyze the foe."
+  "descricao": "Choque elétrico. Pode paralisar o alvo."
  },
  "MOVE_THUNDER_WAVE": {
   "nome": "Thunder Wave",
@@ -2652,7 +2652,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "A weak jolt of electricity that paralyzes the foe."
+  "descricao": "Choque fraco que paralisa o alvo."
  },
  "MOVE_TICKLE": {
   "nome": "Tickle",
@@ -2661,7 +2661,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Makes the foe laugh to lower ATTACK and DEFENSE."
+  "descricao": "Faz cócegas no alvo e baixa o Ataque e a Defesa dele."
  },
  "MOVE_TORMENT": {
   "nome": "Torment",
@@ -2670,7 +2670,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Torments the foe and stops successive use of a move."
+  "descricao": "Irrita o alvo, que não consegue usar o mesmo golpe duas vezes seguidas."
  },
  "MOVE_TOXIC": {
   "nome": "Toxic",
@@ -2679,7 +2679,7 @@
   "precisao": 85,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Poisons the foe with an intensifying toxin."
+  "descricao": "Envenena o alvo, e o dano aumenta a cada turno."
  },
  "MOVE_TRICK": {
   "nome": "Trick",
@@ -2688,7 +2688,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Tricks the foe into trading held items."
+  "descricao": "Engana o alvo para trocar os itens que os dois seguram."
  },
  "MOVE_TRI_ATTACK": {
   "nome": "Tri Attack",
@@ -2697,7 +2697,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Fires three types of beams at the same time."
+  "descricao": "Dispara três raios de uma vez. Pode paralisar, queimar ou congelar."
  },
  "MOVE_TWISTER": {
   "nome": "Twister",
@@ -2706,7 +2706,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "Whips up a vicious twister to tear at the foe."
+  "descricao": "Levanta um tornado. Pode fazer o alvo recuar."
  },
  "MOVE_UPROAR": {
   "nome": "Uproar",
@@ -2715,7 +2715,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Causes an uproar for 2 to 5 turns and prevents sleep."
+  "descricao": "Faz um tumulto por 2 a 5 turnos, e ninguém consegue dormir."
  },
  "MOVE_VICE_GRIP": {
   "nome": "Vicegrip",
@@ -2724,7 +2724,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Físico",
-  "descricao": "Grips the foe with large and powerful pincers."
+  "descricao": "Agarra e aperta com pinças grandes e fortes."
  },
  "MOVE_VITAL_THROW": {
   "nome": "Vital Throw",
@@ -2733,7 +2733,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "Makes the user's move last, but it never misses."
+  "descricao": "Quem usa ataca por último, mas nunca erra."
  },
  "MOVE_WATERFALL": {
   "nome": "Waterfall",
@@ -2742,7 +2742,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "Charges the foe with speed to climb waterfalls."
+  "descricao": "Investida com muita força na água. Fora da batalha, sobe cachoeiras."
  },
  "MOVE_WATER_GUN": {
   "nome": "Water Gun",
@@ -2751,7 +2751,7 @@
   "precisao": 100,
   "pp": 25,
   "categoria": "Especial",
-  "descricao": "Squirts water to attack the foe."
+  "descricao": "Esguicha água no alvo."
  },
  "MOVE_WATER_PULSE": {
   "nome": "Water Pulse",
@@ -2760,7 +2760,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "Attacks with ultrasonic waves. May confuse the foe"
+  "descricao": "Ataca com um pulso de água. Pode deixar o alvo confuso."
  },
  "MOVE_WATER_SPORT": {
   "nome": "Water Sport",
@@ -2769,7 +2769,7 @@
   "precisao": 100,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "The user becomes soaked to raise resistance to fire."
+  "descricao": "Enfraquece os ataques do tipo Fogo enquanto quem usa estiver na batalha."
  },
  "MOVE_WATER_SPOUT": {
   "nome": "Water Spout",
@@ -2778,7 +2778,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "Inflicts more damage if the user's HP is high."
+  "descricao": "Quanto mais HP quem usa tiver, maior o dano."
  },
  "MOVE_WEATHER_BALL": {
   "nome": "Weather Ball",
@@ -2787,7 +2787,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Físico",
-  "descricao": "The move's type and power change with the weather."
+  "descricao": "O tipo e a força mudam com o clima."
  },
  "MOVE_WHIRLPOOL": {
   "nome": "Whirlpool",
@@ -2796,7 +2796,7 @@
   "precisao": 70,
   "pp": 15,
   "categoria": "Especial",
-  "descricao": "Traps and hurts the foe in a whirlpool for 2 to 5 turns."
+  "descricao": "Prende o alvo num redemoinho por 2 a 5 turnos."
  },
  "MOVE_WHIRLWIND": {
   "nome": "Whirlwind",
@@ -2805,7 +2805,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Blows away the foe with wind and ends the battle."
+  "descricao": "Sopra o adversário para longe e o faz trocar de Pokémon. Contra um selvagem, encerra a batalha."
  },
  "MOVE_WILL_O_WISP": {
   "nome": "Will-O-Wisp",
@@ -2814,7 +2814,7 @@
   "precisao": 75,
   "pp": 15,
   "categoria": "Status",
-  "descricao": "Inflicts a burn on the foe with intense fire."
+  "descricao": "Chama azulada e sinistra que queima o alvo."
  },
  "MOVE_WING_ATTACK": {
   "nome": "Wing Attack",
@@ -2823,7 +2823,7 @@
   "precisao": 100,
   "pp": 35,
   "categoria": "Físico",
-  "descricao": "Strikes the foe with wings spread wide."
+  "descricao": "Bate no alvo com as asas bem abertas."
  },
  "MOVE_WISH": {
   "nome": "Wish",
@@ -2832,7 +2832,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "A wish that restores HP. It takes time to work."
+  "descricao": "Um desejo que recupera metade do HP máximo no turno seguinte."
  },
  "MOVE_WRAP": {
   "nome": "Wrap",
@@ -2841,7 +2841,7 @@
   "precisao": 85,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Wraps and squeezes the foe 2 to 5 times with vines, etc."
+  "descricao": "Enrola e aperta o alvo por 2 a 5 turnos."
  },
  "MOVE_YAWN": {
   "nome": "Yawn",
@@ -2850,7 +2850,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Status",
-  "descricao": "Lulls the foe into yawning, then sleeping next turn."
+  "descricao": "Um bocejo enorme faz o alvo dormir no turno seguinte."
  },
  "MOVE_ZAP_CANNON": {
   "nome": "Zap Cannon",
@@ -2859,6 +2859,6 @@
   "precisao": 50,
   "pp": 5,
   "categoria": "Especial",
-  "descricao": "Powerful and sure to cause paralysis, but inaccurate."
+  "descricao": "Tiro elétrico. Erra bastante, mas sempre paralisa quando acerta."
  }
 }

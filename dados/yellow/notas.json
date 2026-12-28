@@ -1,11 +1,11 @@
 {
  "marcadores": {
-  "NPC_OAKS_LAB_POKE_BALL": "Professor Oak dá 5 Poké Balls junto com a Pokédex, depois que você entrega a Oak's Parcel, que vem do Poké Mart de Viridian City.",
+  "NPC_OAKS_LAB_POKE_BALL": "Professor Oak dá 5 Poké Balls junto com a Pokédex, depois que você entrega a Oak's Parcel, que vem da loja de Viridian City.",
   "NPC_BLUES_HOUSE_TOWN_MAP": "Daisy, irmã do seu rival, entrega depois que você recebe a Pokédex.",
   "NPC_VIRIDIAN_MART_OAKS_PARCEL": "O vendedor entrega na sua primeira visita. Leve ao Professor Oak, em Pallet Town.",
-  "NPC_ROUTE_1_POTION": "O funcionário do Poké Mart entrega de graça.",
+  "NPC_ROUTE_1_POTION": "O funcionário da loja entrega de graça.",
   "NPC_VIRIDIAN_CITY_TM_DREAM_EATER": "O homem entrega de graça.",
-  "NPC_CERULEAN_CITY_TM_DIG": "Vença o Rocket atrás da casa assaltada. Ele entrega a TM.",
+  "NPC_CERULEAN_CITY_TM_DIG": "Vença o membro da Equipe Rocket atrás da casa assaltada. Ele entrega a TM.",
   "NPC_CELADON_CITY_TM_SOFTBOILED": "O homem do outro lado do lago entrega de graça.",
   "NPC_ROUTE_24_NUGGET": "Vença os cinco treinadores da ponte. O homem no fim entrega o Nugget e depois luta com você.",
   "NPC_BILLS_HOUSE_S_S_TICKET": "Fale com o Bill, que virou Pokémon, e use o computador para ajudá-lo a voltar ao normal.",
@@ -24,7 +24,7 @@
   "NPC_CELADON_MART_ROOF_TM_ROCK_SLIDE": "Dê uma Soda Pop à menina com sede. As bebidas saem da máquina ao lado.",
   "NPC_CELADON_MART_ROOF_TM_TRI_ATTACK": "Dê uma Lemonade à menina com sede. As bebidas saem da máquina ao lado.",
   "NPC_CELADON_MANSION_ROOF_HOUSE_EEVEE": "Entre pelos fundos do prédio e suba até o topo. O Eevee está na Poké Ball da mesa. É um só.",
-  "NPC_CELADON_DINER_COIN_CASE": "O homem que perdeu tudo no Game Corner entrega de graça.",
+  "NPC_CELADON_DINER_COIN_CASE": "O homem que perdeu tudo no salão de jogos entrega de graça.",
   "NPC_MR_FUJIS_HOUSE_POKE_FLUTE": "Salve Mr. Fuji no topo da Pokémon Tower. Para subir até lá, você precisa do Silph Scope, do Rocket Hideout.",
   "NPC_ROUTE_12_SNORLAX": "Use a Poké Flute para acordá-lo. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
   "NPC_ROUTE_16_SNORLAX": "Use a Poké Flute para acordá-lo. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
@@ -32,11 +32,11 @@
   "NPC_FUCHSIA_GOOD_ROD_HOUSE_GOOD_ROD": "O pescador entrega de graça.",
   "NPC_ROUTE_12_SUPER_ROD_HOUSE_SUPER_ROD": "O pescador entrega de graça.",
   "NPC_ROUTE_16_FLY_HOUSE_HM_FLY": "A moça entrega de graça. A casa fica atrás de uma árvore que pede Cut.",
-  "NPC_WARDENS_HOUSE_HM_STRENGTH": "Devolva ao Warden os Gold Teeth, que ficam na parte oeste da Safari Zone.",
+  "NPC_WARDENS_HOUSE_HM_STRENGTH": "Devolva ao diretor da Safari Zone os Gold Teeth, que ficam na parte oeste da Safari Zone.",
   "NPC_SAFARI_ZONE_SECRET_HOUSE_HM_SURF": "Chegue à casa no fundo da Safari Zone antes de acabarem os passos.",
-  "NPC_FIGHTING_DOJO_HITMONLEE": "Vença o Karate Master e escolha um dos dois. O outro fica no dojo.",
-  "NPC_FIGHTING_DOJO_HITMONCHAN": "Vença o Karate Master e escolha um dos dois. O outro fica no dojo.",
-  "NPC_COPYCATS_HOUSE_2F_TM_MIMIC": "A menina troca por uma Poké Doll, à venda no 4F da loja de Celadon City.",
+  "NPC_FIGHTING_DOJO_HITMONLEE": "Vença o Mestre de Caratê e escolha um dos dois. O outro fica no dojo.",
+  "NPC_FIGHTING_DOJO_HITMONCHAN": "Vença o Mestre de Caratê e escolha um dos dois. O outro fica no dojo.",
+  "NPC_COPYCATS_HOUSE_2F_TM_MIMIC": "A menina troca por uma Poké Doll, à venda no 4º andar da loja de Celadon City.",
   "NPC_MR_PSYCHICS_HOUSE_TM_PSYCHIC_M": "O homem entrega de graça.",
   "NPC_CINNABAR_LAB_METRONOME_ROOM_TM_METRONOME": "O cientista entrega de graça.",
   "NPC_ROUTE_12_GATE_2F_TM_SWIFT": "A menina entrega de graça.",
@@ -132,7 +132,7 @@
     },
     {
      "tipo": "especial",
-     "texto": "Só depois da Thunder Badge."
+     "texto": "Só depois da Insígnia Thunder."
     }
    ]
   },
@@ -264,7 +264,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Só como prêmio do Game Corner de Celadon City, por 9999 fichas."
+     "texto": "Só como prêmio do salão de jogos de Celadon City, por 9999 fichas."
     },
     {
      "tipo": "info",
@@ -316,7 +316,7 @@
     },
     {
      "tipo": "especial",
-     "texto": "A Cerulean Cave só abre depois que você vence a Elite Four. Precisa de Surf."
+     "texto": "A Cerulean Cave só abre depois que você vence a Elite dos Quatro. Precisa de Surf."
     }
    ]
   },
@@ -332,7 +332,7 @@
    "avisos": [
     {
      "tipo": "info",
-     "texto": "O do Pokémon Center da Route 4 custa 500 e serve só para quem quer um Gyarados cedo. Com a Old Rod ele é o único que aparece."
+     "texto": "O do Centro Pokémon da Route 4 custa 500 e serve só para quem quer um Gyarados cedo. Com a Old Rod ele é o único que aparece."
     }
    ]
   },
@@ -429,9 +429,9 @@
    "vazia": "Não existe nenhum. O jogo é da primeira geração, então só tem os 151 de Kanto, e todos já estão na Pokédex de cima."
   },
   "posgame": {
-   "titulo": "Pós-game",
+   "titulo": "Pós-jogo",
    "texto": "",
-   "vazia": "Não existe nenhum. O jogo é da primeira geração, então só tem os 151 de Kanto, e todos já estão na Pokédex de cima. O Mewtwo, que só aparece depois da Elite Four, está lá com a etiqueta de pós-game."
+   "vazia": "Não existe nenhum. O jogo é da primeira geração, então só tem os 151 de Kanto, e todos já estão na Pokédex de cima. O Mewtwo, que só aparece depois da Elite dos Quatro, está lá com a etiqueta de pós-jogo."
   }
  },
  "areas": [
@@ -441,7 +441,7 @@
   ],
   [
    "^MAP_CERULEAN_CAVE",
-   "Só no pós-game: o guarda sai depois que você vence a Elite Four."
+   "Só no pós-jogo: o guarda sai depois que você vence a Elite dos Quatro."
   ],
   [
    "^MAP_POKEMON_TOWER_[3-7]F",
@@ -453,11 +453,11 @@
   ],
   [
    "^MAP_ROCKET_HIDEOUT",
-   "A entrada fica atrás do pôster do Game Corner de Celadon City. O elevador pede a Lift Key."
+   "A entrada fica atrás do pôster do salão de jogos de Celadon City. O elevador pede a Lift Key."
   ],
   [
    "^MAP_SILPH_CO",
-   "As portas pedem a Card Key, que fica no 5F. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
+   "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
   ],
   [
    "^MAP_SAFARI_ZONE",
@@ -473,7 +473,7 @@
   ],
   [
    "^MAP_CINNABAR_GYM",
-   "A porta pede a Secret Key, do B1F da Pokémon Mansion. Acerte as perguntas ou vença os treinadores para abrir o caminho."
+   "A porta pede a Secret Key, do subsolo 1 da Pokémon Mansion. Acerte as perguntas ou vença os treinadores para abrir o caminho."
   ]
  ],
  "requisitos": {
@@ -484,11 +484,11 @@
   "Surf": "HM03, com a 5ª insígnia",
   "Poké Flute": "com Mr. Fuji, em Lavender Town",
   "Bebida": "dê uma bebida da loja de Celadon City ao guarda de Saffron City",
-  "Card Key": "no 5F da Silph Co.",
-  "Lift Key": "no B4F do Rocket Hideout",
+  "Card Key": "no 5º andar da Silph Co.",
+  "Lift Key": "no subsolo 4 do Rocket Hideout",
   "Silph Scope": "com Giovanni, no Rocket Hideout",
-  "Secret Key": "no B1F da Pokémon Mansion",
-  "Bicycle": "na Bike Shop de Cerulean City, com o Bike Voucher",
+  "Secret Key": "no subsolo 1 da Pokémon Mansion",
+  "Bicycle": "na loja de bicicletas de Cerulean City, com o Bike Voucher",
   "S.S. Ticket": "com Bill, na Route 25",
   "Interruptores": "aperte os das estátuas da Pokémon Mansion"
  }

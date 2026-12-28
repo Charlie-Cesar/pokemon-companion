@@ -5,7 +5,7 @@ import { nota, salvarNota } from "./estado.js";
 import { botoesMarca, soOvo, tagFase, tagVersoes, visiveis } from "./pokedex.js";
 import { FASES, h, juntar, niveis, numero, pct, tipoTag, corTipos } from "./util.js";
 
-const STATS = [["HP", "HP"], ["Attack", "Attack"], ["Defense", "Defense"], ["SpAttack", "Sp. Atk"], ["SpDefense", "Sp. Def"], ["Special", "Special"], ["Speed", "Speed"]];
+const STATS = [["HP", "HP"], ["Attack", "Ataque"], ["Defense", "Defesa"], ["SpAttack", "Ataque Esp."], ["SpDefense", "Defesa Esp."], ["Special", "Especial"], ["Speed", "Velocidade"]];
 const quadro = (titulo, ...c) => h("section", { class: "quadro" }, h("h2", {}, titulo), ...c);
 const icone = (jogo, item) => h("img", { class: "icone-item", src: `${jogo.img}itens/${jogo.itens[item].img}.png`, alt: "", width: 24, height: 24 });
 
@@ -73,7 +73,7 @@ function comoObter(jogo, p) {
   }
   if (soOvo(p) && !n.passos) {
     const pais = p.familia.slice(1).map((id) => jogo.arvore[id].nome).join(" ou ");
-    passos.push(h("li", {}, h("b", {}, "Ovo. "), `Deixe no Day Care de ${jogo.dayCare} um casal compatível com uma fêmea de ${pais}, ou ${pais} com um Ditto. Pegue o ovo com o homem do Day Care e ande até chocar.`));
+    passos.push(h("li", {}, h("b", {}, "Ovo. "), `Deixe na creche de ${jogo.dayCare} um casal compatível com uma fêmea de ${pais}, ou ${pais} com um Ditto. Pegue o ovo com o homem da creche e ande até chocar.`));
   }
   for (const t of n.passos ?? []) passos.push(h("li", {}, t));
   for (const i of n.itens ?? []) passos.push(ondeItem(jogo, i));
@@ -108,7 +108,7 @@ function defesas(p) {
   const levitar = p.habilidades.some((x) => x.nome === "Levitate");
   return quadro("Fraquezas e resistências",
     h("dl", { class: "defesas" }, linhas.map(([n, l]) => [h("dt", {}, n), h("dd", {}, l.map(tipoTag))])),
-    levitar ? h("p", {}, "Com Levitate, também é imune a Ground.") : null);
+    levitar ? h("p", {}, "Com Levitate, também é imune ao tipo Terrestre.") : null);
 }
 
 function golpes(jogo, p) {
@@ -120,7 +120,7 @@ function golpes(jogo, p) {
   };
   const abas = [
     ["Por nível", "Nível", g.nivel.map(([n, m]) => linha(n, m))], ["TM e HM", "Máquina", g.maquina.map(([n, m]) => linha(n, m))],
-    ...(jogo.geracao > 1 ? [["Egg moves", null, g.ovo.map((m) => linha(null, m))], ["Tutor", null, g.tutor.map((m) => linha(null, m))]] : [])];
+    ...(jogo.geracao > 1 ? [["Golpes de ovo", null, g.ovo.map((m) => linha(null, m))], ["Tutor", null, g.tutor.map((m) => linha(null, m))]] : [])];
   const area = h("div", { class: "rolavel" });
   const botoes = h("div", { class: "chips", role: "group", "aria-label": "Tipo de golpe" });
   const abrir = (i) => {
@@ -145,7 +145,7 @@ export function telaPokemon(corpo, jogo, p) {
   const versoes = jogo.versoes.filter((v) => v !== jogo.versao && !p.versoes.includes(v));
   if (p.fase === "fora" && p.versoes.length) avisos.unshift({ tipo: "atencao", texto: `Não dá para ter ${p.nome} só com o ${jogo.versao}. Traga por troca de ${p.versoes.join(" ou ")}.` });
   else if (p.fase === "troca") avisos.unshift({ tipo: "atencao", texto: "Só evolui por troca. Você precisa mandar para outro jogo e receber de volta." });
-  else if (p.fase === "posgame") avisos.unshift({ tipo: "info", texto: "Só dá para ter depois da Elite Four." });
+  else if (p.fase === "posgame") avisos.unshift({ tipo: "info", texto: "Só dá para ter depois da Elite dos Quatro." });
   if (p.fase !== "fora" && versoes.length) avisos.push({ tipo: "info", texto: `${versoes.join(" e ")} não ${versoes.length > 1 ? "têm" : "tem"} ${p.nome}. Quem joga ${versoes.join(" ou ")} só consegue por troca.` });
   const texto = h("textarea", { rows: 5, "aria-label": "Anotações", placeholder: "Escreva o que quiser. Salva sozinho.", maxLength: 20000 });
   texto.value = nota(jogo.id, p.id);
@@ -162,7 +162,7 @@ export function telaPokemon(corpo, jogo, p) {
   corpo.append(...[
     h("nav", { class: "vizinhos" }, viz(-1, (n) => `← ${n}`), h("a", { href: `#/${jogo.id}/pokedex` }, "Pokédex"), viz(1, (n) => `${n} →`)),
     h("section", { class: "quadro ficha", style: corTipos(p.tipos) },
-      h("div", { class: "sprites" }, sprite("normal", "Normal"), jogo.geracao > 1 ? sprite("shiny", "Shiny") : null),
+      h("div", { class: "sprites" }, sprite("normal", "Normal"), jogo.geracao > 1 ? sprite("shiny", "Brilhante (shiny)") : null),
       h("div", { class: "dados" },
         h("p", { class: "numeros" }, `${p.regional ? `${jogo.regiao} ${numero(p.regional)}, ` : ""}Nacional ${numero(p.nacional)}`), h("h1", {}, p.nome),
         h("div", { class: "tipos" }, p.tipos.map(tipoTag), tagVersoes(jogo, p), tagFase(p)), botoesMarca(jogo, p),

@@ -21,7 +21,7 @@
    "fixos": [
     {
      "mapa": "MAP_ELMS_LAB",
-     "local": "New Bark Town (Elm's Lab)",
+     "local": "New Bark Town (Laboratório do Professor Elm)",
      "marcador": "NPC_ELMS_LAB_CHIKORITA",
      "forma": "Inicial",
      "nivel": 5,
@@ -768,7 +768,7 @@
    "fixos": [
     {
      "mapa": "MAP_ELMS_LAB",
-     "local": "New Bark Town (Elm's Lab)",
+     "local": "New Bark Town (Laboratório do Professor Elm)",
      "marcador": "NPC_ELMS_LAB_CYNDAQUIL",
      "forma": "Inicial",
      "nivel": 5,
@@ -1525,7 +1525,7 @@
    "fixos": [
     {
      "mapa": "MAP_ELMS_LAB",
-     "local": "New Bark Town (Elm's Lab)",
+     "local": "New Bark Town (Laboratório do Professor Elm)",
      "marcador": "NPC_ELMS_LAB_TOTODILE",
      "forma": "Inicial",
      "nivel": 5,
@@ -3360,7 +3360,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Grama",
      "min": 15,
@@ -3382,7 +3382,7 @@
    "fixos": [
     {
      "mapa": "MAP_ROUTE_35_GOLDENROD_GATE",
-     "local": "Route 35 (Goldenrod Gate)",
+     "local": "Route 35 (Portão de Goldenrod)",
      "marcador": "NPC_ROUTE_35_GOLDENROD_GATE_SPEAROW",
      "forma": "Presente",
      "nivel": 10,
@@ -3651,7 +3651,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Grama",
      "min": 15,
@@ -4916,7 +4916,7 @@
    "locais": [
     {
      "mapa": "MAP_SPROUT_TOWER_2F",
-     "local": "Sprout Tower (2F)",
+     "local": "Sprout Tower (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 3,
@@ -4926,7 +4926,7 @@
     },
     {
      "mapa": "MAP_SPROUT_TOWER_3F",
-     "local": "Sprout Tower (3F)",
+     "local": "Sprout Tower (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 3,
@@ -4936,7 +4936,7 @@
     },
     {
      "mapa": "MAP_BURNED_TOWER_1F",
-     "local": "Burned Tower (1F)",
+     "local": "Burned Tower (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 13,
@@ -4965,7 +4965,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 4,
@@ -5013,7 +5013,7 @@
     },
     {
      "mapa": "MAP_BURNED_TOWER_B1F",
-     "local": "Burned Tower (B1F)",
+     "local": "Burned Tower (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 14,
@@ -5022,7 +5022,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Andando",
      "min": 14,
@@ -5031,7 +5031,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
-     "local": "Mt. Mortar (1F Inside)",
+     "local": "Mt. Mortar (1º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 14,
@@ -5060,7 +5060,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 6,
@@ -5078,7 +5078,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_2F",
-     "local": "Tin Tower (2F)",
+     "local": "Tin Tower (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -5088,7 +5088,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_3F",
-     "local": "Tin Tower (3F)",
+     "local": "Tin Tower (3º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -5098,7 +5098,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_4F",
-     "local": "Tin Tower (4F)",
+     "local": "Tin Tower (4º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -5108,7 +5108,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_5F",
-     "local": "Tin Tower (5F)",
+     "local": "Tin Tower (5º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -5118,7 +5118,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_6F",
-     "local": "Tin Tower (6F)",
+     "local": "Tin Tower (6º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -5128,7 +5128,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_7F",
-     "local": "Tin Tower (7F)",
+     "local": "Tin Tower (7º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -5138,7 +5138,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_8F",
-     "local": "Tin Tower (8F)",
+     "local": "Tin Tower (8º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -5148,7 +5148,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_9F",
-     "local": "Tin Tower (9F)",
+     "local": "Tin Tower (9º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -5525,7 +5525,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
-     "local": "Mt. Mortar (1F Inside)",
+     "local": "Mt. Mortar (1º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 14,
@@ -5554,7 +5554,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -5564,7 +5564,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 21,
@@ -5573,7 +5573,7 @@
     },
     {
      "mapa": "MAP_BURNED_TOWER_1F",
-     "local": "Burned Tower (1F)",
+     "local": "Burned Tower (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 15,
@@ -5582,7 +5582,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Andando",
      "min": 16,
@@ -5591,7 +5591,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 18,
@@ -5640,7 +5640,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Grama",
      "min": 15,
@@ -6514,7 +6514,7 @@
    "fixos": [
     {
      "mapa": "MAP_DAY_CARE",
-     "local": "Route 34 (Day Care)",
+     "local": "Route 34 (Creche)",
      "marcador": "NPC_DAY_CARE_PICHU",
      "forma": "Ovo",
      "nivel": 5,
@@ -6756,7 +6756,7 @@
    "fixos": [
     {
      "mapa": "MAP_CELADON_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_PIKACHU",
      "forma": "Presente",
      "nivel": 25,
@@ -7286,7 +7286,7 @@
      "mapa": "MAP_NATIONAL_PARK",
      "local": "National Park",
      "posGame": false,
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "min": 7,
      "max": 18,
      "chance": 20
@@ -7455,7 +7455,7 @@
      "mapa": "MAP_NATIONAL_PARK",
      "local": "National Park",
      "posGame": false,
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "min": 9,
      "max": 18,
      "chance": 10
@@ -7604,7 +7604,7 @@
      "mapa": "MAP_NATIONAL_PARK",
      "local": "National Park",
      "posGame": false,
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "min": 12,
      "max": 15,
      "chance": 5
@@ -7875,7 +7875,7 @@
      "mapa": "MAP_NATIONAL_PARK",
      "local": "National Park",
      "posGame": false,
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "min": 7,
      "max": 18,
      "chance": 20
@@ -8035,7 +8035,7 @@
      "mapa": "MAP_NATIONAL_PARK",
      "local": "National Park",
      "posGame": false,
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "min": 9,
      "max": 18,
      "chance": 10
@@ -8164,7 +8164,7 @@
      "mapa": "MAP_NATIONAL_PARK",
      "local": "National Park",
      "posGame": false,
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "min": 12,
      "max": 15,
      "chance": 5
@@ -9639,7 +9639,7 @@
    "locais": [
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Andando",
      "min": 2,
@@ -9657,7 +9657,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 6,
@@ -9666,7 +9666,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 8,
@@ -9675,7 +9675,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
-     "local": "Mt. Mortar (1F Inside)",
+     "local": "Mt. Mortar (1º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 13,
@@ -9693,7 +9693,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -9702,7 +9702,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 31,
@@ -9721,7 +9721,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Andando",
      "min": 14,
@@ -9730,7 +9730,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 16,
@@ -9739,7 +9739,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 20,
@@ -9748,7 +9748,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 11,
@@ -9767,7 +9767,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 14,
@@ -9778,7 +9778,7 @@
    "fixos": [
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE",
      "forma": "Batalha única",
      "nivel": 21,
@@ -9786,7 +9786,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_2",
      "forma": "Batalha única",
      "nivel": 21,
@@ -9794,7 +9794,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_3",
      "forma": "Batalha única",
      "nivel": 21,
@@ -9802,7 +9802,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_4",
      "forma": "Batalha única",
      "nivel": 21,
@@ -9810,7 +9810,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_5",
      "forma": "Batalha única",
      "nivel": 21,
@@ -9818,7 +9818,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_6",
      "forma": "Batalha única",
      "nivel": 21,
@@ -9826,7 +9826,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_GEODUDE_7",
      "forma": "Batalha única",
      "nivel": 21,
@@ -10100,7 +10100,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 31,
@@ -10109,7 +10109,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 25,
@@ -10118,7 +10118,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_1",
-     "local": "Silver Cave (Room 1)",
+     "local": "Silver Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 43,
@@ -10127,7 +10127,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_3",
-     "local": "Silver Cave (Room 3)",
+     "local": "Silver Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "min": 48,
@@ -10654,7 +10654,7 @@
    "locais": [
     {
      "mapa": "MAP_SLOWPOKE_WELL_B1F",
-     "local": "Slowpoke Well (B1F)",
+     "local": "Slowpoke Well (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 5,
@@ -10663,7 +10663,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 19,
@@ -10672,7 +10672,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 15,
@@ -10681,7 +10681,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 6,
@@ -10691,7 +10691,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -10711,7 +10711,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Andando",
      "min": 2,
@@ -10721,7 +10721,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Andando",
      "min": 13,
@@ -10740,7 +10740,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_1F",
-     "local": "Ice Path (1F)",
+     "local": "Ice Path (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -10758,7 +10758,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B1F",
-     "local": "Ice Path (B1F)",
+     "local": "Ice Path (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -10767,7 +10767,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_NW",
-     "local": "Whirl Islands (Island NW)",
+     "local": "Whirl Islands (Ilha noroeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -10776,7 +10776,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_NE",
-     "local": "Whirl Islands (Island NE)",
+     "local": "Whirl Islands (Ilha nordeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -10785,7 +10785,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -10794,7 +10794,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_CAVE",
-     "local": "Whirl Islands (Cave)",
+     "local": "Whirl Islands (Caverna)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -10803,7 +10803,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -10812,7 +10812,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -10821,7 +10821,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
-     "local": "Ice Path (B2F Mahogany Side)",
+     "local": "Ice Path (Subsolo 2, lado de Mahogany)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -10830,7 +10830,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE",
-     "local": "Ice Path (B2F Blackthorn Side)",
+     "local": "Ice Path (Subsolo 2, lado de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -10839,7 +10839,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B1F",
-     "local": "Whirl Islands (B1F)",
+     "local": "Whirl Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -10848,7 +10848,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B3F",
-     "local": "Ice Path (B3F)",
+     "local": "Ice Path (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 25,
@@ -10857,7 +10857,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 25,
@@ -10866,7 +10866,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Andando",
      "min": 26,
@@ -10875,7 +10875,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 5,
@@ -10895,7 +10895,7 @@
     },
     {
      "mapa": "MAP_BURNED_TOWER_1F",
-     "local": "Burned Tower (1F)",
+     "local": "Burned Tower (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 14,
@@ -10904,7 +10904,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
-     "local": "Mt. Mortar (1F Inside)",
+     "local": "Mt. Mortar (1º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 14,
@@ -10914,7 +10914,7 @@
     },
     {
      "mapa": "MAP_BURNED_TOWER_B1F",
-     "local": "Burned Tower (B1F)",
+     "local": "Burned Tower (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 15,
@@ -10943,7 +10943,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 12,
@@ -10953,7 +10953,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 12,
@@ -11002,7 +11002,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Grama",
      "min": 15,
@@ -11217,7 +11217,7 @@
    "locais": [
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -11226,7 +11226,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_1F",
-     "local": "Ice Path (1F)",
+     "local": "Ice Path (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -11245,7 +11245,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B1F",
-     "local": "Ice Path (B1F)",
+     "local": "Ice Path (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -11254,7 +11254,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
-     "local": "Ice Path (B2F Mahogany Side)",
+     "local": "Ice Path (Subsolo 2, lado de Mahogany)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -11263,7 +11263,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE",
-     "local": "Ice Path (B2F Blackthorn Side)",
+     "local": "Ice Path (Subsolo 2, lado de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -11272,7 +11272,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 17,
@@ -11290,7 +11290,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B3F",
-     "local": "Ice Path (B3F)",
+     "local": "Ice Path (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 25,
@@ -11309,7 +11309,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 30,
@@ -11319,7 +11319,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Andando",
      "min": 13,
@@ -11328,7 +11328,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_NW",
-     "local": "Whirl Islands (Island NW)",
+     "local": "Whirl Islands (Ilha noroeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -11338,7 +11338,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_NE",
-     "local": "Whirl Islands (Island NE)",
+     "local": "Whirl Islands (Ilha nordeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -11348,7 +11348,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -11358,7 +11358,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_CAVE",
-     "local": "Whirl Islands (Cave)",
+     "local": "Whirl Islands (Caverna)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -11368,7 +11368,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -11378,7 +11378,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B1F",
-     "local": "Whirl Islands (B1F)",
+     "local": "Whirl Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 25,
@@ -11388,7 +11388,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 26,
@@ -11398,7 +11398,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Andando",
      "min": 27,
@@ -11408,7 +11408,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
-     "local": "Mt. Mortar (1F Inside)",
+     "local": "Mt. Mortar (1º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 15,
@@ -11417,7 +11417,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -11426,7 +11426,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -11435,7 +11435,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ITEM_ROOMS",
-     "local": "Silver Cave (Item Rooms)",
+     "local": "Silver Cave (Salas dos itens)",
      "posGame": true,
      "metodo": "Andando",
      "min": 46,
@@ -11445,7 +11445,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "min": 46,
@@ -11455,7 +11455,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_1",
-     "local": "Silver Cave (Room 1)",
+     "local": "Silver Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 42,
@@ -11465,7 +11465,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_3",
-     "local": "Silver Cave (Room 3)",
+     "local": "Silver Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "min": 49,
@@ -11475,7 +11475,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Grama",
      "min": 40,
@@ -11495,7 +11495,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 15,
@@ -11936,7 +11936,7 @@
    "fixos": [
     {
      "mapa": "MAP_DAY_CARE",
-     "local": "Route 34 (Day Care)",
+     "local": "Route 34 (Creche)",
      "marcador": "NPC_DAY_CARE_CLEFFA",
      "forma": "Ovo",
      "nivel": 5,
@@ -12807,7 +12807,7 @@
    "fixos": [
     {
      "mapa": "MAP_DAY_CARE",
-     "local": "Route 34 (Day Care)",
+     "local": "Route 34 (Creche)",
      "marcador": "NPC_DAY_CARE_IGGLYBUFF",
      "forma": "Ovo",
      "nivel": 5,
@@ -13650,7 +13650,7 @@
    "fixos": [
     {
      "mapa": "MAP_VIOLET_POKECENTER_1F",
-     "local": "Violet City (Pokémon Center 1F)",
+     "local": "Violet City (Centro Pokémon, 1º andar)",
      "marcador": "NPC_VIOLET_POKECENTER_1F_TOGEPI",
      "forma": "Ovo",
      "nivel": 5,
@@ -14163,7 +14163,7 @@
    "locais": [
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 6,
@@ -15080,7 +15080,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Grama",
      "min": 42,
@@ -15341,7 +15341,7 @@
    "locais": [
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Andando, em enxame",
      "min": 2,
@@ -15350,7 +15350,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Andando",
      "min": 4,
@@ -16416,7 +16416,7 @@
    "locais": [
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -16425,7 +16425,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -16434,7 +16434,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -16453,7 +16453,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 5,
@@ -16463,7 +16463,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 8,
@@ -16473,7 +16473,7 @@
     },
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Grama",
      "min": 22,
@@ -16731,7 +16731,7 @@
    "locais": [
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -16740,7 +16740,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -16749,7 +16749,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -16777,7 +16777,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -16786,7 +16786,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -16806,7 +16806,7 @@
     },
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Grama",
      "min": 22,
@@ -17116,7 +17116,7 @@
    "locais": [
     {
      "mapa": "MAP_SPROUT_TOWER_2F",
-     "local": "Sprout Tower (2F)",
+     "local": "Sprout Tower (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 3,
@@ -17126,7 +17126,7 @@
     },
     {
      "mapa": "MAP_SPROUT_TOWER_3F",
-     "local": "Sprout Tower (3F)",
+     "local": "Sprout Tower (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 3,
@@ -17166,7 +17166,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_2F",
-     "local": "Tin Tower (2F)",
+     "local": "Tin Tower (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -17176,7 +17176,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_3F",
-     "local": "Tin Tower (3F)",
+     "local": "Tin Tower (3º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -17186,7 +17186,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_4F",
-     "local": "Tin Tower (4F)",
+     "local": "Tin Tower (4º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -17196,7 +17196,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_5F",
-     "local": "Tin Tower (5F)",
+     "local": "Tin Tower (5º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -17206,7 +17206,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_6F",
-     "local": "Tin Tower (6F)",
+     "local": "Tin Tower (6º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -17216,7 +17216,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_7F",
-     "local": "Tin Tower (7F)",
+     "local": "Tin Tower (7º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -17226,7 +17226,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_8F",
-     "local": "Tin Tower (8F)",
+     "local": "Tin Tower (8º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -17236,7 +17236,7 @@
     },
     {
      "mapa": "MAP_TIN_TOWER_9F",
-     "local": "Tin Tower (9F)",
+     "local": "Tin Tower (9º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -17489,7 +17489,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 17,
@@ -17499,7 +17499,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 15,
@@ -18007,7 +18007,7 @@
    "locais": [
     {
      "mapa": "MAP_RUINS_OF_ALPH_INNER_CHAMBER",
-     "local": "Ruins of Alph (Inner Chamber)",
+     "local": "Ruins of Alph (Câmara interna)",
      "posGame": false,
      "metodo": "Andando",
      "min": 5,
@@ -18117,7 +18117,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 8,
@@ -18126,7 +18126,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 6,
@@ -18135,7 +18135,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -18144,7 +18144,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_3",
-     "local": "Silver Cave (Room 3)",
+     "local": "Silver Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "min": 48,
@@ -18153,7 +18153,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 16,
@@ -18162,7 +18162,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_1",
-     "local": "Silver Cave (Room 1)",
+     "local": "Silver Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 42,
@@ -18173,7 +18173,7 @@
    "fixos": [
     {
      "mapa": "MAP_VIOLET_KYLES_HOUSE",
-     "local": "Violet City (Kyle's House)",
+     "local": "Violet City (Casa de Kyle)",
      "marcador": "NPC_VIOLET_KYLES_HOUSE_ONIX",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -20154,7 +20154,7 @@
      "mapa": "MAP_NATIONAL_PARK",
      "local": "National Park",
      "posGame": false,
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "min": 10,
      "max": 17,
      "chance": 10
@@ -20409,7 +20409,7 @@
    "locais": [
     {
      "mapa": "MAP_SILVER_CAVE_ITEM_ROOMS",
-     "local": "Silver Cave (Item Rooms)",
+     "local": "Silver Cave (Salas dos itens)",
      "posGame": true,
      "metodo": "Andando",
      "min": 46,
@@ -20418,7 +20418,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "min": 46,
@@ -20788,7 +20788,7 @@
     },
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -20878,7 +20878,7 @@
     },
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -20998,7 +20998,7 @@
     },
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -21053,7 +21053,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -21098,7 +21098,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 20,
@@ -21143,7 +21143,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Surf",
      "min": 35,
@@ -21152,7 +21152,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Old Rod",
      "min": 10,
@@ -21479,7 +21479,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Surf",
      "min": 35,
@@ -21498,7 +21498,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Grama",
      "min": 42,
@@ -22321,7 +22321,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Surf",
      "min": 5,
@@ -22330,7 +22330,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Surf",
      "min": 5,
@@ -22357,7 +22357,7 @@
     },
     {
      "mapa": "MAP_DRAGONS_DEN_B1F",
-     "local": "Dragon's Den (B1F)",
+     "local": "Dragon's Den (Subsolo 1)",
      "posGame": false,
      "metodo": "Surf",
      "min": 10,
@@ -22384,7 +22384,7 @@
     },
     {
      "mapa": "MAP_DRAGONS_DEN_B1F",
-     "local": "Dragon's Den (B1F)",
+     "local": "Dragon's Den (Subsolo 1)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22411,7 +22411,7 @@
     },
     {
      "mapa": "MAP_DRAGONS_DEN_B1F",
-     "local": "Dragon's Den (B1F)",
+     "local": "Dragon's Den (Subsolo 1)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -22600,7 +22600,7 @@
     },
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22609,7 +22609,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22618,7 +22618,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22627,7 +22627,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22636,7 +22636,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B1F",
-     "local": "Slowpoke Well (B1F)",
+     "local": "Slowpoke Well (Subsolo 1)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22645,7 +22645,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22663,7 +22663,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22672,7 +22672,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22681,7 +22681,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22690,7 +22690,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22699,7 +22699,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22708,7 +22708,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22717,7 +22717,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22726,7 +22726,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22735,7 +22735,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22753,7 +22753,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -22780,7 +22780,7 @@
     },
     {
      "mapa": "MAP_DRAGONS_DEN_B1F",
-     "local": "Dragon's Den (B1F)",
+     "local": "Dragon's Den (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -22969,7 +22969,7 @@
     },
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -22978,7 +22978,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -22987,7 +22987,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -22996,7 +22996,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23005,7 +23005,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B1F",
-     "local": "Slowpoke Well (B1F)",
+     "local": "Slowpoke Well (Subsolo 1)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23014,7 +23014,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23032,7 +23032,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23041,7 +23041,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23050,7 +23050,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23059,7 +23059,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23068,7 +23068,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23077,7 +23077,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23086,7 +23086,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23095,7 +23095,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23104,7 +23104,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23122,7 +23122,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -23221,7 +23221,7 @@
     },
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -23230,7 +23230,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -23239,7 +23239,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -23248,7 +23248,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B1F",
-     "local": "Slowpoke Well (B1F)",
+     "local": "Slowpoke Well (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -23257,7 +23257,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -23275,7 +23275,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -23284,7 +23284,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -23293,7 +23293,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -23302,7 +23302,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -23311,7 +23311,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -23356,7 +23356,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Old Rod",
      "min": 10,
@@ -23509,7 +23509,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Old Rod",
      "min": 10,
@@ -23518,7 +23518,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Old Rod",
      "min": 10,
@@ -23527,7 +23527,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Old Rod",
      "min": 10,
@@ -23545,7 +23545,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 20,
@@ -23698,7 +23698,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 20,
@@ -23707,7 +23707,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 20,
@@ -23716,7 +23716,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 20,
@@ -23725,7 +23725,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -23815,7 +23815,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -23824,7 +23824,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -24240,7 +24240,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -24249,7 +24249,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -24258,7 +24258,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -24285,7 +24285,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -24294,7 +24294,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -24303,7 +24303,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B1F",
-     "local": "Slowpoke Well (B1F)",
+     "local": "Slowpoke Well (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -24312,7 +24312,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -24321,7 +24321,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -24330,7 +24330,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -24339,7 +24339,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -24348,7 +24348,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -24357,7 +24357,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -24384,7 +24384,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -24393,7 +24393,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -24402,7 +24402,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B1F",
-     "local": "Slowpoke Well (B1F)",
+     "local": "Slowpoke Well (Subsolo 1)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -24411,7 +24411,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -24420,7 +24420,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -24429,7 +24429,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -24438,7 +24438,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -24447,7 +24447,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -24456,7 +24456,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -24483,7 +24483,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -24492,7 +24492,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -24501,7 +24501,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B1F",
-     "local": "Slowpoke Well (B1F)",
+     "local": "Slowpoke Well (Subsolo 1)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -24510,7 +24510,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -24519,7 +24519,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -24528,7 +24528,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -24537,7 +24537,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -24546,7 +24546,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -24555,7 +24555,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -24618,7 +24618,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Surf",
      "min": 10,
@@ -24654,7 +24654,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -24663,7 +24663,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -24699,7 +24699,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 20,
@@ -24708,7 +24708,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 20,
@@ -24717,7 +24717,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Surf",
      "min": 35,
@@ -24753,7 +24753,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Old Rod",
      "min": 10,
@@ -24762,7 +24762,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Old Rod",
      "min": 10,
@@ -24991,7 +24991,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -25000,7 +25000,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -25018,7 +25018,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Surf",
      "min": 25,
@@ -25036,7 +25036,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_1F",
-     "local": "Union Cave (1F)",
+     "local": "Union Cave (1º andar)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -25045,7 +25045,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B1F",
-     "local": "Union Cave (B1F)",
+     "local": "Union Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -25054,7 +25054,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B1F",
-     "local": "Slowpoke Well (B1F)",
+     "local": "Slowpoke Well (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -25063,7 +25063,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -25072,7 +25072,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -25081,7 +25081,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -25090,7 +25090,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -25099,7 +25099,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -25108,7 +25108,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -25126,7 +25126,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Surf",
      "min": 35,
@@ -25180,7 +25180,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Surf",
      "min": 15,
@@ -25216,7 +25216,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -25225,7 +25225,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -25448,7 +25448,7 @@
    "locais": [
     {
      "mapa": "MAP_SLOWPOKE_WELL_B1F",
-     "local": "Slowpoke Well (B1F)",
+     "local": "Slowpoke Well (Subsolo 1)",
      "posGame": false,
      "metodo": "Surf",
      "min": 10,
@@ -25457,7 +25457,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -25475,7 +25475,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B1F",
-     "local": "Slowpoke Well (B1F)",
+     "local": "Slowpoke Well (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 6,
@@ -25484,7 +25484,7 @@
     },
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 21,
@@ -25783,7 +25783,7 @@
    "locais": [
     {
      "mapa": "MAP_SLOWPOKE_WELL_B2F",
-     "local": "Slowpoke Well (B2F)",
+     "local": "Slowpoke Well (Subsolo 2)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -27852,7 +27852,7 @@
    "fixos": [
     {
      "mapa": "MAP_GOLDENROD_GAME_CORNER",
-     "local": "Goldenrod City (Game Corner)",
+     "local": "Goldenrod City (Salão de jogos)",
      "marcador": "NPC_GOLDENROD_GAME_CORNER_ABRA",
      "forma": "Presente",
      "nivel": 5,
@@ -32450,7 +32450,7 @@
    "locais": [
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 20,
@@ -32462,7 +32462,7 @@
    "fixos": [
     {
      "mapa": "MAP_GOLDENROD_GAME_CORNER",
-     "local": "Goldenrod City (Game Corner)",
+     "local": "Goldenrod City (Salão de jogos)",
      "marcador": "NPC_GOLDENROD_GAME_CORNER_WOBBUFFET",
      "forma": "Presente",
      "nivel": 15,
@@ -32621,7 +32621,7 @@
      "mapa": "MAP_NATIONAL_PARK",
      "local": "National Park",
      "posGame": false,
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "min": 10,
      "max": 16,
      "chance": 10
@@ -32648,7 +32648,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Grama",
      "min": 15,
@@ -32944,7 +32944,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Grama",
      "min": 15,
@@ -33222,7 +33222,7 @@
      "mapa": "MAP_NATIONAL_PARK",
      "local": "National Park",
      "posGame": false,
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "min": 13,
      "max": 14,
      "chance": 5
@@ -33697,7 +33697,7 @@
      "mapa": "MAP_NATIONAL_PARK",
      "local": "National Park",
      "posGame": false,
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "min": 13,
      "max": 14,
      "chance": 5
@@ -34162,7 +34162,7 @@
    "locais": [
     {
      "mapa": "MAP_BURNED_TOWER_B1F",
-     "local": "Burned Tower (B1F)",
+     "local": "Burned Tower (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 12,
@@ -34171,7 +34171,7 @@
     },
     {
      "mapa": "MAP_BURNED_TOWER_1F",
-     "local": "Burned Tower (1F)",
+     "local": "Burned Tower (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 14,
@@ -34182,7 +34182,7 @@
    "fixos": [
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_KOFFING",
      "forma": "Batalha única",
      "nivel": 21,
@@ -34190,7 +34190,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_2",
      "forma": "Batalha única",
      "nivel": 21,
@@ -34198,7 +34198,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_3",
      "forma": "Batalha única",
      "nivel": 21,
@@ -34206,7 +34206,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_4",
      "forma": "Batalha única",
      "nivel": 21,
@@ -34214,7 +34214,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_5",
      "forma": "Batalha única",
      "nivel": 21,
@@ -34222,7 +34222,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_6",
      "forma": "Batalha única",
      "nivel": 21,
@@ -34230,7 +34230,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_KOFFING_7",
      "forma": "Batalha única",
      "nivel": 21,
@@ -34457,7 +34457,7 @@
    "locais": [
     {
      "mapa": "MAP_BURNED_TOWER_B1F",
-     "local": "Burned Tower (B1F)",
+     "local": "Burned Tower (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 16,
@@ -35729,7 +35729,7 @@
    "locais": [
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Grama",
      "min": 17,
@@ -35740,7 +35740,7 @@
    "fixos": [
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB",
      "forma": "Batalha única",
      "nivel": 23,
@@ -35748,7 +35748,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_2",
      "forma": "Batalha única",
      "nivel": 23,
@@ -35756,7 +35756,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_3",
      "forma": "Batalha única",
      "nivel": 23,
@@ -35764,7 +35764,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_4",
      "forma": "Batalha única",
      "nivel": 23,
@@ -35772,7 +35772,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_5",
      "forma": "Batalha única",
      "nivel": 23,
@@ -35780,7 +35780,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_6",
      "forma": "Batalha única",
      "nivel": 23,
@@ -35788,7 +35788,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_7",
      "forma": "Batalha única",
      "nivel": 23,
@@ -35796,7 +35796,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B1F",
-     "local": "Mahogany Town (Team Rocket Base B1F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B1F_VOLTORB_8",
      "forma": "Batalha única",
      "nivel": 23,
@@ -35804,7 +35804,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_TIMS_HOUSE",
-     "local": "Olivine City (Tim's House)",
+     "local": "Olivine City (Casa de Tim)",
      "marcador": "NPC_OLIVINE_TIMS_HOUSE_VOLTORB",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -36023,7 +36023,7 @@
    "fixos": [
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B2F",
-     "local": "Mahogany Town (Team Rocket Base B2F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 2)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B2F_ELECTRODE",
      "forma": "Batalha única",
      "nivel": 23,
@@ -36031,7 +36031,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B2F",
-     "local": "Mahogany Town (Team Rocket Base B2F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 2)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B2F_ELECTRODE_2",
      "forma": "Batalha única",
      "nivel": 23,
@@ -36039,7 +36039,7 @@
     },
     {
      "mapa": "MAP_TEAM_ROCKET_BASE_B2F",
-     "local": "Mahogany Town (Team Rocket Base B2F)",
+     "local": "Mahogany Town (Base da Equipe Rocket, subsolo 2)",
      "marcador": "NPC_TEAM_ROCKET_BASE_B2F_ELECTRODE_3",
      "forma": "Batalha única",
      "nivel": 23,
@@ -38353,7 +38353,7 @@
    "locais": [
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -38362,7 +38362,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -38371,7 +38371,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Surf",
      "min": 25,
@@ -38380,7 +38380,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Andando",
      "min": 14,
@@ -38390,7 +38390,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 16,
@@ -38410,7 +38410,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
-     "local": "Mt. Mortar (1F Inside)",
+     "local": "Mt. Mortar (1º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 15,
@@ -38420,7 +38420,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -40872,7 +40872,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Surf",
      "min": 35,
@@ -40881,7 +40881,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "min": 48,
@@ -40900,7 +40900,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_1",
-     "local": "Silver Cave (Room 1)",
+     "local": "Silver Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 45,
@@ -40910,7 +40910,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_3",
-     "local": "Silver Cave (Room 3)",
+     "local": "Silver Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "min": 45,
@@ -41190,7 +41190,7 @@
    "locais": [
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-     "local": "Mt. Mortar (1F Outside)",
+     "local": "Mt. Mortar (1º andar, lado de fora)",
      "posGame": false,
      "metodo": "Andando",
      "min": 14,
@@ -41200,7 +41200,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_1F_INSIDE",
-     "local": "Mt. Mortar (1F Inside)",
+     "local": "Mt. Mortar (1º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 15,
@@ -41210,7 +41210,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 16,
@@ -41220,7 +41220,7 @@
     },
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 28,
@@ -41230,7 +41230,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 12,
@@ -41242,7 +41242,7 @@
    "fixos": [
     {
      "mapa": "MAP_GOLDENROD_DEPT_STORE_5F",
-     "local": "Goldenrod City (Dept Store 5F)",
+     "local": "Goldenrod City (Loja de departamentos, 5º andar)",
      "marcador": "NPC_GOLDENROD_DEPT_STORE_5F_MACHOP",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -41500,7 +41500,7 @@
    "locais": [
     {
      "mapa": "MAP_MOUNT_MORTAR_2F_INSIDE",
-     "local": "Mt. Mortar (2F Inside)",
+     "local": "Mt. Mortar (2º andar, lado de dentro)",
      "posGame": false,
      "metodo": "Andando",
      "min": 32,
@@ -41510,7 +41510,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "min": 48,
@@ -41520,7 +41520,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 15,
@@ -42034,7 +42034,7 @@
    "fixos": [
     {
      "mapa": "MAP_MOUNT_MORTAR_B1F",
-     "local": "Mt. Mortar (B1F)",
+     "local": "Mt. Mortar (Subsolo 1)",
      "marcador": "NPC_MOUNT_MORTAR_B1F_TYROGUE",
      "forma": "Presente",
      "nivel": 10,
@@ -42042,7 +42042,7 @@
     },
     {
      "mapa": "MAP_DAY_CARE",
-     "local": "Route 34 (Day Care)",
+     "local": "Route 34 (Creche)",
      "marcador": "NPC_DAY_CARE_TYROGUE",
      "forma": "Ovo",
      "nivel": 5,
@@ -42053,17 +42053,17 @@
    "evolui": [
     {
      "para": "SPECIES_HITMONCHAN",
-     "como": "Nível 20, Attack menor que Defense",
+     "como": "Nível 20, Ataque menor que a Defesa",
      "item": null
     },
     {
      "para": "SPECIES_HITMONLEE",
-     "como": "Nível 20, Attack maior que Defense",
+     "como": "Nível 20, Ataque maior que a Defesa",
      "item": null
     },
     {
      "para": "SPECIES_HITMONTOP",
-     "como": "Nível 20, Attack igual a Defense",
+     "como": "Nível 20, Ataque igual à Defesa",
      "item": null
     }
    ],
@@ -43742,7 +43742,7 @@
    "fixos": [
     {
      "mapa": "MAP_DAY_CARE",
-     "local": "Route 34 (Day Care)",
+     "local": "Route 34 (Creche)",
      "marcador": "NPC_DAY_CARE_MAGBY",
      "forma": "Ovo",
      "nivel": 5,
@@ -43987,7 +43987,7 @@
    "locais": [
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_1",
-     "local": "Silver Cave (Room 1)",
+     "local": "Silver Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 45,
@@ -44255,7 +44255,7 @@
    "fixos": [
     {
      "mapa": "MAP_DAY_CARE",
-     "local": "Route 34 (Day Care)",
+     "local": "Route 34 (Creche)",
      "marcador": "NPC_DAY_CARE_SMOOCHUM",
      "forma": "Ovo",
      "nivel": 5,
@@ -44509,7 +44509,7 @@
    "locais": [
     {
      "mapa": "MAP_ICE_PATH_B3F",
-     "local": "Ice Path (B3F)",
+     "local": "Ice Path (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -44519,7 +44519,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
-     "local": "Ice Path (B2F Mahogany Side)",
+     "local": "Ice Path (Subsolo 2, lado de Mahogany)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -44529,7 +44529,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE",
-     "local": "Ice Path (B2F Blackthorn Side)",
+     "local": "Ice Path (Subsolo 2, lado de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -44539,7 +44539,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B1F",
-     "local": "Ice Path (B1F)",
+     "local": "Ice Path (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -44806,7 +44806,7 @@
    "fixos": [
     {
      "mapa": "MAP_DAY_CARE",
-     "local": "Route 34 (Day Care)",
+     "local": "Route 34 (Creche)",
      "marcador": "NPC_DAY_CARE_ELEKID",
      "forma": "Ovo",
      "nivel": 5,
@@ -45054,7 +45054,7 @@
    "locais": [
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Grama",
      "min": 16,
@@ -45595,7 +45595,7 @@
    "locais": [
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Grama",
      "min": 20,
@@ -45967,7 +45967,7 @@
    "locais": [
     {
      "mapa": "MAP_RUINS_OF_ALPH_OUTSIDE",
-     "local": "Ruins of Alph (Outside)",
+     "local": "Ruins of Alph (Lado de fora)",
      "posGame": false,
      "metodo": "Grama",
      "min": 18,
@@ -46203,7 +46203,7 @@
    "fixos": [
     {
      "mapa": "MAP_PEWTER_POKECENTER_1F",
-     "local": "Pewter City (Pokémon Center 1F)",
+     "local": "Pewter City (Centro Pokémon, 1º andar)",
      "marcador": "NPC_PEWTER_POKECENTER_1F_XATU",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -46785,7 +46785,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -46812,7 +46812,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -46830,7 +46830,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -46893,7 +46893,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -46947,7 +46947,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -47010,7 +47010,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Surf",
      "min": 30,
@@ -47118,7 +47118,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 20,
@@ -47190,7 +47190,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Old Rod",
      "min": 10,
@@ -47430,7 +47430,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -47475,7 +47475,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -47556,7 +47556,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -47565,7 +47565,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -47574,7 +47574,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -47583,7 +47583,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -47646,7 +47646,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -47727,7 +47727,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Surf",
      "min": 35,
@@ -47963,7 +47963,7 @@
    "locais": [
     {
      "mapa": "MAP_WHIRL_ISLAND_NW",
-     "local": "Whirl Islands (Island NW)",
+     "local": "Whirl Islands (Ilha noroeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -47973,7 +47973,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_NE",
-     "local": "Whirl Islands (Island NE)",
+     "local": "Whirl Islands (Ilha nordeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -47983,7 +47983,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -47993,7 +47993,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_CAVE",
-     "local": "Whirl Islands (Cave)",
+     "local": "Whirl Islands (Caverna)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -48003,7 +48003,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -48013,7 +48013,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B1F",
-     "local": "Whirl Islands (B1F)",
+     "local": "Whirl Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -48023,7 +48023,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -48033,7 +48033,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Andando",
      "min": 25,
@@ -48061,7 +48061,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Rock Smash",
      "min": 15,
@@ -48124,7 +48124,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -48187,7 +48187,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -48196,7 +48196,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -48205,7 +48205,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -48214,7 +48214,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -48223,7 +48223,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -48232,7 +48232,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -48241,7 +48241,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -48250,7 +48250,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -48259,7 +48259,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -48322,7 +48322,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -48331,7 +48331,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -48340,7 +48340,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -48349,7 +48349,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -48358,7 +48358,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Old Rod",
      "min": 10,
@@ -48650,7 +48650,7 @@
    "locais": [
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -48659,7 +48659,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -48668,7 +48668,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -48677,7 +48677,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -48740,7 +48740,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -49021,7 +49021,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Rock Smash",
      "min": 15,
@@ -49311,7 +49311,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -49381,7 +49381,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -49943,7 +49943,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -49988,7 +49988,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -50042,7 +50042,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -50096,7 +50096,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 20,
@@ -50592,7 +50592,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -50662,7 +50662,7 @@
     },
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -51445,7 +51445,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -51490,7 +51490,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -51544,7 +51544,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -51598,7 +51598,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Good Rod",
      "min": 20,
@@ -51860,7 +51860,7 @@
     },
     {
      "mapa": "MAP_OLIVINE_PORT",
-     "local": "Olivine City (Port)",
+     "local": "Olivine City (Porto)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -51914,7 +51914,7 @@
     },
     {
      "mapa": "MAP_VERMILION_PORT",
-     "local": "Vermilion City (Port)",
+     "local": "Vermilion City (Porto)",
      "posGame": true,
      "metodo": "Super Rod",
      "min": 40,
@@ -52141,7 +52141,7 @@
    "locais": [
     {
      "mapa": "MAP_WHIRL_ISLAND_NW",
-     "local": "Whirl Islands (Island NW)",
+     "local": "Whirl Islands (Ilha noroeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -52151,7 +52151,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_NE",
-     "local": "Whirl Islands (Island NE)",
+     "local": "Whirl Islands (Ilha nordeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -52161,7 +52161,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -52171,7 +52171,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_CAVE",
-     "local": "Whirl Islands (Cave)",
+     "local": "Whirl Islands (Caverna)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -52181,7 +52181,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -52191,7 +52191,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B1F",
-     "local": "Whirl Islands (B1F)",
+     "local": "Whirl Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -52201,7 +52201,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -52211,7 +52211,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Andando",
      "min": 25,
@@ -52971,7 +52971,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Grama",
      "min": 41,
@@ -53211,7 +53211,7 @@
    "fixos": [
     {
      "mapa": "MAP_BILLS_FAMILYS_HOUSE",
-     "local": "Goldenrod City (Bill's Family's House)",
+     "local": "Goldenrod City (Casa da família do Bill)",
      "marcador": "NPC_BILLS_FAMILYS_HOUSE_EEVEE",
      "forma": "Presente",
      "nivel": 20,
@@ -54677,7 +54677,7 @@
    "locais": [
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -54686,7 +54686,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -54695,7 +54695,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Surf",
      "min": 15,
@@ -54704,7 +54704,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -54713,7 +54713,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -54722,7 +54722,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -54731,7 +54731,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -54740,7 +54740,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -54749,7 +54749,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -54758,7 +54758,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -54767,7 +54767,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -55000,7 +55000,7 @@
    "locais": [
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Surf",
      "min": 20,
@@ -55009,7 +55009,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SW",
-     "local": "Whirl Islands (Island SW)",
+     "local": "Whirl Islands (Ilha sudoeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -55018,7 +55018,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_SE",
-     "local": "Whirl Islands (Island SE)",
+     "local": "Whirl Islands (Ilha sudeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -55027,7 +55027,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_B2F",
-     "local": "Whirl Islands (B2F)",
+     "local": "Whirl Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -55036,7 +55036,7 @@
     },
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -55752,7 +55752,7 @@
    "locais": [
     {
      "mapa": "MAP_ICE_PATH_1F",
-     "local": "Ice Path (1F)",
+     "local": "Ice Path (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 21,
@@ -55762,7 +55762,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B1F",
-     "local": "Ice Path (B1F)",
+     "local": "Ice Path (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -55772,7 +55772,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
-     "local": "Ice Path (B2F Mahogany Side)",
+     "local": "Ice Path (Subsolo 2, lado de Mahogany)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -55782,7 +55782,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE",
-     "local": "Ice Path (B2F Blackthorn Side)",
+     "local": "Ice Path (Subsolo 2, lado de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -55792,7 +55792,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B3F",
-     "local": "Ice Path (B3F)",
+     "local": "Ice Path (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -55990,7 +55990,7 @@
    "locais": [
     {
      "mapa": "MAP_ICE_PATH_1F",
-     "local": "Ice Path (1F)",
+     "local": "Ice Path (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "min": 21,
@@ -56000,7 +56000,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B1F",
-     "local": "Ice Path (B1F)",
+     "local": "Ice Path (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -56010,7 +56010,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
-     "local": "Ice Path (B2F Mahogany Side)",
+     "local": "Ice Path (Subsolo 2, lado de Mahogany)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -56020,7 +56020,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE",
-     "local": "Ice Path (B2F Blackthorn Side)",
+     "local": "Ice Path (Subsolo 2, lado de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 23,
@@ -56030,7 +56030,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B3F",
-     "local": "Ice Path (B3F)",
+     "local": "Ice Path (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 24,
@@ -56500,7 +56500,7 @@
    "locais": [
     {
      "mapa": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-     "local": "Dark Cave (Violet Entrance)",
+     "local": "Dark Cave (Entrada de Violet)",
      "posGame": false,
      "metodo": "Andando",
      "min": 2,
@@ -56510,7 +56510,7 @@
     },
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 20,
@@ -56785,7 +56785,7 @@
    "locais": [
     {
      "mapa": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-     "local": "Dark Cave (Blackthorn Entrance)",
+     "local": "Dark Cave (Entrada de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 25,
@@ -56795,7 +56795,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_1",
-     "local": "Silver Cave (Room 1)",
+     "local": "Silver Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 44,
@@ -56805,7 +56805,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "min": 47,
@@ -56815,7 +56815,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_3",
-     "local": "Silver Cave (Room 3)",
+     "local": "Silver Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "min": 50,
@@ -58036,7 +58036,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Grama",
      "min": 41,
@@ -58274,7 +58274,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Grama",
      "min": 43,
@@ -58296,7 +58296,7 @@
    "fixos": [
     {
      "mapa": "MAP_BLACKTHORN_EMYS_HOUSE",
-     "local": "Blackthorn City (Emy's House)",
+     "local": "Blackthorn City (Casa de Emy)",
      "marcador": "NPC_BLACKTHORN_EMYS_HOUSE_DODRIO",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -58553,7 +58553,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Grama",
      "min": 42,
@@ -58793,7 +58793,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_OUTSIDE",
-     "local": "Silver Cave (Outside)",
+     "local": "Silver Cave (Lado de fora)",
      "posGame": true,
      "metodo": "Grama",
      "min": 44,
@@ -59027,7 +59027,7 @@
    "locais": [
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 10,
@@ -59037,7 +59037,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 12,
@@ -59049,7 +59049,7 @@
    "fixos": [
     {
      "mapa": "MAP_GOLDENROD_GAME_CORNER",
-     "local": "Goldenrod City (Game Corner)",
+     "local": "Goldenrod City (Salão de jogos)",
      "marcador": "NPC_GOLDENROD_GAME_CORNER_CUBONE",
      "forma": "Presente",
      "nivel": 15,
@@ -59331,7 +59331,7 @@
    "locais": [
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "min": 12,
@@ -59341,7 +59341,7 @@
     },
     {
      "mapa": "MAP_ROUTE_10_NORTH",
-     "local": "Route 10 (North)",
+     "local": "Route 10 (Norte)",
      "posGame": true,
      "metodo": "Grama",
      "min": 15,
@@ -59351,7 +59351,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 15,
@@ -59654,7 +59654,7 @@
    "locais": [
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 15,
@@ -61696,7 +61696,7 @@
    "locais": [
     {
      "mapa": "MAP_ICE_PATH_B3F",
-     "local": "Ice Path (B3F)",
+     "local": "Ice Path (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -61706,7 +61706,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
-     "local": "Ice Path (B2F Mahogany Side)",
+     "local": "Ice Path (Subsolo 2, lado de Mahogany)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -61716,7 +61716,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE",
-     "local": "Ice Path (B2F Blackthorn Side)",
+     "local": "Ice Path (Subsolo 2, lado de Blackthorn)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -61726,7 +61726,7 @@
     },
     {
      "mapa": "MAP_ICE_PATH_B1F",
-     "local": "Ice Path (B1F)",
+     "local": "Ice Path (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "min": 22,
@@ -62015,7 +62015,7 @@
    "locais": [
     {
      "mapa": "MAP_SILVER_CAVE_ITEM_ROOMS",
-     "local": "Silver Cave (Item Rooms)",
+     "local": "Silver Cave (Salas dos itens)",
      "posGame": true,
      "metodo": "Andando",
      "min": 45,
@@ -62025,7 +62025,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "min": 45,
@@ -62272,7 +62272,7 @@
    "fixos": [
     {
      "mapa": "MAP_CELADON_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_PORYGON",
      "forma": "Presente",
      "nivel": 15,
@@ -63368,7 +63368,7 @@
    "fixos": [
     {
      "mapa": "MAP_UNION_CAVE_B2F",
-     "local": "Union Cave (B2F)",
+     "local": "Union Cave (Subsolo 2)",
      "marcador": "NPC_UNION_CAVE_B2F_LAPRAS",
      "forma": "Batalha única",
      "nivel": 20,
@@ -63832,7 +63832,7 @@
      "nome": "Omanyte",
      "versao": "Red",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     },
     {
@@ -63840,7 +63840,7 @@
      "nome": "Omanyte",
      "versao": "Blue",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     },
     {
@@ -63848,7 +63848,7 @@
      "nome": "Omanyte",
      "versao": "Yellow",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     }
    ],
@@ -64085,7 +64085,7 @@
      "nome": "Omanyte",
      "versao": "Red",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     },
     {
@@ -64093,7 +64093,7 @@
      "nome": "Omanyte",
      "versao": "Blue",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     },
     {
@@ -64101,7 +64101,7 @@
      "nome": "Omanyte",
      "versao": "Yellow",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     }
    ],
@@ -64324,7 +64324,7 @@
      "nome": "Kabuto",
      "versao": "Red",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     },
     {
@@ -64332,7 +64332,7 @@
      "nome": "Kabuto",
      "versao": "Blue",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     },
     {
@@ -64340,7 +64340,7 @@
      "nome": "Kabuto",
      "versao": "Yellow",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     }
    ],
@@ -64589,7 +64589,7 @@
      "nome": "Kabuto",
      "versao": "Red",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     },
     {
@@ -64597,7 +64597,7 @@
      "nome": "Kabuto",
      "versao": "Blue",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     },
     {
@@ -64605,7 +64605,7 @@
      "nome": "Kabuto",
      "versao": "Yellow",
      "locais": [
-      "Cinnabar Island (Lab Fossil Room)"
+      "Cinnabar Island (Laboratório, sala dos fósseis)"
      ]
     }
    ],
@@ -65387,7 +65387,7 @@
      "nome": "Bulbasaur",
      "versao": "Red",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -65395,7 +65395,7 @@
      "nome": "Bulbasaur",
      "versao": "Blue",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -65403,7 +65403,7 @@
      "nome": "Bulbasaur",
      "versao": "Yellow",
      "locais": [
-      "Cerulean City (Melanie's House)"
+      "Cerulean City (Casa de Melanie)"
      ]
     }
    ],
@@ -65653,7 +65653,7 @@
      "nome": "Bulbasaur",
      "versao": "Red",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -65661,7 +65661,7 @@
      "nome": "Bulbasaur",
      "versao": "Blue",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -65669,7 +65669,7 @@
      "nome": "Bulbasaur",
      "versao": "Yellow",
      "locais": [
-      "Cerulean City (Melanie's House)"
+      "Cerulean City (Casa de Melanie)"
      ]
     }
    ],
@@ -65925,7 +65925,7 @@
      "nome": "Bulbasaur",
      "versao": "Red",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -65933,7 +65933,7 @@
      "nome": "Bulbasaur",
      "versao": "Blue",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -65941,7 +65941,7 @@
      "nome": "Bulbasaur",
      "versao": "Yellow",
      "locais": [
-      "Cerulean City (Melanie's House)"
+      "Cerulean City (Casa de Melanie)"
      ]
     }
    ],
@@ -66201,7 +66201,7 @@
      "nome": "Charmander",
      "versao": "Red",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -66209,7 +66209,7 @@
      "nome": "Charmander",
      "versao": "Blue",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -66481,7 +66481,7 @@
      "nome": "Charmander",
      "versao": "Red",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -66489,7 +66489,7 @@
      "nome": "Charmander",
      "versao": "Blue",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -66788,7 +66788,7 @@
      "nome": "Charmander",
      "versao": "Red",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -66796,7 +66796,7 @@
      "nome": "Charmander",
      "versao": "Blue",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -67072,7 +67072,7 @@
      "nome": "Squirtle",
      "versao": "Red",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -67080,7 +67080,7 @@
      "nome": "Squirtle",
      "versao": "Blue",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -67364,7 +67364,7 @@
      "nome": "Squirtle",
      "versao": "Red",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -67372,7 +67372,7 @@
      "nome": "Squirtle",
      "versao": "Blue",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -67666,7 +67666,7 @@
      "nome": "Squirtle",
      "versao": "Red",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -67674,7 +67674,7 @@
      "nome": "Squirtle",
      "versao": "Blue",
      "locais": [
-      "Pallet Town (Oak's Lab)"
+      "Pallet Town (Laboratório do Professor Oak)"
      ]
     },
     {
@@ -67910,7 +67910,7 @@
      "nome": "Articuno",
      "versao": "Red",
      "locais": [
-      "Seafoam Islands (B4F)"
+      "Seafoam Islands (Subsolo 4)"
      ]
     },
     {
@@ -67918,7 +67918,7 @@
      "nome": "Articuno",
      "versao": "Blue",
      "locais": [
-      "Seafoam Islands (B4F)"
+      "Seafoam Islands (Subsolo 4)"
      ]
     },
     {
@@ -67926,7 +67926,7 @@
      "nome": "Articuno",
      "versao": "Yellow",
      "locais": [
-      "Seafoam Islands (B4F)"
+      "Seafoam Islands (Subsolo 4)"
      ]
     }
    ],
@@ -68398,7 +68398,7 @@
      "nome": "Moltres",
      "versao": "Red",
      "locais": [
-      "Victory Road (2F)"
+      "Victory Road (2º andar)"
      ]
     },
     {
@@ -68406,7 +68406,7 @@
      "nome": "Moltres",
      "versao": "Blue",
      "locais": [
-      "Victory Road (2F)"
+      "Victory Road (2º andar)"
      ]
     },
     {
@@ -68414,7 +68414,7 @@
      "nome": "Moltres",
      "versao": "Yellow",
      "locais": [
-      "Victory Road (2F)"
+      "Victory Road (2º andar)"
      ]
     }
    ],
@@ -68951,7 +68951,7 @@
    "fixos": [
     {
      "mapa": "MAP_TIN_TOWER_1F",
-     "local": "Tin Tower (1F)",
+     "local": "Tin Tower (1º andar)",
      "marcador": "NPC_TIN_TOWER_1F_SUICUNE",
      "forma": "Batalha única",
      "nivel": 40,
@@ -69215,7 +69215,7 @@
     },
     {
      "mapa": "MAP_DRAGONS_DEN_B1F",
-     "local": "Dragon's Den (B1F)",
+     "local": "Dragon's Den (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -69224,7 +69224,7 @@
     },
     {
      "mapa": "MAP_DRAGONS_DEN_B1F",
-     "local": "Dragon's Den (B1F)",
+     "local": "Dragon's Den (Subsolo 1)",
      "posGame": false,
      "metodo": "Surf",
      "min": 10,
@@ -69242,7 +69242,7 @@
     },
     {
      "mapa": "MAP_DRAGONS_DEN_B1F",
-     "local": "Dragon's Den (B1F)",
+     "local": "Dragon's Den (Subsolo 1)",
      "posGame": false,
      "metodo": "Good Rod",
      "min": 20,
@@ -69253,7 +69253,7 @@
    "fixos": [
     {
      "mapa": "MAP_DRAGON_SHRINE",
-     "local": "Dragon's Den (Dragon Shrine)",
+     "local": "Dragon's Den (Santuário do Dragão)",
      "marcador": "NPC_DRAGON_SHRINE_DRATINI",
      "forma": "Presente",
      "nivel": 15,
@@ -69523,7 +69523,7 @@
     },
     {
      "mapa": "MAP_DRAGONS_DEN_B1F",
-     "local": "Dragon's Den (B1F)",
+     "local": "Dragon's Den (Subsolo 1)",
      "posGame": false,
      "metodo": "Super Rod",
      "min": 40,
@@ -70105,7 +70105,7 @@
    "locais": [
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_3",
-     "local": "Silver Cave (Room 3)",
+     "local": "Silver Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "min": 15,
@@ -70115,7 +70115,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_1",
-     "local": "Silver Cave (Room 1)",
+     "local": "Silver Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "min": 15,
@@ -70125,7 +70125,7 @@
     },
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_2",
-     "local": "Silver Cave (Room 2)",
+     "local": "Silver Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "min": 15,
@@ -70137,7 +70137,7 @@
    "fixos": [
     {
      "mapa": "MAP_CELADON_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_CELADON_GAME_CORNER_PRIZE_ROOM_LARVITAR",
      "forma": "Presente",
      "nivel": 40,
@@ -70373,7 +70373,7 @@
    "locais": [
     {
      "mapa": "MAP_SILVER_CAVE_ROOM_3",
-     "local": "Silver Cave (Room 3)",
+     "local": "Silver Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "min": 20,
@@ -70903,7 +70903,7 @@
    "fixos": [
     {
      "mapa": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-     "local": "Whirl Islands (Lugia Chamber)",
+     "local": "Whirl Islands (Câmara do Lugia)",
      "marcador": "NPC_WHIRL_ISLAND_LUGIA_CHAMBER_LUGIA",
      "forma": "Batalha única",
      "nivel": 60,
@@ -71205,7 +71205,7 @@
    "fixos": [
     {
      "mapa": "MAP_TIN_TOWER_ROOF",
-     "local": "Tin Tower (Roof)",
+     "local": "Tin Tower (Terraço)",
      "marcador": "NPC_TIN_TOWER_ROOF_HO_OH",
      "forma": "Batalha única",
      "nivel": 60,
@@ -71764,7 +71764,7 @@
      "nome": "Mewtwo",
      "versao": "Red",
      "locais": [
-      "Cerulean Cave (B1F)"
+      "Cerulean Cave (Subsolo 1)"
      ]
     },
     {
@@ -71772,7 +71772,7 @@
      "nome": "Mewtwo",
      "versao": "Blue",
      "locais": [
-      "Cerulean Cave (B1F)"
+      "Cerulean Cave (Subsolo 1)"
      ]
     },
     {
@@ -71780,7 +71780,7 @@
      "nome": "Mewtwo",
      "versao": "Yellow",
      "locais": [
-      "Cerulean Cave (B1F)"
+      "Cerulean Cave (Subsolo 1)"
      ]
     }
    ],

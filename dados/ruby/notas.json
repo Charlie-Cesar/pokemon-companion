@@ -1,33 +1,33 @@
 {
   "marcadores": {
-    "FLAG_ITEM_ABANDONED_SHIP_CAPTAINS_OFFICE_STORAGE_KEY": "No chão do Captain's Office. Abre o depósito do B1F, onde está a TM Ice Beam.",
-    "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_6_LUXURY_BALL": "No Room 6, que abre com a Room 6 Key.",
-    "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_2_SCANNER": "No Room 2, que abre com a Room 2 Key. Leve ao Captain Stern, em Slateport City, para trocar por um item.",
-    "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_1_TM_RAIN_DANCE": "No Room 1, que abre com a Room 1 Key.",
-    "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_3_WATER_STONE": "No Room 3, que já está aberto.",
-    "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_1_KEY": "Escondida no Room 3, que já está aberto.",
-    "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_2_KEY": "Escondida no Room 5, que já está aberto.",
-    "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_4_KEY": "Escondida no Room 1. Abra antes com a Room 1 Key.",
-    "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_6_KEY": "Escondida no Room 4. Abra antes com a Room 4 Key.",
-    "FLAG_ITEM_ABANDONED_SHIP_ROOMS_B1F_TM_ICE_BEAM": "A porta só abre com a Storage Key, que fica no Captain's Office.",
+    "FLAG_ITEM_ABANDONED_SHIP_CAPTAINS_OFFICE_STORAGE_KEY": "No chão do escritório do capitão. Abre o depósito do subsolo 1, onde está a TM Ice Beam.",
+    "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_6_LUXURY_BALL": "Na sala 6, que abre com a Rm. 6 Key.",
+    "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_2_SCANNER": "Na sala 2, que abre com a Rm. 2 Key. Leve ao Capitão Stern, em Slateport City, para trocar por um item.",
+    "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_1_TM_RAIN_DANCE": "Na sala 1, que abre com a Rm. 1 Key.",
+    "FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_3_WATER_STONE": "Na sala 3, que já está aberta.",
+    "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_1_KEY": "Escondida na sala 3, que já está aberta.",
+    "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_2_KEY": "Escondida na sala 5, que já está aberta.",
+    "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_4_KEY": "Escondida na sala 1. Abra antes com a Rm. 1 Key.",
+    "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_6_KEY": "Escondida na sala 4. Abra antes com a Rm. 4 Key.",
+    "FLAG_ITEM_ABANDONED_SHIP_ROOMS_B1F_TM_ICE_BEAM": "A porta só abre com a Storage Key, que fica no escritório do capitão.",
     "NPC_ANCIENT_TOMB_REGISTEEL": "Abra antes as três ruínas na Sealed Chamber. Leia o braille do fundo, vá para o meio da sala e use Fly. Some depois da batalha, mesmo se você fugir. Salve antes.",
     "NPC_BATTLE_TOWER_LOBBY_SORTEIO": "Prêmio sorteado a cada 7 vitórias seguidas. Nas primeiras séries é uma vitamina: HP Up, Protein, Iron, Calcium, Carbos ou Zinc. A partir da 6ª série completa: Bright Powder, White Herb, Quick Claw, Leftovers, Mental Herb, King's Rock, Focus Band, Scope Lens ou Choice Band.",
     "NPC_CAVE_OF_ORIGIN_B4F_GROUDON": "Faz parte da história: a batalha começa sozinha quando você se aproxima. Some depois da batalha, mesmo se você fugir. Salve antes.",
     "NPC_DESERT_RUINS_REGIROCK": "Abra antes as três ruínas na Sealed Chamber. Leia o braille do fundo, ande 2 para a direita e 2 para baixo e use Strength. Some depois da batalha, mesmo se você fugir. Salve antes.",
-    "NPC_FALLARBOR_TOWN_CONTEST_LOBBY_PECHA_BERRY": "Quem cuida do Berry Blender dá uma por dia, se você chegar sem nenhuma berry.",
-    "NPC_FALLARBOR_TOWN_CONTEST_LOBBY_PECHA_BERRY_2": "É a mesma berry diária, em outro Berry Blender: vale uma por dia no total.",
-    "NPC_FALLARBOR_TOWN_HOUSE1_TM_RETURN": "Troque pela Meteorite, que fica em Mt. Chimney depois que você vence o Team Magma lá.",
+    "NPC_FALLARBOR_TOWN_CONTEST_LOBBY_PECHA_BERRY": "Quem cuida do Berry Blender dá uma por dia, se você chegar sem nenhuma fruta.",
+    "NPC_FALLARBOR_TOWN_CONTEST_LOBBY_PECHA_BERRY_2": "É a mesma fruta diária, em outro Berry Blender: vale uma por dia no total.",
+    "NPC_FALLARBOR_TOWN_HOUSE1_TM_RETURN": "Troque pela Meteorite, que fica em Mt. Chimney depois que você vence a Equipe Magma lá.",
     "NPC_FORTREE_CITY_HOUSE1_SKITTY": "Entregue um Pikachu e receba um Skitty.",
-    "NPC_FORTREE_CITY_HOUSE4_MENTAL_HERB": "Fale com o menino do Wingull. Encontre o Wingull em Mossdeep City (House 2) e volte aqui.",
+    "NPC_FORTREE_CITY_HOUSE4_MENTAL_HERB": "Fale com o menino do Wingull. Encontre o Wingull em Mossdeep City (Casa 2) e volte aqui.",
     "NPC_ISLAND_CAVE_REGICE": "Abra antes as três ruínas na Sealed Chamber. Leia o braille do fundo e espere 2 minutos sem apertar nenhum botão. Some depois da batalha, mesmo se você fugir. Salve antes.",
     "NPC_LAVARIDGE_TOWN_GO_GOGGLES": "Seu rival entrega na saída do ginásio, depois que você vence Flannery.",
-    "NPC_LILYCOVE_CITY_SORTEIO": "Uma berry sorteada por dia.",
-    "NPC_LILYCOVE_CITY_CONTEST_LOBBY_LUXURY_BALL": "Vença um concurso Master Rank com um Pokémon que já tenha a fita dessa categoria.",
-    "NPC_LILYCOVE_CITY_CONTEST_LOBBY_PECHA_BERRY": "Quem cuida do Berry Blender dá uma por dia, se você chegar sem nenhuma berry.",
-    "NPC_LILYCOVE_CITY_CONTEST_LOBBY_PECHA_BERRY_2": "É a mesma berry diária, em outro Berry Blender: vale uma por dia no total.",
-    "NPC_LILYCOVE_CITY_DEPARTMENT_STORE_1F_SORTEIO": "Loteria, uma vez por dia. O número sorteado é comparado com o Trainer ID dos seus Pokémon: 2 finais iguais dão PP Up; 3, Exp. Share; 4, Max Revive; todos os 5, Master Ball.",
+    "NPC_LILYCOVE_CITY_SORTEIO": "Uma fruta sorteada por dia.",
+    "NPC_LILYCOVE_CITY_CONTEST_LOBBY_LUXURY_BALL": "Vença um concurso de nível Master com um Pokémon que já tenha a fita dessa categoria.",
+    "NPC_LILYCOVE_CITY_CONTEST_LOBBY_PECHA_BERRY": "Quem cuida do Berry Blender dá uma por dia, se você chegar sem nenhuma fruta.",
+    "NPC_LILYCOVE_CITY_CONTEST_LOBBY_PECHA_BERRY_2": "É a mesma fruta diária, em outro Berry Blender: vale uma por dia no total.",
+    "NPC_LILYCOVE_CITY_DEPARTMENT_STORE_1F_SORTEIO": "Loteria, uma vez por dia. O número sorteado é comparado com o número de treinador (ID) dos seus Pokémon: 2 finais iguais dão PP Up; 3, Exp. Share; 4, Max Revive; todos os 5, Master Ball.",
     "NPC_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F_AMULET_COIN": "Fale com sua mãe depois de vencer Norman. Vale se você joga com o Brendan.",
-    "NPC_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F_SS_TICKET": "Norman entrega em casa depois da Elite Four. Se você joga com a May, é na casa dela.",
+    "NPC_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F_SS_TICKET": "Norman entrega em casa depois da Elite dos Quatro. Se você joga com a May, é na casa dela.",
     "NPC_LITTLEROOT_TOWN_MAYS_HOUSE_1F_AMULET_COIN": "Fale com sua mãe depois de vencer Norman. Vale se você joga com a May.",
     "NPC_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB_POKE_BALL": "Seu rival entrega as Poké Balls depois que você recebe a Pokédex.",
     "FLAG_ITEM_MAGMA_HIDEOUT_B1F_1": "Pegue antes da 7ª insígnia: com ela, a entrada do Magma Hideout em Lilycove City fecha e não abre mais.",
@@ -45,11 +45,11 @@
     "NPC_MAUVILLE_CITY_GAME_CORNER_TM_FLAMETHROWER": "Prêmio de 4000 moedas. Pode repetir.",
     "NPC_MAUVILLE_CITY_GAME_CORNER_TM_THUNDERBOLT": "Prêmio de 4000 moedas. Pode repetir.",
     "NPC_MAUVILLE_CITY_GAME_CORNER_TM_ICE_BEAM": "Prêmio de 4000 moedas. Pode repetir.",
-    "NPC_MAUVILLE_CITY_HOUSE2_COIN_CASE": "Troque por uma Harbor Mail. A Harbor Mail é vendida no Poké Mart de Slateport City.",
-    "NPC_MOSSDEEP_CITY_STEVENS_HOUSE_BELDUM": "Depois da Elite Four, vá à casa do Steven. A Poké Ball na mesa traz o Beldum no Nv. 5.",
+    "NPC_MAUVILLE_CITY_HOUSE2_COIN_CASE": "Troque por uma Harbor Mail. A Harbor Mail é vendida na loja de Slateport City.",
+    "NPC_MOSSDEEP_CITY_STEVENS_HOUSE_BELDUM": "Depois da Elite dos Quatro, vá à casa do Steven. A Poké Ball na mesa traz o Beldum no Nv. 5.",
     "NPC_MOSSDEEP_CITY_STEVENS_HOUSE_HM_DIVE": "Entre na casa do Steven. Ele vem até você e entrega.",
-    "NPC_MT_CHIMNEY_METEORITE": "Examine a máquina depois de vencer o Team Magma no alto da montanha.",
-    "NPC_MT_PYRE_SUMMIT_RED_ORB": "O casal de idosos entrega depois que o Team Magma vai embora daqui de cima.",
+    "NPC_MT_CHIMNEY_METEORITE": "Examine a máquina depois de vencer a Equipe Magma no alto da montanha.",
+    "NPC_MT_PYRE_SUMMIT_RED_ORB": "O casal de idosos entrega depois que a Equipe Magma vai embora daqui de cima.",
     "NPC_NEW_MAUVILLE_INSIDE_VOLTORB": "Parece um item no chão, mas é um Voltorb. Some depois da batalha, mesmo se você fugir. Salve antes.",
     "NPC_NEW_MAUVILLE_INSIDE_VOLTORB_2": "Parece um item no chão, mas é um Voltorb. Some depois da batalha, mesmo se você fugir. Salve antes.",
     "NPC_NEW_MAUVILLE_INSIDE_VOLTORB_3": "Parece um item no chão, mas é um Voltorb. Some depois da batalha, mesmo se você fugir. Salve antes.",
@@ -65,7 +65,7 @@
     "BERRY_TREE_2": "No alto da rota, quase no meio, no canteiro de terra. É o pé da esquerda. Suba pela passagem entre os degraus.",
     "BERRY_TREE_1": "No alto da rota, quase no meio, no canteiro de terra. É o pé da direita, ao lado do de Oran Berry.",
     "NPC_ROUTE104_WHITE_HERB": "A florista só aparece depois que você conhece a dona da Pretty Petal Flower Shop e tem a 3ª insígnia.",
-    "NPC_ROUTE104_PRETTY_PETAL_FLOWER_SHOP_SORTEIO": "Uma berry sorteada por dia.",
+    "NPC_ROUTE104_PRETTY_PETAL_FLOWER_SHOP_SORTEIO": "Uma fruta sorteada por dia.",
     "NPC_ROUTE109_SEASHORE_HOUSE_SODA_POP": "Vença os treinadores da Seashore House. O dono entrega 6 Soda Pops.",
     "NPC_ROUTE110_TRICK_HOUSE_END_RARE_CANDY": "Prêmio do 1º labirinto da Trick House.",
     "NPC_ROUTE110_TRICK_HOUSE_END_TIMER_BALL": "Prêmio do 2º labirinto da Trick House. Ele abre com a 3ª insígnia.",
@@ -84,13 +84,13 @@
     "NPC_ROUTE113_GLASS_WORKSHOP_RED_FLUTE": "Troque por 500 passos de cinza, juntados na grama da Route 113 com a Soot Sack.",
     "NPC_ROUTE113_GLASS_WORKSHOP_WHITE_FLUTE": "Troque por 1000 passos de cinza, juntados na grama da Route 113 com a Soot Sack.",
     "NPC_ROUTE113_GLASS_WORKSHOP_BLACK_FLUTE": "Troque por 1000 passos de cinza, juntados na grama da Route 113 com a Soot Sack.",
-    "NPC_ROUTE114_SORTEIO": "Uma berry sorteada por dia.",
+    "NPC_ROUTE114_SORTEIO": "Uma fruta sorteada por dia.",
     "NPC_ROUTE116_REPEAT_BALL": "Quem entrega é um funcionário da Devon, depois do resgate dos Devon Goods.",
     "NPC_ROUTE119_KECLEON": "Está invisível. Chegue perto e use o Devon Scope.",
     "NPC_ROUTE119_KECLEON_2": "Está invisível. Chegue perto e use o Devon Scope.",
     "NPC_ROUTE119_HM_FLY": "Seu rival entrega depois que você o vence nesta rota.",
-    "NPC_ROUTE119_WEATHER_INSTITUTE_2F_CASTFORM": "Expulse o Team Magma do instituto. O Castform vem no Nv. 25, segurando Mystic Water. Deixe uma vaga na equipe ou no PC.",
-    "NPC_ROUTE120_SORTEIO": "Uma vez por dia. A berry depende do último número do seu Trainer ID: 0 ou 5 dá Figy; 1 ou 6, Wiki; 2 ou 7, Mago; 3 ou 8, Aguav; 4 ou 9, Iapapa.",
+    "NPC_ROUTE119_WEATHER_INSTITUTE_2F_CASTFORM": "Expulse a Equipe Magma do instituto. O Castform vem no Nv. 25, segurando Mystic Water. Deixe uma vaga na equipe ou no PC.",
+    "NPC_ROUTE120_SORTEIO": "Uma vez por dia. A fruta depende do último número do seu número de treinador (ID): 0 ou 5 dá Figy; 1 ou 6, Wiki; 2 ou 7, Mago; 3 ou 8, Aguav; 4 ou 9, Iapapa.",
     "NPC_ROUTE120_KECLEON": "Está invisível. Chegue perto e use o Devon Scope.",
     "NPC_ROUTE120_KECLEON_2": "Está invisível. Chegue perto e use o Devon Scope.",
     "NPC_ROUTE120_KECLEON_3": "Está invisível. Chegue perto e use o Devon Scope.",
@@ -98,8 +98,8 @@
     "NPC_ROUTE120_KECLEON_5": "Está invisível. Chegue perto e use o Devon Scope.",
     "NPC_ROUTE120_KECLEON_6": "É o Kecleon invisível da ponte. Fale com Steven para começar a batalha.",
     "NPC_ROUTE120_DEVON_SCOPE": "Steven espera na ponte. Aceite ajudar com o Kecleon invisível e ele entrega o Devon Scope.",
-    "NPC_ROUTE123_BERRY_MASTERS_HOUSE_SORTEIO": "O Berry Master dá duas berries sorteadas por dia.",
-    "NPC_ROUTE123_BERRY_MASTERS_HOUSE_SORTEIO_2": "A esposa do Berry Master dá uma berry sorteada por dia, se você disser uma frase comum.",
+    "NPC_ROUTE123_BERRY_MASTERS_HOUSE_SORTEIO": "O Berry Master dá duas frutas sorteadas por dia.",
+    "NPC_ROUTE123_BERRY_MASTERS_HOUSE_SORTEIO_2": "A esposa do Berry Master dá uma fruta sorteada por dia, se você disser uma frase comum.",
     "NPC_ROUTE123_BERRY_MASTERS_HOUSE_SPELON_BERRY": "Diga \"GREAT BATTLE\" para a esposa do Berry Master. Só uma frase por dia.",
     "NPC_ROUTE123_BERRY_MASTERS_HOUSE_PAMTRE_BERRY": "Diga \"CHALLENGE CONTEST\" para a esposa do Berry Master. Só uma frase por dia.",
     "NPC_ROUTE123_BERRY_MASTERS_HOUSE_WATMEL_BERRY": "Diga \"OVERWHELMING LATIAS\" para a esposa do Berry Master. Só uma frase por dia.",
@@ -118,24 +118,24 @@
     "NPC_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM_SHELL_BELL": "Leve 4 Shoal Salt e 4 Shoal Shell. Ele monta quantas você quiser.",
     "NPC_SKY_PILLAR_TOP_RAYQUAZA": "No topo da torre, no Nv. 70. O piso rachado exige a Mach Bike. Some depois da batalha, mesmo se você fugir. Salve antes.",
     "NPC_SLATEPORT_CITY_CONTEST_HALL_TM_TORMENT": "Fale com o marinheiro na plateia do salão de concursos.",
-    "NPC_SLATEPORT_CITY_CONTEST_LOBBY_PECHA_BERRY": "Quem cuida do Berry Blender dá uma por dia, se você chegar sem nenhuma berry.",
-    "NPC_SLATEPORT_CITY_CONTEST_LOBBY_PECHA_BERRY_2": "É a mesma berry diária, em outro Berry Blender: vale uma por dia no total.",
+    "NPC_SLATEPORT_CITY_CONTEST_LOBBY_PECHA_BERRY": "Quem cuida do Berry Blender dá uma por dia, se você chegar sem nenhuma fruta.",
+    "NPC_SLATEPORT_CITY_CONTEST_LOBBY_PECHA_BERRY_2": "É a mesma fruta diária, em outro Berry Blender: vale uma por dia no total.",
     "NPC_SLATEPORT_CITY_CONTEST_LOBBY_POKEBLOCK_CASE": "Fale com a menina no saguão dos concursos.",
-    "NPC_SLATEPORT_CITY_HARBOR_DEEP_SEA_TOOTH": "Entregue o Scanner do Abandoned Ship ao Captain Stern e escolha entre Deep Sea Tooth e Deep Sea Scale. Só dá para ficar com um.",
-    "NPC_SLATEPORT_CITY_HARBOR_DEEP_SEA_SCALE": "Entregue o Scanner do Abandoned Ship ao Captain Stern e escolha entre Deep Sea Tooth e Deep Sea Scale. Só dá para ficar com um.",
+    "NPC_SLATEPORT_CITY_HARBOR_DEEP_SEA_TOOTH": "Entregue o Scanner do Abandoned Ship ao Capitão Stern e escolha entre Deep Sea Tooth e Deep Sea Scale. Só dá para ficar com um.",
+    "NPC_SLATEPORT_CITY_HARBOR_DEEP_SEA_SCALE": "Entregue o Scanner do Abandoned Ship ao Capitão Stern e escolha entre Deep Sea Tooth e Deep Sea Scale. Só dá para ficar com um.",
     "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_SOOTHE_BELL": "Fale com ela tendo na frente da equipe um Pokémon com amizade 150 ou mais.",
-    "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_RED_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Cool em 200 ou mais. Pokéblocks aumentam esse valor.",
-    "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_BLUE_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Beauty em 200 ou mais. Pokéblocks aumentam esse valor.",
-    "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_PINK_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Cute em 200 ou mais. Pokéblocks aumentam esse valor.",
-    "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_GREEN_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Smart em 200 ou mais. Pokéblocks aumentam esse valor.",
-    "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_YELLOW_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Tough em 200 ou mais. Pokéblocks aumentam esse valor.",
-    "NPC_SOOTOPOLIS_CITY_SORTEIO": "Kiri dá duas berries sorteadas por dia.",
+    "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_RED_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Estilo em 200 ou mais. Pokéblocks aumentam esse valor.",
+    "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_BLUE_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Beleza em 200 ou mais. Pokéblocks aumentam esse valor.",
+    "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_PINK_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Fofura em 200 ou mais. Pokéblocks aumentam esse valor.",
+    "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_GREEN_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Inteligência em 200 ou mais. Pokéblocks aumentam esse valor.",
+    "NPC_SLATEPORT_CITY_POKEMON_FAN_CLUB_YELLOW_SCARF": "Participe de um concurso e volte com um Pokémon na frente da equipe com Força em 200 ou mais. Pokéblocks aumentam esse valor.",
+    "NPC_SOOTOPOLIS_CITY_SORTEIO": "Kiri dá duas frutas sorteadas por dia.",
     "NPC_SOOTOPOLIS_CITY_HOUSE8_ELIXIR": "Mostre um Shroomish maior que o recorde da casa.",
     "NPC_SOOTOPOLIS_CITY_HOUSE8_ELIXIR_2": "Mostre um Barboach maior que o recorde da casa.",
     "NPC_SOUTHERN_ISLAND_INTERIOR_LATIAS": "Só com o Eon Ticket. Está no Nv. 50, segurando Soul Dew. Some depois da batalha, mesmo se você fugir. Salve antes.",
     "NPC_VERDANTURF_TOWN_CONTEST_LOBBY_CONTEST_PASS": "Fale no balcão e aceite o cartão. Ele serve para participar dos concursos de todas as cidades.",
-    "NPC_VERDANTURF_TOWN_CONTEST_LOBBY_PECHA_BERRY": "Quem cuida do Berry Blender dá uma por dia, se você chegar sem nenhuma berry.",
-    "NPC_VERDANTURF_TOWN_CONTEST_LOBBY_PECHA_BERRY_2": "É a mesma berry diária, em outro Berry Blender: vale uma por dia no total.",
+    "NPC_VERDANTURF_TOWN_CONTEST_LOBBY_PECHA_BERRY": "Quem cuida do Berry Blender dá uma por dia, se você chegar sem nenhuma fruta.",
+    "NPC_VERDANTURF_TOWN_CONTEST_LOBBY_PECHA_BERRY_2": "É a mesma fruta diária, em outro Berry Blender: vale uma por dia no total.",
     "NPC_VERDANTURF_TOWN_CONTEST_LOBBY_TM_ATTRACT": "Fale com a pessoa no saguão dos concursos."
   },
   "pokemon": {
@@ -180,8 +180,8 @@
       ],
       "passos": [
         "Pegue a Sea Incense.",
-        "Deixe no Day Care um casal compatível com uma fêmea de Marill ou Azumarill, com um dos dois segurando a Sea Incense. Ditto não aparece no Ruby.",
-        "Pegue o ovo com o homem do Day Care e ande até chocar."
+        "Deixe na creche um casal compatível com uma fêmea de Marill ou Azumarill, com um dos dois segurando a Sea Incense. Ditto não aparece no Ruby.",
+        "Pegue o ovo com o homem da creche e ande até chocar."
       ],
       "itens": [
         "ITEM_SEA_INCENSE"
@@ -195,7 +195,7 @@
         },
         {
           "tipo": "info",
-          "texto": "Para ter mais de um pelo Day Care, o seu precisa ser fêmea e ter um par compatível. Ditto não aparece no Ruby."
+          "texto": "Para ter mais de um pela creche, o seu precisa ser fêmea e ter um par compatível. Ditto não aparece no Ruby."
         }
       ]
     },
@@ -207,7 +207,7 @@
         },
         {
           "tipo": "info",
-          "texto": "Para ter mais de um pelo Day Care, o seu precisa ser fêmea e ter um par compatível. Ditto não aparece no Ruby."
+          "texto": "Para ter mais de um pela creche, o seu precisa ser fêmea e ter um par compatível. Ditto não aparece no Ruby."
         }
       ]
     },
@@ -219,7 +219,7 @@
         },
         {
           "tipo": "info",
-          "texto": "Para ter mais de um pelo Day Care, o seu precisa ser fêmea e ter um par compatível. Ditto não aparece no Ruby."
+          "texto": "Para ter mais de um pela creche, o seu precisa ser fêmea e ter um par compatível. Ditto não aparece no Ruby."
         }
       ]
     },
@@ -249,7 +249,7 @@
       "avisos": [
         {
           "tipo": "atencao",
-          "texto": "Você recebe um só. Para ter mais de um pelo Day Care, o seu precisa ser fêmea e ter um par compatível. Ditto não aparece no Ruby."
+          "texto": "Você recebe um só. Para ter mais de um pela creche, o seu precisa ser fêmea e ter um par compatível. Ditto não aparece no Ruby."
         }
       ]
     },
@@ -281,7 +281,7 @@
       "avisos": [
         {
           "tipo": "especial",
-          "texto": "Feebas só evolui com Beauty em 170 ou mais. Dê Pokéblocks azuis (sabor seco) de boa qualidade e depois suba um nível."
+          "texto": "Feebas só evolui com Beleza em 170 ou mais. Dê Pokéblocks azuis (sabor seco) de boa qualidade e depois suba um nível."
         },
         {
           "tipo": "atencao",
@@ -377,7 +377,7 @@
         },
         {
           "tipo": "info",
-          "texto": "Está no Nv. 70, no topo da Sky Pillar. O caminho até a torre só abre depois da Elite Four."
+          "texto": "Está no Nv. 70, no topo da Sky Pillar. O caminho até a torre só abre depois da Elite dos Quatro."
         }
       ]
     },
@@ -397,7 +397,7 @@
       "avisos": [
         {
           "tipo": "especial",
-          "texto": "Depois da Elite Four, veja a TV da sua casa. A partir daí ele vaga pelas rotas e foge no primeiro turno. Depois do primeiro encontro, a Pokédex mostra onde ele está."
+          "texto": "Depois da Elite dos Quatro, veja a TV da sua casa. A partir daí ele vaga pelas rotas e foge no primeiro turno. Depois do primeiro encontro, a Pokédex mostra onde ele está."
         },
         {
           "tipo": "atencao",
@@ -421,7 +421,7 @@
         },
         {
           "tipo": "info",
-          "texto": "Depois da Elite Four, a TV pode anunciar um surto: ele passa a aparecer com 50% de chance em Route 116 por um dia. É raro."
+          "texto": "Depois da Elite dos Quatro, a TV pode anunciar um surto: ele passa a aparecer com 50% de chance em Route 116 por um dia. É raro."
         }
       ]
     },
@@ -433,7 +433,7 @@
         },
         {
           "tipo": "info",
-          "texto": "Depois da Elite Four, a TV pode anunciar um surto: ele passa a aparecer com 50% de chance em Route 102, Route 114, Route 117 ou Route 120 por um dia. É raro."
+          "texto": "Depois da Elite dos Quatro, a TV pode anunciar um surto: ele passa a aparecer com 50% de chance em Route 102, Route 114, Route 117 ou Route 120 por um dia. É raro."
         }
       ]
     },
@@ -447,7 +447,7 @@
     }
   },
   "itens": {
-    "ITEM_SCANNER": "Troque com o Captain Stern por Deep Sea Tooth ou Deep Sea Scale."
+    "ITEM_SCANNER": "Troque com o Capitão Stern por Deep Sea Tooth ou Deep Sea Scale."
   },
   "secoes": {
     "regional": {
@@ -459,9 +459,9 @@
       "vazia": "Nenhum. No Ruby só aparecem Pokémon da Pokédex de Hoenn."
     },
     "posgame": {
-      "titulo": "Pós-game",
-      "texto": "Só dá para ter depois da Elite Four.",
-      "vazia": "Nenhum de outra região. Os de Hoenn que só abrem depois da Elite Four, como Rayquaza e Beldum, estão na primeira parte, com etiqueta."
+      "titulo": "Pós-jogo",
+      "texto": "Só dá para ter depois da Elite dos Quatro.",
+      "vazia": "Nenhum de outra região. Os de Hoenn que só abrem depois da Elite dos Quatro, como Rayquaza e Beldum, estão na primeira parte, com etiqueta."
     }
   },
   "areas": [
@@ -491,23 +491,23 @@
     ],
     [
       "^MAP_ROUTE110_TRICK_HOUSE",
-      "Cada labirinto só abre quando você tem a insígnia que o Trick Master pede e termina o anterior."
+      "Cada labirinto só abre quando você tem a insígnia que o Mestre dos Truques pede e termina o anterior."
     ],
     [
       "^MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
-      "Os Rooms 3 e 5 estão abertos. Os outros pedem a chave com o mesmo número."
+      "As salas 3 e 5 estão abertas. As outras pedem a chave com o mesmo número."
     ],
     [
       "^MAP_MAGMA_HIDEOUT",
-      "A entrada fica na água, em Lilycove City. Os guardas só saem depois que o Team Magma rouba o submarino em Slateport City. Com a 7ª insígnia a entrada fecha para sempre: pegue tudo antes, inclusive a Master Ball."
+      "A entrada fica na água, em Lilycove City. Os guardas só saem depois que a Equipe Magma rouba o submarino em Slateport City. Com a 7ª insígnia a entrada fecha para sempre: pegue tudo antes, inclusive a Master Ball."
     ],
     [
       "^MAP_SKY_PILLAR",
-      "Só no pós-game: o caminho na Route 131 aparece depois da Elite Four."
+      "Só no pós-jogo: o caminho na Route 131 aparece depois da Elite dos Quatro."
     ],
     [
       "^MAP_(BATTLE_TOWER|SS_TIDAL)",
-      "Só no pós-game."
+      "Só no pós-jogo."
     ],
     [
       "^MAP_SEALED_CHAMBER_INNER",

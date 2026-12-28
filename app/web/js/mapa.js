@@ -5,8 +5,8 @@ import { coletado, coletar } from "./estado.js";
 import { barra, FASES, h, niveis, pct, semAcento } from "./util.js";
 
 const TILE = 16;
-const TIPOS = { item: "Itens visíveis", escondido: "Itens escondidos", tm: "TMs e HMs", berry: "Berries", npc: "Itens de NPCs", fixo: "Pokémon fixos" };
-const SINGULAR = { item: "Item visível", escondido: "Item escondido", tm: "TM ou HM", berry: "Berry", npc: "Item de NPC", fixo: "Pokémon fixo" };
+const TIPOS = { item: "Itens visíveis", escondido: "Itens escondidos", tm: "TMs e HMs", berry: "Frutas", npc: "Itens de NPCs", fixo: "Pokémon fixos" };
+const SINGULAR = { item: "Item visível", escondido: "Item escondido", tm: "TM ou HM", berry: "Fruta", npc: "Item de NPC", fixo: "Pokémon fixo" };
 const CORES = { item: "#d8412f", escondido: "#7a4fc4", tm: "#2f7fd0", berry: "#3c9a3f", npc: "#d98a1f", fixo: "#c7a008" };
 const ZOOM = [0.06, 8];
 const ESCALA_VISAO = 0.4; // abaixo disso o mapa da região usa a imagem reduzida
@@ -17,7 +17,7 @@ const DICAS = [ // o que cada jeito de encontrar tem de diferente
   [/^Headbutt/, "Use Headbutt de frente para uma árvore. Nas comuns sai Pokémon em 10% ou em 50% das vezes, conforme a árvore."],
   [/^Rock Smash/, (l) => `Ao quebrar uma pedra, sai Pokémon em cerca de ${pct(l[0].pedras ?? 40)} das vezes. As chances abaixo são de qual aparece.`],
   [/em enxame/, "Só nos dias de enxame, quando um treinador liga avisando."],
-  [/^Bug-Catching/, "Terça, quinta e sábado, com as Park Balls do concurso. Você fica com um só."],
+  [/^Concurso de Captura/, "Terça, quinta e sábado, com as Park Balls do concurso. Você fica com um só."],
 ];
 function explicar(metodo, lista) {
   const texto = DICAS.find(([r]) => r.test(metodo))?.[1];

@@ -12,7 +12,7 @@
    "habilidades": [
     {
      "nome": "Overgrow",
-     "descricao": "Ups GRASS moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Planta quando o HP está baixo."
     }
    ],
    "stats": {
@@ -27,7 +27,7 @@
    "fixos": [
     {
      "mapa": "MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB",
-     "local": "Pallet Town (Professor Oak's Lab)",
+     "local": "Pallet Town (Laboratório do Professor Oak)",
      "marcador": "NPC_PALLET_TOWN_PROFESSOR_OAKS_LAB_BULBASAUR",
      "forma": "Inicial",
      "nivel": 5,
@@ -253,7 +253,7 @@
    "habilidades": [
     {
      "nome": "Overgrow",
-     "descricao": "Ups GRASS moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Planta quando o HP está baixo."
     }
    ],
    "stats": {
@@ -493,7 +493,7 @@
    "habilidades": [
     {
      "nome": "Overgrow",
-     "descricao": "Ups GRASS moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Planta quando o HP está baixo."
     }
    ],
    "stats": {
@@ -743,7 +743,7 @@
    "habilidades": [
     {
      "nome": "Blaze",
-     "descricao": "Ups FIRE moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Fogo quando o HP está baixo."
     }
    ],
    "stats": {
@@ -758,7 +758,7 @@
    "fixos": [
     {
      "mapa": "MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB",
-     "local": "Pallet Town (Professor Oak's Lab)",
+     "local": "Pallet Town (Laboratório do Professor Oak)",
      "marcador": "NPC_PALLET_TOWN_PROFESSOR_OAKS_LAB_CHARMANDER",
      "forma": "Inicial",
      "nivel": 5,
@@ -1000,7 +1000,7 @@
    "habilidades": [
     {
      "nome": "Blaze",
-     "descricao": "Ups FIRE moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Fogo quando o HP está baixo."
     }
    ],
    "stats": {
@@ -1253,7 +1253,7 @@
    "habilidades": [
     {
      "nome": "Blaze",
-     "descricao": "Ups FIRE moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Fogo quando o HP está baixo."
     }
    ],
    "stats": {
@@ -1532,7 +1532,7 @@
    "habilidades": [
     {
      "nome": "Torrent",
-     "descricao": "Ups WATER moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Água quando o HP está baixo."
     }
    ],
    "stats": {
@@ -1547,7 +1547,7 @@
    "fixos": [
     {
      "mapa": "MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB",
-     "local": "Pallet Town (Professor Oak's Lab)",
+     "local": "Pallet Town (Laboratório do Professor Oak)",
      "marcador": "NPC_PALLET_TOWN_PROFESSOR_OAKS_LAB_SQUIRTLE",
      "forma": "Inicial",
      "nivel": 5,
@@ -1800,7 +1800,7 @@
    "habilidades": [
     {
      "nome": "Torrent",
-     "descricao": "Ups WATER moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Água quando o HP está baixo."
     }
    ],
    "stats": {
@@ -2067,7 +2067,7 @@
    "habilidades": [
     {
      "nome": "Torrent",
-     "descricao": "Ups WATER moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Água quando o HP está baixo."
     }
    ],
    "stats": {
@@ -2345,7 +2345,7 @@
    "habilidades": [
     {
      "nome": "Shield Dust",
-     "descricao": "Prevents added effects."
+     "descricao": "Impede os efeitos extras dos golpes recebidos."
     }
    ],
    "stats": {
@@ -2499,7 +2499,7 @@
    "habilidades": [
     {
      "nome": "Shed Skin",
-     "descricao": "Heals the body by shedding."
+     "descricao": "Troca de pele e cura o próprio status."
     }
    ],
    "stats": {
@@ -2645,7 +2645,7 @@
    "habilidades": [
     {
      "nome": "Compoundeyes",
-     "descricao": "Raises accuracy."
+     "descricao": "Aumenta a precisão."
     }
    ],
    "stats": {
@@ -2883,7 +2883,7 @@
    "habilidades": [
     {
      "nome": "Shield Dust",
-     "descricao": "Prevents added effects."
+     "descricao": "Impede os efeitos extras dos golpes recebidos."
     }
    ],
    "stats": {
@@ -3038,7 +3038,7 @@
    "habilidades": [
     {
      "nome": "Shed Skin",
-     "descricao": "Heals the body by shedding."
+     "descricao": "Troca de pele e cura o próprio status."
     }
    ],
    "stats": {
@@ -3184,7 +3184,7 @@
    "habilidades": [
     {
      "nome": "Swarm",
-     "descricao": "Ups BUG moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Inseto quando o HP está baixo."
     }
    ],
    "stats": {
@@ -3406,7 +3406,7 @@
    "habilidades": [
     {
      "nome": "Keen Eye",
-     "descricao": "Prevents loss of accuracy."
+     "descricao": "Impede que a precisão baixe."
     }
    ],
    "stats": {
@@ -3760,7 +3760,7 @@
    "habilidades": [
     {
      "nome": "Keen Eye",
-     "descricao": "Prevents loss of accuracy."
+     "descricao": "Impede que a precisão baixe."
     }
    ],
    "stats": {
@@ -4032,7 +4032,7 @@
    "habilidades": [
     {
      "nome": "Keen Eye",
-     "descricao": "Prevents loss of accuracy."
+     "descricao": "Impede que a precisão baixe."
     }
    ],
    "stats": {
@@ -4248,11 +4248,11 @@
    "habilidades": [
     {
      "nome": "Run Away",
-     "descricao": "Makes escaping easier."
+     "descricao": "Facilita a fuga."
     },
     {
      "nome": "Guts",
-     "descricao": "Ups ATTACK if suffering."
+     "descricao": "Sobe o Ataque quando está com algum status."
     }
    ],
    "stats": {
@@ -4320,7 +4320,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -4329,7 +4329,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -4338,7 +4338,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -4365,7 +4365,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -4600,11 +4600,11 @@
    "habilidades": [
     {
      "nome": "Run Away",
-     "descricao": "Makes escaping easier."
+     "descricao": "Facilita a fuga."
     },
     {
      "nome": "Guts",
-     "descricao": "Ups ATTACK if suffering."
+     "descricao": "Sobe o Ataque quando está com algum status."
     }
    ],
    "stats": {
@@ -4618,7 +4618,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -4627,7 +4627,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -4636,7 +4636,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -4645,7 +4645,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -4927,7 +4927,7 @@
    "habilidades": [
     {
      "nome": "Keen Eye",
-     "descricao": "Prevents loss of accuracy."
+     "descricao": "Impede que a precisão baixe."
     }
    ],
    "stats": {
@@ -5058,7 +5058,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_EXTERIOR",
-     "local": "Mt. Ember (Exterior)",
+     "local": "Mt. Ember (Lado de fora)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 10,
@@ -5289,7 +5289,7 @@
    "habilidades": [
     {
      "nome": "Keen Eye",
-     "descricao": "Prevents loss of accuracy."
+     "descricao": "Impede que a precisão baixe."
     }
    ],
    "stats": {
@@ -5303,7 +5303,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_EMBER_EXTERIOR",
-     "local": "Mt. Ember (Exterior)",
+     "local": "Mt. Ember (Lado de fora)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 25,
@@ -5603,11 +5603,11 @@
    "habilidades": [
     {
      "nome": "Intimidate",
-     "descricao": "Lowers the foe's ATTACK."
+     "descricao": "Baixa o Ataque do adversário."
     },
     {
      "nome": "Shed Skin",
-     "descricao": "Heals the body by shedding."
+     "descricao": "Troca de pele e cura o próprio status."
     }
    ],
    "stats": {
@@ -5848,9 +5848,9 @@
      "versao": "FireRed",
      "locais": [
       "Route 23",
-      "Victory Road (1F)",
-      "Victory Road (2F)",
-      "Victory Road (3F)"
+      "Victory Road (1º andar)",
+      "Victory Road (2º andar)",
+      "Victory Road (3º andar)"
      ]
     }
    ],
@@ -5867,11 +5867,11 @@
    "habilidades": [
     {
      "nome": "Intimidate",
-     "descricao": "Lowers the foe's ATTACK."
+     "descricao": "Baixa o Ataque do adversário."
     },
     {
      "nome": "Shed Skin",
-     "descricao": "Heals the body by shedding."
+     "descricao": "Troca de pele e cura o próprio status."
     }
    ],
    "stats": {
@@ -6123,9 +6123,9 @@
      "versao": "FireRed",
      "locais": [
       "Route 23",
-      "Victory Road (1F)",
-      "Victory Road (2F)",
-      "Victory Road (3F)"
+      "Victory Road (1º andar)",
+      "Victory Road (2º andar)",
+      "Victory Road (3º andar)"
      ]
     }
    ],
@@ -6142,7 +6142,7 @@
    "habilidades": [
     {
      "nome": "Static",
-     "descricao": "Paralyzes on contact."
+     "descricao": "Pode paralisar quem o toca."
     }
    ],
    "stats": {
@@ -6407,7 +6407,7 @@
    "habilidades": [
     {
      "nome": "Static",
-     "descricao": "Paralyzes on contact."
+     "descricao": "Pode paralisar quem o toca."
     }
    ],
    "stats": {
@@ -6627,7 +6627,7 @@
    "habilidades": [
     {
      "nome": "Sand Veil",
-     "descricao": "Ups evasion in a sandstorm."
+     "descricao": "Sobe a evasão na tempestade de areia."
     }
    ],
    "stats": {
@@ -6922,7 +6922,7 @@
    "habilidades": [
     {
      "nome": "Sand Veil",
-     "descricao": "Ups evasion in a sandstorm."
+     "descricao": "Sobe a evasão na tempestade de areia."
     }
    ],
    "stats": {
@@ -6936,7 +6936,7 @@
    "locais": [
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -6945,7 +6945,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -6963,7 +6963,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -7210,7 +7210,7 @@
    "habilidades": [
     {
      "nome": "Poison Point",
-     "descricao": "Poisons foe on contact."
+     "descricao": "Pode envenenar quem o toca."
     }
    ],
    "stats": {
@@ -7224,7 +7224,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -7233,7 +7233,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -7242,7 +7242,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -7251,7 +7251,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -7510,7 +7510,7 @@
    "habilidades": [
     {
      "nome": "Poison Point",
-     "descricao": "Poisons foe on contact."
+     "descricao": "Pode envenenar quem o toca."
     }
    ],
    "stats": {
@@ -7524,7 +7524,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 10,
@@ -7533,7 +7533,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 10,
@@ -7542,7 +7542,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 10,
@@ -7551,7 +7551,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 10,
@@ -7802,7 +7802,7 @@
    "habilidades": [
     {
      "nome": "Poison Point",
-     "descricao": "Poisons foe on contact."
+     "descricao": "Pode envenenar quem o toca."
     }
    ],
    "stats": {
@@ -8090,7 +8090,7 @@
    "habilidades": [
     {
      "nome": "Poison Point",
-     "descricao": "Poisons foe on contact."
+     "descricao": "Pode envenenar quem o toca."
     }
    ],
    "stats": {
@@ -8104,7 +8104,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 5,
@@ -8113,7 +8113,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 5,
@@ -8133,7 +8133,7 @@
    "fixos": [
     {
      "mapa": "MAP_UNDERGROUND_PATH_NORTH_ENTRANCE",
-     "local": "Underground Path (North Entrance)",
+     "local": "Underground Path (Entrada norte)",
      "marcador": "NPC_UNDERGROUND_PATH_NORTH_ENTRANCE_NIDORAN_M",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -8379,7 +8379,7 @@
    "habilidades": [
     {
      "nome": "Poison Point",
-     "descricao": "Poisons foe on contact."
+     "descricao": "Pode envenenar quem o toca."
     }
    ],
    "stats": {
@@ -8393,7 +8393,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 5,
@@ -8402,7 +8402,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 5,
@@ -8413,7 +8413,7 @@
    "fixos": [
     {
      "mapa": "MAP_ROUTE11_EAST_ENTRANCE_2F",
-     "local": "Route 11 (East Entrance 2F)",
+     "local": "Route 11 (Entrada leste, 2º andar)",
      "marcador": "NPC_ROUTE11_EAST_ENTRANCE_2F_NIDORINO",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -8660,7 +8660,7 @@
    "habilidades": [
     {
      "nome": "Poison Point",
-     "descricao": "Poisons foe on contact."
+     "descricao": "Pode envenenar quem o toca."
     }
    ],
    "stats": {
@@ -8944,7 +8944,7 @@
    "habilidades": [
     {
      "nome": "Cute Charm",
-     "descricao": "Infatuates on contact."
+     "descricao": "Pode apaixonar quem o toca."
     }
    ],
    "stats": {
@@ -8958,7 +8958,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_MOON_B2F",
-     "local": "Mt. Moon (B2F)",
+     "local": "Mt. Moon (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 6,
@@ -8967,7 +8967,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_1F",
-     "local": "Mt. Moon (1F)",
+     "local": "Mt. Moon (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 1,
@@ -8978,7 +8978,7 @@
    "fixos": [
     {
      "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_CLEFAIRY",
      "forma": "Presente",
      "nivel": 12,
@@ -9283,7 +9283,7 @@
    "habilidades": [
     {
      "nome": "Cute Charm",
-     "descricao": "Infatuates on contact."
+     "descricao": "Pode apaixonar quem o toca."
     }
    ],
    "stats": {
@@ -9556,7 +9556,7 @@
    "habilidades": [
     {
      "nome": "Flash Fire",
-     "descricao": "Powers up if hit by fire."
+     "descricao": "Fica mais forte ao ser atingido por fogo."
     }
    ],
    "stats": {
@@ -9579,7 +9579,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -9588,7 +9588,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -9597,7 +9597,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -9606,7 +9606,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -9842,7 +9842,7 @@
    "habilidades": [
     {
      "nome": "Flash Fire",
-     "descricao": "Powers up if hit by fire."
+     "descricao": "Fica mais forte ao ser atingido por fogo."
     }
    ],
    "stats": {
@@ -10045,7 +10045,7 @@
    "habilidades": [
     {
      "nome": "Cute Charm",
-     "descricao": "Infatuates on contact."
+     "descricao": "Pode apaixonar quem o toca."
     }
    ],
    "stats": {
@@ -10345,7 +10345,7 @@
    "habilidades": [
     {
      "nome": "Cute Charm",
-     "descricao": "Infatuates on contact."
+     "descricao": "Pode apaixonar quem o toca."
     }
    ],
    "stats": {
@@ -10606,7 +10606,7 @@
    "habilidades": [
     {
      "nome": "Inner Focus",
-     "descricao": "Prevents flinching."
+     "descricao": "Impede de recuar."
     }
    ],
    "stats": {
@@ -10620,7 +10620,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_MOON_1F",
-     "local": "Mt. Moon (1F)",
+     "local": "Mt. Moon (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 69,
@@ -10629,7 +10629,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_B2F",
-     "local": "Mt. Moon (B2F)",
+     "local": "Mt. Moon (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 49,
@@ -10638,7 +10638,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_1F",
-     "local": "Seafoam Islands (1F)",
+     "local": "Seafoam Islands (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 34,
@@ -10647,7 +10647,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 34,
@@ -10656,7 +10656,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -10665,7 +10665,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -10674,7 +10674,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 20,
@@ -10683,7 +10683,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -10692,7 +10692,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -10701,7 +10701,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -10710,7 +10710,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -10728,7 +10728,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM1",
-     "local": "Lost Cave (Room 1)",
+     "local": "Lost Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10737,7 +10737,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM2",
-     "local": "Lost Cave (Room 2)",
+     "local": "Lost Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10746,7 +10746,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM3",
-     "local": "Lost Cave (Room 3)",
+     "local": "Lost Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10755,7 +10755,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM4",
-     "local": "Lost Cave (Room 4)",
+     "local": "Lost Cave (Sala 4)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10764,7 +10764,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM5",
-     "local": "Lost Cave (Room 5)",
+     "local": "Lost Cave (Sala 5)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10773,7 +10773,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM6",
-     "local": "Lost Cave (Room 6)",
+     "local": "Lost Cave (Sala 6)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10782,7 +10782,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM7",
-     "local": "Lost Cave (Room 7)",
+     "local": "Lost Cave (Sala 7)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10791,7 +10791,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM8",
-     "local": "Lost Cave (Room 8)",
+     "local": "Lost Cave (Sala 8)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10800,7 +10800,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM9",
-     "local": "Lost Cave (Room 9)",
+     "local": "Lost Cave (Sala 9)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10809,7 +10809,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM10",
-     "local": "Lost Cave (Room 10)",
+     "local": "Lost Cave (Sala 10)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10818,7 +10818,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM11",
-     "local": "Lost Cave (Room 11)",
+     "local": "Lost Cave (Sala 11)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10827,7 +10827,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM12",
-     "local": "Lost Cave (Room 12)",
+     "local": "Lost Cave (Sala 12)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10836,7 +10836,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM13",
-     "local": "Lost Cave (Room 13)",
+     "local": "Lost Cave (Sala 13)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10845,7 +10845,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM14",
-     "local": "Lost Cave (Room 14)",
+     "local": "Lost Cave (Sala 14)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -10854,7 +10854,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -10863,7 +10863,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_1F",
-     "local": "Icefall Cave (1F)",
+     "local": "Icefall Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -10872,7 +10872,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
-     "local": "Icefall Cave (B1F)",
+     "local": "Icefall Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -10881,7 +10881,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -11109,7 +11109,7 @@
    "habilidades": [
     {
      "nome": "Inner Focus",
-     "descricao": "Prevents flinching."
+     "descricao": "Impede de recuar."
     }
    ],
    "stats": {
@@ -11123,7 +11123,7 @@
    "locais": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -11132,7 +11132,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_1F",
-     "local": "Seafoam Islands (1F)",
+     "local": "Seafoam Islands (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 11,
@@ -11141,7 +11141,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 11,
@@ -11150,7 +11150,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -11159,7 +11159,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -11168,7 +11168,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -11177,7 +11177,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -11186,7 +11186,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -11195,7 +11195,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -11204,7 +11204,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_1F",
-     "local": "Icefall Cave (1F)",
+     "local": "Icefall Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -11213,7 +11213,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
-     "local": "Icefall Cave (B1F)",
+     "local": "Icefall Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -11222,7 +11222,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -11231,7 +11231,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -11240,7 +11240,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM1",
-     "local": "Lost Cave (Room 1)",
+     "local": "Lost Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -11249,7 +11249,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM2",
-     "local": "Lost Cave (Room 2)",
+     "local": "Lost Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -11258,7 +11258,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM3",
-     "local": "Lost Cave (Room 3)",
+     "local": "Lost Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -11267,7 +11267,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM4",
-     "local": "Lost Cave (Room 4)",
+     "local": "Lost Cave (Sala 4)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -11276,7 +11276,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM5",
-     "local": "Lost Cave (Room 5)",
+     "local": "Lost Cave (Sala 5)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -11285,7 +11285,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM6",
-     "local": "Lost Cave (Room 6)",
+     "local": "Lost Cave (Sala 6)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -11294,7 +11294,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM7",
-     "local": "Lost Cave (Room 7)",
+     "local": "Lost Cave (Sala 7)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -11303,7 +11303,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM8",
-     "local": "Lost Cave (Room 8)",
+     "local": "Lost Cave (Sala 8)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -11312,7 +11312,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM9",
-     "local": "Lost Cave (Room 9)",
+     "local": "Lost Cave (Sala 9)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -11321,7 +11321,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM10",
-     "local": "Lost Cave (Room 10)",
+     "local": "Lost Cave (Sala 10)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -11330,7 +11330,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 14,
@@ -11339,7 +11339,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 11,
@@ -11348,7 +11348,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM11",
-     "local": "Lost Cave (Room 11)",
+     "local": "Lost Cave (Sala 11)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -11357,7 +11357,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM12",
-     "local": "Lost Cave (Room 12)",
+     "local": "Lost Cave (Sala 12)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -11366,7 +11366,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM13",
-     "local": "Lost Cave (Room 13)",
+     "local": "Lost Cave (Sala 13)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -11375,7 +11375,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM14",
-     "local": "Lost Cave (Room 14)",
+     "local": "Lost Cave (Sala 14)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -11388,7 +11388,7 @@
    "evolui": [
     {
      "para": "SPECIES_CROBAT",
-     "como": "Subir de nível com amizade 220+, com o National Dex",
+     "como": "Subir de nível com amizade 220+, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -11619,7 +11619,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -11865,7 +11865,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -11887,7 +11887,7 @@
     },
     {
      "para": "SPECIES_BELLOSSOM",
-     "como": "Usar Sun Stone, com o National Dex",
+     "como": "Usar Sun Stone, com a Pokédex Nacional",
      "item": "ITEM_SUN_STONE"
     }
    ],
@@ -12124,7 +12124,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -12357,7 +12357,7 @@
    "habilidades": [
     {
      "nome": "Effect Spore",
-     "descricao": "Leaves spores on contact."
+     "descricao": "Solta esporos ao ser tocado."
     }
    ],
    "stats": {
@@ -12371,7 +12371,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_MOON_B1F",
-     "local": "Mt. Moon (B1F)",
+     "local": "Mt. Moon (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 100,
@@ -12380,7 +12380,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_B2F",
-     "local": "Mt. Moon (B2F)",
+     "local": "Mt. Moon (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -12389,7 +12389,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 15,
@@ -12398,7 +12398,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 15,
@@ -12407,7 +12407,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_1F",
-     "local": "Mt. Moon (1F)",
+     "local": "Mt. Moon (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -12649,7 +12649,7 @@
    "habilidades": [
     {
      "nome": "Effect Spore",
-     "descricao": "Leaves spores on contact."
+     "descricao": "Solta esporos ao ser tocado."
     }
    ],
    "stats": {
@@ -12663,7 +12663,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 5,
@@ -12672,7 +12672,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 5,
@@ -12681,7 +12681,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -12690,7 +12690,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 14,
@@ -12699,7 +12699,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 14,
@@ -12947,7 +12947,7 @@
    "habilidades": [
     {
      "nome": "Compoundeyes",
-     "descricao": "Raises accuracy."
+     "descricao": "Aumenta a precisão."
     }
    ],
    "stats": {
@@ -12997,7 +12997,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 15,
@@ -13006,7 +13006,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 15,
@@ -13246,7 +13246,7 @@
    "habilidades": [
     {
      "nome": "Shield Dust",
-     "descricao": "Prevents added effects."
+     "descricao": "Impede os efeitos extras dos golpes recebidos."
     }
    ],
    "stats": {
@@ -13260,7 +13260,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 5,
@@ -13269,7 +13269,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 5,
@@ -13518,11 +13518,11 @@
    "habilidades": [
     {
      "nome": "Sand Veil",
-     "descricao": "Ups evasion in a sandstorm."
+     "descricao": "Sobe a evasão na tempestade de areia."
     },
     {
      "nome": "Arena Trap",
-     "descricao": "Prevents fleeing."
+     "descricao": "Impede o adversário de fugir."
     }
    ],
    "stats": {
@@ -13536,7 +13536,7 @@
    "locais": [
     {
      "mapa": "MAP_DIGLETTS_CAVE_B1F",
-     "local": "Diglett's Cave (B1F)",
+     "local": "Diglett's Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 95,
@@ -13757,11 +13757,11 @@
    "habilidades": [
     {
      "nome": "Sand Veil",
-     "descricao": "Ups evasion in a sandstorm."
+     "descricao": "Sobe a evasão na tempestade de areia."
     },
     {
      "nome": "Arena Trap",
-     "descricao": "Prevents fleeing."
+     "descricao": "Impede o adversário de fugir."
     }
    ],
    "stats": {
@@ -13775,7 +13775,7 @@
    "locais": [
     {
      "mapa": "MAP_DIGLETTS_CAVE_B1F",
-     "local": "Diglett's Cave (B1F)",
+     "local": "Diglett's Cave (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -14006,7 +14006,7 @@
    "habilidades": [
     {
      "nome": "Pickup",
-     "descricao": "May pick up items."
+     "descricao": "Às vezes encontra itens."
     }
    ],
    "stats": {
@@ -14381,7 +14381,7 @@
    "habilidades": [
     {
      "nome": "Limber",
-     "descricao": "Prevents paralysis."
+     "descricao": "Impede a paralisia."
     }
    ],
    "stats": {
@@ -14721,11 +14721,11 @@
    "habilidades": [
     {
      "nome": "Damp",
-     "descricao": "Prevents self-destruction."
+     "descricao": "Impede a autodestruição."
     },
     {
      "nome": "Cloud Nine",
-     "descricao": "Negates weather effects."
+     "descricao": "Anula os efeitos do clima."
     }
    ],
    "stats": {
@@ -14984,8 +14984,8 @@
       "Canyon Entrance",
       "Cape Brink",
       "Celadon City",
-      "Cerulean Cave (1F)",
-      "Cerulean Cave (B1F)",
+      "Cerulean Cave (1º andar)",
+      "Cerulean Cave (Subsolo 1)",
       "Cerulean City",
       "Cinnabar Island",
       "Five Island",
@@ -14993,8 +14993,8 @@
       "Four Island",
       "Fuchsia City",
       "Green Path",
-      "Icefall Cave (Back)",
-      "Icefall Cave (Entrance)",
+      "Icefall Cave (Fundos)",
+      "Icefall Cave (Entrada)",
       "Kindle Road",
       "Memorial Pillar",
       "One Island",
@@ -15007,8 +15007,8 @@
       "Route 13",
       "Route 19",
       "Route 20",
-      "Route 21 (North)",
-      "Route 21 (South)",
+      "Route 21 (Norte)",
+      "Route 21 (Sul)",
       "Route 22",
       "Route 23",
       "Route 24",
@@ -15016,16 +15016,16 @@
       "Route 4",
       "Route 6",
       "Ruin Valley",
-      "S.S. Anne (Exterior)",
-      "Safari Zone (Center)",
-      "Safari Zone (East)",
-      "Safari Zone (North)",
-      "Safari Zone (West)",
-      "Seafoam Islands (1F)",
-      "Seafoam Islands (B1F)",
-      "Seafoam Islands (B2F)",
-      "Seafoam Islands (B3F)",
-      "Seafoam Islands (B4F)",
+      "S.S. Anne (Lado de fora)",
+      "Safari Zone (Centro)",
+      "Safari Zone (Leste)",
+      "Safari Zone (Norte)",
+      "Safari Zone (Oeste)",
+      "Seafoam Islands (1º andar)",
+      "Seafoam Islands (Subsolo 1)",
+      "Seafoam Islands (Subsolo 2)",
+      "Seafoam Islands (Subsolo 3)",
+      "Seafoam Islands (Subsolo 4)",
       "Tanoby Ruins",
       "Trainer Tower",
       "Treasure Beach",
@@ -15042,12 +15042,12 @@
      "locais": [
       "Berry Forest",
       "Cape Brink",
-      "Cerulean Cave (1F)",
-      "Cerulean Cave (B1F)",
-      "Seafoam Islands (B1F)",
-      "Seafoam Islands (B2F)",
-      "Seafoam Islands (B3F)",
-      "Seafoam Islands (B4F)"
+      "Cerulean Cave (1º andar)",
+      "Cerulean Cave (Subsolo 1)",
+      "Seafoam Islands (Subsolo 1)",
+      "Seafoam Islands (Subsolo 2)",
+      "Seafoam Islands (Subsolo 3)",
+      "Seafoam Islands (Subsolo 4)"
      ]
     }
    ],
@@ -15064,11 +15064,11 @@
    "habilidades": [
     {
      "nome": "Damp",
-     "descricao": "Prevents self-destruction."
+     "descricao": "Impede a autodestruição."
     },
     {
      "nome": "Cloud Nine",
-     "descricao": "Negates weather effects."
+     "descricao": "Anula os efeitos do clima."
     }
    ],
    "stats": {
@@ -15333,8 +15333,8 @@
       "Canyon Entrance",
       "Cape Brink",
       "Celadon City",
-      "Cerulean Cave (1F)",
-      "Cerulean Cave (B1F)",
+      "Cerulean Cave (1º andar)",
+      "Cerulean Cave (Subsolo 1)",
       "Cerulean City",
       "Cinnabar Island",
       "Five Island",
@@ -15342,8 +15342,8 @@
       "Four Island",
       "Fuchsia City",
       "Green Path",
-      "Icefall Cave (Back)",
-      "Icefall Cave (Entrance)",
+      "Icefall Cave (Fundos)",
+      "Icefall Cave (Entrada)",
       "Kindle Road",
       "Memorial Pillar",
       "One Island",
@@ -15356,8 +15356,8 @@
       "Route 13",
       "Route 19",
       "Route 20",
-      "Route 21 (North)",
-      "Route 21 (South)",
+      "Route 21 (Norte)",
+      "Route 21 (Sul)",
       "Route 22",
       "Route 23",
       "Route 24",
@@ -15365,16 +15365,16 @@
       "Route 4",
       "Route 6",
       "Ruin Valley",
-      "S.S. Anne (Exterior)",
-      "Safari Zone (Center)",
-      "Safari Zone (East)",
-      "Safari Zone (North)",
-      "Safari Zone (West)",
-      "Seafoam Islands (1F)",
-      "Seafoam Islands (B1F)",
-      "Seafoam Islands (B2F)",
-      "Seafoam Islands (B3F)",
-      "Seafoam Islands (B4F)",
+      "S.S. Anne (Lado de fora)",
+      "Safari Zone (Centro)",
+      "Safari Zone (Leste)",
+      "Safari Zone (Norte)",
+      "Safari Zone (Oeste)",
+      "Seafoam Islands (1º andar)",
+      "Seafoam Islands (Subsolo 1)",
+      "Seafoam Islands (Subsolo 2)",
+      "Seafoam Islands (Subsolo 3)",
+      "Seafoam Islands (Subsolo 4)",
       "Tanoby Ruins",
       "Trainer Tower",
       "Treasure Beach",
@@ -15391,12 +15391,12 @@
      "locais": [
       "Berry Forest",
       "Cape Brink",
-      "Cerulean Cave (1F)",
-      "Cerulean Cave (B1F)",
-      "Seafoam Islands (B1F)",
-      "Seafoam Islands (B2F)",
-      "Seafoam Islands (B3F)",
-      "Seafoam Islands (B4F)"
+      "Cerulean Cave (1º andar)",
+      "Cerulean Cave (Subsolo 1)",
+      "Seafoam Islands (Subsolo 1)",
+      "Seafoam Islands (Subsolo 2)",
+      "Seafoam Islands (Subsolo 3)",
+      "Seafoam Islands (Subsolo 4)"
      ]
     }
    ],
@@ -15413,7 +15413,7 @@
    "habilidades": [
     {
      "nome": "Vital Spirit",
-     "descricao": "Prevents sleep."
+     "descricao": "Impede de dormir."
     }
    ],
    "stats": {
@@ -15445,7 +15445,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -15454,7 +15454,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -15735,7 +15735,7 @@
    "habilidades": [
     {
      "nome": "Vital Spirit",
-     "descricao": "Prevents sleep."
+     "descricao": "Impede de dormir."
     }
    ],
    "stats": {
@@ -15749,7 +15749,7 @@
    "locais": [
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -15767,7 +15767,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 11,
@@ -16040,11 +16040,11 @@
    "habilidades": [
     {
      "nome": "Intimidate",
-     "descricao": "Lowers the foe's ATTACK."
+     "descricao": "Baixa o Ataque do adversário."
     },
     {
      "nome": "Flash Fire",
-     "descricao": "Powers up if hit by fire."
+     "descricao": "Fica mais forte ao ser atingido por fogo."
     }
    ],
    "stats": {
@@ -16273,10 +16273,10 @@
      "nome": "Growlithe",
      "versao": "FireRed",
      "locais": [
-      "Pokémon Mansion (1F)",
-      "Pokémon Mansion (2F)",
-      "Pokémon Mansion (3F)",
-      "Pokémon Mansion (B1F)",
+      "Pokémon Mansion (1º andar)",
+      "Pokémon Mansion (2º andar)",
+      "Pokémon Mansion (3º andar)",
+      "Pokémon Mansion (Subsolo 1)",
       "Route 7",
       "Route 8"
      ]
@@ -16295,11 +16295,11 @@
    "habilidades": [
     {
      "nome": "Intimidate",
-     "descricao": "Lowers the foe's ATTACK."
+     "descricao": "Baixa o Ataque do adversário."
     },
     {
      "nome": "Flash Fire",
-     "descricao": "Powers up if hit by fire."
+     "descricao": "Fica mais forte ao ser atingido por fogo."
     }
    ],
    "stats": {
@@ -16506,10 +16506,10 @@
      "nome": "Growlithe",
      "versao": "FireRed",
      "locais": [
-      "Pokémon Mansion (1F)",
-      "Pokémon Mansion (2F)",
-      "Pokémon Mansion (3F)",
-      "Pokémon Mansion (B1F)",
+      "Pokémon Mansion (1º andar)",
+      "Pokémon Mansion (2º andar)",
+      "Pokémon Mansion (3º andar)",
+      "Pokémon Mansion (Subsolo 1)",
       "Route 7",
       "Route 8"
      ]
@@ -16528,11 +16528,11 @@
    "habilidades": [
     {
      "nome": "Water Absorb",
-     "descricao": "Changes water into HP."
+     "descricao": "Transforma água em HP."
     },
     {
      "nome": "Damp",
-     "descricao": "Prevents self-destruction."
+     "descricao": "Impede a autodestruição."
     }
    ],
    "stats": {
@@ -16654,7 +16654,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -16663,7 +16663,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -16672,7 +16672,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -16681,7 +16681,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -16708,7 +16708,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Good Rod",
      "chance": 60,
@@ -16717,7 +16717,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Good Rod",
      "chance": 60,
@@ -16726,7 +16726,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Good Rod",
      "chance": 60,
@@ -16753,7 +16753,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 40,
@@ -16762,7 +16762,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 40,
@@ -16771,7 +16771,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 40,
@@ -17016,11 +17016,11 @@
    "habilidades": [
     {
      "nome": "Water Absorb",
-     "descricao": "Changes water into HP."
+     "descricao": "Transforma água em HP."
     },
     {
      "nome": "Damp",
-     "descricao": "Prevents self-destruction."
+     "descricao": "Impede a autodestruição."
     }
    ],
    "stats": {
@@ -17088,7 +17088,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 40,
@@ -17097,7 +17097,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 40,
@@ -17106,7 +17106,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 40,
@@ -17142,7 +17142,7 @@
     },
     {
      "para": "SPECIES_POLITOED",
-     "como": "Troca segurando King's Rock, com o National Dex",
+     "como": "Troca segurando King's Rock, com a Pokédex Nacional",
      "item": "ITEM_KINGS_ROCK"
     }
    ],
@@ -17390,11 +17390,11 @@
    "habilidades": [
     {
      "nome": "Water Absorb",
-     "descricao": "Changes water into HP."
+     "descricao": "Transforma água em HP."
     },
     {
      "nome": "Damp",
-     "descricao": "Prevents self-destruction."
+     "descricao": "Impede a autodestruição."
     }
    ],
    "stats": {
@@ -17648,11 +17648,11 @@
    "habilidades": [
     {
      "nome": "Synchronize",
-     "descricao": "Passes on status problems."
+     "descricao": "Passa o status para o adversário."
     },
     {
      "nome": "Inner Focus",
-     "descricao": "Prevents flinching."
+     "descricao": "Impede de recuar."
     }
    ],
    "stats": {
@@ -17686,7 +17686,7 @@
    "fixos": [
     {
      "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_ABRA",
      "forma": "Presente",
      "nivel": 7,
@@ -17914,11 +17914,11 @@
    "habilidades": [
     {
      "nome": "Synchronize",
-     "descricao": "Passes on status problems."
+     "descricao": "Passa o status para o adversário."
     },
     {
      "nome": "Inner Focus",
-     "descricao": "Prevents flinching."
+     "descricao": "Impede de recuar."
     }
    ],
    "stats": {
@@ -17932,7 +17932,7 @@
    "locais": [
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -17941,7 +17941,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 11,
@@ -18213,11 +18213,11 @@
    "habilidades": [
     {
      "nome": "Synchronize",
-     "descricao": "Passes on status problems."
+     "descricao": "Passa o status para o adversário."
     },
     {
      "nome": "Inner Focus",
-     "descricao": "Prevents flinching."
+     "descricao": "Impede de recuar."
     }
    ],
    "stats": {
@@ -18491,7 +18491,7 @@
    "habilidades": [
     {
      "nome": "Guts",
-     "descricao": "Ups ATTACK if suffering."
+     "descricao": "Sobe o Ataque quando está com algum status."
     }
    ],
    "stats": {
@@ -18505,7 +18505,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_1F",
-     "local": "Mt. Ember (Summit Path 1F)",
+     "local": "Mt. Ember (Caminho do topo, 1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 50,
@@ -18514,7 +18514,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_3F",
-     "local": "Mt. Ember (Summit Path 3F)",
+     "local": "Mt. Ember (Caminho do topo, 3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 50,
@@ -18523,7 +18523,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_2F",
-     "local": "Mt. Ember (Summit Path 2F)",
+     "local": "Mt. Ember (Caminho do topo, 2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 40,
@@ -18532,7 +18532,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 20,
@@ -18541,7 +18541,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 20,
@@ -18550,7 +18550,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 20,
@@ -18559,7 +18559,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -18568,7 +18568,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -18577,7 +18577,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_EXTERIOR",
-     "local": "Mt. Ember (Exterior)",
+     "local": "Mt. Ember (Lado de fora)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 10,
@@ -18586,7 +18586,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_1F",
-     "local": "Mt. Ember (Ruby Path 1F)",
+     "local": "Mt. Ember (Caminho do rubi, 1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 40,
@@ -18837,7 +18837,7 @@
    "habilidades": [
     {
      "nome": "Guts",
-     "descricao": "Ups ATTACK if suffering."
+     "descricao": "Sobe o Ataque quando está com algum status."
     }
    ],
    "stats": {
@@ -18851,7 +18851,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_2F",
-     "local": "Mt. Ember (Summit Path 2F)",
+     "local": "Mt. Ember (Caminho do topo, 2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 20,
@@ -18860,7 +18860,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -18869,7 +18869,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -18878,7 +18878,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -18887,7 +18887,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -18896,7 +18896,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_1F",
-     "local": "Mt. Ember (Ruby Path 1F)",
+     "local": "Mt. Ember (Caminho do rubi, 1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -18905,7 +18905,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -18914,7 +18914,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -19174,7 +19174,7 @@
    "habilidades": [
     {
      "nome": "Guts",
-     "descricao": "Ups ATTACK if suffering."
+     "descricao": "Sobe o Ataque quando está com algum status."
     }
    ],
    "stats": {
@@ -19437,7 +19437,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -19776,7 +19776,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -20078,7 +20078,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -20286,11 +20286,11 @@
    "habilidades": [
     {
      "nome": "Clear Body",
-     "descricao": "Prevents ability reduction."
+     "descricao": "Impede que os atributos sejam baixados."
     },
     {
      "nome": "Liquid Ooze",
-     "descricao": "Draining causes injury."
+     "descricao": "Quem suga o HP dele se machuca."
     }
    ],
    "stats": {
@@ -20304,7 +20304,7 @@
    "locais": [
     {
      "mapa": "MAP_SSANNE_EXTERIOR",
-     "local": "S.S. Anne (Exterior)",
+     "local": "S.S. Anne (Lado de fora)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 100,
@@ -20376,7 +20376,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_NORTH",
-     "local": "Route 21 (North)",
+     "local": "Route 21 (Norte)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 100,
@@ -20385,7 +20385,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_SOUTH",
-     "local": "Route 21 (South)",
+     "local": "Route 21 (Sul)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 100,
@@ -20475,7 +20475,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Surf",
      "chance": 95,
@@ -20798,11 +20798,11 @@
    "habilidades": [
     {
      "nome": "Clear Body",
-     "descricao": "Prevents ability reduction."
+     "descricao": "Impede que os atributos sejam baixados."
     },
     {
      "nome": "Liquid Ooze",
-     "descricao": "Draining causes injury."
+     "descricao": "Quem suga o HP dele se machuca."
     }
    ],
    "stats": {
@@ -20942,7 +20942,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Surf",
      "chance": 4,
@@ -21181,11 +21181,11 @@
    "habilidades": [
     {
      "nome": "Rock Head",
-     "descricao": "Prevents recoil damage."
+     "descricao": "Não se machuca com os próprios golpes de investida."
     },
     {
      "nome": "Sturdy",
-     "descricao": "Negates 1-hit KO attacks."
+     "descricao": "Anula golpes que derrubam de uma vez."
     }
    ],
    "stats": {
@@ -21199,7 +21199,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_1F",
-     "local": "Mt. Ember (Summit Path 1F)",
+     "local": "Mt. Ember (Caminho do topo, 1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 50,
@@ -21208,7 +21208,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_3F",
-     "local": "Mt. Ember (Summit Path 3F)",
+     "local": "Mt. Ember (Caminho do topo, 3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 50,
@@ -21217,7 +21217,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": false,
      "metodo": "Rock Smash",
      "chance": 95,
@@ -21227,7 +21227,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_EXTERIOR",
-     "local": "Mt. Ember (Exterior)",
+     "local": "Mt. Ember (Lado de fora)",
      "posGame": false,
      "metodo": "Rock Smash",
      "chance": 95,
@@ -21237,7 +21237,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_2F",
-     "local": "Mt. Ember (Summit Path 2F)",
+     "local": "Mt. Ember (Caminho do topo, 2º andar)",
      "posGame": false,
      "metodo": "Rock Smash",
      "chance": 95,
@@ -21247,7 +21247,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_2F",
-     "local": "Mt. Ember (Summit Path 2F)",
+     "local": "Mt. Ember (Caminho do topo, 2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 40,
@@ -21256,7 +21256,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 35,
@@ -21265,7 +21265,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 35,
@@ -21274,7 +21274,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_B2F",
-     "local": "Mt. Moon (B2F)",
+     "local": "Mt. Moon (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -21283,7 +21283,7 @@
     },
     {
      "mapa": "MAP_MT_MOON_1F",
-     "local": "Mt. Moon (1F)",
+     "local": "Mt. Moon (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 25,
@@ -21302,7 +21302,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 20,
@@ -21311,7 +21311,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 20,
@@ -21320,7 +21320,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 20,
@@ -21338,7 +21338,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_EXTERIOR",
-     "local": "Mt. Ember (Exterior)",
+     "local": "Mt. Ember (Lado de fora)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 10,
@@ -21347,7 +21347,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F",
-     "local": "Mt. Ember (Ruby Path B1F)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 70,
@@ -21356,7 +21356,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F_STAIRS",
-     "local": "Mt. Ember (Ruby Path B2F Stairs)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 2, escada)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 70,
@@ -21365,7 +21365,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_1F",
-     "local": "Mt. Ember (Ruby Path 1F)",
+     "local": "Mt. Ember (Caminho do rubi, 1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 50,
@@ -21374,7 +21374,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F",
-     "local": "Mt. Ember (Ruby Path B2F)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 2)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 40,
@@ -21383,7 +21383,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F_STAIRS",
-     "local": "Mt. Ember (Ruby Path B1F Stairs)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 1, escada)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 40,
@@ -21392,7 +21392,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_1F",
-     "local": "Mt. Ember (Ruby Path 1F)",
+     "local": "Mt. Ember (Caminho do rubi, 1º andar)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 65,
@@ -21402,7 +21402,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F",
-     "local": "Mt. Ember (Ruby Path B1F)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 1)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 65,
@@ -21412,7 +21412,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F",
-     "local": "Mt. Ember (Ruby Path B2F)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 2)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 65,
@@ -21422,7 +21422,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F_STAIRS",
-     "local": "Mt. Ember (Ruby Path B1F Stairs)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 1, escada)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 65,
@@ -21432,7 +21432,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F_STAIRS",
-     "local": "Mt. Ember (Ruby Path B2F Stairs)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 2, escada)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 65,
@@ -21442,7 +21442,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 65,
@@ -21452,7 +21452,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 65,
@@ -21462,7 +21462,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 65,
@@ -21721,11 +21721,11 @@
    "habilidades": [
     {
      "nome": "Rock Head",
-     "descricao": "Prevents recoil damage."
+     "descricao": "Não se machuca com os próprios golpes de investida."
     },
     {
      "nome": "Sturdy",
-     "descricao": "Negates 1-hit KO attacks."
+     "descricao": "Anula golpes que derrubam de uma vez."
     }
    ],
    "stats": {
@@ -21739,7 +21739,7 @@
    "locais": [
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": false,
      "metodo": "Rock Smash",
      "chance": 5,
@@ -21749,7 +21749,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_EXTERIOR",
-     "local": "Mt. Ember (Exterior)",
+     "local": "Mt. Ember (Lado de fora)",
      "posGame": false,
      "metodo": "Rock Smash",
      "chance": 5,
@@ -21759,7 +21759,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_SUMMIT_PATH_2F",
-     "local": "Mt. Ember (Summit Path 2F)",
+     "local": "Mt. Ember (Caminho do topo, 2º andar)",
      "posGame": false,
      "metodo": "Rock Smash",
      "chance": 5,
@@ -21779,7 +21779,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_1F",
-     "local": "Mt. Ember (Ruby Path 1F)",
+     "local": "Mt. Ember (Caminho do rubi, 1º andar)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 35,
@@ -21789,7 +21789,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F",
-     "local": "Mt. Ember (Ruby Path B1F)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 1)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 35,
@@ -21799,7 +21799,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F",
-     "local": "Mt. Ember (Ruby Path B2F)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 2)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 35,
@@ -21809,7 +21809,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F_STAIRS",
-     "local": "Mt. Ember (Ruby Path B1F Stairs)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 1, escada)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 35,
@@ -21819,7 +21819,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F_STAIRS",
-     "local": "Mt. Ember (Ruby Path B2F Stairs)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 2, escada)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 35,
@@ -21829,7 +21829,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 35,
@@ -21839,7 +21839,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 35,
@@ -21849,7 +21849,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 35,
@@ -22112,11 +22112,11 @@
    "habilidades": [
     {
      "nome": "Rock Head",
-     "descricao": "Prevents recoil damage."
+     "descricao": "Não se machuca com os próprios golpes de investida."
     },
     {
      "nome": "Sturdy",
-     "descricao": "Negates 1-hit KO attacks."
+     "descricao": "Anula golpes que derrubam de uma vez."
     }
    ],
    "stats": {
@@ -22371,11 +22371,11 @@
    "habilidades": [
     {
      "nome": "Run Away",
-     "descricao": "Makes escaping easier."
+     "descricao": "Facilita a fuga."
     },
     {
      "nome": "Flash Fire",
-     "descricao": "Powers up if hit by fire."
+     "descricao": "Fica mais forte ao ser atingido por fogo."
     }
    ],
    "stats": {
@@ -22389,7 +22389,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_EMBER_EXTERIOR",
-     "local": "Mt. Ember (Exterior)",
+     "local": "Mt. Ember (Lado de fora)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 35,
@@ -22609,11 +22609,11 @@
    "habilidades": [
     {
      "nome": "Run Away",
-     "descricao": "Makes escaping easier."
+     "descricao": "Facilita a fuga."
     },
     {
      "nome": "Flash Fire",
-     "descricao": "Powers up if hit by fire."
+     "descricao": "Fica mais forte ao ser atingido por fogo."
     }
    ],
    "stats": {
@@ -22636,7 +22636,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_EXTERIOR",
-     "local": "Mt. Ember (Exterior)",
+     "local": "Mt. Ember (Lado de fora)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 5,
@@ -22862,11 +22862,11 @@
    "habilidades": [
     {
      "nome": "Oblivious",
-     "descricao": "Prevents attraction."
+     "descricao": "Não se apaixona."
     },
     {
      "nome": "Own Tempo",
-     "descricao": "Prevents confusion."
+     "descricao": "Impede a confusão."
     }
    ],
    "stats": {
@@ -22880,7 +22880,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 100,
@@ -22889,7 +22889,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 100,
@@ -22898,7 +22898,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 100,
@@ -22907,7 +22907,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 100,
@@ -22997,7 +22997,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_1F",
-     "local": "Seafoam Islands (1F)",
+     "local": "Seafoam Islands (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 55,
@@ -23006,7 +23006,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 40,
@@ -23015,7 +23015,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 40,
@@ -23024,7 +23024,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 20,
@@ -23033,7 +23033,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -23159,7 +23159,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 4,
@@ -23168,7 +23168,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 4,
@@ -23177,7 +23177,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 4,
@@ -23186,7 +23186,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 4,
@@ -23195,7 +23195,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 4,
@@ -23204,7 +23204,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 4,
@@ -23213,7 +23213,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 4,
@@ -23222,7 +23222,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 4,
@@ -23231,7 +23231,7 @@
     },
     {
      "mapa": "MAP_SSANNE_EXTERIOR",
-     "local": "S.S. Anne (Exterior)",
+     "local": "S.S. Anne (Lado de fora)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 1,
@@ -23330,7 +23330,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_NORTH",
-     "local": "Route 21 (North)",
+     "local": "Route 21 (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 1,
@@ -23339,7 +23339,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_SOUTH",
-     "local": "Route 21 (South)",
+     "local": "Route 21 (Sul)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 1,
@@ -23402,7 +23402,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Surf",
      "chance": 65,
@@ -23411,7 +23411,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Surf",
      "chance": 65,
@@ -23420,7 +23420,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Surf",
      "chance": 30,
@@ -23438,7 +23438,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 5,
@@ -23447,7 +23447,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 5,
@@ -23474,7 +23474,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -23483,7 +23483,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -23528,7 +23528,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 4,
@@ -23537,7 +23537,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 1,
@@ -23645,7 +23645,7 @@
     },
     {
      "para": "SPECIES_SLOWKING",
-     "como": "Troca segurando King's Rock, com o National Dex",
+     "como": "Troca segurando King's Rock, com a Pokédex Nacional",
      "item": "ITEM_KINGS_ROCK"
     }
    ],
@@ -23908,11 +23908,11 @@
    "habilidades": [
     {
      "nome": "Oblivious",
-     "descricao": "Prevents attraction."
+     "descricao": "Não se apaixona."
     },
     {
      "nome": "Own Tempo",
-     "descricao": "Prevents confusion."
+     "descricao": "Impede a confusão."
     }
    ],
    "stats": {
@@ -23926,7 +23926,7 @@
    "locais": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -23935,7 +23935,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -23944,7 +23944,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -23953,7 +23953,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -23998,7 +23998,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 1,
@@ -24007,7 +24007,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 1,
@@ -24016,7 +24016,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Surf",
      "chance": 35,
@@ -24025,7 +24025,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Surf",
      "chance": 35,
@@ -24323,11 +24323,11 @@
    "habilidades": [
     {
      "nome": "Magnet Pull",
-     "descricao": "Traps STEEL-type POKéMON."
+     "descricao": "Impede que Pokémon do tipo Aço fujam."
     },
     {
      "nome": "Sturdy",
-     "descricao": "Negates 1-hit KO attacks."
+     "descricao": "Anula golpes que derrubam de uma vez."
     }
    ],
    "stats": {
@@ -24546,11 +24546,11 @@
    "habilidades": [
     {
      "nome": "Magnet Pull",
-     "descricao": "Traps STEEL-type POKéMON."
+     "descricao": "Impede que Pokémon do tipo Aço fujam."
     },
     {
      "nome": "Sturdy",
-     "descricao": "Negates 1-hit KO attacks."
+     "descricao": "Anula golpes que derrubam de uma vez."
     }
    ],
    "stats": {
@@ -24573,7 +24573,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -24582,7 +24582,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -24591,7 +24591,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -24807,11 +24807,11 @@
    "habilidades": [
     {
      "nome": "Keen Eye",
-     "descricao": "Prevents loss of accuracy."
+     "descricao": "Impede que a precisão baixe."
     },
     {
      "nome": "Inner Focus",
-     "descricao": "Prevents flinching."
+     "descricao": "Impede de recuar."
     }
    ],
    "stats": {
@@ -24826,7 +24826,7 @@
    "fixos": [
     {
      "mapa": "MAP_VERMILION_CITY_HOUSE2",
-     "local": "Vermilion City (House 2)",
+     "local": "Vermilion City (Casa 2)",
      "marcador": "NPC_VERMILION_CITY_HOUSE2_FARFETCHD",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -25039,11 +25039,11 @@
    "habilidades": [
     {
      "nome": "Run Away",
-     "descricao": "Makes escaping easier."
+     "descricao": "Facilita a fuga."
     },
     {
      "nome": "Early Bird",
-     "descricao": "Awakens quickly from sleep."
+     "descricao": "Acorda mais rápido."
     }
    ],
    "stats": {
@@ -25084,7 +25084,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -25093,7 +25093,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -25293,11 +25293,11 @@
    "habilidades": [
     {
      "nome": "Run Away",
-     "descricao": "Makes escaping easier."
+     "descricao": "Facilita a fuga."
     },
     {
      "nome": "Early Bird",
-     "descricao": "Awakens quickly from sleep."
+     "descricao": "Acorda mais rápido."
     }
    ],
    "stats": {
@@ -25519,7 +25519,7 @@
    "habilidades": [
     {
      "nome": "Thick Fat",
-     "descricao": "Heat-and-cold protection."
+     "descricao": "Protege do calor e do frio."
     }
    ],
    "stats": {
@@ -25533,7 +25533,7 @@
    "locais": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 60,
@@ -25542,7 +25542,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 60,
@@ -25551,7 +25551,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 50,
@@ -25560,7 +25560,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 40,
@@ -25569,7 +25569,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B2F",
-     "local": "Seafoam Islands (B2F)",
+     "local": "Seafoam Islands (Subsolo 2)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 20,
@@ -25578,7 +25578,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B1F",
-     "local": "Seafoam Islands (B1F)",
+     "local": "Seafoam Islands (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -25587,7 +25587,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Surf",
      "chance": 60,
@@ -25596,7 +25596,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 40,
@@ -25605,7 +25605,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 40,
@@ -25614,7 +25614,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_1F",
-     "local": "Icefall Cave (1F)",
+     "local": "Icefall Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -25623,7 +25623,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
-     "local": "Icefall Cave (B1F)",
+     "local": "Icefall Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 10,
@@ -25634,7 +25634,7 @@
    "fixos": [
     {
      "mapa": "MAP_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM",
-     "local": "Cinnabar Island (Pokémon Lab Experiment Room)",
+     "local": "Cinnabar Island (Laboratório Pokémon, sala de experiências)",
      "marcador": "NPC_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_SEEL",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -25862,7 +25862,7 @@
    "habilidades": [
     {
      "nome": "Thick Fat",
-     "descricao": "Heat-and-cold protection."
+     "descricao": "Protege do calor e do frio."
     }
    ],
    "stats": {
@@ -25876,7 +25876,7 @@
    "locais": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -25885,7 +25885,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -25894,7 +25894,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 5,
@@ -25903,7 +25903,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 5,
@@ -25912,7 +25912,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -25921,7 +25921,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -25930,7 +25930,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Surf",
      "chance": 5,
@@ -26179,11 +26179,11 @@
    "habilidades": [
     {
      "nome": "Stench",
-     "descricao": "Helps repel wild POKéMON."
+     "descricao": "Ajuda a afastar Pokémon selvagens."
     },
     {
      "nome": "Sticky Hold",
-     "descricao": "Prevents item theft."
+     "descricao": "Impede que o item seja roubado."
     }
    ],
    "stats": {
@@ -26197,7 +26197,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -26206,7 +26206,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -26215,7 +26215,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -26224,7 +26224,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -26473,11 +26473,11 @@
    "habilidades": [
     {
      "nome": "Stench",
-     "descricao": "Helps repel wild POKéMON."
+     "descricao": "Ajuda a afastar Pokémon selvagens."
     },
     {
      "nome": "Sticky Hold",
-     "descricao": "Prevents item theft."
+     "descricao": "Impede que o item seja roubado."
     }
    ],
    "stats": {
@@ -26491,7 +26491,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -26500,7 +26500,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -26509,7 +26509,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -26518,7 +26518,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -26776,7 +26776,7 @@
    "habilidades": [
     {
      "nome": "Shell Armor",
-     "descricao": "Blocks critical hits."
+     "descricao": "Impede acertos críticos."
     }
    ],
    "stats": {
@@ -26995,10 +26995,10 @@
      "locais": [
       "Cinnabar Island",
       "Five Island",
-      "Icefall Cave (Back)",
+      "Icefall Cave (Fundos)",
       "One Island",
       "Pallet Town",
-      "S.S. Anne (Exterior)",
+      "S.S. Anne (Lado de fora)",
       "Vermilion City"
      ]
     }
@@ -27017,7 +27017,7 @@
    "habilidades": [
     {
      "nome": "Shell Armor",
-     "descricao": "Blocks critical hits."
+     "descricao": "Impede acertos críticos."
     }
    ],
    "stats": {
@@ -27226,10 +27226,10 @@
      "locais": [
       "Cinnabar Island",
       "Five Island",
-      "Icefall Cave (Back)",
+      "Icefall Cave (Fundos)",
       "One Island",
       "Pallet Town",
-      "S.S. Anne (Exterior)",
+      "S.S. Anne (Lado de fora)",
       "Vermilion City"
      ]
     }
@@ -27248,7 +27248,7 @@
    "habilidades": [
     {
      "nome": "Levitate",
-     "descricao": "Not hit by GROUND attacks."
+     "descricao": "Não é atingido por golpes do tipo Terrestre."
     }
    ],
    "stats": {
@@ -27262,7 +27262,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_TOWER_3F",
-     "local": "Pokémon Tower (3F)",
+     "local": "Pokémon Tower (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 90,
@@ -27271,7 +27271,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_4F",
-     "local": "Pokémon Tower (4F)",
+     "local": "Pokémon Tower (4º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 86,
@@ -27280,7 +27280,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_5F",
-     "local": "Pokémon Tower (5F)",
+     "local": "Pokémon Tower (5º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 86,
@@ -27289,7 +27289,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_6F",
-     "local": "Pokémon Tower (6F)",
+     "local": "Pokémon Tower (6º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 85,
@@ -27298,7 +27298,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_7F",
-     "local": "Pokémon Tower (7F)",
+     "local": "Pokémon Tower (7º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 75,
@@ -27307,7 +27307,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM1",
-     "local": "Lost Cave (Room 1)",
+     "local": "Lost Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -27316,7 +27316,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM2",
-     "local": "Lost Cave (Room 2)",
+     "local": "Lost Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -27325,7 +27325,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM3",
-     "local": "Lost Cave (Room 3)",
+     "local": "Lost Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -27334,7 +27334,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM4",
-     "local": "Lost Cave (Room 4)",
+     "local": "Lost Cave (Sala 4)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -27343,7 +27343,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM5",
-     "local": "Lost Cave (Room 5)",
+     "local": "Lost Cave (Sala 5)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -27352,7 +27352,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM6",
-     "local": "Lost Cave (Room 6)",
+     "local": "Lost Cave (Sala 6)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -27361,7 +27361,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM7",
-     "local": "Lost Cave (Room 7)",
+     "local": "Lost Cave (Sala 7)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -27370,7 +27370,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM8",
-     "local": "Lost Cave (Room 8)",
+     "local": "Lost Cave (Sala 8)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -27379,7 +27379,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM9",
-     "local": "Lost Cave (Room 9)",
+     "local": "Lost Cave (Sala 9)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -27388,7 +27388,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM10",
-     "local": "Lost Cave (Room 10)",
+     "local": "Lost Cave (Sala 10)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -27397,7 +27397,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM11",
-     "local": "Lost Cave (Room 11)",
+     "local": "Lost Cave (Sala 11)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -27406,7 +27406,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM12",
-     "local": "Lost Cave (Room 12)",
+     "local": "Lost Cave (Sala 12)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -27415,7 +27415,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM13",
-     "local": "Lost Cave (Room 13)",
+     "local": "Lost Cave (Sala 13)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -27424,7 +27424,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM14",
-     "local": "Lost Cave (Room 14)",
+     "local": "Lost Cave (Sala 14)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -27662,7 +27662,7 @@
    "habilidades": [
     {
      "nome": "Levitate",
-     "descricao": "Not hit by GROUND attacks."
+     "descricao": "Não é atingido por golpes do tipo Terrestre."
     }
    ],
    "stats": {
@@ -27676,7 +27676,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_TOWER_7F",
-     "local": "Pokémon Tower (7F)",
+     "local": "Pokémon Tower (7º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 15,
@@ -27685,7 +27685,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_6F",
-     "local": "Pokémon Tower (6F)",
+     "local": "Pokémon Tower (6º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 6,
@@ -27694,7 +27694,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_4F",
-     "local": "Pokémon Tower (4F)",
+     "local": "Pokémon Tower (4º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -27703,7 +27703,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_5F",
-     "local": "Pokémon Tower (5F)",
+     "local": "Pokémon Tower (5º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -27712,7 +27712,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_3F",
-     "local": "Pokémon Tower (3F)",
+     "local": "Pokémon Tower (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 1,
@@ -27721,7 +27721,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM1",
-     "local": "Lost Cave (Room 1)",
+     "local": "Lost Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27730,7 +27730,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM2",
-     "local": "Lost Cave (Room 2)",
+     "local": "Lost Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27739,7 +27739,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM3",
-     "local": "Lost Cave (Room 3)",
+     "local": "Lost Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27748,7 +27748,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM4",
-     "local": "Lost Cave (Room 4)",
+     "local": "Lost Cave (Sala 4)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27757,7 +27757,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM5",
-     "local": "Lost Cave (Room 5)",
+     "local": "Lost Cave (Sala 5)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27766,7 +27766,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM6",
-     "local": "Lost Cave (Room 6)",
+     "local": "Lost Cave (Sala 6)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27775,7 +27775,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM7",
-     "local": "Lost Cave (Room 7)",
+     "local": "Lost Cave (Sala 7)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27784,7 +27784,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM8",
-     "local": "Lost Cave (Room 8)",
+     "local": "Lost Cave (Sala 8)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27793,7 +27793,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM9",
-     "local": "Lost Cave (Room 9)",
+     "local": "Lost Cave (Sala 9)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27802,7 +27802,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM10",
-     "local": "Lost Cave (Room 10)",
+     "local": "Lost Cave (Sala 10)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27811,7 +27811,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM11",
-     "local": "Lost Cave (Room 11)",
+     "local": "Lost Cave (Sala 11)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27820,7 +27820,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM12",
-     "local": "Lost Cave (Room 12)",
+     "local": "Lost Cave (Sala 12)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27829,7 +27829,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM13",
-     "local": "Lost Cave (Room 13)",
+     "local": "Lost Cave (Sala 13)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -27838,7 +27838,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM14",
-     "local": "Lost Cave (Room 14)",
+     "local": "Lost Cave (Sala 14)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -28089,7 +28089,7 @@
    "habilidades": [
     {
      "nome": "Levitate",
-     "descricao": "Not hit by GROUND attacks."
+     "descricao": "Não é atingido por golpes do tipo Terrestre."
     }
    ],
    "stats": {
@@ -28369,11 +28369,11 @@
    "habilidades": [
     {
      "nome": "Rock Head",
-     "descricao": "Prevents recoil damage."
+     "descricao": "Não se machuca com os próprios golpes de investida."
     },
     {
      "nome": "Sturdy",
-     "descricao": "Negates 1-hit KO attacks."
+     "descricao": "Anula golpes que derrubam de uma vez."
     }
    ],
    "stats": {
@@ -28387,7 +28387,7 @@
    "locais": [
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -28396,7 +28396,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 30,
@@ -28405,7 +28405,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 20,
@@ -28414,7 +28414,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_B1F",
-     "local": "Rock Tunnel (B1F)",
+     "local": "Rock Tunnel (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -28423,7 +28423,7 @@
     },
     {
      "mapa": "MAP_ROCK_TUNNEL_1F",
-     "local": "Rock Tunnel (1F)",
+     "local": "Rock Tunnel (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -28445,7 +28445,7 @@
    "evolui": [
     {
      "para": "SPECIES_STEELIX",
-     "como": "Troca segurando Metal Coat, com o National Dex",
+     "como": "Troca segurando Metal Coat, com a Pokédex Nacional",
      "item": "ITEM_METAL_COAT"
     }
    ],
@@ -28672,7 +28672,7 @@
    "habilidades": [
     {
      "nome": "Insomnia",
-     "descricao": "Prevents sleep."
+     "descricao": "Impede de dormir."
     }
    ],
    "stats": {
@@ -28953,7 +28953,7 @@
    "habilidades": [
     {
      "nome": "Insomnia",
-     "descricao": "Prevents sleep."
+     "descricao": "Impede de dormir."
     }
    ],
    "stats": {
@@ -29244,11 +29244,11 @@
    "habilidades": [
     {
      "nome": "Hyper Cutter",
-     "descricao": "Prevents ATTACK reduction."
+     "descricao": "Impede que o Ataque seja baixado."
     },
     {
      "nome": "Shell Armor",
-     "descricao": "Blocks critical hits."
+     "descricao": "Impede acertos críticos."
     }
    ],
    "stats": {
@@ -29361,7 +29361,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 80,
@@ -29370,7 +29370,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 80,
@@ -29424,7 +29424,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_NORTH",
-     "local": "Route 21 (North)",
+     "local": "Route 21 (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 80,
@@ -29433,7 +29433,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_SOUTH",
-     "local": "Route 21 (South)",
+     "local": "Route 21 (Sul)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 80,
@@ -29442,7 +29442,7 @@
     },
     {
      "mapa": "MAP_SSANNE_EXTERIOR",
-     "local": "S.S. Anne (Exterior)",
+     "local": "S.S. Anne (Lado de fora)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 60,
@@ -29451,7 +29451,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 60,
@@ -29460,7 +29460,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 60,
@@ -29532,7 +29532,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_NORTH",
-     "local": "Route 21 (North)",
+     "local": "Route 21 (Norte)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 60,
@@ -29541,7 +29541,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_SOUTH",
-     "local": "Route 21 (South)",
+     "local": "Route 21 (Sul)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 60,
@@ -29595,7 +29595,7 @@
     },
     {
      "mapa": "MAP_SSANNE_EXTERIOR",
-     "local": "S.S. Anne (Exterior)",
+     "local": "S.S. Anne (Lado de fora)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 44,
@@ -29640,7 +29640,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 30,
@@ -29649,7 +29649,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Surf",
      "chance": 30,
@@ -29658,7 +29658,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Good Rod",
      "chance": 80,
@@ -29757,7 +29757,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 40,
@@ -30089,11 +30089,11 @@
    "habilidades": [
     {
      "nome": "Hyper Cutter",
-     "descricao": "Prevents ATTACK reduction."
+     "descricao": "Impede que o Ataque seja baixado."
     },
     {
      "nome": "Shell Armor",
-     "descricao": "Blocks critical hits."
+     "descricao": "Impede acertos críticos."
     }
    ],
    "stats": {
@@ -30152,7 +30152,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_NORTH",
-     "local": "Route 21 (North)",
+     "local": "Route 21 (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 4,
@@ -30161,7 +30161,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_SOUTH",
-     "local": "Route 21 (South)",
+     "local": "Route 21 (Sul)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 4,
@@ -30188,7 +30188,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 4,
@@ -30534,11 +30534,11 @@
    "habilidades": [
     {
      "nome": "Soundproof",
-     "descricao": "Avoids sound-based moves."
+     "descricao": "Não é atingido por golpes de som."
     },
     {
      "nome": "Static",
-     "descricao": "Paralyzes on contact."
+     "descricao": "Pode paralisar quem o toca."
     }
    ],
    "stats": {
@@ -30773,11 +30773,11 @@
    "habilidades": [
     {
      "nome": "Soundproof",
-     "descricao": "Avoids sound-based moves."
+     "descricao": "Não é atingido por golpes de som."
     },
     {
      "nome": "Static",
-     "descricao": "Paralyzes on contact."
+     "descricao": "Pode paralisar quem o toca."
     }
    ],
    "stats": {
@@ -30791,7 +30791,7 @@
    "locais": [
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -30800,7 +30800,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 4,
@@ -30809,7 +30809,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 4,
@@ -30836,7 +30836,7 @@
     },
     {
      "mapa": "MAP_CINNABAR_ISLAND_POKEMON_LAB_LOUNGE",
-     "local": "Cinnabar Island (Pokémon Lab Lounge)",
+     "local": "Cinnabar Island (Laboratório Pokémon, sala de estar)",
      "marcador": "NPC_CINNABAR_ISLAND_POKEMON_LAB_LOUNGE_ELECTRODE",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -31058,7 +31058,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -31072,7 +31072,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -31081,7 +31081,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -31090,7 +31090,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -31099,7 +31099,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -31342,7 +31342,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -31557,11 +31557,11 @@
    "habilidades": [
     {
      "nome": "Rock Head",
-     "descricao": "Prevents recoil damage."
+     "descricao": "Não se machuca com os próprios golpes de investida."
     },
     {
      "nome": "Lightningrod",
-     "descricao": "Draws electrical moves."
+     "descricao": "Atrai os golpes elétricos."
     }
    ],
    "stats": {
@@ -31575,7 +31575,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_TOWER_7F",
-     "local": "Pokémon Tower (7F)",
+     "local": "Pokémon Tower (7º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -31584,7 +31584,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_3F",
-     "local": "Pokémon Tower (3F)",
+     "local": "Pokémon Tower (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 9,
@@ -31593,7 +31593,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_4F",
-     "local": "Pokémon Tower (4F)",
+     "local": "Pokémon Tower (4º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 9,
@@ -31602,7 +31602,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_5F",
-     "local": "Pokémon Tower (5F)",
+     "local": "Pokémon Tower (5º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 9,
@@ -31611,7 +31611,7 @@
     },
     {
      "mapa": "MAP_POKEMON_TOWER_6F",
-     "local": "Pokémon Tower (6F)",
+     "local": "Pokémon Tower (6º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 9,
@@ -31887,11 +31887,11 @@
    "habilidades": [
     {
      "nome": "Rock Head",
-     "descricao": "Prevents recoil damage."
+     "descricao": "Não se machuca com os próprios golpes de investida."
     },
     {
      "nome": "Lightningrod",
-     "descricao": "Draws electrical moves."
+     "descricao": "Atrai os golpes elétricos."
     }
    ],
    "stats": {
@@ -31905,7 +31905,7 @@
    "locais": [
     {
      "mapa": "MAP_VICTORY_ROAD_1F",
-     "local": "Victory Road (1F)",
+     "local": "Victory Road (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -31914,7 +31914,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_3F",
-     "local": "Victory Road (3F)",
+     "local": "Victory Road (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -31923,7 +31923,7 @@
     },
     {
      "mapa": "MAP_VICTORY_ROAD_2F",
-     "local": "Victory Road (2F)",
+     "local": "Victory Road (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -32209,7 +32209,7 @@
    "habilidades": [
     {
      "nome": "Limber",
-     "descricao": "Prevents paralysis."
+     "descricao": "Impede a paralisia."
     }
    ],
    "stats": {
@@ -32224,7 +32224,7 @@
    "fixos": [
     {
      "mapa": "MAP_SAFFRON_CITY_DOJO",
-     "local": "Saffron City (Dojo)",
+     "local": "Saffron City (Dojô)",
      "marcador": "NPC_SAFFRON_CITY_DOJO_HITMONLEE",
      "forma": "Presente",
      "nivel": 25,
@@ -32458,7 +32458,7 @@
    "habilidades": [
     {
      "nome": "Keen Eye",
-     "descricao": "Prevents loss of accuracy."
+     "descricao": "Impede que a precisão baixe."
     }
    ],
    "stats": {
@@ -32473,7 +32473,7 @@
    "fixos": [
     {
      "mapa": "MAP_SAFFRON_CITY_DOJO",
-     "local": "Saffron City (Dojo)",
+     "local": "Saffron City (Dojô)",
      "marcador": "NPC_SAFFRON_CITY_DOJO_HITMONCHAN",
      "forma": "Presente",
      "nivel": 25,
@@ -32703,11 +32703,11 @@
    "habilidades": [
     {
      "nome": "Own Tempo",
-     "descricao": "Prevents confusion."
+     "descricao": "Impede a confusão."
     },
     {
      "nome": "Oblivious",
-     "descricao": "Prevents attraction."
+     "descricao": "Não se apaixona."
     }
    ],
    "stats": {
@@ -32722,7 +32722,7 @@
    "fixos": [
     {
      "mapa": "MAP_ROUTE18_EAST_ENTRANCE_2F",
-     "local": "Route 18 (East Entrance 2F)",
+     "local": "Route 18 (Entrada leste, 2º andar)",
      "marcador": "NPC_ROUTE18_EAST_ENTRANCE_2F_LICKITUNG",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -33007,7 +33007,7 @@
    "habilidades": [
     {
      "nome": "Levitate",
-     "descricao": "Not hit by GROUND attacks."
+     "descricao": "Não é atingido por golpes do tipo Terrestre."
     }
    ],
    "stats": {
@@ -33021,7 +33021,7 @@
    "locais": [
     {
      "mapa": "MAP_POKEMON_MANSION_1F",
-     "local": "Pokémon Mansion (1F)",
+     "local": "Pokémon Mansion (1º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -33030,7 +33030,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_2F",
-     "local": "Pokémon Mansion (2F)",
+     "local": "Pokémon Mansion (2º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -33039,7 +33039,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_3F",
-     "local": "Pokémon Mansion (3F)",
+     "local": "Pokémon Mansion (3º andar)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -33048,7 +33048,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 5,
@@ -33293,7 +33293,7 @@
    "habilidades": [
     {
      "nome": "Levitate",
-     "descricao": "Not hit by GROUND attacks."
+     "descricao": "Não é atingido por golpes do tipo Terrestre."
     }
    ],
    "stats": {
@@ -33538,11 +33538,11 @@
    "habilidades": [
     {
      "nome": "Lightningrod",
-     "descricao": "Draws electrical moves."
+     "descricao": "Atrai os golpes elétricos."
     },
     {
      "nome": "Rock Head",
-     "descricao": "Prevents recoil damage."
+     "descricao": "Não se machuca com os próprios golpes de investida."
     }
    ],
    "stats": {
@@ -33556,7 +33556,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -33565,7 +33565,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 20,
@@ -33826,11 +33826,11 @@
    "habilidades": [
     {
      "nome": "Lightningrod",
-     "descricao": "Draws electrical moves."
+     "descricao": "Atrai os golpes elétricos."
     },
     {
      "nome": "Rock Head",
-     "descricao": "Prevents recoil damage."
+     "descricao": "Não se machuca com os próprios golpes de investida."
     }
    ],
    "stats": {
@@ -34119,11 +34119,11 @@
    "habilidades": [
     {
      "nome": "Natural Cure",
-     "descricao": "Heals upon switching out."
+     "descricao": "Cura o status ao sair da batalha."
     },
     {
      "nome": "Serene Grace",
-     "descricao": "Promotes added effects."
+     "descricao": "Aumenta a chance dos efeitos extras dos golpes."
     }
    ],
    "stats": {
@@ -34137,7 +34137,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 4,
@@ -34146,7 +34146,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 1,
@@ -34159,7 +34159,7 @@
    "evolui": [
     {
      "para": "SPECIES_BLISSEY",
-     "como": "Subir de nível com amizade 220+, com o National Dex",
+     "como": "Subir de nível com amizade 220+, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -34465,7 +34465,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -34479,7 +34479,7 @@
    "locais": [
     {
      "mapa": "MAP_ROUTE21_NORTH",
-     "local": "Route 21 (North)",
+     "local": "Route 21 (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 100,
@@ -34499,7 +34499,7 @@
    "fixos": [
     {
      "mapa": "MAP_CINNABAR_ISLAND_POKEMON_LAB_LOUNGE",
-     "local": "Cinnabar Island (Pokémon Lab Lounge)",
+     "local": "Cinnabar Island (Laboratório Pokémon, sala de estar)",
      "marcador": "NPC_CINNABAR_ISLAND_POKEMON_LAB_LOUNGE_TANGELA",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -34725,7 +34725,7 @@
    "habilidades": [
     {
      "nome": "Early Bird",
-     "descricao": "Awakens quickly from sleep."
+     "descricao": "Acorda mais rápido."
     }
    ],
    "stats": {
@@ -34739,7 +34739,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 4,
@@ -34748,7 +34748,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 1,
@@ -35043,7 +35043,7 @@
    "habilidades": [
     {
      "nome": "Swift Swim",
-     "descricao": "Raises SPEED in rain."
+     "descricao": "Sobe a Velocidade na chuva."
     }
    ],
    "stats": {
@@ -35057,7 +35057,7 @@
    "locais": [
     {
      "mapa": "MAP_SSANNE_EXTERIOR",
-     "local": "S.S. Anne (Exterior)",
+     "local": "S.S. Anne (Lado de fora)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -35066,7 +35066,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -35075,7 +35075,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -35147,7 +35147,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_NORTH",
-     "local": "Route 21 (North)",
+     "local": "Route 21 (Norte)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -35156,7 +35156,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_SOUTH",
-     "local": "Route 21 (South)",
+     "local": "Route 21 (Sul)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -35423,7 +35423,7 @@
    "habilidades": [
     {
      "nome": "Poison Point",
-     "descricao": "Poisons foe on contact."
+     "descricao": "Pode envenenar quem o toca."
     }
    ],
    "stats": {
@@ -35440,7 +35440,7 @@
    "evolui": [
     {
      "para": "SPECIES_KINGDRA",
-     "como": "Troca segurando Dragon Scale, com o National Dex",
+     "como": "Troca segurando Dragon Scale, com a Pokédex Nacional",
      "item": "ITEM_DRAGON_SCALE"
     }
    ],
@@ -35656,11 +35656,11 @@
    "habilidades": [
     {
      "nome": "Swift Swim",
-     "descricao": "Raises SPEED in rain."
+     "descricao": "Sobe a Velocidade na chuva."
     },
     {
      "nome": "Water Veil",
-     "descricao": "Prevents burns."
+     "descricao": "Impede queimaduras."
     }
    ],
    "stats": {
@@ -35674,7 +35674,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 60,
@@ -35683,7 +35683,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 60,
@@ -35692,7 +35692,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 60,
@@ -35701,7 +35701,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 60,
@@ -35728,7 +35728,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 40,
@@ -35737,7 +35737,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 40,
@@ -35746,7 +35746,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 40,
@@ -35755,7 +35755,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 40,
@@ -35836,7 +35836,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Good Rod",
      "chance": 20,
@@ -35845,7 +35845,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Good Rod",
      "chance": 20,
@@ -35854,7 +35854,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Good Rod",
      "chance": 20,
@@ -36094,11 +36094,11 @@
    "habilidades": [
     {
      "nome": "Swift Swim",
-     "descricao": "Raises SPEED in rain."
+     "descricao": "Sobe a Velocidade na chuva."
     },
     {
      "nome": "Water Veil",
-     "descricao": "Prevents burns."
+     "descricao": "Impede queimaduras."
     }
    ],
    "stats": {
@@ -36112,7 +36112,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 40,
@@ -36121,7 +36121,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 40,
@@ -36130,7 +36130,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 40,
@@ -36139,7 +36139,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 40,
@@ -36381,11 +36381,11 @@
    "habilidades": [
     {
      "nome": "Illuminate",
-     "descricao": "Encounter rate increases."
+     "descricao": "Aumenta os encontros com Pokémon selvagens."
     },
     {
      "nome": "Natural Cure",
-     "descricao": "Heals upon switching out."
+     "descricao": "Cura o status ao sair da batalha."
     }
    ],
    "stats": {
@@ -36399,7 +36399,7 @@
    "locais": [
     {
      "mapa": "MAP_SSANNE_EXTERIOR",
-     "local": "S.S. Anne (Exterior)",
+     "local": "S.S. Anne (Lado de fora)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 40,
@@ -36444,7 +36444,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 40,
@@ -36703,11 +36703,11 @@
    "habilidades": [
     {
      "nome": "Illuminate",
-     "descricao": "Encounter rate increases."
+     "descricao": "Aumenta os encontros com Pokémon selvagens."
     },
     {
      "nome": "Natural Cure",
-     "descricao": "Heals upon switching out."
+     "descricao": "Cura o status ao sair da batalha."
     }
    ],
    "stats": {
@@ -36935,7 +36935,7 @@
    "habilidades": [
     {
      "nome": "Soundproof",
-     "descricao": "Avoids sound-based moves."
+     "descricao": "Não é atingido por golpes de som."
     }
    ],
    "stats": {
@@ -36950,7 +36950,7 @@
    "fixos": [
     {
      "mapa": "MAP_ROUTE2_HOUSE",
-     "local": "Route 2 (House)",
+     "local": "Route 2 (Casa)",
      "marcador": "NPC_ROUTE2_HOUSE_MR_MIME",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -37242,7 +37242,7 @@
    "habilidades": [
     {
      "nome": "Swarm",
-     "descricao": "Ups BUG moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Inseto quando o HP está baixo."
     }
    ],
    "stats": {
@@ -37259,7 +37259,7 @@
    "evolui": [
     {
      "para": "SPECIES_SCIZOR",
-     "como": "Troca segurando Metal Coat, com o National Dex",
+     "como": "Troca segurando Metal Coat, com a Pokédex Nacional",
      "item": "ITEM_METAL_COAT"
     }
    ],
@@ -37465,8 +37465,8 @@
      "nome": "Scyther",
      "versao": "FireRed",
      "locais": [
-      "Safari Zone (Center)",
-      "Safari Zone (East)"
+      "Safari Zone (Centro)",
+      "Safari Zone (Leste)"
      ]
     }
    ],
@@ -37484,7 +37484,7 @@
    "habilidades": [
     {
      "nome": "Oblivious",
-     "descricao": "Prevents attraction."
+     "descricao": "Não se apaixona."
     }
    ],
    "stats": {
@@ -37499,7 +37499,7 @@
    "fixos": [
     {
      "mapa": "MAP_CERULEAN_CITY_HOUSE3",
-     "local": "Cerulean City (House 3)",
+     "local": "Cerulean City (Casa 3)",
      "marcador": "NPC_CERULEAN_CITY_HOUSE3_JYNX",
      "forma": "Troca com NPC",
      "nivel": null,
@@ -37765,7 +37765,7 @@
    "habilidades": [
     {
      "nome": "Static",
-     "descricao": "Paralyzes on contact."
+     "descricao": "Pode paralisar quem o toca."
     }
    ],
    "stats": {
@@ -38013,7 +38013,7 @@
    "habilidades": [
     {
      "nome": "Flame Body",
-     "descricao": "Burns the foe on contact."
+     "descricao": "Pode queimar quem o toca."
     }
    ],
    "stats": {
@@ -38027,7 +38027,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_EMBER_EXTERIOR",
-     "local": "Mt. Ember (Exterior)",
+     "local": "Mt. Ember (Lado de fora)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 5,
@@ -38259,7 +38259,7 @@
    "habilidades": [
     {
      "nome": "Hyper Cutter",
-     "descricao": "Prevents ATTACK reduction."
+     "descricao": "Impede que o Ataque seja baixado."
     }
    ],
    "stats": {
@@ -38273,7 +38273,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 4,
@@ -38282,7 +38282,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 1,
@@ -38293,7 +38293,7 @@
    "fixos": [
     {
      "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_PINSIR",
      "forma": "Presente",
      "nivel": 18,
@@ -38524,7 +38524,7 @@
    "habilidades": [
     {
      "nome": "Intimidate",
-     "descricao": "Lowers the foe's ATTACK."
+     "descricao": "Baixa o Ataque do adversário."
     }
    ],
    "stats": {
@@ -38538,7 +38538,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 4,
@@ -38547,7 +38547,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Grama",
      "chance": 1,
@@ -38792,7 +38792,7 @@
    "habilidades": [
     {
      "nome": "Swift Swim",
-     "descricao": "Raises SPEED in rain."
+     "descricao": "Sobe a Velocidade na chuva."
     }
    ],
    "stats": {
@@ -38806,7 +38806,7 @@
    "locais": [
     {
      "mapa": "MAP_SSANNE_EXTERIOR",
-     "local": "S.S. Anne (Exterior)",
+     "local": "S.S. Anne (Lado de fora)",
      "posGame": false,
      "metodo": "Old Rod",
      "chance": 100,
@@ -38815,7 +38815,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Old Rod",
      "chance": 100,
@@ -38824,7 +38824,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Old Rod",
      "chance": 100,
@@ -38833,7 +38833,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Old Rod",
      "chance": 100,
@@ -38842,7 +38842,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Old Rod",
      "chance": 100,
@@ -38851,7 +38851,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Old Rod",
      "chance": 100,
@@ -38860,7 +38860,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Old Rod",
      "chance": 100,
@@ -38986,7 +38986,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_NORTH",
-     "local": "Route 21 (North)",
+     "local": "Route 21 (Norte)",
      "posGame": false,
      "metodo": "Old Rod",
      "chance": 100,
@@ -38995,7 +38995,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_SOUTH",
-     "local": "Route 21 (South)",
+     "local": "Route 21 (Sul)",
      "posGame": false,
      "metodo": "Old Rod",
      "chance": 100,
@@ -39130,7 +39130,7 @@
     },
     {
      "mapa": "MAP_SSANNE_EXTERIOR",
-     "local": "S.S. Anne (Exterior)",
+     "local": "S.S. Anne (Lado de fora)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39139,7 +39139,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39148,7 +39148,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39157,7 +39157,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39166,7 +39166,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39175,7 +39175,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39184,7 +39184,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39310,7 +39310,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_NORTH",
-     "local": "Route 21 (North)",
+     "local": "Route 21 (Norte)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39319,7 +39319,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_SOUTH",
-     "local": "Route 21 (South)",
+     "local": "Route 21 (Sul)",
      "posGame": false,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39427,7 +39427,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Old Rod",
      "chance": 100,
@@ -39436,7 +39436,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Old Rod",
      "chance": 100,
@@ -39445,7 +39445,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Old Rod",
      "chance": 100,
@@ -39454,7 +39454,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Old Rod",
      "chance": 100,
@@ -39571,7 +39571,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39580,7 +39580,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39589,7 +39589,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39598,7 +39598,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Good Rod",
      "chance": 20,
@@ -39717,7 +39717,7 @@
    "fixos": [
     {
      "mapa": "MAP_ROUTE4_POKEMON_CENTER_1F",
-     "local": "Route 4 (Pokémon Center 1F)",
+     "local": "Route 4 (Centro Pokémon, 1º andar)",
      "marcador": "NPC_ROUTE4_POKEMON_CENTER_1F_MAGIKARP",
      "forma": "Presente",
      "nivel": 5,
@@ -39823,7 +39823,7 @@
    "habilidades": [
     {
      "nome": "Intimidate",
-     "descricao": "Lowers the foe's ATTACK."
+     "descricao": "Baixa o Ataque do adversário."
     }
    ],
    "stats": {
@@ -39837,7 +39837,7 @@
    "locais": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B3F",
-     "local": "Seafoam Islands (B3F)",
+     "local": "Seafoam Islands (Subsolo 3)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 16,
@@ -39846,7 +39846,7 @@
     },
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 16,
@@ -39855,7 +39855,7 @@
     },
     {
      "mapa": "MAP_SSANNE_EXTERIOR",
-     "local": "S.S. Anne (Exterior)",
+     "local": "S.S. Anne (Lado de fora)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 15,
@@ -39981,7 +39981,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_NORTH",
-     "local": "Route 21 (North)",
+     "local": "Route 21 (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 15,
@@ -39990,7 +39990,7 @@
     },
     {
      "mapa": "MAP_ROUTE21_SOUTH",
-     "local": "Route 21 (South)",
+     "local": "Route 21 (Sul)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 15,
@@ -40098,7 +40098,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 16,
@@ -40107,7 +40107,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 15,
@@ -40116,7 +40116,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 15,
@@ -40125,7 +40125,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Super Rod",
      "chance": 15,
@@ -40486,11 +40486,11 @@
    "habilidades": [
     {
      "nome": "Water Absorb",
-     "descricao": "Changes water into HP."
+     "descricao": "Transforma água em HP."
     },
     {
      "nome": "Shell Armor",
-     "descricao": "Blocks critical hits."
+     "descricao": "Impede acertos críticos."
     }
    ],
    "stats": {
@@ -40504,7 +40504,7 @@
    "locais": [
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
-     "local": "Icefall Cave (Back)",
+     "local": "Icefall Cave (Fundos)",
      "posGame": true,
      "metodo": "Surf",
      "chance": 1,
@@ -40515,7 +40515,7 @@
    "fixos": [
     {
      "mapa": "MAP_SILPH_CO_7F",
-     "local": "Silph Co. (7F)",
+     "local": "Silph Co. (7º andar)",
      "marcador": "NPC_SILPH_CO_7F_LAPRAS",
      "forma": "Presente",
      "nivel": 25,
@@ -40777,7 +40777,7 @@
    "habilidades": [
     {
      "nome": "Limber",
-     "descricao": "Prevents paralysis."
+     "descricao": "Impede a paralisia."
     }
    ],
    "stats": {
@@ -40800,7 +40800,7 @@
     },
     {
      "mapa": "MAP_POKEMON_MANSION_B1F",
-     "local": "Pokémon Mansion (B1F)",
+     "local": "Pokémon Mansion (Subsolo 1)",
      "posGame": false,
      "metodo": "Andando",
      "chance": 10,
@@ -40827,7 +40827,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 25,
@@ -40836,7 +40836,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 11,
@@ -40845,7 +40845,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 11,
@@ -40937,7 +40937,7 @@
    "habilidades": [
     {
      "nome": "Run Away",
-     "descricao": "Makes escaping easier."
+     "descricao": "Facilita a fuga."
     }
    ],
    "stats": {
@@ -40952,7 +40952,7 @@
    "fixos": [
     {
      "mapa": "MAP_CELADON_CITY_CONDOMINIUMS_ROOF_ROOM",
-     "local": "Celadon City (Condominiums Roof Room)",
+     "local": "Celadon City (Condomínio, sala do terraço)",
      "marcador": "NPC_CELADON_CITY_CONDOMINIUMS_ROOF_ROOM_EEVEE",
      "forma": "Presente",
      "nivel": 25,
@@ -41173,7 +41173,7 @@
    "habilidades": [
     {
      "nome": "Water Absorb",
-     "descricao": "Changes water into HP."
+     "descricao": "Transforma água em HP."
     }
    ],
    "stats": {
@@ -41423,7 +41423,7 @@
    "habilidades": [
     {
      "nome": "Volt Absorb",
-     "descricao": "Turns electricity into HP."
+     "descricao": "Transforma eletricidade em HP."
     }
    ],
    "stats": {
@@ -41657,7 +41657,7 @@
    "habilidades": [
     {
      "nome": "Flash Fire",
-     "descricao": "Powers up if hit by fire."
+     "descricao": "Fica mais forte ao ser atingido por fogo."
     }
    ],
    "stats": {
@@ -41886,7 +41886,7 @@
    "habilidades": [
     {
      "nome": "Trace",
-     "descricao": "Copies special ability."
+     "descricao": "Copia a habilidade do adversário."
     }
    ],
    "stats": {
@@ -41901,7 +41901,7 @@
    "fixos": [
     {
      "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_PORYGON",
      "forma": "Presente",
      "nivel": 18,
@@ -41912,7 +41912,7 @@
    "evolui": [
     {
      "para": "SPECIES_PORYGON2",
-     "como": "Troca segurando Up-Grade, com o National Dex",
+     "como": "Troca segurando Up-Grade, com a Pokédex Nacional",
      "item": "ITEM_UP_GRADE"
     }
    ],
@@ -42137,11 +42137,11 @@
    "habilidades": [
     {
      "nome": "Swift Swim",
-     "descricao": "Raises SPEED in rain."
+     "descricao": "Sobe a Velocidade na chuva."
     },
     {
      "nome": "Shell Armor",
-     "descricao": "Blocks critical hits."
+     "descricao": "Impede acertos críticos."
     }
    ],
    "stats": {
@@ -42156,7 +42156,7 @@
    "fixos": [
     {
      "mapa": "MAP_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM",
-     "local": "Cinnabar Island (Pokémon Lab Experiment Room)",
+     "local": "Cinnabar Island (Laboratório Pokémon, sala de experiências)",
      "marcador": "NPC_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_OMANYTE",
      "forma": "Presente",
      "nivel": 5,
@@ -42393,11 +42393,11 @@
    "habilidades": [
     {
      "nome": "Swift Swim",
-     "descricao": "Raises SPEED in rain."
+     "descricao": "Sobe a Velocidade na chuva."
     },
     {
      "nome": "Shell Armor",
-     "descricao": "Blocks critical hits."
+     "descricao": "Impede acertos críticos."
     }
    ],
    "stats": {
@@ -42651,11 +42651,11 @@
    "habilidades": [
     {
      "nome": "Swift Swim",
-     "descricao": "Raises SPEED in rain."
+     "descricao": "Sobe a Velocidade na chuva."
     },
     {
      "nome": "Battle Armor",
-     "descricao": "Blocks critical hits."
+     "descricao": "Impede acertos críticos."
     }
    ],
    "stats": {
@@ -42670,7 +42670,7 @@
    "fixos": [
     {
      "mapa": "MAP_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM",
-     "local": "Cinnabar Island (Pokémon Lab Experiment Room)",
+     "local": "Cinnabar Island (Laboratório Pokémon, sala de experiências)",
      "marcador": "NPC_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_KABUTO",
      "forma": "Presente",
      "nivel": 5,
@@ -42915,11 +42915,11 @@
    "habilidades": [
     {
      "nome": "Swift Swim",
-     "descricao": "Raises SPEED in rain."
+     "descricao": "Sobe a Velocidade na chuva."
     },
     {
      "nome": "Battle Armor",
-     "descricao": "Blocks critical hits."
+     "descricao": "Impede acertos críticos."
     }
    ],
    "stats": {
@@ -43199,11 +43199,11 @@
    "habilidades": [
     {
      "nome": "Rock Head",
-     "descricao": "Prevents recoil damage."
+     "descricao": "Não se machuca com os próprios golpes de investida."
     },
     {
      "nome": "Pressure",
-     "descricao": "Raises foe's PP usage."
+     "descricao": "O adversário gasta mais PP."
     }
    ],
    "stats": {
@@ -43218,7 +43218,7 @@
    "fixos": [
     {
      "mapa": "MAP_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM",
-     "local": "Cinnabar Island (Pokémon Lab Experiment Room)",
+     "local": "Cinnabar Island (Laboratório Pokémon, sala de experiências)",
      "marcador": "NPC_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_AERODACTYL",
      "forma": "Presente",
      "nivel": 5,
@@ -43460,11 +43460,11 @@
    "habilidades": [
     {
      "nome": "Immunity",
-     "descricao": "Prevents poisoning."
+     "descricao": "Impede o envenenamento."
     },
     {
      "nome": "Thick Fat",
-     "descricao": "Heat-and-cold protection."
+     "descricao": "Protege do calor e do frio."
     }
    ],
    "stats": {
@@ -43773,7 +43773,7 @@
    "habilidades": [
     {
      "nome": "Pressure",
-     "descricao": "Raises foe's PP usage."
+     "descricao": "O adversário gasta mais PP."
     }
    ],
    "stats": {
@@ -43788,7 +43788,7 @@
    "fixos": [
     {
      "mapa": "MAP_SEAFOAM_ISLANDS_B4F",
-     "local": "Seafoam Islands (B4F)",
+     "local": "Seafoam Islands (Subsolo 4)",
      "marcador": "NPC_SEAFOAM_ISLANDS_B4F_ARTICUNO",
      "forma": "Batalha única",
      "nivel": 50,
@@ -44003,7 +44003,7 @@
    "habilidades": [
     {
      "nome": "Pressure",
-     "descricao": "Raises foe's PP usage."
+     "descricao": "O adversário gasta mais PP."
     }
    ],
    "stats": {
@@ -44234,7 +44234,7 @@
    "habilidades": [
     {
      "nome": "Pressure",
-     "descricao": "Raises foe's PP usage."
+     "descricao": "O adversário gasta mais PP."
     }
    ],
    "stats": {
@@ -44249,7 +44249,7 @@
    "fixos": [
     {
      "mapa": "MAP_MT_EMBER_SUMMIT",
-     "local": "Mt. Ember (Summit)",
+     "local": "Mt. Ember (Topo)",
      "marcador": "NPC_MT_EMBER_SUMMIT_MOLTRES",
      "forma": "Batalha única",
      "nivel": 50,
@@ -44459,7 +44459,7 @@
    "habilidades": [
     {
      "nome": "Shed Skin",
-     "descricao": "Heals the body by shedding."
+     "descricao": "Troca de pele e cura o próprio status."
     }
    ],
    "stats": {
@@ -44473,7 +44473,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 15,
@@ -44482,7 +44482,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 15,
@@ -44491,7 +44491,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 15,
@@ -44500,7 +44500,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 15,
@@ -44511,7 +44511,7 @@
    "fixos": [
     {
      "mapa": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
-     "local": "Celadon City (Game Corner Prize Room)",
+     "local": "Celadon City (Salão de jogos, sala dos prêmios)",
      "marcador": "NPC_CELADON_CITY_GAME_CORNER_PRIZE_ROOM_DRATINI",
      "forma": "Presente",
      "nivel": 24,
@@ -44758,7 +44758,7 @@
    "habilidades": [
     {
      "nome": "Shed Skin",
-     "descricao": "Heals the body by shedding."
+     "descricao": "Troca de pele e cura o próprio status."
     }
    ],
    "stats": {
@@ -44772,7 +44772,7 @@
    "locais": [
     {
      "mapa": "MAP_SAFARI_ZONE_CENTER",
-     "local": "Safari Zone (Center)",
+     "local": "Safari Zone (Centro)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 1,
@@ -44781,7 +44781,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_EAST",
-     "local": "Safari Zone (East)",
+     "local": "Safari Zone (Leste)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 1,
@@ -44790,7 +44790,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_NORTH",
-     "local": "Safari Zone (North)",
+     "local": "Safari Zone (Norte)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 1,
@@ -44799,7 +44799,7 @@
     },
     {
      "mapa": "MAP_SAFARI_ZONE_WEST",
-     "local": "Safari Zone (West)",
+     "local": "Safari Zone (Oeste)",
      "posGame": false,
      "metodo": "Super Rod",
      "chance": 1,
@@ -45062,7 +45062,7 @@
    "habilidades": [
     {
      "nome": "Inner Focus",
-     "descricao": "Prevents flinching."
+     "descricao": "Impede de recuar."
     }
    ],
    "stats": {
@@ -45382,7 +45382,7 @@
    "habilidades": [
     {
      "nome": "Pressure",
-     "descricao": "Raises foe's PP usage."
+     "descricao": "O adversário gasta mais PP."
     }
    ],
    "stats": {
@@ -45397,7 +45397,7 @@
    "fixos": [
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "marcador": "NPC_CERULEAN_CAVE_B1F_MEWTWO",
      "forma": "Batalha única",
      "nivel": 70,
@@ -45707,7 +45707,7 @@
    "habilidades": [
     {
      "nome": "Synchronize",
-     "descricao": "Passes on status problems."
+     "descricao": "Passa o status para o adversário."
     }
    ],
    "stats": {
@@ -46065,11 +46065,11 @@
    "habilidades": [
     {
      "nome": "Run Away",
-     "descricao": "Makes escaping easier."
+     "descricao": "Facilita a fuga."
     },
     {
      "nome": "Keen Eye",
-     "descricao": "Prevents loss of accuracy."
+     "descricao": "Impede que a precisão baixe."
     }
    ],
    "stats": {
@@ -46114,7 +46114,7 @@
    "evolui": [
     {
      "para": "SPECIES_FURRET",
-     "como": "Nível 15, com o National Dex",
+     "como": "Nível 15, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -46351,11 +46351,11 @@
    "habilidades": [
     {
      "nome": "Run Away",
-     "descricao": "Makes escaping easier."
+     "descricao": "Facilita a fuga."
     },
     {
      "nome": "Keen Eye",
-     "descricao": "Prevents loss of accuracy."
+     "descricao": "Impede que a precisão baixe."
     }
    ],
    "stats": {
@@ -46636,11 +46636,11 @@
    "habilidades": [
     {
      "nome": "Swarm",
-     "descricao": "Ups BUG moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Inseto quando o HP está baixo."
     },
     {
      "nome": "Early Bird",
-     "descricao": "Awakens quickly from sleep."
+     "descricao": "Acorda mais rápido."
     }
    ],
    "stats": {
@@ -46667,7 +46667,7 @@
    "evolui": [
     {
      "para": "SPECIES_LEDIAN",
-     "como": "Nível 18, com o National Dex",
+     "como": "Nível 18, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -46889,11 +46889,11 @@
    "habilidades": [
     {
      "nome": "Swarm",
-     "descricao": "Ups BUG moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Inseto quando o HP está baixo."
     },
     {
      "nome": "Early Bird",
-     "descricao": "Awakens quickly from sleep."
+     "descricao": "Acorda mais rápido."
     }
    ],
    "stats": {
@@ -47134,11 +47134,11 @@
    "habilidades": [
     {
      "nome": "Swarm",
-     "descricao": "Ups BUG moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Inseto quando o HP está baixo."
     },
     {
      "nome": "Insomnia",
-     "descricao": "Prevents sleep."
+     "descricao": "Impede de dormir."
     }
    ],
    "stats": {
@@ -47165,7 +47165,7 @@
    "evolui": [
     {
      "para": "SPECIES_ARIADOS",
-     "como": "Nível 22, com o National Dex",
+     "como": "Nível 22, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -47373,11 +47373,11 @@
    "habilidades": [
     {
      "nome": "Swarm",
-     "descricao": "Ups BUG moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Inseto quando o HP está baixo."
     },
     {
      "nome": "Insomnia",
-     "descricao": "Prevents sleep."
+     "descricao": "Impede de dormir."
     }
    ],
    "stats": {
@@ -47608,7 +47608,7 @@
    "habilidades": [
     {
      "nome": "Inner Focus",
-     "descricao": "Prevents flinching."
+     "descricao": "Impede de recuar."
     }
    ],
    "stats": {
@@ -47853,7 +47853,7 @@
    "habilidades": [
     {
      "nome": "Static",
-     "descricao": "Paralyzes on contact."
+     "descricao": "Pode paralisar quem o toca."
     }
    ],
    "stats": {
@@ -48055,7 +48055,7 @@
    "habilidades": [
     {
      "nome": "Cute Charm",
-     "descricao": "Infatuates on contact."
+     "descricao": "Pode apaixonar quem o toca."
     }
    ],
    "stats": {
@@ -48302,7 +48302,7 @@
    "habilidades": [
     {
      "nome": "Cute Charm",
-     "descricao": "Infatuates on contact."
+     "descricao": "Pode apaixonar quem o toca."
     }
    ],
    "stats": {
@@ -48536,11 +48536,11 @@
    "habilidades": [
     {
      "nome": "Hustle",
-     "descricao": "Trades accuracy for power."
+     "descricao": "Troca precisão por força."
     },
     {
      "nome": "Serene Grace",
-     "descricao": "Promotes added effects."
+     "descricao": "Aumenta a chance dos efeitos extras dos golpes."
     }
    ],
    "stats": {
@@ -48566,7 +48566,7 @@
    "evolui": [
     {
      "para": "SPECIES_TOGETIC",
-     "como": "Subir de nível com amizade 220+, com o National Dex",
+     "como": "Subir de nível com amizade 220+, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -48810,11 +48810,11 @@
    "habilidades": [
     {
      "nome": "Hustle",
-     "descricao": "Trades accuracy for power."
+     "descricao": "Troca precisão por força."
     },
     {
      "nome": "Serene Grace",
-     "descricao": "Promotes added effects."
+     "descricao": "Aumenta a chance dos efeitos extras dos golpes."
     }
    ],
    "stats": {
@@ -49105,11 +49105,11 @@
    "habilidades": [
     {
      "nome": "Synchronize",
-     "descricao": "Passes on status problems."
+     "descricao": "Passa o status para o adversário."
     },
     {
      "nome": "Early Bird",
-     "descricao": "Awakens quickly from sleep."
+     "descricao": "Acorda mais rápido."
     }
    ],
    "stats": {
@@ -49136,7 +49136,7 @@
    "evolui": [
     {
      "para": "SPECIES_XATU",
-     "como": "Nível 25, com o National Dex",
+     "como": "Nível 25, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -49360,11 +49360,11 @@
    "habilidades": [
     {
      "nome": "Synchronize",
-     "descricao": "Passes on status problems."
+     "descricao": "Passa o status para o adversário."
     },
     {
      "nome": "Early Bird",
-     "descricao": "Awakens quickly from sleep."
+     "descricao": "Acorda mais rápido."
     }
    ],
    "stats": {
@@ -49604,11 +49604,11 @@
    "habilidades": [
     {
      "nome": "Thick Fat",
-     "descricao": "Heat-and-cold protection."
+     "descricao": "Protege do calor e do frio."
     },
     {
      "nome": "Huge Power",
-     "descricao": "Raises ATTACK."
+     "descricao": "Aumenta o Ataque."
     }
    ],
    "stats": {
@@ -49649,7 +49649,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
-     "local": "Icefall Cave (Entrance)",
+     "local": "Icefall Cave (Entrada)",
      "posGame": true,
      "metodo": "Surf",
      "chance": 5,
@@ -49662,7 +49662,7 @@
    "evolui": [
     {
      "para": "SPECIES_AZUMARILL",
-     "como": "Nível 18, com o National Dex",
+     "como": "Nível 18, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -49891,11 +49891,11 @@
    "habilidades": [
     {
      "nome": "Thick Fat",
-     "descricao": "Heat-and-cold protection."
+     "descricao": "Protege do calor e do frio."
     },
     {
      "nome": "Huge Power",
-     "descricao": "Raises ATTACK."
+     "descricao": "Aumenta o Ataque."
     }
    ],
    "stats": {
@@ -50152,7 +50152,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -50233,7 +50233,7 @@
    "evolui": [
     {
      "para": "SPECIES_SKIPLOOM",
-     "como": "Nível 18, com o National Dex",
+     "como": "Nível 18, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -50430,7 +50430,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -50447,7 +50447,7 @@
    "evolui": [
     {
      "para": "SPECIES_JUMPLUFF",
-     "como": "Nível 27, com o National Dex",
+     "como": "Nível 27, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -50656,7 +50656,7 @@
    "habilidades": [
     {
      "nome": "Chlorophyll",
-     "descricao": "Raises SPEED in sunshine."
+     "descricao": "Sobe a Velocidade no sol forte."
     }
    ],
    "stats": {
@@ -50880,11 +50880,11 @@
    "habilidades": [
     {
      "nome": "Speed Boost",
-     "descricao": "Gradually boosts SPEED."
+     "descricao": "Sobe a Velocidade aos poucos."
     },
     {
      "nome": "Compoundeyes",
-     "descricao": "Raises accuracy."
+     "descricao": "Aumenta a precisão."
     }
    ],
    "stats": {
@@ -51118,7 +51118,7 @@
    "habilidades": [
     {
      "nome": "Levitate",
-     "descricao": "Not hit by GROUND attacks."
+     "descricao": "Não é atingido por golpes do tipo Terrestre."
     }
    ],
    "stats": {
@@ -51132,7 +51132,7 @@
    "locais": [
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM11",
-     "local": "Lost Cave (Room 11)",
+     "local": "Lost Cave (Sala 11)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -51141,7 +51141,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM12",
-     "local": "Lost Cave (Room 12)",
+     "local": "Lost Cave (Sala 12)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -51150,7 +51150,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM13",
-     "local": "Lost Cave (Room 13)",
+     "local": "Lost Cave (Sala 13)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -51159,7 +51159,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM14",
-     "local": "Lost Cave (Room 14)",
+     "local": "Lost Cave (Sala 14)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 20,
@@ -51168,7 +51168,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM1",
-     "local": "Lost Cave (Room 1)",
+     "local": "Lost Cave (Sala 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -51177,7 +51177,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM2",
-     "local": "Lost Cave (Room 2)",
+     "local": "Lost Cave (Sala 2)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -51186,7 +51186,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM3",
-     "local": "Lost Cave (Room 3)",
+     "local": "Lost Cave (Sala 3)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -51195,7 +51195,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM4",
-     "local": "Lost Cave (Room 4)",
+     "local": "Lost Cave (Sala 4)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -51204,7 +51204,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM5",
-     "local": "Lost Cave (Room 5)",
+     "local": "Lost Cave (Sala 5)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -51213,7 +51213,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM6",
-     "local": "Lost Cave (Room 6)",
+     "local": "Lost Cave (Sala 6)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -51222,7 +51222,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM7",
-     "local": "Lost Cave (Room 7)",
+     "local": "Lost Cave (Sala 7)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -51231,7 +51231,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM8",
-     "local": "Lost Cave (Room 8)",
+     "local": "Lost Cave (Sala 8)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -51240,7 +51240,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM9",
-     "local": "Lost Cave (Room 9)",
+     "local": "Lost Cave (Sala 9)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -51249,7 +51249,7 @@
     },
     {
      "mapa": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM10",
-     "local": "Lost Cave (Room 10)",
+     "local": "Lost Cave (Sala 10)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -51488,7 +51488,7 @@
    "habilidades": [
     {
      "nome": "Levitate",
-     "descricao": "Not hit by GROUND attacks."
+     "descricao": "Não é atingido por golpes do tipo Terrestre."
     }
    ],
    "stats": {
@@ -51643,7 +51643,7 @@
    "habilidades": [
     {
      "nome": "Shadow Tag",
-     "descricao": "Prevents the foe's escape."
+     "descricao": "Impede o adversário de fugir."
     }
    ],
    "stats": {
@@ -51666,7 +51666,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_2F",
-     "local": "Cerulean Cave (2F)",
+     "local": "Cerulean Cave (2º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -51675,7 +51675,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_1F",
-     "local": "Cerulean Cave (1F)",
+     "local": "Cerulean Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 4,
@@ -51684,7 +51684,7 @@
     },
     {
      "mapa": "MAP_CERULEAN_CAVE_B1F",
-     "local": "Cerulean Cave (B1F)",
+     "local": "Cerulean Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 1,
@@ -51784,11 +51784,11 @@
    "habilidades": [
     {
      "nome": "Serene Grace",
-     "descricao": "Promotes added effects."
+     "descricao": "Aumenta a chance dos efeitos extras dos golpes."
     },
     {
      "nome": "Run Away",
-     "descricao": "Makes escaping easier."
+     "descricao": "Facilita a fuga."
     }
    ],
    "stats": {
@@ -52068,11 +52068,11 @@
    "habilidades": [
     {
      "nome": "Swarm",
-     "descricao": "Ups BUG moves in a pinch."
+     "descricao": "Fortalece os golpes do tipo Inseto quando o HP está baixo."
     },
     {
      "nome": "Guts",
-     "descricao": "Ups ATTACK if suffering."
+     "descricao": "Sobe o Ataque quando está com algum status."
     }
    ],
    "stats": {
@@ -52322,11 +52322,11 @@
    "habilidades": [
     {
      "nome": "Inner Focus",
-     "descricao": "Prevents flinching."
+     "descricao": "Impede de recuar."
     },
     {
      "nome": "Keen Eye",
-     "descricao": "Prevents loss of accuracy."
+     "descricao": "Impede que a precisão baixe."
     }
    ],
    "stats": {
@@ -52340,7 +52340,7 @@
    "locais": [
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_1F",
-     "local": "Icefall Cave (1F)",
+     "local": "Icefall Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -52349,7 +52349,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
-     "local": "Icefall Cave (B1F)",
+     "local": "Icefall Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 5,
@@ -52615,11 +52615,11 @@
    "habilidades": [
     {
      "nome": "Magma Armor",
-     "descricao": "Prevents freezing."
+     "descricao": "Impede de ser congelado."
     },
     {
      "nome": "Flame Body",
-     "descricao": "Burns the foe on contact."
+     "descricao": "Pode queimar quem o toca."
     }
    ],
    "stats": {
@@ -52633,7 +52633,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B3F",
-     "local": "Mt. Ember (Ruby Path B3F)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 3)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 100,
@@ -52642,7 +52642,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F",
-     "local": "Mt. Ember (Ruby Path B2F)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 2)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 60,
@@ -52651,7 +52651,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F_STAIRS",
-     "local": "Mt. Ember (Ruby Path B1F Stairs)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 1, escada)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 60,
@@ -52660,7 +52660,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B3F",
-     "local": "Mt. Ember (Ruby Path B3F)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 3)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 90,
@@ -52670,7 +52670,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B1F",
-     "local": "Mt. Ember (Ruby Path B1F)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -52679,7 +52679,7 @@
     },
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B2F_STAIRS",
-     "local": "Mt. Ember (Ruby Path B2F Stairs)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 2, escada)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 30,
@@ -52692,7 +52692,7 @@
    "evolui": [
     {
      "para": "SPECIES_MAGCARGO",
-     "como": "Nível 38, com o National Dex",
+     "como": "Nível 38, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -52884,11 +52884,11 @@
    "habilidades": [
     {
      "nome": "Magma Armor",
-     "descricao": "Prevents freezing."
+     "descricao": "Impede de ser congelado."
     },
     {
      "nome": "Flame Body",
-     "descricao": "Burns the foe on contact."
+     "descricao": "Pode queimar quem o toca."
     }
    ],
    "stats": {
@@ -52902,7 +52902,7 @@
    "locais": [
     {
      "mapa": "MAP_MT_EMBER_RUBY_PATH_B3F",
-     "local": "Mt. Ember (Ruby Path B3F)",
+     "local": "Mt. Ember (Caminho do rubi, subsolo 3)",
      "posGame": true,
      "metodo": "Rock Smash",
      "chance": 10,
@@ -53130,7 +53130,7 @@
    "habilidades": [
     {
      "nome": "Oblivious",
-     "descricao": "Prevents attraction."
+     "descricao": "Não se apaixona."
     }
    ],
    "stats": {
@@ -53144,7 +53144,7 @@
    "locais": [
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_1F",
-     "local": "Icefall Cave (1F)",
+     "local": "Icefall Cave (1º andar)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 50,
@@ -53153,7 +53153,7 @@
     },
     {
      "mapa": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
-     "local": "Icefall Cave (B1F)",
+     "local": "Icefall Cave (Subsolo 1)",
      "posGame": true,
      "metodo": "Andando",
      "chance": 50,
@@ -53166,7 +53166,7 @@
    "evolui": [
     {
      "para": "SPECIES_PILOSWINE",
-     "como": "Nível 33, com o National Dex",
+     "como": "Nível 33, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -53389,7 +53389,7 @@
    "habilidades": [
     {
      "nome": "Oblivious",
-     "descricao": "Prevents attraction."
+     "descricao": "Não se apaixona."
     }
    ],
    "stats": {
@@ -53642,7 +53642,7 @@
    "habilidades": [
     {
      "nome": "Hustle",
-     "descricao": "Trades accuracy for power."
+     "descricao": "Troca precisão por força."
     }
    ],
    "stats": {
@@ -53741,7 +53741,7 @@
    "evolui": [
     {
      "para": "SPECIES_OCTILLERY",
-     "como": "Nível 25, com o National Dex",
+     "como": "Nível 25, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -53960,7 +53960,7 @@
    "habilidades": [
     {
      "nome": "Suction Cups",
-     "descricao": "Firmly anchors the body."
+     "descricao": "Fica preso no lugar: não pode ser forçado a sair."
     }
    ],
    "stats": {
@@ -54204,11 +54204,11 @@
    "habilidades": [
     {
      "nome": "Swift Swim",
-     "descricao": "Raises SPEED in rain."
+     "descricao": "Sobe a Velocidade na chuva."
     },
     {
      "nome": "Water Absorb",
-     "descricao": "Changes water into HP."
+     "descricao": "Transforma água em HP."
     }
    ],
    "stats": {
@@ -54447,7 +54447,7 @@
    "habilidades": [
     {
      "nome": "Pickup",
-     "descricao": "May pick up items."
+     "descricao": "Às vezes encontra itens."
     }
    ],
    "stats": {
@@ -54483,7 +54483,7 @@
    "evolui": [
     {
      "para": "SPECIES_DONPHAN",
-     "como": "Nível 25, com o National Dex",
+     "como": "Nível 25, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -54682,7 +54682,7 @@
    "habilidades": [
     {
      "nome": "Sturdy",
-     "descricao": "Negates 1-hit KO attacks."
+     "descricao": "Anula golpes que derrubam de uma vez."
     }
    ],
    "stats": {
@@ -54897,7 +54897,7 @@
    "habilidades": [
     {
      "nome": "Guts",
-     "descricao": "Ups ATTACK if suffering."
+     "descricao": "Sobe o Ataque quando está com algum status."
     }
    ],
    "stats": {
@@ -54914,17 +54914,17 @@
    "evolui": [
     {
      "para": "SPECIES_HITMONCHAN",
-     "como": "Nível 20, Attack menor que Defense",
+     "como": "Nível 20, Ataque menor que a Defesa",
      "item": null
     },
     {
      "para": "SPECIES_HITMONLEE",
-     "como": "Nível 20, Attack maior que Defense",
+     "como": "Nível 20, Ataque maior que a Defesa",
      "item": null
     },
     {
      "para": "SPECIES_HITMONTOP",
-     "como": "Nível 20, Attack igual a Defense, com o National Dex",
+     "como": "Nível 20, Ataque igual à Defesa, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -55095,7 +55095,7 @@
    "habilidades": [
     {
      "nome": "Intimidate",
-     "descricao": "Lowers the foe's ATTACK."
+     "descricao": "Baixa o Ataque do adversário."
     }
    ],
    "stats": {
@@ -55326,7 +55326,7 @@
    "habilidades": [
     {
      "nome": "Oblivious",
-     "descricao": "Prevents attraction."
+     "descricao": "Não se apaixona."
     }
    ],
    "stats": {
@@ -55574,7 +55574,7 @@
    "habilidades": [
     {
      "nome": "Flame Body",
-     "descricao": "Burns the foe on contact."
+     "descricao": "Pode queimar quem o toca."
     }
    ],
    "stats": {
@@ -55796,11 +55796,11 @@
    "habilidades": [
     {
      "nome": "Natural Cure",
-     "descricao": "Heals upon switching out."
+     "descricao": "Cura o status ao sair da batalha."
     },
     {
      "nome": "Serene Grace",
-     "descricao": "Promotes added effects."
+     "descricao": "Aumenta a chance dos efeitos extras dos golpes."
     }
    ],
    "stats": {
@@ -56117,7 +56117,7 @@
    "habilidades": [
     {
      "nome": "Pressure",
-     "descricao": "Raises foe's PP usage."
+     "descricao": "O adversário gasta mais PP."
     }
    ],
    "stats": {
@@ -56362,7 +56362,7 @@
    "habilidades": [
     {
      "nome": "Pressure",
-     "descricao": "Raises foe's PP usage."
+     "descricao": "O adversário gasta mais PP."
     }
    ],
    "stats": {
@@ -56606,7 +56606,7 @@
    "habilidades": [
     {
      "nome": "Pressure",
-     "descricao": "Raises foe's PP usage."
+     "descricao": "O adversário gasta mais PP."
     }
    ],
    "stats": {
@@ -56862,7 +56862,7 @@
    "habilidades": [
     {
      "nome": "Guts",
-     "descricao": "Ups ATTACK if suffering."
+     "descricao": "Sobe o Ataque quando está com algum status."
     }
    ],
    "stats": {
@@ -56889,7 +56889,7 @@
    "evolui": [
     {
      "para": "SPECIES_PUPITAR",
-     "como": "Nível 30, com o National Dex",
+     "como": "Nível 30, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -57103,7 +57103,7 @@
    "habilidades": [
     {
      "nome": "Shed Skin",
-     "descricao": "Heals the body by shedding."
+     "descricao": "Troca de pele e cura o próprio status."
     }
    ],
    "stats": {
@@ -57120,7 +57120,7 @@
    "evolui": [
     {
      "para": "SPECIES_TYRANITAR",
-     "como": "Nível 55, com o National Dex",
+     "como": "Nível 55, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -57342,7 +57342,7 @@
    "habilidades": [
     {
      "nome": "Sand Stream",
-     "descricao": "Summons a sandstorm."
+     "descricao": "Traz uma tempestade de areia."
     }
    ],
    "stats": {
@@ -57648,7 +57648,7 @@
    "habilidades": [
     {
      "nome": "Pressure",
-     "descricao": "Raises foe's PP usage."
+     "descricao": "O adversário gasta mais PP."
     }
    ],
    "stats": {
@@ -57949,7 +57949,7 @@
    "habilidades": [
     {
      "nome": "Pressure",
-     "descricao": "Raises foe's PP usage."
+     "descricao": "O adversário gasta mais PP."
     }
    ],
    "stats": {
@@ -57964,7 +57964,7 @@
    "fixos": [
     {
      "mapa": "MAP_NAVEL_ROCK_SUMMIT",
-     "local": "Navel Rock (Summit)",
+     "local": "Navel Rock (Topo)",
      "marcador": "NPC_NAVEL_ROCK_SUMMIT_HO_OH",
      "forma": "Batalha única",
      "nivel": 70,
@@ -58232,11 +58232,11 @@
    "habilidades": [
     {
      "nome": "Thick Fat",
-     "descricao": "Heat-and-cold protection."
+     "descricao": "Protege do calor e do frio."
     },
     {
      "nome": "Huge Power",
-     "descricao": "Raises ATTACK."
+     "descricao": "Aumenta o Ataque."
     }
    ],
    "stats": {
@@ -58253,7 +58253,7 @@
    "evolui": [
     {
      "para": "SPECIES_MARILL",
-     "como": "Subir de nível com amizade 220+, com o National Dex",
+     "como": "Subir de nível com amizade 220+, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -58438,7 +58438,7 @@
    "habilidades": [
     {
      "nome": "Shadow Tag",
-     "descricao": "Prevents the foe's escape."
+     "descricao": "Impede o adversário de fugir."
     }
    ],
    "stats": {
@@ -58455,7 +58455,7 @@
    "evolui": [
     {
      "para": "SPECIES_WOBBUFFET",
-     "como": "Nível 15, com o National Dex",
+     "como": "Nível 15, com a Pokédex Nacional",
      "item": null
     }
    ],
@@ -58560,7 +58560,7 @@
    "habilidades": [
     {
      "nome": "Pressure",
-     "descricao": "Raises foe's PP usage."
+     "descricao": "O adversário gasta mais PP."
     }
    ],
    "stats": {
@@ -58575,7 +58575,7 @@
    "fixos": [
     {
      "mapa": "MAP_BIRTH_ISLAND_EXTERIOR",
-     "local": "Birth Island (Exterior)",
+     "local": "Birth Island (Lado de fora)",
      "marcador": "NPC_BIRTH_ISLAND_EXTERIOR_DEOXYS",
      "forma": "Batalha única",
      "nivel": 30,

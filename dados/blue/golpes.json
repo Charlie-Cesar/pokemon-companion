@@ -15,7 +15,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Físico",
-  "descricao": "33% de chance de baixar a Defense do alvo."
+  "descricao": "33% de chance de baixar a Defesa do alvo."
  },
  "MOVE_ACID_ARMOR": {
   "nome": "Acid Armor",
@@ -24,7 +24,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Sobe a Defense em 2 estágios."
+  "descricao": "Sobe a Defesa em 2 estágios."
  },
  "MOVE_AGILITY": {
   "nome": "Agility",
@@ -33,7 +33,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Sobe a Speed em 2 estágios."
+  "descricao": "Sobe a Velocidade em 2 estágios."
  },
  "MOVE_AMNESIA": {
   "nome": "Amnesia",
@@ -42,7 +42,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Sobe o Special em 2 estágios."
+  "descricao": "Sobe o Especial em 2 estágios."
  },
  "MOVE_AURORA_BEAM": {
   "nome": "Aurora Beam",
@@ -51,7 +51,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "33% de chance de baixar o Attack do alvo."
+  "descricao": "33% de chance de baixar o Ataque do alvo."
  },
  "MOVE_BARRAGE": {
   "nome": "Barrage",
@@ -69,7 +69,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Sobe a Defense em 2 estágios."
+  "descricao": "Sobe a Defesa em 2 estágios."
  },
  "MOVE_BIDE": {
   "nome": "Bide",
@@ -141,7 +141,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Especial",
-  "descricao": "33% de chance de baixar a Speed do alvo."
+  "descricao": "33% de chance de baixar a Velocidade do alvo."
  },
  "MOVE_BUBBLEBEAM": {
   "nome": "Bubblebeam",
@@ -150,7 +150,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Especial",
-  "descricao": "33% de chance de baixar a Speed do alvo."
+  "descricao": "33% de chance de baixar a Velocidade do alvo."
  },
  "MOVE_CLAMP": {
   "nome": "Clamp",
@@ -195,7 +195,7 @@
   "precisao": 100,
   "pp": 35,
   "categoria": "Físico",
-  "descricao": "33% de chance de baixar a Speed do alvo."
+  "descricao": "33% de chance de baixar a Velocidade do alvo."
  },
  "MOVE_CONVERSION": {
   "nome": "Conversion",
@@ -213,7 +213,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Devolve o dobro do dano recebido, se o golpe do adversário for do tipo Normal ou Fighting."
+  "descricao": "Devolve o dobro do dano recebido, se o golpe do adversário for do tipo Normal ou Lutador."
  },
  "MOVE_CRABHAMMER": {
   "nome": "Crabhammer",
@@ -240,7 +240,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Sobe a Defense em 1 estágio."
+  "descricao": "Sobe a Defesa em 1 estágio."
  },
  "MOVE_DIG": {
   "nome": "Dig",
@@ -366,7 +366,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "Quem usa desmaia. Corta a Defense do alvo pela metade na conta do dano."
+  "descricao": "Quem usa desmaia. Corta a Defesa do alvo pela metade na conta do dano."
  },
  "MOVE_FIRE_BLAST": {
   "nome": "Fire Blast",
@@ -474,7 +474,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Baixa o Attack do alvo em 1 estágio."
+  "descricao": "Baixa o Ataque do alvo em 1 estágio."
  },
  "MOVE_GROWTH": {
   "nome": "Growth",
@@ -483,7 +483,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Sobe o Special em 1 estágio."
+  "descricao": "Sobe o Especial em 1 estágio."
  },
  "MOVE_GUILLOTINE": {
   "nome": "Guillotine",
@@ -510,7 +510,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Sobe a Defense em 1 estágio."
+  "descricao": "Sobe a Defesa em 1 estágio."
  },
  "MOVE_HAZE": {
   "nome": "Haze",
@@ -654,7 +654,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Baixa a Defense do alvo em 1 estágio."
+  "descricao": "Baixa a Defesa do alvo em 1 estágio."
  },
  "MOVE_LICK": {
   "nome": "Lick",
@@ -672,7 +672,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Dobra o Special de quem usa contra golpes especiais, até sair da batalha."
+  "descricao": "Dobra o Especial de quem usa contra golpes especiais, até sair da batalha."
  },
  "MOVE_LOVELY_KISS": {
   "nome": "Lovely Kiss",
@@ -699,7 +699,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Sobe o Attack em 1 estágio."
+  "descricao": "Sobe o Ataque em 1 estágio."
  },
  "MOVE_MEGA_DRAIN": {
   "nome": "Mega Drain",
@@ -870,7 +870,7 @@
   "precisao": 100,
   "pp": 10,
   "categoria": "Especial",
-  "descricao": "33% de chance de baixar o Special do alvo."
+  "descricao": "33% de chance de baixar o Especial do alvo."
  },
  "MOVE_PSYWAVE": {
   "nome": "Psywave",
@@ -897,7 +897,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Físico",
-  "descricao": "Não para mais de atacar. O Attack sobe cada vez que leva um golpe."
+  "descricao": "Não para mais de atacar. O Ataque sobe cada vez que leva um golpe."
  },
  "MOVE_RAZOR_LEAF": {
   "nome": "Razor Leaf",
@@ -933,7 +933,7 @@
   "precisao": 100,
   "pp": 20,
   "categoria": "Status",
-  "descricao": "Dobra a Defense de quem usa contra golpes físicos, até sair da batalha."
+  "descricao": "Dobra a Defesa de quem usa contra golpes físicos, até sair da batalha."
  },
  "MOVE_REST": {
   "nome": "Rest",
@@ -1005,7 +1005,7 @@
   "precisao": 85,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Baixa a Defense do alvo em 2 estágios."
+  "descricao": "Baixa a Defesa do alvo em 2 estágios."
  },
  "MOVE_SEISMIC_TOSS": {
   "nome": "Seismic Toss",
@@ -1023,7 +1023,7 @@
   "precisao": 100,
   "pp": 5,
   "categoria": "Físico",
-  "descricao": "Quem usa desmaia. Corta a Defense do alvo pela metade na conta do dano."
+  "descricao": "Quem usa desmaia. Corta a Defesa do alvo pela metade na conta do dano."
  },
  "MOVE_SHARPEN": {
   "nome": "Sharpen",
@@ -1032,7 +1032,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Sobe o Attack em 1 estágio."
+  "descricao": "Sobe o Ataque em 1 estágio."
  },
  "MOVE_SING": {
   "nome": "Sing",
@@ -1194,7 +1194,7 @@
   "precisao": 95,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Baixa a Speed do alvo em 1 estágio."
+  "descricao": "Baixa a Velocidade do alvo em 1 estágio."
  },
  "MOVE_STUN_SPORE": {
   "nome": "Stun Spore",
@@ -1266,7 +1266,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Sobe o Attack em 2 estágios."
+  "descricao": "Sobe o Ataque em 2 estágios."
  },
  "MOVE_TACKLE": {
   "nome": "Tackle",
@@ -1284,7 +1284,7 @@
   "precisao": 100,
   "pp": 30,
   "categoria": "Status",
-  "descricao": "Baixa a Defense do alvo em 1 estágio."
+  "descricao": "Baixa a Defesa do alvo em 1 estágio."
  },
  "MOVE_TAKE_DOWN": {
   "nome": "Take Down",
@@ -1455,7 +1455,7 @@
   "precisao": 100,
   "pp": 40,
   "categoria": "Status",
-  "descricao": "Sobe a Defense em 1 estágio."
+  "descricao": "Sobe a Defesa em 1 estágio."
  },
  "MOVE_WRAP": {
   "nome": "Wrap",

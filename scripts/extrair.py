@@ -15,6 +15,7 @@ from math import isqrt
 from PIL import Image
 
 from cenas import Caminhos, externos, ilhas, fase_mapa, montar, nome_curto, nome_mapa, passagens, tamanho
+from traduzir import traduzir
 from comum import BASE, DADOS, JOGO, J, blocos, campo, gravar, ler, ler_json, strings_c, textos, titulo
 from mundo import layouts, mapas, pasta_tileset, usados
 from presentes import donos
@@ -558,6 +559,7 @@ def main():
                                     "evolui": [{"para": p, "como": texto_evolucao(t, v, p), "item": v if v.startswith("ITEM_") and v in usados_i else None} for t, v, p in evolucoes.get(s, [])]} for s in sorted(parentes)]})
     gravar(SAIDA / "golpes.json", {m: golpes[m] for m in sorted(mv)})
     gravar(SAIDA / "itens.json", {**{i: {**itens[i], "onde": onde[i], "img": i[5:].lower()} for i in sorted(usados_i)}, "SORTEIO": SORTEIO})
+    print("sem tradução:", traduzir(SAIDA) or "nada")
     from collections import Counter
     print(len(cenas), "cenas,", len(lista_mapas), "mapas,", len(dados), "Pokémon,", len(mv), "golpes,", len(usados_i), "itens")
     print(Counter(k["tipo"] for l in marcas.values() for k in l), Counter((d["secao"], d["fase"]) for d in dados), "parentes:", sorted(parentes))

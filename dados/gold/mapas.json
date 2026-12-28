@@ -10,7 +10,7 @@
   "geracao": 2,
   "mostrarFora": false,
   "imagens": "gold",
-  "dayCare": "Day Care, Route 34"
+  "dayCare": "Route 34"
  },
  "cenas": [
   {
@@ -816,7 +816,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Fica no alto, à esquerda de Violet City. Para chegar a este trecho, passe por Route 31 (Violet Gate).",
+     "caminho": "Fica no alto, à esquerda de Violet City. Para chegar a este trecho, passe por Route 31 (Portão de Violet).",
      "exato": true
     },
     {
@@ -829,7 +829,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Fica no alto, à direita de Violet City. Para chegar a este trecho, passe por Route 31 (Violet Gate).",
+     "caminho": "Fica no alto, à direita de Violet City. Para chegar a este trecho, passe por Route 31 (Portão de Violet).",
      "exato": true
     },
     {
@@ -840,7 +840,7 @@
      "item": "ITEM_PRZCUREBERRY",
      "precisa": [],
      "ou": [],
-     "caminho": "Fica embaixo, no centro de Violet City. Para chegar a este trecho, passe por Route 31 (Violet Gate).",
+     "caminho": "Fica embaixo, no centro de Violet City. Para chegar a este trecho, passe por Route 31 (Portão de Violet).",
      "exato": true
     },
     {
@@ -853,7 +853,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Fica à direita, na altura do meio de Violet City. Para chegar a este trecho, passe por Route 31 (Violet Gate).",
+     "caminho": "Fica à direita, na altura do meio de Violet City. Para chegar a este trecho, passe por Route 31 (Portão de Violet).",
      "exato": true
     }
    ],
@@ -1028,7 +1028,7 @@
      "tipo": "berry",
      "item": "ITEM_WHT_APRICORN",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
      "caminho": "Fica no alto, à esquerda de Azalea Town.",
@@ -1041,7 +1041,7 @@
      "tipo": "escondido",
      "item": "ITEM_FULL_HEAL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
      "caminho": "Fica à direita, na altura do meio de Azalea Town.",
@@ -2229,7 +2229,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Fica perto do meio de Blackthorn City. Para chegar a este trecho, passe por Ice Path (1F).",
+     "caminho": "Fica perto do meio de Blackthorn City. Para chegar a este trecho, passe por Ice Path (1º andar).",
      "exato": true
     }
    ],
@@ -2330,8 +2330,8 @@
   },
   {
    "id": "MAP_SILVER_CAVE_OUTSIDE",
-   "nome": "Silver Cave (Outside)",
-   "curto": "Silver Cave (Outside)",
+   "nome": "Silver Cave (Lado de fora)",
+   "curto": "Silver Cave (Lado de fora)",
    "cena": "kanto",
    "x": 292,
    "y": 0,
@@ -2352,7 +2352,7 @@
       "16 insígnias"
      ],
      "ou": [],
-     "caminho": "Fica embaixo, à esquerda de Silver Cave (Outside).",
+     "caminho": "Fica embaixo, à esquerda de Silver Cave (Lado de fora).",
      "exato": true,
      "fase": "posgame"
     }
@@ -3689,7 +3689,7 @@
      "tipo": "item",
      "item": "ITEM_GREAT_BALL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
      "caminho": "Fica à esquerda, na altura do meio de Route 32.",
@@ -3702,7 +3702,7 @@
      "tipo": "item",
      "item": "ITEM_POTION",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
      "caminho": "Fica à esquerda, na altura do meio de Route 32.",
@@ -3715,7 +3715,7 @@
      "tipo": "escondido",
      "item": "ITEM_GREAT_BALL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
      "caminho": "Fica embaixo, no centro de Route 32.",
@@ -3728,7 +3728,7 @@
      "tipo": "escondido",
      "item": "ITEM_SUPER_POTION",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
      "caminho": "Fica perto do meio de Route 32.",
@@ -3765,7 +3765,7 @@
      "tipo": "npc",
      "item": "ITEM_POISON_BARB",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
      "caminho": "Fica embaixo, no centro de Route 32.",
@@ -3987,10 +3987,10 @@
      "tipo": "berry",
      "item": "ITEM_PSNCUREBERRY",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Fica embaixo, à direita de Route 33. Para chegar a este trecho, passe por Union Cave (1F).",
+     "caminho": "Fica embaixo, à direita de Route 33. Para chegar a este trecho, passe por Union Cave (1º andar).",
      "exato": true
     }
    ],
@@ -4108,7 +4108,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Fica à direita, na altura do meio de Route 34. Para chegar a este trecho, passe por Route 34 (Day Care).",
+     "caminho": "Fica à direita, na altura do meio de Route 34. Para chegar a este trecho, passe por Route 34 (Creche).",
      "exato": true
     },
     {
@@ -4341,7 +4341,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Fica perto do meio de Route 35. Para chegar a este trecho, passe por Route 35 (Goldenrod Gate).",
+     "caminho": "Fica perto do meio de Route 35. Para chegar a este trecho, passe por Route 35 (Portão de Goldenrod).",
      "exato": true
     },
     {
@@ -4940,7 +4940,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Fica à esquerda, na altura do meio de Route 38. Para chegar a este trecho, passe por Route 38 (Ecruteak Gate).",
+     "caminho": "Fica à esquerda, na altura do meio de Route 38. Para chegar a este trecho, passe por Route 38 (Portão de Ecruteak).",
      "exato": true
     }
    ],
@@ -5540,7 +5540,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Fica no alto, à esquerda de Route 42. Para chegar a este trecho, passe por Route 42 (Ecruteak Gate).",
+     "caminho": "Fica no alto, à esquerda de Route 42. Para chegar a este trecho, passe por Route 42 (Portão de Ecruteak).",
      "exato": true
     },
     {
@@ -5553,7 +5553,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Fica perto do meio de Route 42. Para chegar a este trecho, passe por Route 42 (Ecruteak Gate).",
+     "caminho": "Fica perto do meio de Route 42. Para chegar a este trecho, passe por Route 42 (Portão de Ecruteak).",
      "exato": true
     },
     {
@@ -5567,7 +5567,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Fica embaixo, no centro de Route 42. Para chegar a este trecho, passe por Route 42 (Ecruteak Gate).",
+     "caminho": "Fica embaixo, no centro de Route 42. Para chegar a este trecho, passe por Route 42 (Portão de Ecruteak).",
      "exato": true
     },
     {
@@ -5581,7 +5581,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Fica embaixo, no centro de Route 42. Para chegar a este trecho, passe por Route 42 (Ecruteak Gate).",
+     "caminho": "Fica embaixo, no centro de Route 42. Para chegar a este trecho, passe por Route 42 (Portão de Ecruteak).",
      "exato": true
     },
     {
@@ -5595,7 +5595,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Fica embaixo, no centro de Route 42. Para chegar a este trecho, passe por Route 42 (Ecruteak Gate).",
+     "caminho": "Fica embaixo, no centro de Route 42. Para chegar a este trecho, passe por Route 42 (Portão de Ecruteak).",
      "exato": true
     },
     {
@@ -5608,7 +5608,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Fica à esquerda, na altura do meio de Route 42. Para chegar a este trecho, passe por Route 42 (Ecruteak Gate).",
+     "caminho": "Fica à esquerda, na altura do meio de Route 42. Para chegar a este trecho, passe por Route 42 (Portão de Ecruteak).",
      "exato": true
     }
    ],
@@ -5796,7 +5796,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Fica perto do meio de Route 43. Para chegar a este trecho, passe por Route 43 (Gate).",
+     "caminho": "Fica perto do meio de Route 43. Para chegar a este trecho, passe por Route 43 (Portão).",
      "exato": true
     },
     {
@@ -5810,7 +5810,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Fica à esquerda, na altura do meio de Route 43. Para chegar a este trecho, passe por Route 43 (Mahogany Gate).",
+     "caminho": "Fica à esquerda, na altura do meio de Route 43. Para chegar a este trecho, passe por Route 43 (Portão de Mahogany).",
      "exato": true
     }
    ],
@@ -6396,7 +6396,7 @@
       "Rock Smash"
      ],
      "ou": [],
-     "caminho": "Fica à esquerda, na altura do meio de Route 46. Para chegar a este trecho, passe por Dark Cave (Violet Entrance).",
+     "caminho": "Fica à esquerda, na altura do meio de Route 46. Para chegar a este trecho, passe por Dark Cave (Entrada de Violet).",
      "exato": true
     },
     {
@@ -6409,7 +6409,7 @@
       "Rock Smash"
      ],
      "ou": [],
-     "caminho": "Fica no alto, no centro de Route 46. Para chegar a este trecho, passe por Dark Cave (Violet Entrance).",
+     "caminho": "Fica no alto, no centro de Route 46. Para chegar a este trecho, passe por Dark Cave (Entrada de Violet).",
      "exato": true
     },
     {
@@ -6422,7 +6422,7 @@
       "Rock Smash"
      ],
      "ou": [],
-     "caminho": "Fica no alto, no centro de Route 46. Para chegar a este trecho, passe por Dark Cave (Violet Entrance).",
+     "caminho": "Fica no alto, no centro de Route 46. Para chegar a este trecho, passe por Dark Cave (Entrada de Violet).",
      "exato": true
     }
    ],
@@ -6610,7 +6610,7 @@
       "EXPN Card"
      ],
      "ou": [],
-     "caminho": "Fica no alto, à direita de Route 2. Para chegar a este trecho, passe por Route 2 (Gate).",
+     "caminho": "Fica no alto, à direita de Route 2. Para chegar a este trecho, passe por Route 2 (Portão).",
      "exato": true,
      "fase": "posgame"
     },
@@ -7716,7 +7716,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Fica no alto, à esquerda de Fuchsia City. Para chegar a este trecho, passe por Route 15 (Fuchsia Gate).",
+     "caminho": "Fica no alto, à esquerda de Fuchsia City. Para chegar a este trecho, passe por Route 15 (Portão de Fuchsia).",
      "exato": true,
      "fase": "posgame"
     }
@@ -8889,7 +8889,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Fica à esquerda, na altura do meio de Vermilion City. Para chegar a este trecho, passe por Vermilion City (Port Passage).",
+     "caminho": "Fica à esquerda, na altura do meio de Vermilion City. Para chegar a este trecho, passe por Vermilion City (Passagem do porto).",
      "exato": true,
      "fase": "posgame"
     },
@@ -8919,7 +8919,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Fica à direita, na altura do meio de Vermilion City. Para chegar a este trecho, passe por Vermilion City (Port Passage).",
+     "caminho": "Fica à direita, na altura do meio de Vermilion City. Para chegar a este trecho, passe por Vermilion City (Passagem do porto).",
      "exato": true,
      "fase": "posgame"
     }
@@ -10114,7 +10114,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Fica no alto, à direita de Route 8. Para chegar a este trecho, passe por Route 8 (Saffron Gate).",
+     "caminho": "Fica no alto, à direita de Route 8. Para chegar a este trecho, passe por Route 8 (Portão de Saffron).",
      "exato": true,
      "fase": "posgame"
     }
@@ -10178,8 +10178,8 @@
   },
   {
    "id": "MAP_ROUTE_10_NORTH",
-   "nome": "Route 10 (North)",
-   "curto": "Route 10 (North)",
+   "nome": "Route 10 (Norte)",
+   "curto": "Route 10 (Norte)",
    "cena": "kanto",
    "x": 260,
    "y": 72,
@@ -10317,8 +10317,8 @@
   },
   {
    "id": "MAP_ROUTE_10_SOUTH",
-   "nome": "Route 10 (South)",
-   "curto": "Route 10 (South)",
+   "nome": "Route 10 (Sul)",
+   "curto": "Route 10 (Sul)",
    "cena": "kanto",
    "x": 260,
    "y": 90,
@@ -10368,8 +10368,8 @@
   },
   {
    "id": "MAP_SPROUT_TOWER_1F",
-   "nome": "Sprout Tower (1F)",
-   "curto": "1F",
+   "nome": "Sprout Tower (1º andar)",
+   "curto": "1º andar",
    "cena": "sprout_tower",
    "x": 0,
    "y": 3,
@@ -10387,7 +10387,7 @@
      "item": "ITEM_PARLYZ_HEAL",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Violet City: Sprout Tower (1F) → 2F → 1F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Violet City: Sprout Tower (1º andar) → 2º andar → 1º andar. Fica à direita, na altura do meio.",
      "exato": true
     }
    ],
@@ -10418,8 +10418,8 @@
   },
   {
    "id": "MAP_SPROUT_TOWER_2F",
-   "nome": "Sprout Tower (2F)",
-   "curto": "2F",
+   "nome": "Sprout Tower (2º andar)",
+   "curto": "2º andar",
    "cena": "sprout_tower",
    "x": 24,
    "y": 3,
@@ -10437,7 +10437,7 @@
      "item": "ITEM_X_DEFEND",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Violet City: Sprout Tower (1F) → 2F → 1F → 2F. Fica no alto, à esquerda.",
+     "caminho": "Entre por Violet City: Sprout Tower (1º andar) → 2º andar → 1º andar → 2º andar. Fica no alto, à esquerda.",
      "exato": true
     }
    ],
@@ -10485,8 +10485,8 @@
   },
   {
    "id": "MAP_SPROUT_TOWER_3F",
-   "nome": "Sprout Tower (3F)",
-   "curto": "3F",
+   "nome": "Sprout Tower (3º andar)",
+   "curto": "3º andar",
    "cena": "sprout_tower",
    "x": 0,
    "y": 25,
@@ -10504,7 +10504,7 @@
      "item": "ITEM_POTION",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Violet City: Sprout Tower (1F) → 2F → 1F → 2F → 3F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Violet City: Sprout Tower (1º andar) → 2º andar → 1º andar → 2º andar → 3º andar. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -10515,7 +10515,7 @@
      "item": "ITEM_ESCAPE_ROPE",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Violet City: Sprout Tower (1F) → 2F → 1F → 2F → 3F. Fica no alto, à direita.",
+     "caminho": "Entre por Violet City: Sprout Tower (1º andar) → 2º andar → 1º andar → 2º andar → 3º andar. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -10526,7 +10526,7 @@
      "item": "ITEM_HM_FLASH",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Violet City: Sprout Tower (1F) → 2F → 1F → 2F → 3F. Fica no alto, no centro.",
+     "caminho": "Entre por Violet City: Sprout Tower (1º andar) → 2º andar → 1º andar → 2º andar → 3º andar. Fica no alto, no centro.",
      "exato": true
     }
    ],
@@ -10559,8 +10559,8 @@
   },
   {
    "id": "MAP_TIN_TOWER_1F",
-   "nome": "Tin Tower (1F)",
-   "curto": "1F",
+   "nome": "Tin Tower (1º andar)",
+   "curto": "1º andar",
    "cena": "tin_tower",
    "x": 0,
    "y": 3,
@@ -10587,8 +10587,8 @@
   },
   {
    "id": "MAP_TIN_TOWER_2F",
-   "nome": "Tin Tower (2F)",
-   "curto": "2F",
+   "nome": "Tin Tower (2º andar)",
+   "curto": "2º andar",
    "cena": "tin_tower",
    "x": 24,
    "y": 3,
@@ -10632,8 +10632,8 @@
   },
   {
    "id": "MAP_TIN_TOWER_3F",
-   "nome": "Tin Tower (3F)",
-   "curto": "3F",
+   "nome": "Tin Tower (3º andar)",
+   "curto": "3º andar",
    "cena": "tin_tower",
    "x": 48,
    "y": 3,
@@ -10653,7 +10653,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar. Fica embaixo, à esquerda.",
      "exato": true
     }
    ],
@@ -10691,8 +10691,8 @@
   },
   {
    "id": "MAP_TIN_TOWER_4F",
-   "nome": "Tin Tower (4F)",
-   "curto": "4F",
+   "nome": "Tin Tower (4º andar)",
+   "curto": "4º andar",
    "cena": "tin_tower",
    "x": 72,
    "y": 3,
@@ -10712,7 +10712,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → 4F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → 4º andar. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -10725,7 +10725,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → 4F. Fica embaixo, à direita.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → 4º andar. Fica embaixo, à direita.",
      "exato": true
     },
     {
@@ -10738,7 +10738,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → 4F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → 4º andar. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -10751,7 +10751,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → 4F. Fica perto do meio.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → 4º andar. Fica perto do meio.",
      "exato": true
     }
    ],
@@ -10799,8 +10799,8 @@
   },
   {
    "id": "MAP_TIN_TOWER_5F",
-   "nome": "Tin Tower (5F)",
-   "curto": "5F",
+   "nome": "Tin Tower (5º andar)",
+   "curto": "5º andar",
    "cena": "tin_tower",
    "x": 0,
    "y": 27,
@@ -10820,7 +10820,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → 4F → 5F. Fica perto do meio.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → 4º andar → 5º andar. Fica perto do meio.",
      "exato": true
     },
     {
@@ -10833,7 +10833,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → 4F → 5F. Fica embaixo, à direita.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → 4º andar → 5º andar. Fica embaixo, à direita.",
      "exato": true
     },
     {
@@ -10846,7 +10846,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → 4F → 5F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → 4º andar → 5º andar. Fica embaixo, à esquerda.",
      "exato": true
     }
    ],
@@ -10894,8 +10894,8 @@
   },
   {
    "id": "MAP_TIN_TOWER_6F",
-   "nome": "Tin Tower (6F)",
-   "curto": "6F",
+   "nome": "Tin Tower (6º andar)",
+   "curto": "6º andar",
    "cena": "tin_tower",
    "x": 24,
    "y": 27,
@@ -10939,8 +10939,8 @@
   },
   {
    "id": "MAP_TIN_TOWER_7F",
-   "nome": "Tin Tower (7F)",
-   "curto": "7F",
+   "nome": "Tin Tower (7º andar)",
+   "curto": "7º andar",
    "cena": "tin_tower",
    "x": 48,
    "y": 27,
@@ -10960,7 +10960,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → 4F → 5F → 6F → 7F. Fica no alto, à direita.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → 4º andar → 5º andar → 6º andar → 7º andar. Fica no alto, à direita.",
      "exato": true
     }
    ],
@@ -11013,8 +11013,8 @@
   },
   {
    "id": "MAP_TIN_TOWER_8F",
-   "nome": "Tin Tower (8F)",
-   "curto": "8F",
+   "nome": "Tin Tower (8º andar)",
+   "curto": "8º andar",
    "cena": "tin_tower",
    "x": 72,
    "y": 27,
@@ -11034,7 +11034,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → … → 9F → 8F. Fica embaixo, no centro.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → … → 9º andar → 8º andar. Fica embaixo, no centro.",
      "exato": true
     },
     {
@@ -11047,7 +11047,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → … → 9F → 8F. Fica perto do meio.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → … → 9º andar → 8º andar. Fica perto do meio.",
      "exato": true
     },
     {
@@ -11060,7 +11060,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → … → 9F → 8F. Fica no alto, à esquerda.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → … → 9º andar → 8º andar. Fica no alto, à esquerda.",
      "exato": true
     }
    ],
@@ -11118,8 +11118,8 @@
   },
   {
    "id": "MAP_TIN_TOWER_9F",
-   "nome": "Tin Tower (9F)",
-   "curto": "9F",
+   "nome": "Tin Tower (9º andar)",
+   "curto": "9º andar",
    "cena": "tin_tower",
    "x": 0,
    "y": 51,
@@ -11188,8 +11188,8 @@
   },
   {
    "id": "MAP_BURNED_TOWER_1F",
-   "nome": "Burned Tower (1F)",
-   "curto": "1F",
+   "nome": "Burned Tower (1º andar)",
+   "curto": "1º andar",
    "cena": "burned_tower",
    "x": 0,
    "y": 3,
@@ -11209,7 +11209,7 @@
       "Rock Smash"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Burned Tower (1F). Fica no alto, à direita.",
+     "caminho": "Entre por Ecruteak City: Burned Tower (1º andar). Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -11222,7 +11222,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Burned Tower (1F). Fica no alto, no centro.",
+     "caminho": "Entre por Ecruteak City: Burned Tower (1º andar). Fica no alto, no centro.",
      "exato": true
     },
     {
@@ -11235,7 +11235,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Burned Tower (1F). Fica perto do meio.",
+     "caminho": "Entre por Ecruteak City: Burned Tower (1º andar). Fica perto do meio.",
      "exato": true
     }
    ],
@@ -11315,8 +11315,8 @@
   },
   {
    "id": "MAP_BURNED_TOWER_B1F",
-   "nome": "Burned Tower (B1F)",
-   "curto": "B1F",
+   "nome": "Burned Tower (Subsolo 1)",
+   "curto": "Subsolo 1",
    "cena": "burned_tower",
    "x": 24,
    "y": 3,
@@ -11336,7 +11336,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Burned Tower (1F) → B1F. Fica no alto, à esquerda.",
+     "caminho": "Entre por Ecruteak City: Burned Tower (1º andar) → Subsolo 1. Fica no alto, à esquerda.",
      "exato": true
     },
     {
@@ -11350,7 +11350,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Burned Tower (1F) → B1F. Fica no alto, à direita.",
+     "caminho": "Entre por Ecruteak City: Burned Tower (1º andar) → Subsolo 1. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -11363,7 +11363,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Burned Tower (1F) → B1F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Ecruteak City: Burned Tower (1º andar) → Subsolo 1. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -11376,7 +11376,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Burned Tower (1F) → B1F. Fica embaixo, à direita.",
+     "caminho": "Entre por Ecruteak City: Burned Tower (1º andar) → Subsolo 1. Fica embaixo, à direita.",
      "exato": true
     },
     {
@@ -11389,7 +11389,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Burned Tower (1F) → B1F. Fica no alto, no centro.",
+     "caminho": "Entre por Ecruteak City: Burned Tower (1º andar) → Subsolo 1. Fica no alto, no centro.",
      "exato": true
     }
    ],
@@ -11457,7 +11457,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Route 36: National Park Gate → National Park. Fica no alto, à direita.",
+     "caminho": "Entre por Route 36: Portão do National Park → National Park. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -11470,7 +11470,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Route 36: National Park Gate → National Park. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Route 36: Portão do National Park → National Park. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -11483,7 +11483,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Route 36: National Park Gate → National Park. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Route 36: Portão do National Park → National Park. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -11496,7 +11496,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Route 35: National Park Gate → National Park. Fica embaixo, à direita.",
+     "caminho": "Entre por Route 35: Portão do National Park → National Park. Fica embaixo, à direita.",
      "exato": true
     }
    ],
@@ -11542,70 +11542,70 @@
      "quando": "só de noite"
     },
     {
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "especie": "SPECIES_CATERPIE",
      "min": 7,
      "max": 18,
      "chance": 20
     },
     {
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "especie": "SPECIES_WEEDLE",
      "min": 7,
      "max": 18,
      "chance": 20
     },
     {
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "especie": "SPECIES_METAPOD",
      "min": 9,
      "max": 18,
      "chance": 10
     },
     {
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "especie": "SPECIES_KAKUNA",
      "min": 9,
      "max": 18,
      "chance": 10
     },
     {
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "especie": "SPECIES_BUTTERFREE",
      "min": 12,
      "max": 15,
      "chance": 5
     },
     {
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "especie": "SPECIES_BEEDRILL",
      "min": 12,
      "max": 15,
      "chance": 5
     },
     {
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "especie": "SPECIES_VENONAT",
      "min": 10,
      "max": 16,
      "chance": 10
     },
     {
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "especie": "SPECIES_PARAS",
      "min": 10,
      "max": 17,
      "chance": 10
     },
     {
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "especie": "SPECIES_SCYTHER",
      "min": 13,
      "max": 14,
      "chance": 5
     },
     {
-     "metodo": "Bug-Catching Contest",
+     "metodo": "Concurso de Captura de Insetos",
      "especie": "SPECIES_PINSIR",
      "min": 13,
      "max": 14,
@@ -11624,12 +11624,12 @@
      "para": "MAP_ROUTE_35_NATIONAL_PARK_GATE"
     }
    ],
-   "aviso": "Terça, quinta e sábado há o Bug-Catching Contest. Fale com o guarda no portão."
+   "aviso": "Terça, quinta e sábado há o Concurso de Captura de Insetos. Fale com o guarda no portão."
   },
   {
    "id": "MAP_RADIO_TOWER_1F",
-   "nome": "Radio Tower (1F)",
-   "curto": "1F",
+   "nome": "Radio Tower (1º andar)",
+   "curto": "1º andar",
    "cena": "radio_tower",
    "x": 0,
    "y": 3,
@@ -11649,7 +11649,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Radio Tower (1F). Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Radio Tower (1º andar). Fica na sala.",
      "exato": true
     },
     {
@@ -11662,7 +11662,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Radio Tower (1F). Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Radio Tower (1º andar). Fica na sala.",
      "exato": true
     },
     {
@@ -11675,7 +11675,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Radio Tower (1F). Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Radio Tower (1º andar). Fica na sala.",
      "exato": true
     }
    ],
@@ -11696,8 +11696,8 @@
   },
   {
    "id": "MAP_RADIO_TOWER_2F",
-   "nome": "Radio Tower (2F)",
-   "curto": "2F",
+   "nome": "Radio Tower (2º andar)",
+   "curto": "2º andar",
    "cena": "radio_tower",
    "x": 22,
    "y": 3,
@@ -11724,8 +11724,8 @@
   },
   {
    "id": "MAP_RADIO_TOWER_3F",
-   "nome": "Radio Tower (3F)",
-   "curto": "3F",
+   "nome": "Radio Tower (3º andar)",
+   "curto": "3º andar",
    "cena": "radio_tower",
    "x": 0,
    "y": 17,
@@ -11745,7 +11745,7 @@
       "7 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Radio Tower (1F) → 2F → 3F. Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Radio Tower (1º andar) → 2º andar → 3º andar. Fica na sala.",
      "exato": true
     }
    ],
@@ -11767,12 +11767,12 @@
      "para": "MAP_RADIO_TOWER_4F"
     }
    ],
-   "aviso": "A Team Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
+   "aviso": "A Equipe Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
   },
   {
    "id": "MAP_RADIO_TOWER_4F",
-   "nome": "Radio Tower (4F)",
-   "curto": "4F",
+   "nome": "Radio Tower (4º andar)",
+   "curto": "4º andar",
    "cena": "radio_tower",
    "x": 22,
    "y": 17,
@@ -11792,7 +11792,7 @@
       "Card Key"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Radio Tower (1F) → 2F → 3F → 4F. Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Radio Tower (1º andar) → 2º andar → 3º andar → 4º andar. Fica na sala.",
      "exato": true
     }
    ],
@@ -11819,12 +11819,12 @@
      "para": "MAP_RADIO_TOWER_3F"
     }
    ],
-   "aviso": "A Team Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
+   "aviso": "A Equipe Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
   },
   {
    "id": "MAP_RADIO_TOWER_5F",
-   "nome": "Radio Tower (5F)",
-   "curto": "5F",
+   "nome": "Radio Tower (5º andar)",
+   "curto": "5º andar",
    "cena": "radio_tower",
    "x": 0,
    "y": 31,
@@ -11844,7 +11844,7 @@
       "7 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Radio Tower (1F) → 2F → 3F → 4F → 5F. Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Radio Tower (1º andar) → 2º andar → 3º andar → 4º andar → 5º andar. Fica na sala.",
      "exato": true
     },
     {
@@ -11857,7 +11857,7 @@
       "Card Key"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Radio Tower (1F) → 2F → 3F → 4F → 5F. Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Radio Tower (1º andar) → 2º andar → 3º andar → 4º andar → 5º andar. Fica na sala.",
      "exato": true
     }
    ],
@@ -11874,12 +11874,12 @@
      "para": "MAP_RADIO_TOWER_4F"
     }
    ],
-   "aviso": "A Team Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
+   "aviso": "A Equipe Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
   },
   {
    "id": "MAP_RUINS_OF_ALPH_OUTSIDE",
-   "nome": "Ruins of Alph (Outside)",
-   "curto": "Outside",
+   "nome": "Ruins of Alph (Lado de fora)",
+   "curto": "Lado de fora",
    "cena": "ruins_of_alph",
    "x": 0,
    "y": 37,
@@ -12017,8 +12017,8 @@
   },
   {
    "id": "MAP_RUINS_OF_ALPH_HO_OH_CHAMBER",
-   "nome": "Ruins of Alph (Ho-Oh Chamber)",
-   "curto": "Ho-Oh Chamber",
+   "nome": "Ruins of Alph (Câmara do Ho-Oh)",
+   "curto": "Câmara do Ho-Oh",
    "cena": "ruins_of_alph",
    "x": 12,
    "y": 3,
@@ -12045,8 +12045,8 @@
   },
   {
    "id": "MAP_RUINS_OF_ALPH_KABUTO_CHAMBER",
-   "nome": "Ruins of Alph (Kabuto Chamber)",
-   "curto": "Kabuto Chamber",
+   "nome": "Ruins of Alph (Câmara do Kabuto)",
+   "curto": "Câmara do Kabuto",
    "cena": "ruins_of_alph",
    "x": 48,
    "y": 3,
@@ -12073,8 +12073,8 @@
   },
   {
    "id": "MAP_RUINS_OF_ALPH_OMANYTE_CHAMBER",
-   "nome": "Ruins of Alph (Omanyte Chamber)",
-   "curto": "Omanyte Chamber",
+   "nome": "Ruins of Alph (Câmara do Omanyte)",
+   "curto": "Câmara do Omanyte",
    "cena": "ruins_of_alph",
    "x": 60,
    "y": 3,
@@ -12101,8 +12101,8 @@
   },
   {
    "id": "MAP_RUINS_OF_ALPH_AERODACTYL_CHAMBER",
-   "nome": "Ruins of Alph (Aerodactyl Chamber)",
-   "curto": "Aerodactyl Chamber",
+   "nome": "Ruins of Alph (Câmara do Aerodactyl)",
+   "curto": "Câmara do Aerodactyl",
    "cena": "ruins_of_alph",
    "x": 0,
    "y": 3,
@@ -12129,8 +12129,8 @@
   },
   {
    "id": "MAP_RUINS_OF_ALPH_INNER_CHAMBER",
-   "nome": "Ruins of Alph (Inner Chamber)",
-   "curto": "Inner Chamber",
+   "nome": "Ruins of Alph (Câmara interna)",
+   "curto": "Câmara interna",
    "cena": "ruins_of_alph",
    "x": 24,
    "y": 3,
@@ -12160,8 +12160,8 @@
   },
   {
    "id": "MAP_RUINS_OF_ALPH_RESEARCH_CENTER",
-   "nome": "Ruins of Alph (Research Center)",
-   "curto": "Research Center",
+   "nome": "Ruins of Alph (Centro de pesquisa)",
+   "curto": "Centro de pesquisa",
    "cena": "ruins_of_alph",
    "x": 24,
    "y": 37,
@@ -12183,8 +12183,8 @@
   },
   {
    "id": "MAP_UNION_CAVE_1F",
-   "nome": "Union Cave (1F)",
-   "curto": "1F",
+   "nome": "Union Cave (1º andar)",
+   "curto": "1º andar",
    "cena": "union_cave",
    "x": 0,
    "y": 3,
@@ -12201,10 +12201,10 @@
      "tipo": "item",
      "item": "ITEM_GREAT_BALL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Route 32: Union Cave (1F). Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 32: Union Cave (1º andar). Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -12214,10 +12214,10 @@
      "tipo": "item",
      "item": "ITEM_POTION",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Route 32: Union Cave (1F). Fica no alto, à esquerda.",
+     "caminho": "Entre por Route 32: Union Cave (1º andar). Fica no alto, à esquerda.",
      "exato": true
     },
     {
@@ -12227,10 +12227,10 @@
      "tipo": "item",
      "item": "ITEM_X_ATTACK",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Route 32: Union Cave (1F). Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 32: Union Cave (1º andar). Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -12240,10 +12240,10 @@
      "tipo": "item",
      "item": "ITEM_AWAKENING",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Route 32: Union Cave (1F). Fica embaixo, no centro.",
+     "caminho": "Entre por Route 32: Union Cave (1º andar). Fica embaixo, no centro.",
      "exato": true
     }
    ],
@@ -12373,8 +12373,8 @@
   },
   {
    "id": "MAP_UNION_CAVE_B1F",
-   "nome": "Union Cave (B1F)",
-   "curto": "B1F",
+   "nome": "Union Cave (Subsolo 1)",
+   "curto": "Subsolo 1",
    "cena": "union_cave",
    "x": 24,
    "y": 3,
@@ -12391,10 +12391,10 @@
      "tipo": "tm",
      "item": "ITEM_TM_SWIFT",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Route 32: Union Cave (1F) → B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 32: Union Cave (1º andar) → Subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -12404,10 +12404,10 @@
      "tipo": "item",
      "item": "ITEM_X_DEFEND",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Route 32: Union Cave (1F) → B1F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 32: Union Cave (1º andar) → Subsolo 1. Fica à direita, na altura do meio.",
      "exato": true
     }
    ],
@@ -12542,8 +12542,8 @@
   },
   {
    "id": "MAP_UNION_CAVE_B2F",
-   "nome": "Union Cave (B2F)",
-   "curto": "B2F",
+   "nome": "Union Cave (Subsolo 2)",
+   "curto": "Subsolo 2",
    "cena": "union_cave",
    "x": 48,
    "y": 3,
@@ -12563,7 +12563,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Route 32: Union Cave (1F) → B1F → B2F. Fica no alto, à direita.",
+     "caminho": "Entre por Route 32: Union Cave (1º andar) → Subsolo 1 → Subsolo 2. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -12576,7 +12576,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Route 32: Union Cave (1F) → B1F → B2F. Fica perto do meio.",
+     "caminho": "Entre por Route 32: Union Cave (1º andar) → Subsolo 1 → Subsolo 2. Fica perto do meio.",
      "exato": true
     },
     {
@@ -12591,7 +12591,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Route 32: Union Cave (1F) → B1F → B2F. Fica embaixo, no centro.",
+     "caminho": "Entre por Route 32: Union Cave (1º andar) → Subsolo 1 → Subsolo 2. Fica embaixo, no centro.",
      "exato": true
     }
    ],
@@ -12745,8 +12745,8 @@
   },
   {
    "id": "MAP_SLOWPOKE_WELL_B1F",
-   "nome": "Slowpoke Well (B1F)",
-   "curto": "B1F",
+   "nome": "Slowpoke Well (Subsolo 1)",
+   "curto": "Subsolo 1",
    "cena": "slowpoke_well",
    "x": 0,
    "y": 3,
@@ -12763,10 +12763,10 @@
      "tipo": "item",
      "item": "ITEM_SUPER_POTION",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Slowpoke Well (B1F). Fica no alto, no centro.",
+     "caminho": "Entre por Azalea Town: Slowpoke Well (Subsolo 1). Fica no alto, no centro.",
      "exato": true
     }
    ],
@@ -12858,8 +12858,8 @@
   },
   {
    "id": "MAP_SLOWPOKE_WELL_B2F",
-   "nome": "Slowpoke Well (B2F)",
-   "curto": "B2F",
+   "nome": "Slowpoke Well (Subsolo 2)",
+   "curto": "Subsolo 2",
    "cena": "slowpoke_well",
    "x": 24,
    "y": 3,
@@ -12880,7 +12880,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Slowpoke Well (B1F) → B2F. Fica no alto, à direita.",
+     "caminho": "Entre por Azalea Town: Slowpoke Well (Subsolo 1) → Subsolo 2. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -12894,7 +12894,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Slowpoke Well (B1F) → B2F. Fica no alto, à esquerda.",
+     "caminho": "Entre por Azalea Town: Slowpoke Well (Subsolo 1) → Subsolo 2. Fica no alto, à esquerda.",
      "exato": true
     }
    ],
@@ -12995,8 +12995,8 @@
   },
   {
    "id": "MAP_OLIVINE_LIGHTHOUSE_1F",
-   "nome": "Olivine Lighthouse (1F)",
-   "curto": "1F",
+   "nome": "Olivine Lighthouse (1º andar)",
+   "curto": "1º andar",
    "cena": "olivine_lighthouse",
    "x": 0,
    "y": 3,
@@ -13023,8 +13023,8 @@
   },
   {
    "id": "MAP_OLIVINE_LIGHTHOUSE_2F",
-   "nome": "Olivine Lighthouse (2F)",
-   "curto": "2F",
+   "nome": "Olivine Lighthouse (2º andar)",
+   "curto": "2º andar",
    "cena": "olivine_lighthouse",
    "x": 24,
    "y": 3,
@@ -13056,8 +13056,8 @@
   },
   {
    "id": "MAP_OLIVINE_LIGHTHOUSE_3F",
-   "nome": "Olivine Lighthouse (3F)",
-   "curto": "3F",
+   "nome": "Olivine Lighthouse (3º andar)",
+   "curto": "3º andar",
    "cena": "olivine_lighthouse",
    "x": 48,
    "y": 3,
@@ -13077,7 +13077,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Olivine Lighthouse (1F) → 2F → 3F → 4F → 3F. Fica no alto, no centro.",
+     "caminho": "Entre por Olivine City: Olivine Lighthouse (1º andar) → 2º andar → 3º andar → 4º andar → 3º andar. Fica no alto, no centro.",
      "exato": true
     }
    ],
@@ -13108,8 +13108,8 @@
   },
   {
    "id": "MAP_OLIVINE_LIGHTHOUSE_4F",
-   "nome": "Olivine Lighthouse (4F)",
-   "curto": "4F",
+   "nome": "Olivine Lighthouse (4º andar)",
+   "curto": "4º andar",
    "cena": "olivine_lighthouse",
    "x": 0,
    "y": 27,
@@ -13156,8 +13156,8 @@
   },
   {
    "id": "MAP_OLIVINE_LIGHTHOUSE_5F",
-   "nome": "Olivine Lighthouse (5F)",
-   "curto": "5F",
+   "nome": "Olivine Lighthouse (5º andar)",
+   "curto": "5º andar",
    "cena": "olivine_lighthouse",
    "x": 24,
    "y": 27,
@@ -13177,7 +13177,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Olivine Lighthouse (1F) → 2F → 3F → 4F → 5F → 6F → 5F. Fica embaixo, à direita.",
+     "caminho": "Entre por Olivine City: Olivine Lighthouse (1º andar) → 2º andar → 3º andar → 4º andar → 5º andar → 6º andar → 5º andar. Fica embaixo, à direita.",
      "exato": true
     },
     {
@@ -13190,7 +13190,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Olivine Lighthouse (1F) → 2F → 3F → 4F → 5F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Olivine City: Olivine Lighthouse (1º andar) → 2º andar → 3º andar → 4º andar → 5º andar. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -13203,7 +13203,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Olivine Lighthouse (1F) → 2F → 3F → 4F → 5F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Olivine City: Olivine Lighthouse (1º andar) → 2º andar → 3º andar → 4º andar → 5º andar. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -13216,7 +13216,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Olivine Lighthouse (1F) → 2F → 3F → 4F → 5F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Olivine City: Olivine Lighthouse (1º andar) → 2º andar → 3º andar → 4º andar → 5º andar. Fica embaixo, à esquerda.",
      "exato": true
     }
    ],
@@ -13247,8 +13247,8 @@
   },
   {
    "id": "MAP_OLIVINE_LIGHTHOUSE_6F",
-   "nome": "Olivine Lighthouse (6F)",
-   "curto": "6F",
+   "nome": "Olivine Lighthouse (6º andar)",
+   "curto": "6º andar",
    "cena": "olivine_lighthouse",
    "x": 48,
    "y": 27,
@@ -13268,7 +13268,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Olivine Lighthouse (1F) → 2F → 3F → 4F → 5F → 6F. Fica no alto, à esquerda.",
+     "caminho": "Entre por Olivine City: Olivine Lighthouse (1º andar) → 2º andar → 3º andar → 4º andar → 5º andar → 6º andar. Fica no alto, à esquerda.",
      "exato": true
     }
    ],
@@ -13289,8 +13289,8 @@
   },
   {
    "id": "MAP_MAHOGANY_MART_1F",
-   "nome": "Mahogany Town (Mart 1F)",
-   "curto": "Mart 1F",
+   "nome": "Mahogany Town (Loja, 1º andar)",
+   "curto": "Loja, 1º andar",
    "cena": "mahogany_town",
    "x": 14,
    "y": 3,
@@ -13317,8 +13317,8 @@
   },
   {
    "id": "MAP_TEAM_ROCKET_BASE_B1F",
-   "nome": "Mahogany Town (Team Rocket Base B1F)",
-   "curto": "Team Rocket Base B1F",
+   "nome": "Mahogany Town (Base da Equipe Rocket, subsolo 1)",
+   "curto": "Base da Equipe Rocket, subsolo 1",
    "cena": "mahogany_town",
    "x": 0,
    "y": 27,
@@ -13338,7 +13338,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -13351,7 +13351,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica embaixo, no centro.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica embaixo, no centro.",
      "exato": true
     },
     {
@@ -13364,7 +13364,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica embaixo, à direita.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica embaixo, à direita.",
      "exato": true
     },
     {
@@ -13377,7 +13377,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13392,7 +13392,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13407,7 +13407,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13422,7 +13422,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13437,7 +13437,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13452,7 +13452,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -13467,7 +13467,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -13482,7 +13482,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -13497,7 +13497,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -13512,7 +13512,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13527,7 +13527,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13542,7 +13542,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13557,7 +13557,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13572,7 +13572,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13587,7 +13587,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -13602,7 +13602,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -13617,7 +13617,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13632,7 +13632,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13647,7 +13647,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13662,7 +13662,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13677,7 +13677,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13692,7 +13692,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -13707,7 +13707,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1. Fica embaixo, à esquerda.",
      "exato": true
     }
    ],
@@ -13733,8 +13733,8 @@
   },
   {
    "id": "MAP_TEAM_ROCKET_BASE_B2F",
-   "nome": "Mahogany Town (Team Rocket Base B2F)",
-   "curto": "Team Rocket Base B2F",
+   "nome": "Mahogany Town (Base da Equipe Rocket, subsolo 2)",
+   "curto": "Base da Equipe Rocket, subsolo 2",
    "cena": "mahogany_town",
    "x": 34,
    "y": 27,
@@ -13754,7 +13754,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F → Team Rocket Base B2F → Team Rocket Base B3F → Team Rocket Base B2F → Team Rocket Base B3F → Team Rocket Base B2F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1 → Base da Equipe Rocket, subsolo 2 → Base da Equipe Rocket, subsolo 3 → Base da Equipe Rocket, subsolo 2 → Base da Equipe Rocket, subsolo 3 → Base da Equipe Rocket, subsolo 2. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13767,7 +13767,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F → Team Rocket Base B2F → Team Rocket Base B3F → Team Rocket Base B2F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1 → Base da Equipe Rocket, subsolo 2 → Base da Equipe Rocket, subsolo 3 → Base da Equipe Rocket, subsolo 2. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -13782,7 +13782,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F → Team Rocket Base B2F. Fica no alto, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1 → Base da Equipe Rocket, subsolo 2. Fica no alto, à esquerda.",
      "exato": true
     },
     {
@@ -13797,7 +13797,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F → Team Rocket Base B2F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1 → Base da Equipe Rocket, subsolo 2. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13812,7 +13812,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F → Team Rocket Base B2F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1 → Base da Equipe Rocket, subsolo 2. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -13825,7 +13825,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F → Team Rocket Base B2F. Fica no alto, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1 → Base da Equipe Rocket, subsolo 2. Fica no alto, à esquerda.",
      "exato": true
     }
    ],
@@ -13861,8 +13861,8 @@
   },
   {
    "id": "MAP_TEAM_ROCKET_BASE_B3F",
-   "nome": "Mahogany Town (Team Rocket Base B3F)",
-   "curto": "Team Rocket Base B3F",
+   "nome": "Mahogany Town (Base da Equipe Rocket, subsolo 3)",
+   "curto": "Base da Equipe Rocket, subsolo 3",
    "cena": "mahogany_town",
    "x": 0,
    "y": 51,
@@ -13882,7 +13882,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F → Team Rocket Base B2F → Team Rocket Base B3F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1 → Base da Equipe Rocket, subsolo 2 → Base da Equipe Rocket, subsolo 3. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -13895,7 +13895,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F → Team Rocket Base B2F → Team Rocket Base B3F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1 → Base da Equipe Rocket, subsolo 2 → Base da Equipe Rocket, subsolo 3. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -13908,7 +13908,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F → Team Rocket Base B2F → Team Rocket Base B3F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1 → Base da Equipe Rocket, subsolo 2 → Base da Equipe Rocket, subsolo 3. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -13921,7 +13921,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Mart 1F → Team Rocket Base B1F → Team Rocket Base B2F → Team Rocket Base B3F. Fica no alto, no centro.",
+     "caminho": "Entre por Mahogany Town: Loja, 1º andar → Base da Equipe Rocket, subsolo 1 → Base da Equipe Rocket, subsolo 2 → Base da Equipe Rocket, subsolo 3. Fica no alto, no centro.",
      "exato": true
     }
    ],
@@ -13970,10 +13970,10 @@
      "tipo": "item",
      "item": "ITEM_REVIVE",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Route 34 (Ilex Forest Azalea Gate) → Ilex Forest. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Azalea Town: Route 34 (Portão da Ilex Forest, lado de Azalea) → Ilex Forest. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -13986,7 +13986,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Route 34 (Ilex Forest Azalea Gate) → Ilex Forest. Fica no alto, à direita.",
+     "caminho": "Entre por Azalea Town: Route 34 (Portão da Ilex Forest, lado de Azalea) → Ilex Forest. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -13999,7 +13999,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Route 34 (Ilex Forest Azalea Gate) → Ilex Forest. Fica no alto, no centro.",
+     "caminho": "Entre por Azalea Town: Route 34 (Portão da Ilex Forest, lado de Azalea) → Ilex Forest. Fica no alto, no centro.",
      "exato": true
     },
     {
@@ -14012,7 +14012,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Route 34 (Ilex Forest Azalea Gate) → Ilex Forest. Fica no alto, à esquerda.",
+     "caminho": "Entre por Azalea Town: Route 34 (Portão da Ilex Forest, lado de Azalea) → Ilex Forest. Fica no alto, à esquerda.",
      "exato": true
     },
     {
@@ -14022,10 +14022,10 @@
      "tipo": "tm",
      "item": "ITEM_HM_CUT",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Route 34 (Ilex Forest Azalea Gate) → Ilex Forest. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Azalea Town: Route 34 (Portão da Ilex Forest, lado de Azalea) → Ilex Forest. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -14038,7 +14038,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Route 34 (Ilex Forest Azalea Gate) → Ilex Forest. Fica no alto, no centro.",
+     "caminho": "Entre por Azalea Town: Route 34 (Portão da Ilex Forest, lado de Azalea) → Ilex Forest. Fica no alto, no centro.",
      "exato": true
     }
    ],
@@ -14212,8 +14212,8 @@
   },
   {
    "id": "MAP_GOLDENROD_UNDERGROUND",
-   "nome": "Goldenrod City (Underground)",
-   "curto": "Underground",
+   "nome": "Goldenrod City (Subterrâneo)",
+   "curto": "Subterrâneo",
    "cena": "goldenrod_city",
    "x": 0,
    "y": 75,
@@ -14233,7 +14233,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -14246,7 +14246,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -14259,7 +14259,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -14272,7 +14272,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground. Fica no alto, no centro.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo. Fica no alto, no centro.",
      "exato": true
     }
    ],
@@ -14308,8 +14308,8 @@
   },
   {
    "id": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES",
-   "nome": "Goldenrod City (Underground Switch Room Entrances)",
-   "curto": "Underground Switch Room Entrances",
+   "nome": "Goldenrod City (Subterrâneo, entradas da sala dos interruptores)",
+   "curto": "Subterrâneo, entradas da sala dos interruptores",
    "cena": "goldenrod_city",
    "x": 34,
    "y": 75,
@@ -14329,7 +14329,7 @@
       "Basement Key"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground → Underground Switch Room Entrances. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo → Subterrâneo, entradas da sala dos interruptores. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -14342,7 +14342,7 @@
       "Basement Key"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground → Underground Switch Room Entrances. Fica no alto, no centro.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo → Subterrâneo, entradas da sala dos interruptores. Fica no alto, no centro.",
      "exato": true
     },
     {
@@ -14355,7 +14355,7 @@
       "Basement Key"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground → Underground Switch Room Entrances. Fica no alto, à esquerda.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo → Subterrâneo, entradas da sala dos interruptores. Fica no alto, à esquerda.",
      "exato": true
     },
     {
@@ -14368,7 +14368,7 @@
       "Basement Key"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground → Underground Switch Room Entrances. Fica no alto, à esquerda.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo → Subterrâneo, entradas da sala dos interruptores. Fica no alto, à esquerda.",
      "exato": true
     }
    ],
@@ -14409,8 +14409,8 @@
   },
   {
    "id": "MAP_GOLDENROD_DEPT_STORE_B1F",
-   "nome": "Goldenrod City (Dept Store B1F)",
-   "curto": "Dept Store B1F",
+   "nome": "Goldenrod City (Loja de departamentos, subsolo 1)",
+   "curto": "Loja de departamentos, subsolo 1",
    "cena": "goldenrod_city",
    "x": 60,
    "y": 27,
@@ -14430,7 +14430,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Dept Store 1F → Dept Store Elevator → Dept Store B1F. Fica embaixo, no centro.",
+     "caminho": "Entre por Goldenrod City: Loja de departamentos, 1º andar → Loja de departamentos, elevador → Loja de departamentos, subsolo 1. Fica embaixo, no centro.",
      "exato": true
     },
     {
@@ -14443,7 +14443,7 @@
       "Basement Key"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground → Underground Switch Room Entrances → Underground Warehouse → Dept Store B1F. Fica no alto, à direita.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo → Subterrâneo, entradas da sala dos interruptores → Subterrâneo, depósito → Loja de departamentos, subsolo 1. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -14456,7 +14456,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Dept Store 1F → Dept Store Elevator → Dept Store B1F. Fica no alto, à esquerda.",
+     "caminho": "Entre por Goldenrod City: Loja de departamentos, 1º andar → Loja de departamentos, elevador → Loja de departamentos, subsolo 1. Fica no alto, à esquerda.",
      "exato": true
     },
     {
@@ -14469,7 +14469,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Dept Store 1F → Dept Store Elevator → Dept Store B1F. Fica embaixo, à direita.",
+     "caminho": "Entre por Goldenrod City: Loja de departamentos, 1º andar → Loja de departamentos, elevador → Loja de departamentos, subsolo 1. Fica embaixo, à direita.",
      "exato": true
     }
    ],
@@ -14490,8 +14490,8 @@
   },
   {
    "id": "MAP_GOLDENROD_UNDERGROUND_WAREHOUSE",
-   "nome": "Goldenrod City (Underground Warehouse)",
-   "curto": "Underground Warehouse",
+   "nome": "Goldenrod City (Subterrâneo, depósito)",
+   "curto": "Subterrâneo, depósito",
    "cena": "goldenrod_city",
    "x": 68,
    "y": 75,
@@ -14511,7 +14511,7 @@
       "Basement Key"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground → Underground Switch Room Entrances → Underground Warehouse. Fica embaixo, à direita.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo → Subterrâneo, entradas da sala dos interruptores → Subterrâneo, depósito. Fica embaixo, à direita.",
      "exato": true
     },
     {
@@ -14524,7 +14524,7 @@
       "Basement Key"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground → Underground Switch Room Entrances → Underground Warehouse. Fica perto do meio.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo → Subterrâneo, entradas da sala dos interruptores → Subterrâneo, depósito. Fica perto do meio.",
      "exato": true
     },
     {
@@ -14537,7 +14537,7 @@
       "Basement Key"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Underground Switch Room Entrances → Underground → Underground Switch Room Entrances → Underground Warehouse. Fica perto do meio.",
+     "caminho": "Entre por Goldenrod City: Subterrâneo, entradas da sala dos interruptores → Subterrâneo → Subterrâneo, entradas da sala dos interruptores → Subterrâneo, depósito. Fica perto do meio.",
      "exato": true
     }
    ],
@@ -14558,8 +14558,8 @@
   },
   {
    "id": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
-   "nome": "Mt. Mortar (1F Outside)",
-   "curto": "1F Outside",
+   "nome": "Mt. Mortar (1º andar, lado de fora)",
+   "curto": "1º andar, lado de fora",
    "cena": "mt_mortar",
    "x": 44,
    "y": 3,
@@ -14579,7 +14579,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → 1F Inside → 1F Outside. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → 1º andar, lado de dentro → 1º andar, lado de fora. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -14592,7 +14592,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → 1F Inside → 1F Outside. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → 1º andar, lado de dentro → 1º andar, lado de fora. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -14605,7 +14605,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → 1F Inside → 1F Outside. Fica perto do meio.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → 1º andar, lado de dentro → 1º andar, lado de fora. Fica perto do meio.",
      "exato": true
     }
    ],
@@ -14774,8 +14774,8 @@
   },
   {
    "id": "MAP_MOUNT_MORTAR_1F_INSIDE",
-   "nome": "Mt. Mortar (1F Inside)",
-   "curto": "1F Inside",
+   "nome": "Mt. Mortar (1º andar, lado de dentro)",
+   "curto": "1º andar, lado de dentro",
    "cena": "mt_mortar",
    "x": 0,
    "y": 3,
@@ -14795,7 +14795,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → 1F Inside. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → 1º andar, lado de dentro. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -14809,7 +14809,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F → 1F Inside. Fica no alto, no centro.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1 → 1º andar, lado de dentro. Fica no alto, no centro.",
      "exato": true
     },
     {
@@ -14822,7 +14822,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → 1F Inside. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → 1º andar, lado de dentro. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -14836,7 +14836,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F → 1F Inside. Fica no alto, à direita.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1 → 1º andar, lado de dentro. Fica no alto, à direita.",
      "exato": true
     }
    ],
@@ -14906,8 +14906,8 @@
   },
   {
    "id": "MAP_MOUNT_MORTAR_2F_INSIDE",
-   "nome": "Mt. Mortar (2F Inside)",
-   "curto": "2F Inside",
+   "nome": "Mt. Mortar (2º andar, lado de dentro)",
+   "curto": "2º andar, lado de dentro",
    "cena": "mt_mortar",
    "x": 0,
    "y": 63,
@@ -14928,7 +14928,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F → 1F Inside → 2F Inside. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1 → 1º andar, lado de dentro → 2º andar, lado de dentro. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -14942,7 +14942,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F → 1F Inside → 2F Inside. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1 → 1º andar, lado de dentro → 2º andar, lado de dentro. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -14956,7 +14956,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F → 1F Inside → 2F Inside. Fica perto do meio.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1 → 1º andar, lado de dentro → 2º andar, lado de dentro. Fica perto do meio.",
      "exato": true
     },
     {
@@ -14970,7 +14970,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F → 1F Inside → 2F Inside. Fica no alto, no centro.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1 → 1º andar, lado de dentro → 2º andar, lado de dentro. Fica no alto, no centro.",
      "exato": true
     },
     {
@@ -14984,7 +14984,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F → 1F Inside → 2F Inside. Fica no alto, à esquerda.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1 → 1º andar, lado de dentro → 2º andar, lado de dentro. Fica no alto, à esquerda.",
      "exato": true
     },
     {
@@ -14998,7 +14998,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F → 1F Inside → 2F Inside. Fica no alto, à direita.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1 → 1º andar, lado de dentro → 2º andar, lado de dentro. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -15012,7 +15012,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F → 1F Inside → 2F Inside. Fica no alto, no centro.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1 → 1º andar, lado de dentro → 2º andar, lado de dentro. Fica no alto, no centro.",
      "exato": true
     }
    ],
@@ -15139,8 +15139,8 @@
   },
   {
    "id": "MAP_MOUNT_MORTAR_B1F",
-   "nome": "Mt. Mortar (B1F)",
-   "curto": "B1F",
+   "nome": "Mt. Mortar (Subsolo 1)",
+   "curto": "Subsolo 1",
    "cena": "mt_mortar",
    "x": 44,
    "y": 63,
@@ -15160,7 +15160,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -15173,7 +15173,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -15187,7 +15187,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F. Fica no alto, à esquerda.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1. Fica no alto, à esquerda.",
      "exato": true
     },
     {
@@ -15203,7 +15203,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Route 42: Mt. Mortar (1F Outside) → B1F. Fica no alto, à esquerda.",
+     "caminho": "Entre por Route 42: Mt. Mortar (1º andar, lado de fora) → Subsolo 1. Fica no alto, à esquerda.",
      "exato": true
     }
    ],
@@ -15323,8 +15323,8 @@
   },
   {
    "id": "MAP_ICE_PATH_1F",
-   "nome": "Ice Path (1F)",
-   "curto": "1F",
+   "nome": "Ice Path (1º andar)",
+   "curto": "1º andar",
    "cena": "ice_path",
    "x": 0,
    "y": 3,
@@ -15344,7 +15344,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 44: Ice Path (1F). Fica no alto, à direita.",
+     "caminho": "Entre por Route 44: Ice Path (1º andar). Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -15357,7 +15357,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 44: Ice Path (1F) → B1F → B2F Mahogany Side → B3F → B2F Blackthorn Side → B1F → 1F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 44: Ice Path (1º andar) → Subsolo 1 → Subsolo 2, lado de Mahogany → Subsolo 3 → Subsolo 2, lado de Blackthorn → Subsolo 1 → 1º andar. Fica à direita, na altura do meio.",
      "exato": true
     }
    ],
@@ -15419,8 +15419,8 @@
   },
   {
    "id": "MAP_ICE_PATH_B1F",
-   "nome": "Ice Path (B1F)",
-   "curto": "B1F",
+   "nome": "Ice Path (Subsolo 1)",
+   "curto": "Subsolo 1",
    "cena": "ice_path",
    "x": 44,
    "y": 3,
@@ -15440,7 +15440,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 44: Ice Path (1F) → B1F → B2F Mahogany Side → B3F → B2F Blackthorn Side → B1F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Route 44: Ice Path (1º andar) → Subsolo 1 → Subsolo 2, lado de Mahogany → Subsolo 3 → Subsolo 2, lado de Blackthorn → Subsolo 1. Fica embaixo, à esquerda.",
      "exato": true
     },
     {
@@ -15453,7 +15453,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 44: Ice Path (1F) → B1F → B2F Mahogany Side → B3F → B2F Blackthorn Side → B1F. Fica embaixo, à direita.",
+     "caminho": "Entre por Route 44: Ice Path (1º andar) → Subsolo 1 → Subsolo 2, lado de Mahogany → Subsolo 3 → Subsolo 2, lado de Blackthorn → Subsolo 1. Fica embaixo, à direita.",
      "exato": true
     }
    ],
@@ -15535,8 +15535,8 @@
   },
   {
    "id": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
-   "nome": "Ice Path (B2F Mahogany Side)",
-   "curto": "B2F Mahogany Side",
+   "nome": "Ice Path (Subsolo 2, lado de Mahogany)",
+   "curto": "Subsolo 2, lado de Mahogany",
    "cena": "ice_path",
    "x": 0,
    "y": 45,
@@ -15556,7 +15556,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 44: Ice Path (1F) → B1F → B2F Mahogany Side. Fica perto do meio.",
+     "caminho": "Entre por Route 44: Ice Path (1º andar) → Subsolo 1 → Subsolo 2, lado de Mahogany. Fica perto do meio.",
      "exato": true
     },
     {
@@ -15569,7 +15569,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 44: Ice Path (1F) → B1F → B2F Mahogany Side. Fica no alto, à esquerda.",
+     "caminho": "Entre por Route 44: Ice Path (1º andar) → Subsolo 1 → Subsolo 2, lado de Mahogany. Fica no alto, à esquerda.",
      "exato": true
     },
     {
@@ -15582,7 +15582,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 44: Ice Path (1F) → B1F → B2F Mahogany Side. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Route 44: Ice Path (1º andar) → Subsolo 1 → Subsolo 2, lado de Mahogany. Fica embaixo, à esquerda.",
      "exato": true
     }
    ],
@@ -15634,8 +15634,8 @@
   },
   {
    "id": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE",
-   "nome": "Ice Path (B2F Blackthorn Side)",
-   "curto": "B2F Blackthorn Side",
+   "nome": "Ice Path (Subsolo 2, lado de Blackthorn)",
+   "curto": "Subsolo 2, lado de Blackthorn",
    "cena": "ice_path",
    "x": 68,
    "y": 3,
@@ -15655,7 +15655,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 44: Ice Path (1F) → B1F → B2F Mahogany Side → B3F → B2F Blackthorn Side. Fica na sala.",
+     "caminho": "Entre por Route 44: Ice Path (1º andar) → Subsolo 1 → Subsolo 2, lado de Mahogany → Subsolo 3 → Subsolo 2, lado de Blackthorn. Fica na sala.",
      "exato": true
     },
     {
@@ -15668,7 +15668,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 44: Ice Path (1F) → B1F → B2F Mahogany Side → B3F → B2F Blackthorn Side. Fica na sala.",
+     "caminho": "Entre por Route 44: Ice Path (1º andar) → Subsolo 1 → Subsolo 2, lado de Mahogany → Subsolo 3 → Subsolo 2, lado de Blackthorn. Fica na sala.",
      "exato": true
     }
    ],
@@ -15720,8 +15720,8 @@
   },
   {
    "id": "MAP_ICE_PATH_B3F",
-   "nome": "Ice Path (B3F)",
-   "curto": "B3F",
+   "nome": "Ice Path (Subsolo 3)",
+   "curto": "Subsolo 3",
    "cena": "ice_path",
    "x": 24,
    "y": 45,
@@ -15741,7 +15741,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 44: Ice Path (1F) → B1F → B2F Mahogany Side → B3F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 44: Ice Path (1º andar) → Subsolo 1 → Subsolo 2, lado de Mahogany → Subsolo 3. Fica à esquerda, na altura do meio.",
      "exato": true
     }
    ],
@@ -15793,8 +15793,8 @@
   },
   {
    "id": "MAP_WHIRL_ISLAND_NW",
-   "nome": "Whirl Islands (Island NW)",
-   "curto": "Island NW",
+   "nome": "Whirl Islands (Ilha noroeste)",
+   "curto": "Ilha noroeste",
    "cena": "whirl_islands",
    "x": 24,
    "y": 45,
@@ -15860,8 +15860,8 @@
   },
   {
    "id": "MAP_WHIRL_ISLAND_NE",
-   "nome": "Whirl Islands (Island NE)",
-   "curto": "Island NE",
+   "nome": "Whirl Islands (Ilha nordeste)",
+   "curto": "Ilha nordeste",
    "cena": "whirl_islands",
    "x": 0,
    "y": 45,
@@ -15882,7 +15882,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island NE). Fica perto do meio.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha nordeste). Fica perto do meio.",
      "exato": true
     }
    ],
@@ -15937,8 +15937,8 @@
   },
   {
    "id": "MAP_WHIRL_ISLAND_SW",
-   "nome": "Whirl Islands (Island SW)",
-   "curto": "Island SW",
+   "nome": "Whirl Islands (Ilha sudoeste)",
+   "curto": "Ilha sudoeste",
    "cena": "whirl_islands",
    "x": 52,
    "y": 45,
@@ -15959,7 +15959,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island SW). Fica no alto, à direita.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha sudoeste). Fica no alto, à direita.",
      "exato": true
     }
    ],
@@ -16108,8 +16108,8 @@
   },
   {
    "id": "MAP_WHIRL_ISLAND_CAVE",
-   "nome": "Whirl Islands (Cave)",
-   "curto": "Cave",
+   "nome": "Whirl Islands (Caverna)",
+   "curto": "Caverna",
    "cena": "whirl_islands",
    "x": 68,
    "y": 3,
@@ -16165,8 +16165,8 @@
   },
   {
    "id": "MAP_WHIRL_ISLAND_SE",
-   "nome": "Whirl Islands (Island SE)",
-   "curto": "Island SE",
+   "nome": "Whirl Islands (Ilha sudeste)",
+   "curto": "Ilha sudeste",
    "cena": "whirl_islands",
    "x": 38,
    "y": 45,
@@ -16285,8 +16285,8 @@
   },
   {
    "id": "MAP_WHIRL_ISLAND_B1F",
-   "nome": "Whirl Islands (B1F)",
-   "curto": "B1F",
+   "nome": "Whirl Islands (Subsolo 1)",
+   "curto": "Subsolo 1",
    "cena": "whirl_islands",
    "x": 0,
    "y": 3,
@@ -16307,7 +16307,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island NW) → B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha noroeste) → Subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -16321,7 +16321,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island NW) → B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha noroeste) → Subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -16335,7 +16335,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island SE) → B1F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha sudeste) → Subsolo 1. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -16349,7 +16349,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island NW) → B1F. Fica no alto, no centro.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha noroeste) → Subsolo 1. Fica no alto, no centro.",
      "exato": true
     },
     {
@@ -16363,7 +16363,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island NW) → B1F. Fica embaixo, no centro.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha noroeste) → Subsolo 1. Fica embaixo, no centro.",
      "exato": true
     },
     {
@@ -16377,7 +16377,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island NE) → B1F. Fica no alto, à direita.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha nordeste) → Subsolo 1. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -16391,7 +16391,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island SE) → B1F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha sudeste) → Subsolo 1. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -16405,7 +16405,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island NW) → B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha noroeste) → Subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true
     }
    ],
@@ -16490,8 +16490,8 @@
   },
   {
    "id": "MAP_WHIRL_ISLAND_B2F",
-   "nome": "Whirl Islands (B2F)",
-   "curto": "B2F",
+   "nome": "Whirl Islands (Subsolo 2)",
+   "curto": "Subsolo 2",
    "cena": "whirl_islands",
    "x": 44,
    "y": 3,
@@ -16512,7 +16512,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island NW) → B1F → B2F. Fica no alto, no centro.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha noroeste) → Subsolo 1 → Subsolo 2. Fica no alto, no centro.",
      "exato": true
     },
     {
@@ -16526,7 +16526,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island NE) → B1F → B2F. Fica no alto, à esquerda.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha nordeste) → Subsolo 1 → Subsolo 2. Fica no alto, à esquerda.",
      "exato": true
     },
     {
@@ -16540,7 +16540,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island NW) → B1F → B2F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha noroeste) → Subsolo 1 → Subsolo 2. Fica à esquerda, na altura do meio.",
      "exato": true
     }
    ],
@@ -16677,8 +16677,8 @@
   },
   {
    "id": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
-   "nome": "Whirl Islands (Lugia Chamber)",
-   "curto": "Lugia Chamber",
+   "nome": "Whirl Islands (Câmara do Lugia)",
+   "curto": "Câmara do Lugia",
    "cena": "whirl_islands",
    "x": 76,
    "y": 45,
@@ -16702,7 +16702,7 @@
       "Whirlpool"
      ],
      "ou": [],
-     "caminho": "Entre por Route 41: Whirl Islands (Island NE) → B1F → B2F → Lugia Chamber. Fica no alto, no centro.",
+     "caminho": "Entre por Route 41: Whirl Islands (Ilha nordeste) → Subsolo 1 → Subsolo 2 → Câmara do Lugia. Fica no alto, no centro.",
      "exato": true,
      "fase": "posgame"
     }
@@ -16832,8 +16832,8 @@
   },
   {
    "id": "MAP_SILVER_CAVE_ROOM_1",
-   "nome": "Silver Cave (Room 1)",
-   "curto": "Room 1",
+   "nome": "Silver Cave (Sala 1)",
+   "curto": "Sala 1",
    "cena": "silver_cave",
    "x": 38,
    "y": 3,
@@ -16853,7 +16853,7 @@
       "16 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Silver Cave (Outside): Room 1. Fica no alto, à esquerda.",
+     "caminho": "Entre por Silver Cave (Lado de fora): Sala 1. Fica no alto, à esquerda.",
      "exato": true,
      "fase": "posgame"
     },
@@ -16867,7 +16867,7 @@
       "16 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Silver Cave (Outside): Room 1. Fica embaixo, à direita.",
+     "caminho": "Entre por Silver Cave (Lado de fora): Sala 1. Fica embaixo, à direita.",
      "exato": true,
      "fase": "posgame"
     },
@@ -16881,7 +16881,7 @@
       "16 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Silver Cave (Outside): Room 1. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Silver Cave (Lado de fora): Sala 1. Fica embaixo, à esquerda.",
      "exato": true,
      "fase": "posgame"
     },
@@ -16895,7 +16895,7 @@
       "16 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Silver Cave (Outside): Room 1. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Silver Cave (Lado de fora): Sala 1. Fica à direita, na altura do meio.",
      "exato": true,
      "fase": "posgame"
     },
@@ -16909,7 +16909,7 @@
       "16 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Silver Cave (Outside): Room 1. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Silver Cave (Lado de fora): Sala 1. Fica à direita, na altura do meio.",
      "exato": true,
      "fase": "posgame"
     }
@@ -16967,8 +16967,8 @@
   },
   {
    "id": "MAP_SILVER_CAVE_ROOM_2",
-   "nome": "Silver Cave (Room 2)",
-   "curto": "Room 2",
+   "nome": "Silver Cave (Sala 2)",
+   "curto": "Sala 2",
    "cena": "silver_cave",
    "x": 0,
    "y": 45,
@@ -16988,7 +16988,7 @@
       "16 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Silver Cave (Outside): Room 1 → Room 2. Fica embaixo, no centro.",
+     "caminho": "Entre por Silver Cave (Lado de fora): Sala 1 → Sala 2. Fica embaixo, no centro.",
      "exato": true,
      "fase": "posgame"
     }
@@ -17128,8 +17128,8 @@
   },
   {
    "id": "MAP_SILVER_CAVE_ROOM_3",
-   "nome": "Silver Cave (Room 3)",
-   "curto": "Room 3",
+   "nome": "Silver Cave (Sala 3)",
+   "curto": "Sala 3",
    "cena": "silver_cave",
    "x": 34,
    "y": 45,
@@ -17187,8 +17187,8 @@
   },
   {
    "id": "MAP_SILVER_CAVE_ITEM_ROOMS",
-   "nome": "Silver Cave (Item Rooms)",
-   "curto": "Item Rooms",
+   "nome": "Silver Cave (Salas dos itens)",
+   "curto": "Salas dos itens",
    "cena": "silver_cave",
    "x": 0,
    "y": 3,
@@ -17210,7 +17210,7 @@
       "16 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Silver Cave (Outside): Room 1 → Room 2 → Item Rooms. Fica no alto, à esquerda.",
+     "caminho": "Entre por Silver Cave (Lado de fora): Sala 1 → Sala 2 → Salas dos itens. Fica no alto, à esquerda.",
      "exato": true,
      "fase": "posgame"
     },
@@ -17226,7 +17226,7 @@
       "16 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Silver Cave (Outside): Room 1 → Room 2 → Item Rooms. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Silver Cave (Lado de fora): Sala 1 → Sala 2 → Salas dos itens. Fica à direita, na altura do meio.",
      "exato": true,
      "fase": "posgame"
     }
@@ -17293,8 +17293,8 @@
   },
   {
    "id": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
-   "nome": "Dark Cave (Violet Entrance)",
-   "curto": "Violet Entrance",
+   "nome": "Dark Cave (Entrada de Violet)",
+   "curto": "Entrada de Violet",
    "cena": "dark_cave",
    "x": 34,
    "y": 3,
@@ -17312,7 +17312,7 @@
      "item": "ITEM_POTION",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Route 31: Dark Cave (Violet Entrance). Fica no alto, à esquerda.",
+     "caminho": "Entre por Route 31: Dark Cave (Entrada de Violet). Fica no alto, à esquerda.",
      "exato": true
     },
     {
@@ -17325,7 +17325,7 @@
       "Rock Smash"
      ],
      "ou": [],
-     "caminho": "Entre por Route 31: Dark Cave (Violet Entrance). Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 31: Dark Cave (Entrada de Violet). Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -17338,7 +17338,7 @@
       "Rock Smash"
      ],
      "ou": [],
-     "caminho": "Entre por Route 31: Dark Cave (Violet Entrance). Fica no alto, à direita.",
+     "caminho": "Entre por Route 31: Dark Cave (Entrada de Violet). Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -17351,7 +17351,7 @@
       "Rock Smash"
      ],
      "ou": [],
-     "caminho": "Entre por Route 31: Dark Cave (Violet Entrance). Fica no alto, no centro.",
+     "caminho": "Entre por Route 31: Dark Cave (Entrada de Violet). Fica no alto, no centro.",
      "exato": true
     }
    ],
@@ -17476,8 +17476,8 @@
   },
   {
    "id": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
-   "nome": "Dark Cave (Blackthorn Entrance)",
-   "curto": "Blackthorn Entrance",
+   "nome": "Dark Cave (Entrada de Blackthorn)",
+   "curto": "Entrada de Blackthorn",
    "cena": "dark_cave",
    "x": 0,
    "y": 3,
@@ -17498,7 +17498,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 45: Dark Cave (Blackthorn Entrance). Fica embaixo, à direita.",
+     "caminho": "Entre por Route 45: Dark Cave (Entrada de Blackthorn). Fica embaixo, à direita.",
      "exato": true
     },
     {
@@ -17512,7 +17512,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 45: Dark Cave (Blackthorn Entrance). Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 45: Dark Cave (Entrada de Blackthorn). Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -17526,7 +17526,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Route 45: Dark Cave (Blackthorn Entrance). Fica no alto, à esquerda.",
+     "caminho": "Entre por Route 45: Dark Cave (Entrada de Blackthorn). Fica no alto, à esquerda.",
      "exato": true
     }
    ],
@@ -17639,8 +17639,8 @@
   },
   {
    "id": "MAP_DRAGONS_DEN_1F",
-   "nome": "Dragon's Den (1F)",
-   "curto": "1F",
+   "nome": "Dragon's Den (1º andar)",
+   "curto": "1º andar",
    "cena": "dragon_s_den",
    "x": 0,
    "y": 3,
@@ -17677,8 +17677,8 @@
   },
   {
    "id": "MAP_DRAGONS_DEN_B1F",
-   "nome": "Dragon's Den (B1F)",
-   "curto": "B1F",
+   "nome": "Dragon's Den (Subsolo 1)",
+   "curto": "Subsolo 1",
    "cena": "dragon_s_den",
    "x": 14,
    "y": 3,
@@ -17699,7 +17699,7 @@
       "Vencer Clair"
      ],
      "ou": [],
-     "caminho": "Entre por Blackthorn City: Dragon's Den (1F) → B1F. Fica no alto, à direita.",
+     "caminho": "Entre por Blackthorn City: Dragon's Den (1º andar) → Subsolo 1. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -17713,7 +17713,7 @@
       "Vencer Clair"
      ],
      "ou": [],
-     "caminho": "Entre por Blackthorn City: Dragon's Den (1F) → B1F. Fica perto do meio.",
+     "caminho": "Entre por Blackthorn City: Dragon's Den (1º andar) → Subsolo 1. Fica perto do meio.",
      "exato": true
     },
     {
@@ -17728,7 +17728,7 @@
       "Vencer Clair"
      ],
      "ou": [],
-     "caminho": "Entre por Blackthorn City: Dragon's Den (1F) → B1F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Blackthorn City: Dragon's Den (1º andar) → Subsolo 1. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -17743,7 +17743,7 @@
       "Vencer Clair"
      ],
      "ou": [],
-     "caminho": "Entre por Blackthorn City: Dragon's Den (1F) → B1F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Blackthorn City: Dragon's Den (1º andar) → Subsolo 1. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -17758,7 +17758,7 @@
       "Vencer Clair"
      ],
      "ou": [],
-     "caminho": "Entre por Blackthorn City: Dragon's Den (1F) → B1F. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Blackthorn City: Dragon's Den (1º andar) → Subsolo 1. Fica à direita, na altura do meio.",
      "exato": true
     }
    ],
@@ -17979,8 +17979,8 @@
   },
   {
    "id": "MAP_OLIVINE_POKECENTER_1F",
-   "nome": "Olivine City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Olivine City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "olivine_city",
    "x": 54,
    "y": 3,
@@ -18002,8 +18002,8 @@
   },
   {
    "id": "MAP_OLIVINE_GYM",
-   "nome": "Olivine City (Gym)",
-   "curto": "Gym",
+   "nome": "Olivine City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "olivine_city",
    "x": 0,
    "y": 3,
@@ -18023,7 +18023,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Gym. Fica na sala.",
+     "caminho": "Entre por Olivine City: Ginásio. Fica na sala.",
      "exato": true
     }
    ],
@@ -18039,8 +18039,8 @@
   },
   {
    "id": "MAP_OLIVINE_TIMS_HOUSE",
-   "nome": "Olivine City (Tim's House)",
-   "curto": "Tim's House",
+   "nome": "Olivine City (Casa de Tim)",
+   "curto": "Casa de Tim",
    "cena": "olivine_city",
    "x": 60,
    "y": 25,
@@ -18062,7 +18062,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Tim's House. Fica na sala.",
+     "caminho": "Entre por Olivine City: Casa de Tim. Fica na sala.",
      "exato": true
     }
    ],
@@ -18078,8 +18078,8 @@
   },
   {
    "id": "MAP_OLIVINE_PUNISHMENT_SPEECH_HOUSE",
-   "nome": "Olivine City (Punishment Speech House)",
-   "curto": "Punishment Speech House",
+   "nome": "Olivine City (Casa do castigo)",
+   "curto": "Casa do castigo",
    "cena": "olivine_city",
    "x": 48,
    "y": 25,
@@ -18101,8 +18101,8 @@
   },
   {
    "id": "MAP_OLIVINE_GOOD_ROD_HOUSE",
-   "nome": "Olivine City (Good Rod House)",
-   "curto": "Good Rod House",
+   "nome": "Olivine City (Casa da Good Rod)",
+   "curto": "Casa da Good Rod",
    "cena": "olivine_city",
    "x": 26,
    "y": 3,
@@ -18122,7 +18122,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Good Rod House. Fica na sala.",
+     "caminho": "Entre por Olivine City: Casa da Good Rod. Fica na sala.",
      "exato": true
     }
    ],
@@ -18138,8 +18138,8 @@
   },
   {
    "id": "MAP_OLIVINE_CAFE",
-   "nome": "Olivine City (Cafe)",
-   "curto": "Cafe",
+   "nome": "Olivine City (Café)",
+   "curto": "Café",
    "cena": "olivine_city",
    "x": 14,
    "y": 3,
@@ -18159,7 +18159,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Cafe. Fica na sala.",
+     "caminho": "Entre por Olivine City: Café. Fica na sala.",
      "exato": true
     }
    ],
@@ -18175,8 +18175,8 @@
   },
   {
    "id": "MAP_OLIVINE_MART",
-   "nome": "Olivine City (Mart)",
-   "curto": "Mart",
+   "nome": "Olivine City (Loja)",
+   "curto": "Loja",
    "cena": "olivine_city",
    "x": 38,
    "y": 3,
@@ -18198,8 +18198,8 @@
   },
   {
    "id": "MAP_ROUTE_38_ECRUTEAK_GATE",
-   "nome": "Route 38 (Ecruteak Gate)",
-   "curto": "Ecruteak Gate",
+   "nome": "Route 38 (Portão de Ecruteak)",
+   "curto": "Portão de Ecruteak",
    "cena": "route_38",
    "x": 0,
    "y": 3,
@@ -18226,8 +18226,8 @@
   },
   {
    "id": "MAP_ROUTE_39_BARN",
-   "nome": "Route 39 (Barn)",
-   "curto": "Barn",
+   "nome": "Route 39 (Celeiro)",
+   "curto": "Celeiro",
    "cena": "route_39",
    "x": 0,
    "y": 3,
@@ -18249,8 +18249,8 @@
   },
   {
    "id": "MAP_ROUTE_39_FARMHOUSE",
-   "nome": "Route 39 (Farmhouse)",
-   "curto": "Farmhouse",
+   "nome": "Route 39 (Casa da fazenda)",
+   "curto": "Casa da fazenda",
    "cena": "route_39",
    "x": 12,
    "y": 3,
@@ -18270,7 +18270,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Route 39: Farmhouse. Fica na sala.",
+     "caminho": "Entre por Route 39: Casa da fazenda. Fica na sala.",
      "exato": true
     },
     {
@@ -18283,7 +18283,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Route 39: Farmhouse. Fica na sala.",
+     "caminho": "Entre por Route 39: Casa da fazenda. Fica na sala.",
      "exato": true
     }
    ],
@@ -18299,8 +18299,8 @@
   },
   {
    "id": "MAP_MAHOGANY_RED_GYARADOS_SPEECH_HOUSE",
-   "nome": "Mahogany Town (Red Gyarados Speech House)",
-   "curto": "Red Gyarados Speech House",
+   "nome": "Mahogany Town (Casa da conversa sobre o Gyarados vermelho)",
+   "curto": "Casa da conversa sobre o Gyarados vermelho",
    "cena": "mahogany_town",
    "x": 40,
    "y": 3,
@@ -18322,8 +18322,8 @@
   },
   {
    "id": "MAP_MAHOGANY_GYM",
-   "nome": "Mahogany Town (Gym)",
-   "curto": "Gym",
+   "nome": "Mahogany Town (Ginásio)",
+   "curto": "Ginásio",
    "cena": "mahogany_town",
    "x": 0,
    "y": 3,
@@ -18343,7 +18343,7 @@
       "Rocket Hideout resolvido"
      ],
      "ou": [],
-     "caminho": "Entre por Mahogany Town: Gym. Fica na sala.",
+     "caminho": "Entre por Mahogany Town: Ginásio. Fica na sala.",
      "exato": true
     }
    ],
@@ -18359,8 +18359,8 @@
   },
   {
    "id": "MAP_MAHOGANY_POKECENTER_1F",
-   "nome": "Mahogany Town (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Mahogany Town (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "mahogany_town",
    "x": 26,
    "y": 3,
@@ -18382,8 +18382,8 @@
   },
   {
    "id": "MAP_ROUTE_42_ECRUTEAK_GATE",
-   "nome": "Route 42 (Ecruteak Gate)",
-   "curto": "Ecruteak Gate",
+   "nome": "Route 42 (Portão de Ecruteak)",
+   "curto": "Portão de Ecruteak",
    "cena": "route_42",
    "x": 0,
    "y": 3,
@@ -18610,7 +18610,7 @@
       "Machine Part"
      ],
      "ou": [],
-     "caminho": "Entre por Route 6: Underground Path Entrance → Underground Path. Fica na sala.",
+     "caminho": "Entre por Route 6: Entrada do Underground Path → Underground Path. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -18624,7 +18624,7 @@
       "Machine Part"
      ],
      "ou": [],
-     "caminho": "Entre por Route 6: Underground Path Entrance → Underground Path. Fica na sala.",
+     "caminho": "Entre por Route 6: Entrada do Underground Path → Underground Path. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -18646,8 +18646,8 @@
   },
   {
    "id": "MAP_ROCK_TUNNEL_1F",
-   "nome": "Rock Tunnel (1F)",
-   "curto": "1F",
+   "nome": "Rock Tunnel (1º andar)",
+   "curto": "1º andar",
    "cena": "rock_tunnel",
    "x": 0,
    "y": 3,
@@ -18667,7 +18667,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 10 (South): Rock Tunnel (1F). Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 10 (Sul): Rock Tunnel (1º andar). Fica à esquerda, na altura do meio.",
      "exato": true,
      "fase": "posgame"
     },
@@ -18681,7 +18681,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 10 (South): Rock Tunnel (1F). Fica perto do meio.",
+     "caminho": "Entre por Route 10 (Sul): Rock Tunnel (1º andar). Fica perto do meio.",
      "exato": true,
      "fase": "posgame"
     },
@@ -18695,7 +18695,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 9: Rock Tunnel (1F). Fica no alto, à direita.",
+     "caminho": "Entre por Route 9: Rock Tunnel (1º andar). Fica no alto, à direita.",
      "exato": true,
      "fase": "posgame"
     },
@@ -18709,7 +18709,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 10 (South): Rock Tunnel (1F). Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 10 (Sul): Rock Tunnel (1º andar). Fica à direita, na altura do meio.",
      "exato": true,
      "fase": "posgame"
     }
@@ -18787,8 +18787,8 @@
   },
   {
    "id": "MAP_ROCK_TUNNEL_B1F",
-   "nome": "Rock Tunnel (B1F)",
-   "curto": "B1F",
+   "nome": "Rock Tunnel (Subsolo 1)",
+   "curto": "Subsolo 1",
    "cena": "rock_tunnel",
    "x": 34,
    "y": 3,
@@ -18808,7 +18808,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 9: Rock Tunnel (1F) → B1F. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Route 9: Rock Tunnel (1º andar) → Subsolo 1. Fica embaixo, à esquerda.",
      "exato": true,
      "fase": "posgame"
     },
@@ -18822,7 +18822,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 10 (South): Rock Tunnel (1F) → B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 10 (Sul): Rock Tunnel (1º andar) → Subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true,
      "fase": "posgame"
     },
@@ -18836,7 +18836,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 10 (South): Rock Tunnel (1F) → B1F. Fica no alto, no centro.",
+     "caminho": "Entre por Route 10 (Sul): Rock Tunnel (1º andar) → Subsolo 1. Fica no alto, no centro.",
      "exato": true,
      "fase": "posgame"
     },
@@ -18850,7 +18850,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 10 (South): Rock Tunnel (1F) → B1F. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 10 (Sul): Rock Tunnel (1º andar) → Subsolo 1. Fica à esquerda, na altura do meio.",
      "exato": true,
      "fase": "posgame"
     }
@@ -18947,7 +18947,7 @@
       "8 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Route 26: Victory Road Gate → Victory Road. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 26: Portão da Victory Road → Victory Road. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -18961,7 +18961,7 @@
       "8 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Route 26: Victory Road Gate → Victory Road. Fica embaixo, no centro.",
+     "caminho": "Entre por Route 26: Portão da Victory Road → Victory Road. Fica embaixo, no centro.",
      "exato": true
     },
     {
@@ -18975,7 +18975,7 @@
       "8 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Route 26: Victory Road Gate → Victory Road. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 26: Portão da Victory Road → Victory Road. Fica à direita, na altura do meio.",
      "exato": true
     },
     {
@@ -18989,7 +18989,7 @@
       "8 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Route 26: Victory Road Gate → Victory Road. Fica embaixo, à direita.",
+     "caminho": "Entre por Route 26: Portão da Victory Road → Victory Road. Fica embaixo, à direita.",
      "exato": true
     },
     {
@@ -19003,7 +19003,7 @@
       "8 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Route 26: Victory Road Gate → Victory Road. Fica perto do meio.",
+     "caminho": "Entre por Route 26: Portão da Victory Road → Victory Road. Fica perto do meio.",
      "exato": true
     },
     {
@@ -19017,7 +19017,7 @@
       "8 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Route 26: Victory Road Gate → Victory Road. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 26: Portão da Victory Road → Victory Road. Fica à esquerda, na altura do meio.",
      "exato": true
     },
     {
@@ -19031,7 +19031,7 @@
       "8 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Route 26: Victory Road Gate → Victory Road. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Route 26: Portão da Victory Road → Victory Road. Fica embaixo, à esquerda.",
      "exato": true
     }
    ],
@@ -19123,8 +19123,8 @@
   },
   {
    "id": "MAP_ECRUTEAK_TIN_TOWER_ENTRANCE",
-   "nome": "Ecruteak City (Tin Tower Entrance)",
-   "curto": "Tin Tower Entrance",
+   "nome": "Ecruteak City (Entrada da Tin Tower)",
+   "curto": "Entrada da Tin Tower",
    "cena": "ecruteak_city",
    "x": 0,
    "y": 41,
@@ -19161,8 +19161,8 @@
   },
   {
    "id": "MAP_ECRUTEAK_TIN_TOWER_BACK_ENTRANCE",
-   "nome": "Ecruteak City (Tin Tower Back Entrance)",
-   "curto": "Tin Tower Back Entrance",
+   "nome": "Ecruteak City (Entrada dos fundos da Tin Tower)",
+   "curto": "Entrada dos fundos da Tin Tower",
    "cena": "ecruteak_city",
    "x": 30,
    "y": 27,
@@ -19189,8 +19189,8 @@
   },
   {
    "id": "MAP_ECRUTEAK_POKECENTER_1F",
-   "nome": "Ecruteak City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Ecruteak City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "ecruteak_city",
    "x": 16,
    "y": 27,
@@ -19212,8 +19212,8 @@
   },
   {
    "id": "MAP_ECRUTEAK_LUGIA_SPEECH_HOUSE",
-   "nome": "Ecruteak City (Lugia Speech House)",
-   "curto": "Lugia Speech House",
+   "nome": "Ecruteak City (Casa da conversa sobre o Lugia)",
+   "curto": "Casa da conversa sobre o Lugia",
    "cena": "ecruteak_city",
    "x": 42,
    "y": 3,
@@ -19235,8 +19235,8 @@
   },
   {
    "id": "MAP_DANCE_THEATER",
-   "nome": "Ecruteak City (Dance Theater)",
-   "curto": "Dance Theater",
+   "nome": "Ecruteak City (Teatro de dança)",
+   "curto": "Teatro de dança",
    "cena": "ecruteak_city",
    "x": 14,
    "y": 3,
@@ -19256,7 +19256,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Dance Theater. Fica na sala.",
+     "caminho": "Entre por Ecruteak City: Teatro de dança. Fica na sala.",
      "exato": true
     }
    ],
@@ -19272,8 +19272,8 @@
   },
   {
    "id": "MAP_ECRUTEAK_MART",
-   "nome": "Ecruteak City (Mart)",
-   "curto": "Mart",
+   "nome": "Ecruteak City (Loja)",
+   "curto": "Loja",
    "cena": "ecruteak_city",
    "x": 0,
    "y": 27,
@@ -19295,8 +19295,8 @@
   },
   {
    "id": "MAP_ECRUTEAK_GYM",
-   "nome": "Ecruteak City (Gym)",
-   "curto": "Gym",
+   "nome": "Ecruteak City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "ecruteak_city",
    "x": 0,
    "y": 3,
@@ -19316,7 +19316,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Gym. Fica na sala.",
+     "caminho": "Entre por Ecruteak City: Ginásio. Fica na sala.",
      "exato": true
     }
    ],
@@ -19407,8 +19407,8 @@
   },
   {
    "id": "MAP_ECRUTEAK_ITEMFINDER_HOUSE",
-   "nome": "Ecruteak City (Itemfinder House)",
-   "curto": "Itemfinder House",
+   "nome": "Ecruteak City (Casa do Itemfinder)",
+   "curto": "Casa do Itemfinder",
    "cena": "ecruteak_city",
    "x": 30,
    "y": 3,
@@ -19428,7 +19428,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Itemfinder House. Fica na sala.",
+     "caminho": "Entre por Ecruteak City: Casa do Itemfinder. Fica na sala.",
      "exato": true
     }
    ],
@@ -19444,8 +19444,8 @@
   },
   {
    "id": "MAP_BLACKTHORN_GYM_1F",
-   "nome": "Blackthorn City (Gym 1F)",
-   "curto": "Gym 1F",
+   "nome": "Blackthorn City (Ginásio, 1º andar)",
+   "curto": "Ginásio, 1º andar",
    "cena": "blackthorn_city",
    "x": 24,
    "y": 3,
@@ -19465,7 +19465,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Blackthorn City: Gym 1F → Gym 2F → Gym 1F. Fica na sala.",
+     "caminho": "Entre por Blackthorn City: Ginásio, 1º andar → Ginásio, 2º andar → Ginásio, 1º andar. Fica na sala.",
      "exato": true
     }
    ],
@@ -19491,8 +19491,8 @@
   },
   {
    "id": "MAP_BLACKTHORN_GYM_2F",
-   "nome": "Blackthorn City (Gym 2F)",
-   "curto": "Gym 2F",
+   "nome": "Blackthorn City (Ginásio, 2º andar)",
+   "curto": "Ginásio, 2º andar",
    "cena": "blackthorn_city",
    "x": 38,
    "y": 3,
@@ -19534,8 +19534,8 @@
   },
   {
    "id": "MAP_BLACKTHORN_DRAGON_SPEECH_HOUSE",
-   "nome": "Blackthorn City (Dragon Speech House)",
-   "curto": "Dragon Speech House",
+   "nome": "Blackthorn City (Casa da conversa sobre dragões)",
+   "curto": "Casa da conversa sobre dragões",
    "cena": "blackthorn_city",
    "x": 0,
    "y": 3,
@@ -19557,8 +19557,8 @@
   },
   {
    "id": "MAP_BLACKTHORN_EMYS_HOUSE",
-   "nome": "Blackthorn City (Emy's House)",
-   "curto": "Emy's House",
+   "nome": "Blackthorn City (Casa de Emy)",
+   "curto": "Casa de Emy",
    "cena": "blackthorn_city",
    "x": 12,
    "y": 3,
@@ -19580,7 +19580,7 @@
       "Radio Tower resolvida"
      ],
      "ou": [],
-     "caminho": "Entre por Blackthorn City: Emy's House. Fica na sala.",
+     "caminho": "Entre por Blackthorn City: Casa de Emy. Fica na sala.",
      "exato": true
     }
    ],
@@ -19596,8 +19596,8 @@
   },
   {
    "id": "MAP_BLACKTHORN_MART",
-   "nome": "Blackthorn City (Mart)",
-   "curto": "Mart",
+   "nome": "Blackthorn City (Loja)",
+   "curto": "Loja",
    "cena": "blackthorn_city",
    "x": 0,
    "y": 27,
@@ -19619,8 +19619,8 @@
   },
   {
    "id": "MAP_BLACKTHORN_POKECENTER_1F",
-   "nome": "Blackthorn City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Blackthorn City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "blackthorn_city",
    "x": 28,
    "y": 27,
@@ -19642,8 +19642,8 @@
   },
   {
    "id": "MAP_MOVE_DELETERS_HOUSE",
-   "nome": "Blackthorn City (Move Deleter's House)",
-   "curto": "Move Deleter's House",
+   "nome": "Blackthorn City (Casa de quem apaga golpes)",
+   "curto": "Casa de quem apaga golpes",
    "cena": "blackthorn_city",
    "x": 16,
    "y": 27,
@@ -19665,8 +19665,8 @@
   },
   {
    "id": "MAP_CINNABAR_POKECENTER_1F",
-   "nome": "Cinnabar Island (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Cinnabar Island (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "cinnabar_island",
    "x": 0,
    "y": 3,
@@ -19688,8 +19688,8 @@
   },
   {
    "id": "MAP_ROUTE_19_FUCHSIA_GATE",
-   "nome": "Route 19 (Fuchsia Gate)",
-   "curto": "Fuchsia Gate",
+   "nome": "Route 19 (Portão de Fuchsia)",
+   "curto": "Portão de Fuchsia",
    "cena": "route_19",
    "x": 0,
    "y": 3,
@@ -19716,8 +19716,8 @@
   },
   {
    "id": "MAP_SEAFOAM_GYM",
-   "nome": "Seafoam Islands (Gym)",
-   "curto": "Gym",
+   "nome": "Seafoam Islands (Ginásio)",
+   "curto": "Ginásio",
    "cena": "seafoam_islands",
    "x": 0,
    "y": 3,
@@ -19739,8 +19739,8 @@
   },
   {
    "id": "MAP_CERULEAN_GYM_BADGE_SPEECH_HOUSE",
-   "nome": "Cerulean City (Gym Badge Speech House)",
-   "curto": "Gym Badge Speech House",
+   "nome": "Cerulean City (Casa da conversa sobre insígnias)",
+   "curto": "Casa da conversa sobre insígnias",
    "cena": "cerulean_city",
    "x": 14,
    "y": 3,
@@ -19762,8 +19762,8 @@
   },
   {
    "id": "MAP_CERULEAN_POLICE_STATION",
-   "nome": "Cerulean City (Police Station)",
-   "curto": "Police Station",
+   "nome": "Cerulean City (Delegacia)",
+   "curto": "Delegacia",
    "cena": "cerulean_city",
    "x": 14,
    "y": 25,
@@ -19785,8 +19785,8 @@
   },
   {
    "id": "MAP_CERULEAN_TRADE_SPEECH_HOUSE",
-   "nome": "Cerulean City (Trade Speech House)",
-   "curto": "Trade Speech House",
+   "nome": "Cerulean City (Casa da conversa sobre trocas)",
+   "curto": "Casa da conversa sobre trocas",
    "cena": "cerulean_city",
    "x": 26,
    "y": 25,
@@ -19808,8 +19808,8 @@
   },
   {
    "id": "MAP_CERULEAN_POKECENTER_1F",
-   "nome": "Cerulean City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Cerulean City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "cerulean_city",
    "x": 0,
    "y": 25,
@@ -19831,8 +19831,8 @@
   },
   {
    "id": "MAP_CERULEAN_GYM",
-   "nome": "Cerulean City (Gym)",
-   "curto": "Gym",
+   "nome": "Cerulean City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "cerulean_city",
    "x": 0,
    "y": 3,
@@ -19852,7 +19852,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Cerulean City: Gym. Fica na sala.",
+     "caminho": "Entre por Cerulean City: Ginásio. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -19944,8 +19944,8 @@
   },
   {
    "id": "MAP_CERULEAN_MART",
-   "nome": "Cerulean City (Mart)",
-   "curto": "Mart",
+   "nome": "Cerulean City (Loja)",
+   "curto": "Loja",
    "cena": "cerulean_city",
    "x": 26,
    "y": 3,
@@ -19967,8 +19967,8 @@
   },
   {
    "id": "MAP_ROUTE_10_POKECENTER_1F",
-   "nome": "Route 10 (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Route 10 (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "route_10",
    "x": 0,
    "y": 3,
@@ -20012,7 +20012,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 10 (North): Power Plant. Fica à direita, na altura do meio.",
+     "caminho": "Entre por Route 10 (Norte): Power Plant. Fica à direita, na altura do meio.",
      "exato": true,
      "fase": "posgame"
     }
@@ -20029,8 +20029,8 @@
   },
   {
    "id": "MAP_BILLS_HOUSE",
-   "nome": "Route 25 (Bill's House)",
-   "curto": "Bill's House",
+   "nome": "Route 25 (Casa de Bill)",
+   "curto": "Casa de Bill",
    "cena": "route_25",
    "x": 0,
    "y": 3,
@@ -20050,7 +20050,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 25: Bill's House. Fica na sala.",
+     "caminho": "Entre por Route 25: Casa de Bill. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -20064,7 +20064,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 25: Bill's House. Fica na sala.",
+     "caminho": "Entre por Route 25: Casa de Bill. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -20078,7 +20078,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 25: Bill's House. Fica na sala.",
+     "caminho": "Entre por Route 25: Casa de Bill. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -20092,7 +20092,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 25: Bill's House. Fica na sala.",
+     "caminho": "Entre por Route 25: Casa de Bill. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -20106,7 +20106,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 25: Bill's House. Fica na sala.",
+     "caminho": "Entre por Route 25: Casa de Bill. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -20123,8 +20123,8 @@
   },
   {
    "id": "MAP_AZALEA_POKECENTER_1F",
-   "nome": "Azalea Town (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Azalea Town (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "azalea_town",
    "x": 16,
    "y": 25,
@@ -20146,8 +20146,8 @@
   },
   {
    "id": "MAP_CHARCOAL_KILN",
-   "nome": "Azalea Town (Charcoal Kiln)",
-   "curto": "Charcoal Kiln",
+   "nome": "Azalea Town (Forno de carvão)",
+   "curto": "Forno de carvão",
    "cena": "azalea_town",
    "x": 14,
    "y": 3,
@@ -20164,10 +20164,10 @@
      "tipo": "npc",
      "item": "ITEM_CHARCOAL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Charcoal Kiln. Fica na sala.",
+     "caminho": "Entre por Azalea Town: Forno de carvão. Fica na sala.",
      "exato": true
     }
    ],
@@ -20183,8 +20183,8 @@
   },
   {
    "id": "MAP_AZALEA_MART",
-   "nome": "Azalea Town (Mart)",
-   "curto": "Mart",
+   "nome": "Azalea Town (Loja)",
+   "curto": "Loja",
    "cena": "azalea_town",
    "x": 0,
    "y": 25,
@@ -20206,8 +20206,8 @@
   },
   {
    "id": "MAP_KURTS_HOUSE",
-   "nome": "Azalea Town (Kurt's House)",
-   "curto": "Kurt's House",
+   "nome": "Azalea Town (Casa de Kurt)",
+   "curto": "Casa de Kurt",
    "cena": "azalea_town",
    "x": 26,
    "y": 3,
@@ -20224,10 +20224,10 @@
      "tipo": "npc",
      "item": "ITEM_LURE_BALL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Kurt's House. Fica na sala.",
+     "caminho": "Entre por Azalea Town: Casa de Kurt. Fica na sala.",
      "exato": true
     },
     {
@@ -20237,10 +20237,10 @@
      "tipo": "npc",
      "item": "ITEM_LEVEL_BALL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Kurt's House. Fica na sala.",
+     "caminho": "Entre por Azalea Town: Casa de Kurt. Fica na sala.",
      "exato": true
     },
     {
@@ -20250,10 +20250,10 @@
      "tipo": "npc",
      "item": "ITEM_MOON_BALL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Kurt's House. Fica na sala.",
+     "caminho": "Entre por Azalea Town: Casa de Kurt. Fica na sala.",
      "exato": true
     },
     {
@@ -20263,10 +20263,10 @@
      "tipo": "npc",
      "item": "ITEM_FRIEND_BALL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Kurt's House. Fica na sala.",
+     "caminho": "Entre por Azalea Town: Casa de Kurt. Fica na sala.",
      "exato": true
     },
     {
@@ -20276,10 +20276,10 @@
      "tipo": "npc",
      "item": "ITEM_FAST_BALL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Kurt's House. Fica na sala.",
+     "caminho": "Entre por Azalea Town: Casa de Kurt. Fica na sala.",
      "exato": true
     },
     {
@@ -20289,10 +20289,10 @@
      "tipo": "npc",
      "item": "ITEM_HEAVY_BALL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Kurt's House. Fica na sala.",
+     "caminho": "Entre por Azalea Town: Casa de Kurt. Fica na sala.",
      "exato": true
     },
     {
@@ -20302,10 +20302,10 @@
      "tipo": "npc",
      "item": "ITEM_LOVE_BALL",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Kurt's House. Fica na sala.",
+     "caminho": "Entre por Azalea Town: Casa de Kurt. Fica na sala.",
      "exato": true
     }
    ],
@@ -20321,8 +20321,8 @@
   },
   {
    "id": "MAP_AZALEA_GYM",
-   "nome": "Azalea Town (Gym)",
-   "curto": "Gym",
+   "nome": "Azalea Town (Ginásio)",
+   "curto": "Ginásio",
    "cena": "azalea_town",
    "x": 0,
    "y": 3,
@@ -20339,10 +20339,10 @@
      "tipo": "tm",
      "item": "ITEM_TM_FURY_CUTTER",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Gym. Fica na sala.",
+     "caminho": "Entre por Azalea Town: Ginásio. Fica na sala.",
      "exato": true
     }
    ],
@@ -20358,8 +20358,8 @@
   },
   {
    "id": "MAP_LAKE_OF_RAGE_HIDDEN_POWER_HOUSE",
-   "nome": "Lake of Rage (Hidden Power House)",
-   "curto": "Hidden Power House",
+   "nome": "Lake of Rage (Casa do Hidden Power)",
+   "curto": "Casa do Hidden Power",
    "cena": "lake_of_rage",
    "x": 0,
    "y": 3,
@@ -20380,7 +20380,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Lake of Rage: Hidden Power House. Fica na sala.",
+     "caminho": "Entre por Lake of Rage: Casa do Hidden Power. Fica na sala.",
      "exato": true
     }
    ],
@@ -20396,8 +20396,8 @@
   },
   {
    "id": "MAP_LAKE_OF_RAGE_MAGIKARP_HOUSE",
-   "nome": "Lake of Rage (Magikarp House)",
-   "curto": "Magikarp House",
+   "nome": "Lake of Rage (Casa do Magikarp)",
+   "curto": "Casa do Magikarp",
    "cena": "lake_of_rage",
    "x": 12,
    "y": 3,
@@ -20417,7 +20417,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Lake of Rage: Magikarp House. Fica na sala.",
+     "caminho": "Entre por Lake of Rage: Casa do Magikarp. Fica na sala.",
      "exato": true
     }
    ],
@@ -20433,8 +20433,8 @@
   },
   {
    "id": "MAP_ROUTE_43_MAHOGANY_GATE",
-   "nome": "Route 43 (Mahogany Gate)",
-   "curto": "Mahogany Gate",
+   "nome": "Route 43 (Portão de Mahogany)",
+   "curto": "Portão de Mahogany",
    "cena": "route_43",
    "x": 14,
    "y": 3,
@@ -20461,8 +20461,8 @@
   },
   {
    "id": "MAP_ROUTE_43_GATE",
-   "nome": "Route 43 (Gate)",
-   "curto": "Gate",
+   "nome": "Route 43 (Portão)",
+   "curto": "Portão",
    "cena": "route_43",
    "x": 0,
    "y": 3,
@@ -20482,7 +20482,7 @@
       "SquirtBottle"
      ],
      "ou": [],
-     "caminho": "Entre por Route 43: Gate. Fica na sala.",
+     "caminho": "Entre por Route 43: Portão. Fica na sala.",
      "exato": true
     }
    ],
@@ -20503,8 +20503,8 @@
   },
   {
    "id": "MAP_VIOLET_MART",
-   "nome": "Violet City (Mart)",
-   "curto": "Mart",
+   "nome": "Violet City (Loja)",
+   "curto": "Loja",
    "cena": "violet_city",
    "x": 0,
    "y": 25,
@@ -20526,8 +20526,8 @@
   },
   {
    "id": "MAP_VIOLET_GYM",
-   "nome": "Violet City (Gym)",
-   "curto": "Gym",
+   "nome": "Violet City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "violet_city",
    "x": 0,
    "y": 3,
@@ -20545,7 +20545,7 @@
      "item": "ITEM_TM_MUD_SLAP",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Violet City: Gym. Fica na sala.",
+     "caminho": "Entre por Violet City: Ginásio. Fica na sala.",
      "exato": true
     }
    ],
@@ -20561,8 +20561,8 @@
   },
   {
    "id": "MAP_EARLS_POKEMON_ACADEMY",
-   "nome": "Violet City (Earl's Pokémon Academy)",
-   "curto": "Earl's Pokémon Academy",
+   "nome": "Violet City (Academia Pokémon do Earl)",
+   "curto": "Academia Pokémon do Earl",
    "cena": "violet_city",
    "x": 14,
    "y": 3,
@@ -20584,8 +20584,8 @@
   },
   {
    "id": "MAP_VIOLET_NICKNAME_SPEECH_HOUSE",
-   "nome": "Violet City (Nickname Speech House)",
-   "curto": "Nickname Speech House",
+   "nome": "Violet City (Casa dos apelidos)",
+   "curto": "Casa dos apelidos",
    "cena": "violet_city",
    "x": 16,
    "y": 25,
@@ -20607,8 +20607,8 @@
   },
   {
    "id": "MAP_VIOLET_POKECENTER_1F",
-   "nome": "Violet City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Violet City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "violet_city",
    "x": 28,
    "y": 25,
@@ -20628,7 +20628,7 @@
      "nivel": 5,
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Violet City: Pokémon Center 1F. Fica na sala.",
+     "caminho": "Entre por Violet City: Centro Pokémon, 1º andar. Fica na sala.",
      "exato": true
     }
    ],
@@ -20644,8 +20644,8 @@
   },
   {
    "id": "MAP_VIOLET_KYLES_HOUSE",
-   "nome": "Violet City (Kyle's House)",
-   "curto": "Kyle's House",
+   "nome": "Violet City (Casa de Kyle)",
+   "curto": "Casa de Kyle",
    "cena": "violet_city",
    "x": 26,
    "y": 3,
@@ -20665,7 +20665,7 @@
      "nivel": null,
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Violet City: Kyle's House. Fica na sala.",
+     "caminho": "Entre por Violet City: Casa de Kyle. Fica na sala.",
      "exato": true
     }
    ],
@@ -20681,8 +20681,8 @@
   },
   {
    "id": "MAP_ROUTE_32_RUINS_OF_ALPH_GATE",
-   "nome": "Route 32 (Ruins of Alph Gate)",
-   "curto": "Ruins of Alph Gate",
+   "nome": "Route 32 (Portão das Ruins of Alph)",
+   "curto": "Portão das Ruins of Alph",
    "cena": "route_32",
    "x": 14,
    "y": 3,
@@ -20709,8 +20709,8 @@
   },
   {
    "id": "MAP_ROUTE_32_POKECENTER_1F",
-   "nome": "Route 32 (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Route 32 (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "route_32",
    "x": 0,
    "y": 3,
@@ -20727,10 +20727,10 @@
      "tipo": "npc",
      "item": "ITEM_OLD_ROD",
      "precisa": [
-      "Zephyr Badge"
+      "Insígnia Zephyr"
      ],
      "ou": [],
-     "caminho": "Entre por Route 32: Pokémon Center 1F. Fica na sala.",
+     "caminho": "Entre por Route 32: Centro Pokémon, 1º andar. Fica na sala.",
      "exato": true
     }
    ],
@@ -20746,8 +20746,8 @@
   },
   {
    "id": "MAP_ROUTE_35_GOLDENROD_GATE",
-   "nome": "Route 35 (Goldenrod Gate)",
-   "curto": "Goldenrod Gate",
+   "nome": "Route 35 (Portão de Goldenrod)",
+   "curto": "Portão de Goldenrod",
    "cena": "route_35",
    "x": 0,
    "y": 3,
@@ -20769,7 +20769,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Route 35 (Goldenrod Gate). Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Route 35 (Portão de Goldenrod). Fica na sala.",
      "exato": true
     },
     {
@@ -20782,7 +20782,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Route 35 (Goldenrod Gate). Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Route 35 (Portão de Goldenrod). Fica na sala.",
      "exato": true
     }
    ],
@@ -20803,8 +20803,8 @@
   },
   {
    "id": "MAP_ROUTE_35_NATIONAL_PARK_GATE",
-   "nome": "Route 35 (National Park Gate)",
-   "curto": "National Park Gate",
+   "nome": "Route 35 (Portão do National Park)",
+   "curto": "Portão do National Park",
    "cena": "route_35",
    "x": 14,
    "y": 3,
@@ -20831,8 +20831,8 @@
   },
   {
    "id": "MAP_ROUTE_36_RUINS_OF_ALPH_GATE",
-   "nome": "Route 36 (Ruins of Alph Gate)",
-   "curto": "Ruins of Alph Gate",
+   "nome": "Route 36 (Portão das Ruins of Alph)",
+   "curto": "Portão das Ruins of Alph",
    "cena": "route_36",
    "x": 14,
    "y": 3,
@@ -20859,8 +20859,8 @@
   },
   {
    "id": "MAP_ROUTE_36_NATIONAL_PARK_GATE",
-   "nome": "Route 36 (National Park Gate)",
-   "curto": "National Park Gate",
+   "nome": "Route 36 (Portão do National Park)",
+   "curto": "Portão do National Park",
    "cena": "route_36",
    "x": 0,
    "y": 3,
@@ -20880,7 +20880,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Route 36: National Park Gate. Fica na sala.",
+     "caminho": "Entre por Route 36: Portão do National Park. Fica na sala.",
      "exato": true
     },
     {
@@ -20893,7 +20893,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Route 36: National Park Gate. Fica na sala.",
+     "caminho": "Entre por Route 36: Portão do National Park. Fica na sala.",
      "exato": true
     },
     {
@@ -20906,7 +20906,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Route 36: National Park Gate. Fica na sala.",
+     "caminho": "Entre por Route 36: Portão do National Park. Fica na sala.",
      "exato": true
     },
     {
@@ -20919,7 +20919,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Route 36: National Park Gate. Fica na sala.",
+     "caminho": "Entre por Route 36: Portão do National Park. Fica na sala.",
      "exato": true
     }
    ],
@@ -20940,8 +20940,8 @@
   },
   {
    "id": "MAP_GOLDENROD_GYM",
-   "nome": "Goldenrod City (Gym)",
-   "curto": "Gym",
+   "nome": "Goldenrod City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "goldenrod_city",
    "x": 0,
    "y": 3,
@@ -20961,7 +20961,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Gym. Fica no alto, no centro.",
+     "caminho": "Entre por Goldenrod City: Ginásio. Fica no alto, no centro.",
      "exato": true
     }
    ],
@@ -20977,8 +20977,8 @@
   },
   {
    "id": "MAP_GOLDENROD_BIKE_SHOP",
-   "nome": "Goldenrod City (Bike Shop)",
-   "curto": "Bike Shop",
+   "nome": "Goldenrod City (Loja de bicicletas)",
+   "curto": "Loja de bicicletas",
    "cena": "goldenrod_city",
    "x": 24,
    "y": 3,
@@ -20998,7 +20998,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Bike Shop. Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Loja de bicicletas. Fica na sala.",
      "exato": true
     }
    ],
@@ -21014,8 +21014,8 @@
   },
   {
    "id": "MAP_GOLDENROD_HAPPINESS_RATER",
-   "nome": "Goldenrod City (Happiness Rater)",
-   "curto": "Happiness Rater",
+   "nome": "Goldenrod City (Casa da avaliação de amizade)",
+   "curto": "Casa da avaliação de amizade",
    "cena": "goldenrod_city",
    "x": 24,
    "y": 51,
@@ -21037,8 +21037,8 @@
   },
   {
    "id": "MAP_BILLS_FAMILYS_HOUSE",
-   "nome": "Goldenrod City (Bill's Family's House)",
-   "curto": "Bill's Family's House",
+   "nome": "Goldenrod City (Casa da família do Bill)",
+   "curto": "Casa da família do Bill",
    "cena": "goldenrod_city",
    "x": 36,
    "y": 3,
@@ -21060,7 +21060,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Bill's Family's House. Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Casa da família do Bill. Fica na sala.",
      "exato": true
     }
    ],
@@ -21076,8 +21076,8 @@
   },
   {
    "id": "MAP_GOLDENROD_MAGNET_TRAIN_STATION",
-   "nome": "Goldenrod City (Magnet Train Station)",
-   "curto": "Magnet Train Station",
+   "nome": "Goldenrod City (Estação do Magnet Train)",
+   "curto": "Estação do Magnet Train",
    "cena": "goldenrod_city",
    "x": 36,
    "y": 51,
@@ -21109,8 +21109,8 @@
   },
   {
    "id": "MAP_GOLDENROD_FLOWER_SHOP",
-   "nome": "Goldenrod City (Flower Shop)",
-   "curto": "Flower Shop",
+   "nome": "Goldenrod City (Floricultura)",
+   "curto": "Floricultura",
    "cena": "goldenrod_city",
    "x": 92,
    "y": 27,
@@ -21130,7 +21130,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Flower Shop. Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Floricultura. Fica na sala.",
      "exato": true
     }
    ],
@@ -21146,8 +21146,8 @@
   },
   {
    "id": "MAP_GOLDENROD_POKECENTER_1F",
-   "nome": "Goldenrod City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Goldenrod City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "goldenrod_city",
    "x": 84,
    "y": 51,
@@ -21169,8 +21169,8 @@
   },
   {
    "id": "MAP_GOLDENROD_PP_SPEECH_HOUSE",
-   "nome": "Goldenrod City (PP Speech House)",
-   "curto": "PP Speech House",
+   "nome": "Goldenrod City (Casa da conversa sobre PP)",
+   "curto": "Casa da conversa sobre PP",
    "cena": "goldenrod_city",
    "x": 72,
    "y": 51,
@@ -21192,8 +21192,8 @@
   },
   {
    "id": "MAP_GOLDENROD_NAME_RATER",
-   "nome": "Goldenrod City (Name Rater)",
-   "curto": "Name Rater",
+   "nome": "Goldenrod City (Casa do avaliador de nomes)",
+   "curto": "Casa do avaliador de nomes",
    "cena": "goldenrod_city",
    "x": 60,
    "y": 51,
@@ -21215,8 +21215,8 @@
   },
   {
    "id": "MAP_GOLDENROD_DEPT_STORE_1F",
-   "nome": "Goldenrod City (Dept Store 1F)",
-   "curto": "Dept Store 1F",
+   "nome": "Goldenrod City (Loja de departamentos, 1º andar)",
+   "curto": "Loja de departamentos, 1º andar",
    "cena": "goldenrod_city",
    "x": 48,
    "y": 3,
@@ -21248,8 +21248,8 @@
   },
   {
    "id": "MAP_GOLDENROD_DEPT_STORE_2F",
-   "nome": "Goldenrod City (Dept Store 2F)",
-   "curto": "Dept Store 2F",
+   "nome": "Goldenrod City (Loja de departamentos, 2º andar)",
+   "curto": "Loja de departamentos, 2º andar",
    "cena": "goldenrod_city",
    "x": 68,
    "y": 3,
@@ -21281,8 +21281,8 @@
   },
   {
    "id": "MAP_GOLDENROD_DEPT_STORE_3F",
-   "nome": "Goldenrod City (Dept Store 3F)",
-   "curto": "Dept Store 3F",
+   "nome": "Goldenrod City (Loja de departamentos, 3º andar)",
+   "curto": "Loja de departamentos, 3º andar",
    "cena": "goldenrod_city",
    "x": 88,
    "y": 3,
@@ -21314,8 +21314,8 @@
   },
   {
    "id": "MAP_GOLDENROD_DEPT_STORE_4F",
-   "nome": "Goldenrod City (Dept Store 4F)",
-   "curto": "Dept Store 4F",
+   "nome": "Goldenrod City (Loja de departamentos, 4º andar)",
+   "curto": "Loja de departamentos, 4º andar",
    "cena": "goldenrod_city",
    "x": 0,
    "y": 27,
@@ -21347,8 +21347,8 @@
   },
   {
    "id": "MAP_GOLDENROD_DEPT_STORE_5F",
-   "nome": "Goldenrod City (Dept Store 5F)",
-   "curto": "Dept Store 5F",
+   "nome": "Goldenrod City (Loja de departamentos, 5º andar)",
+   "curto": "Loja de departamentos, 5º andar",
    "cena": "goldenrod_city",
    "x": 20,
    "y": 27,
@@ -21368,7 +21368,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Dept Store 1F → Dept Store Elevator → Dept Store 5F. Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Loja de departamentos, 1º andar → Loja de departamentos, elevador → Loja de departamentos, 5º andar. Fica na sala.",
      "exato": true
     },
     {
@@ -21381,7 +21381,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Dept Store 1F → Dept Store Elevator → Dept Store 5F. Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Loja de departamentos, 1º andar → Loja de departamentos, elevador → Loja de departamentos, 5º andar. Fica na sala.",
      "exato": true
     },
     {
@@ -21396,7 +21396,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Dept Store 1F → Dept Store Elevator → Dept Store 5F. Fica na sala.",
+     "caminho": "Entre por Goldenrod City: Loja de departamentos, 1º andar → Loja de departamentos, elevador → Loja de departamentos, 5º andar. Fica na sala.",
      "exato": true
     }
    ],
@@ -21422,8 +21422,8 @@
   },
   {
    "id": "MAP_GOLDENROD_DEPT_STORE_6F",
-   "nome": "Goldenrod City (Dept Store 6F)",
-   "curto": "Dept Store 6F",
+   "nome": "Goldenrod City (Loja de departamentos, 6º andar)",
+   "curto": "Loja de departamentos, 6º andar",
    "cena": "goldenrod_city",
    "x": 40,
    "y": 27,
@@ -21450,8 +21450,8 @@
   },
   {
    "id": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR",
-   "nome": "Goldenrod City (Dept Store Elevator)",
-   "curto": "Dept Store Elevator",
+   "nome": "Goldenrod City (Loja de departamentos, elevador)",
+   "curto": "Loja de departamentos, elevador",
    "cena": "goldenrod_city",
    "x": 84,
    "y": 27,
@@ -21467,8 +21467,8 @@
   },
   {
    "id": "MAP_GOLDENROD_GAME_CORNER",
-   "nome": "Goldenrod City (Game Corner)",
-   "curto": "Game Corner",
+   "nome": "Goldenrod City (Salão de jogos)",
+   "curto": "Salão de jogos",
    "cena": "goldenrod_city",
    "x": 0,
    "y": 51,
@@ -21488,7 +21488,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Game Corner. Fica no alto, à direita.",
+     "caminho": "Entre por Goldenrod City: Salão de jogos. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -21501,7 +21501,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Game Corner. Fica no alto, à direita.",
+     "caminho": "Entre por Goldenrod City: Salão de jogos. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -21514,7 +21514,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Game Corner. Fica no alto, à direita.",
+     "caminho": "Entre por Goldenrod City: Salão de jogos. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -21529,7 +21529,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Game Corner. Fica no alto, à direita.",
+     "caminho": "Entre por Goldenrod City: Salão de jogos. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -21544,7 +21544,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Game Corner. Fica no alto, à direita.",
+     "caminho": "Entre por Goldenrod City: Salão de jogos. Fica no alto, à direita.",
      "exato": true
     },
     {
@@ -21559,7 +21559,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Goldenrod City: Game Corner. Fica no alto, à direita.",
+     "caminho": "Entre por Goldenrod City: Salão de jogos. Fica no alto, à direita.",
      "exato": true
     }
    ],
@@ -21575,8 +21575,8 @@
   },
   {
    "id": "MAP_ILEX_FOREST_AZALEA_GATE",
-   "nome": "Route 34 (Ilex Forest Azalea Gate)",
-   "curto": "Ilex Forest Azalea Gate",
+   "nome": "Route 34 (Portão da Ilex Forest, lado de Azalea)",
+   "curto": "Portão da Ilex Forest, lado de Azalea",
    "cena": "route_34",
    "x": 14,
    "y": 3,
@@ -21603,8 +21603,8 @@
   },
   {
    "id": "MAP_ROUTE_34_ILEX_FOREST_GATE",
-   "nome": "Route 34 (Ilex Forest Gate)",
-   "curto": "Ilex Forest Gate",
+   "nome": "Route 34 (Portão da Ilex Forest)",
+   "curto": "Portão da Ilex Forest",
    "cena": "route_34",
    "x": 0,
    "y": 17,
@@ -21624,7 +21624,7 @@
       "Cut"
      ],
      "ou": [],
-     "caminho": "Entre por Azalea Town: Route 34 (Ilex Forest Azalea Gate) → Ilex Forest → Route 34 (Ilex Forest Gate). Fica na sala.",
+     "caminho": "Entre por Azalea Town: Route 34 (Portão da Ilex Forest, lado de Azalea) → Ilex Forest → Route 34 (Portão da Ilex Forest). Fica na sala.",
      "exato": true
     }
    ],
@@ -21645,8 +21645,8 @@
   },
   {
    "id": "MAP_DAY_CARE",
-   "nome": "Route 34 (Day Care)",
-   "curto": "Day Care",
+   "nome": "Route 34 (Creche)",
+   "curto": "Creche",
    "cena": "route_34",
    "x": 0,
    "y": 3,
@@ -21673,8 +21673,8 @@
   },
   {
    "id": "MAP_VERMILION_FISHING_SPEECH_HOUSE",
-   "nome": "Vermilion City (Fishing Speech House)",
-   "curto": "Fishing Speech House",
+   "nome": "Vermilion City (Casa da conversa sobre pesca)",
+   "curto": "Casa da conversa sobre pesca",
    "cena": "vermilion_city",
    "x": 26,
    "y": 3,
@@ -21696,8 +21696,8 @@
   },
   {
    "id": "MAP_VERMILION_POKECENTER_1F",
-   "nome": "Vermilion City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Vermilion City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "vermilion_city",
    "x": 0,
    "y": 27,
@@ -21719,8 +21719,8 @@
   },
   {
    "id": "MAP_POKEMON_FAN_CLUB",
-   "nome": "Vermilion City (Pokémon Fan Club)",
-   "curto": "Pokémon Fan Club",
+   "nome": "Vermilion City (Fã-clube Pokémon)",
+   "curto": "Fã-clube Pokémon",
    "cena": "vermilion_city",
    "x": 14,
    "y": 27,
@@ -21740,7 +21740,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Vermilion City: Pokémon Fan Club. Fica na sala.",
+     "caminho": "Entre por Vermilion City: Fã-clube Pokémon. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -21754,7 +21754,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Vermilion City: Pokémon Fan Club. Fica na sala.",
+     "caminho": "Entre por Vermilion City: Fã-clube Pokémon. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -21771,8 +21771,8 @@
   },
   {
    "id": "MAP_VERMILION_MAGNET_TRAIN_SPEECH_HOUSE",
-   "nome": "Vermilion City (Magnet Train Speech House)",
-   "curto": "Magnet Train Speech House",
+   "nome": "Vermilion City (Casa da conversa sobre o Magnet Train)",
+   "curto": "Casa da conversa sobre o Magnet Train",
    "cena": "vermilion_city",
    "x": 38,
    "y": 3,
@@ -21794,8 +21794,8 @@
   },
   {
    "id": "MAP_VERMILION_MART",
-   "nome": "Vermilion City (Mart)",
-   "curto": "Mart",
+   "nome": "Vermilion City (Loja)",
+   "curto": "Loja",
    "cena": "vermilion_city",
    "x": 50,
    "y": 3,
@@ -21817,8 +21817,8 @@
   },
   {
    "id": "MAP_VERMILION_DIGLETTS_CAVE_SPEECH_HOUSE",
-   "nome": "Vermilion City (Diglett's Cave Speech House)",
-   "curto": "Diglett's Cave Speech House",
+   "nome": "Vermilion City (Casa da conversa sobre a Diglett's Cave)",
+   "curto": "Casa da conversa sobre a Diglett's Cave",
    "cena": "vermilion_city",
    "x": 14,
    "y": 3,
@@ -21840,8 +21840,8 @@
   },
   {
    "id": "MAP_VERMILION_GYM",
-   "nome": "Vermilion City (Gym)",
-   "curto": "Gym",
+   "nome": "Vermilion City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "vermilion_city",
    "x": 0,
    "y": 3,
@@ -21863,8 +21863,8 @@
   },
   {
    "id": "MAP_ROUTE_6_SAFFRON_GATE",
-   "nome": "Route 6 (Saffron Gate)",
-   "curto": "Saffron Gate",
+   "nome": "Route 6 (Portão de Saffron)",
+   "curto": "Portão de Saffron",
    "cena": "route_6",
    "x": 0,
    "y": 3,
@@ -21891,8 +21891,8 @@
   },
   {
    "id": "MAP_ROUTE_6_UNDERGROUND_PATH_ENTRANCE",
-   "nome": "Route 6 (Underground Path Entrance)",
-   "curto": "Underground Path Entrance",
+   "nome": "Route 6 (Entrada do Underground Path)",
+   "curto": "Entrada do Underground Path",
    "cena": "route_6",
    "x": 14,
    "y": 3,
@@ -21919,8 +21919,8 @@
   },
   {
    "id": "MAP_REDS_HOUSE_1F",
-   "nome": "Pallet Town (Red's House 1F)",
-   "curto": "Red's House 1F",
+   "nome": "Pallet Town (Casa de Red, 1º andar)",
+   "curto": "Casa de Red, 1º andar",
    "cena": "pallet_town",
    "x": 26,
    "y": 3,
@@ -21947,8 +21947,8 @@
   },
   {
    "id": "MAP_REDS_HOUSE_2F",
-   "nome": "Pallet Town (Red's House 2F)",
-   "curto": "Red's House 2F",
+   "nome": "Pallet Town (Casa de Red, 2º andar)",
+   "curto": "Casa de Red, 2º andar",
    "cena": "pallet_town",
    "x": 0,
    "y": 21,
@@ -21970,8 +21970,8 @@
   },
   {
    "id": "MAP_BLUES_HOUSE",
-   "nome": "Pallet Town (Blue's House)",
-   "curto": "Blue's House",
+   "nome": "Pallet Town (Casa de Blue)",
+   "curto": "Casa de Blue",
    "cena": "pallet_town",
    "x": 0,
    "y": 3,
@@ -21993,8 +21993,8 @@
   },
   {
    "id": "MAP_OAKS_LAB",
-   "nome": "Pallet Town (Oak's Lab)",
-   "curto": "Oak's Lab",
+   "nome": "Pallet Town (Laboratório do Professor Oak)",
+   "curto": "Laboratório do Professor Oak",
    "cena": "pallet_town",
    "x": 12,
    "y": 3,
@@ -22016,8 +22016,8 @@
   },
   {
    "id": "MAP_PEWTER_NIDORAN_SPEECH_HOUSE",
-   "nome": "Pewter City (Nidoran Speech House)",
-   "curto": "Nidoran Speech House",
+   "nome": "Pewter City (Casa do Nidoran)",
+   "curto": "Casa do Nidoran",
    "cena": "pewter_city",
    "x": 30,
    "y": 3,
@@ -22039,8 +22039,8 @@
   },
   {
    "id": "MAP_PEWTER_GYM",
-   "nome": "Pewter City (Gym)",
-   "curto": "Gym",
+   "nome": "Pewter City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "pewter_city",
    "x": 0,
    "y": 3,
@@ -22062,8 +22062,8 @@
   },
   {
    "id": "MAP_PEWTER_MART",
-   "nome": "Pewter City (Mart)",
-   "curto": "Mart",
+   "nome": "Pewter City (Loja)",
+   "curto": "Loja",
    "cena": "pewter_city",
    "x": 14,
    "y": 3,
@@ -22085,8 +22085,8 @@
   },
   {
    "id": "MAP_PEWTER_POKECENTER_1F",
-   "nome": "Pewter City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Pewter City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "pewter_city",
    "x": 0,
    "y": 23,
@@ -22108,7 +22108,7 @@
       "EXPN Card"
      ],
      "ou": [],
-     "caminho": "Entre por Pewter City: Pokémon Center 1F. Fica na sala.",
+     "caminho": "Entre por Pewter City: Centro Pokémon, 1º andar. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -22125,8 +22125,8 @@
   },
   {
    "id": "MAP_PEWTER_SNOOZE_SPEECH_HOUSE",
-   "nome": "Pewter City (Snooze Speech House)",
-   "curto": "Snooze Speech House",
+   "nome": "Pewter City (Casa da soneca)",
+   "curto": "Casa da soneca",
    "cena": "pewter_city",
    "x": 14,
    "y": 23,
@@ -22148,8 +22148,8 @@
   },
   {
    "id": "MAP_OLIVINE_PORT",
-   "nome": "Olivine City (Port)",
-   "curto": "Port",
+   "nome": "Olivine City (Porto)",
+   "curto": "Porto",
    "cena": "olivine_city",
    "x": 0,
    "y": 25,
@@ -22169,7 +22169,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Port Passage → Port. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Olivine City: Passagem do porto → Porto. Fica à esquerda, na altura do meio.",
      "exato": true
     }
    ],
@@ -22275,8 +22275,8 @@
   },
   {
    "id": "MAP_VERMILION_PORT",
-   "nome": "Vermilion City (Port)",
-   "curto": "Port",
+   "nome": "Vermilion City (Porto)",
+   "curto": "Porto",
    "cena": "vermilion_city",
    "x": 28,
    "y": 27,
@@ -22297,7 +22297,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Port Passage → Port → S.S. Aqua (1F) → Vermilion City (Port). Fica à direita, na altura do meio.",
+     "caminho": "Entre por Olivine City: Passagem do porto → Porto → S.S. Aqua (1º andar) → Vermilion City (Porto). Fica à direita, na altura do meio.",
      "exato": true,
      "fase": "posgame"
     }
@@ -22404,8 +22404,8 @@
   },
   {
    "id": "MAP_FAST_SHIP_1F",
-   "nome": "S.S. Aqua (1F)",
-   "curto": "1F",
+   "nome": "S.S. Aqua (1º andar)",
+   "curto": "1º andar",
    "cena": "s_s_aqua",
    "x": 0,
    "y": 3,
@@ -22477,8 +22477,8 @@
   },
   {
    "id": "MAP_FAST_SHIP_CABINS_NNW_NNE_NE",
-   "nome": "S.S. Aqua (Cabins NNW NNE NE)",
-   "curto": "Cabins NNW NNE NE",
+   "nome": "S.S. Aqua (Cabines do norte)",
+   "curto": "Cabines do norte",
    "cena": "s_s_aqua",
    "x": 0,
    "y": 27,
@@ -22510,8 +22510,8 @@
   },
   {
    "id": "MAP_FAST_SHIP_CABINS_SW_SSW_NW",
-   "nome": "S.S. Aqua (Cabins SW SSW NW)",
-   "curto": "Cabins SW SSW NW",
+   "nome": "S.S. Aqua (Cabines do oeste)",
+   "curto": "Cabines do oeste",
    "cena": "s_s_aqua",
    "x": 26,
    "y": 27,
@@ -22543,8 +22543,8 @@
   },
   {
    "id": "MAP_FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN",
-   "nome": "S.S. Aqua (Cabins SE SSE Captain's Cabin)",
-   "curto": "Cabins SE SSE Captain's Cabin",
+   "nome": "S.S. Aqua (Cabines do sul e do capitão)",
+   "curto": "Cabines do sul e do capitão",
    "cena": "s_s_aqua",
    "x": 12,
    "y": 27,
@@ -22564,7 +22564,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Olivine City: Port Passage → Port → S.S. Aqua (1F) → B1F → 1F → Cabins SE SSE Captain's Cabin. Fica embaixo, à esquerda.",
+     "caminho": "Entre por Olivine City: Passagem do porto → Porto → S.S. Aqua (1º andar) → Subsolo 1 → 1º andar → Cabines do sul e do capitão. Fica embaixo, à esquerda.",
      "exato": true,
      "fase": "posgame"
     }
@@ -22591,8 +22591,8 @@
   },
   {
    "id": "MAP_FAST_SHIP_B1F",
-   "nome": "S.S. Aqua (B1F)",
-   "curto": "B1F",
+   "nome": "S.S. Aqua (Subsolo 1)",
+   "curto": "Subsolo 1",
    "cena": "s_s_aqua",
    "x": 36,
    "y": 3,
@@ -22619,8 +22619,8 @@
   },
   {
    "id": "MAP_OLIVINE_PORT_PASSAGE",
-   "nome": "Olivine City (Port Passage)",
-   "curto": "Port Passage",
+   "nome": "Olivine City (Passagem do porto)",
+   "curto": "Passagem do porto",
    "cena": "olivine_city",
    "x": 24,
    "y": 25,
@@ -22657,8 +22657,8 @@
   },
   {
    "id": "MAP_VERMILION_PORT_PASSAGE",
-   "nome": "Vermilion City (Port Passage)",
-   "curto": "Port Passage",
+   "nome": "Vermilion City (Passagem do porto)",
+   "curto": "Passagem do porto",
    "cena": "vermilion_city",
    "x": 0,
    "y": 69,
@@ -22695,8 +22695,8 @@
   },
   {
    "id": "MAP_MOUNT_MOON_SQUARE",
-   "nome": "Mt. Moon (Square)",
-   "curto": "Square",
+   "nome": "Mt. Moon (Praça)",
+   "curto": "Praça",
    "cena": "mt_moon",
    "x": 0,
    "y": 27,
@@ -22716,7 +22716,7 @@
       "EXPN Card"
      ],
      "ou": [],
-     "caminho": "Entre por Route 3: Mt. Moon (Caverna) → Square. Fica à esquerda, na altura do meio.",
+     "caminho": "Entre por Route 3: Mt. Moon (Caverna) → Praça. Fica à esquerda, na altura do meio.",
      "exato": true,
      "fase": "posgame"
     }
@@ -22743,8 +22743,8 @@
   },
   {
    "id": "MAP_MOUNT_MOON_GIFT_SHOP",
-   "nome": "Mt. Moon (Gift Shop)",
-   "curto": "Gift Shop",
+   "nome": "Mt. Moon (Loja de presentes)",
+   "curto": "Loja de presentes",
    "cena": "mt_moon",
    "x": 34,
    "y": 3,
@@ -22766,8 +22766,8 @@
   },
   {
    "id": "MAP_TIN_TOWER_ROOF",
-   "nome": "Tin Tower (Roof)",
-   "curto": "Roof",
+   "nome": "Tin Tower (Terraço)",
+   "curto": "Terraço",
    "cena": "tin_tower",
    "x": 24,
    "y": 51,
@@ -22789,7 +22789,7 @@
       "Rainbow Wing"
      ],
      "ou": [],
-     "caminho": "Entre por Ecruteak City: Tin Tower (1F) → 2F → 3F → … → 9F → Roof. Fica no alto, no centro.",
+     "caminho": "Entre por Ecruteak City: Tin Tower (1º andar) → 2º andar → 3º andar → … → 9º andar → Terraço. Fica no alto, no centro.",
      "exato": true
     }
    ],
@@ -22805,8 +22805,8 @@
   },
   {
    "id": "MAP_INDIGO_PLATEAU_POKECENTER_1F",
-   "nome": "Indigo Plateau (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Indigo Plateau (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "indigo_plateau",
    "x": 14,
    "y": 27,
@@ -22833,8 +22833,8 @@
   },
   {
    "id": "MAP_WILLS_ROOM",
-   "nome": "Indigo Plateau (Will's Room)",
-   "curto": "Will's Room",
+   "nome": "Indigo Plateau (Sala de Will)",
+   "curto": "Sala de Will",
    "cena": "indigo_plateau",
    "x": 36,
    "y": 27,
@@ -22861,8 +22861,8 @@
   },
   {
    "id": "MAP_KOGAS_ROOM",
-   "nome": "Indigo Plateau (Koga's Room)",
-   "curto": "Koga's Room",
+   "nome": "Indigo Plateau (Sala de Koga)",
+   "curto": "Sala de Koga",
    "cena": "indigo_plateau",
    "x": 42,
    "y": 3,
@@ -22889,8 +22889,8 @@
   },
   {
    "id": "MAP_BRUNOS_ROOM",
-   "nome": "Indigo Plateau (Bruno's Room)",
-   "curto": "Bruno's Room",
+   "nome": "Indigo Plateau (Sala de Bruno)",
+   "curto": "Sala de Bruno",
    "cena": "indigo_plateau",
    "x": 0,
    "y": 3,
@@ -22917,8 +22917,8 @@
   },
   {
    "id": "MAP_KARENS_ROOM",
-   "nome": "Indigo Plateau (Karen's Room)",
-   "curto": "Karen's Room",
+   "nome": "Indigo Plateau (Sala de Karen)",
+   "curto": "Sala de Karen",
    "cena": "indigo_plateau",
    "x": 28,
    "y": 3,
@@ -22945,8 +22945,8 @@
   },
   {
    "id": "MAP_LANCES_ROOM",
-   "nome": "Indigo Plateau (Lance's Room)",
-   "curto": "Lance's Room",
+   "nome": "Indigo Plateau (Sala de Lance)",
+   "curto": "Sala de Lance",
    "cena": "indigo_plateau",
    "x": 0,
    "y": 27,
@@ -22973,8 +22973,8 @@
   },
   {
    "id": "MAP_HALL_OF_FAME",
-   "nome": "Indigo Plateau (Hall of Fame)",
-   "curto": "Hall of Fame",
+   "nome": "Indigo Plateau (Hall da Fama)",
+   "curto": "Hall da Fama",
    "cena": "indigo_plateau",
    "x": 14,
    "y": 3,
@@ -22996,8 +22996,8 @@
   },
   {
    "id": "MAP_FUCHSIA_MART",
-   "nome": "Fuchsia City (Mart)",
-   "curto": "Mart",
+   "nome": "Fuchsia City (Loja)",
+   "curto": "Loja",
    "cena": "fuchsia_city",
    "x": 26,
    "y": 3,
@@ -23019,8 +23019,8 @@
   },
   {
    "id": "MAP_FUCHSIA_GYM",
-   "nome": "Fuchsia City (Gym)",
-   "curto": "Gym",
+   "nome": "Fuchsia City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "fuchsia_city",
    "x": 0,
    "y": 3,
@@ -23040,7 +23040,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Fuchsia City: Gym. Fica na sala.",
+     "caminho": "Entre por Fuchsia City: Ginásio. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -23057,8 +23057,8 @@
   },
   {
    "id": "MAP_BILLS_OLDER_SISTERS_HOUSE",
-   "nome": "Fuchsia City (Bill's Older Sister's House)",
-   "curto": "Bill's Older Sister's House",
+   "nome": "Fuchsia City (Casa da irmã do Bill)",
+   "curto": "Casa da irmã do Bill",
    "cena": "fuchsia_city",
    "x": 14,
    "y": 3,
@@ -23080,8 +23080,8 @@
   },
   {
    "id": "MAP_FUCHSIA_POKECENTER_1F",
-   "nome": "Fuchsia City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Fuchsia City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "fuchsia_city",
    "x": 0,
    "y": 27,
@@ -23103,8 +23103,8 @@
   },
   {
    "id": "MAP_SAFARI_ZONE_WARDENS_HOME",
-   "nome": "Fuchsia City (Safari Zone Warden's Home)",
-   "curto": "Safari Zone Warden's Home",
+   "nome": "Fuchsia City (Casa do diretor da Safari Zone)",
+   "curto": "Casa do diretor da Safari Zone",
    "cena": "fuchsia_city",
    "x": 14,
    "y": 27,
@@ -23126,8 +23126,8 @@
   },
   {
    "id": "MAP_ROUTE_15_FUCHSIA_GATE",
-   "nome": "Route 15 (Fuchsia Gate)",
-   "curto": "Fuchsia Gate",
+   "nome": "Route 15 (Portão de Fuchsia)",
+   "curto": "Portão de Fuchsia",
    "cena": "route_15",
    "x": 0,
    "y": 3,
@@ -23154,8 +23154,8 @@
   },
   {
    "id": "MAP_LAVENDER_POKECENTER_1F",
-   "nome": "Lavender Town (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Lavender Town (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "lavender_town",
    "x": 0,
    "y": 17,
@@ -23177,8 +23177,8 @@
   },
   {
    "id": "MAP_MR_FUJIS_HOUSE",
-   "nome": "Lavender Town (Mr. Fuji's House)",
-   "curto": "Mr. Fuji's House",
+   "nome": "Lavender Town (Casa de Mr. Fuji)",
+   "curto": "Casa de Mr. Fuji",
    "cena": "lavender_town",
    "x": 16,
    "y": 3,
@@ -23200,8 +23200,8 @@
   },
   {
    "id": "MAP_LAVENDER_SPEECH_HOUSE",
-   "nome": "Lavender Town (Speech House)",
-   "curto": "Speech House",
+   "nome": "Lavender Town (Casa de um morador)",
+   "curto": "Casa de um morador",
    "cena": "lavender_town",
    "x": 28,
    "y": 17,
@@ -23223,8 +23223,8 @@
   },
   {
    "id": "MAP_LAVENDER_NAME_RATER",
-   "nome": "Lavender Town (Name Rater)",
-   "curto": "Name Rater",
+   "nome": "Lavender Town (Casa do avaliador de nomes)",
+   "curto": "Casa do avaliador de nomes",
    "cena": "lavender_town",
    "x": 30,
    "y": 3,
@@ -23246,8 +23246,8 @@
   },
   {
    "id": "MAP_LAVENDER_MART",
-   "nome": "Lavender Town (Mart)",
-   "curto": "Mart",
+   "nome": "Lavender Town (Loja)",
+   "curto": "Loja",
    "cena": "lavender_town",
    "x": 0,
    "y": 3,
@@ -23269,8 +23269,8 @@
   },
   {
    "id": "MAP_SOUL_HOUSE",
-   "nome": "Lavender Town (Soul House)",
-   "curto": "Soul House",
+   "nome": "Lavender Town (Casa das almas)",
+   "curto": "Casa das almas",
    "cena": "lavender_town",
    "x": 14,
    "y": 17,
@@ -23292,8 +23292,8 @@
   },
   {
    "id": "MAP_LAV_RADIO_TOWER_1F",
-   "nome": "Lavender Radio Tower (1F)",
-   "curto": "1F",
+   "nome": "Lavender Radio Tower (1º andar)",
+   "curto": "1º andar",
    "cena": "lavender_radio_tower",
    "x": 0,
    "y": 3,
@@ -23315,8 +23315,8 @@
   },
   {
    "id": "MAP_ROUTE_8_SAFFRON_GATE",
-   "nome": "Route 8 (Saffron Gate)",
-   "curto": "Saffron Gate",
+   "nome": "Route 8 (Portão de Saffron)",
+   "curto": "Portão de Saffron",
    "cena": "route_8",
    "x": 0,
    "y": 3,
@@ -23343,8 +23343,8 @@
   },
   {
    "id": "MAP_ROUTE_12_SUPER_ROD_HOUSE",
-   "nome": "Route 12 (Super Rod House)",
-   "curto": "Super Rod House",
+   "nome": "Route 12 (Casa da Super Rod)",
+   "curto": "Casa da Super Rod",
    "cena": "route_12",
    "x": 0,
    "y": 3,
@@ -23364,7 +23364,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 12: Super Rod House. Fica na sala.",
+     "caminho": "Entre por Route 12: Casa da Super Rod. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -23381,8 +23381,8 @@
   },
   {
    "id": "MAP_SILVER_CAVE_POKECENTER_1F",
-   "nome": "Silver Cave (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Silver Cave (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "silver_cave",
    "x": 24,
    "y": 3,
@@ -23404,8 +23404,8 @@
   },
   {
    "id": "MAP_ROUTE_28_STEEL_WING_HOUSE",
-   "nome": "Route 28 (Steel Wing House)",
-   "curto": "Steel Wing House",
+   "nome": "Route 28 (Casa do Steel Wing)",
+   "curto": "Casa do Steel Wing",
    "cena": "route_28",
    "x": 0,
    "y": 3,
@@ -23426,7 +23426,7 @@
       "16 insígnias"
      ],
      "ou": [],
-     "caminho": "Entre por Route 28: Steel Wing House. Fica na sala.",
+     "caminho": "Entre por Route 28: Casa do Steel Wing. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -23443,8 +23443,8 @@
   },
   {
    "id": "MAP_CELADON_DEPT_STORE_1F",
-   "nome": "Celadon City (Dept Store 1F)",
-   "curto": "Dept Store 1F",
+   "nome": "Celadon City (Loja de departamentos, 1º andar)",
+   "curto": "Loja de departamentos, 1º andar",
    "cena": "celadon_city",
    "x": 30,
    "y": 3,
@@ -23476,8 +23476,8 @@
   },
   {
    "id": "MAP_CELADON_DEPT_STORE_2F",
-   "nome": "Celadon City (Dept Store 2F)",
-   "curto": "Dept Store 2F",
+   "nome": "Celadon City (Loja de departamentos, 2º andar)",
+   "curto": "Loja de departamentos, 2º andar",
    "cena": "celadon_city",
    "x": 50,
    "y": 3,
@@ -23509,8 +23509,8 @@
   },
   {
    "id": "MAP_CELADON_DEPT_STORE_3F",
-   "nome": "Celadon City (Dept Store 3F)",
-   "curto": "Dept Store 3F",
+   "nome": "Celadon City (Loja de departamentos, 3º andar)",
+   "curto": "Loja de departamentos, 3º andar",
    "cena": "celadon_city",
    "x": 0,
    "y": 27,
@@ -23542,8 +23542,8 @@
   },
   {
    "id": "MAP_CELADON_DEPT_STORE_4F",
-   "nome": "Celadon City (Dept Store 4F)",
-   "curto": "Dept Store 4F",
+   "nome": "Celadon City (Loja de departamentos, 4º andar)",
+   "curto": "Loja de departamentos, 4º andar",
    "cena": "celadon_city",
    "x": 20,
    "y": 27,
@@ -23575,8 +23575,8 @@
   },
   {
    "id": "MAP_CELADON_DEPT_STORE_5F",
-   "nome": "Celadon City (Dept Store 5F)",
-   "curto": "Dept Store 5F",
+   "nome": "Celadon City (Loja de departamentos, 5º andar)",
+   "curto": "Loja de departamentos, 5º andar",
    "cena": "celadon_city",
    "x": 40,
    "y": 27,
@@ -23608,8 +23608,8 @@
   },
   {
    "id": "MAP_CELADON_DEPT_STORE_6F",
-   "nome": "Celadon City (Dept Store 6F)",
-   "curto": "Dept Store 6F",
+   "nome": "Celadon City (Loja de departamentos, 6º andar)",
+   "curto": "Loja de departamentos, 6º andar",
    "cena": "celadon_city",
    "x": 60,
    "y": 27,
@@ -23636,8 +23636,8 @@
   },
   {
    "id": "MAP_CELADON_DEPT_STORE_ELEVATOR",
-   "nome": "Celadon City (Dept Store Elevator)",
-   "curto": "Dept Store Elevator",
+   "nome": "Celadon City (Loja de departamentos, elevador)",
+   "curto": "Loja de departamentos, elevador",
    "cena": "celadon_city",
    "x": 0,
    "y": 41,
@@ -23653,8 +23653,8 @@
   },
   {
    "id": "MAP_CELADON_MANSION_1F",
-   "nome": "Celadon City (Mansion 1F)",
-   "curto": "Mansion 1F",
+   "nome": "Celadon City (Prédio, 1º andar)",
+   "curto": "Prédio, 1º andar",
    "cena": "celadon_city",
    "x": 42,
    "y": 41,
@@ -23691,8 +23691,8 @@
   },
   {
    "id": "MAP_CELADON_MANSION_2F",
-   "nome": "Celadon City (Mansion 2F)",
-   "curto": "Mansion 2F",
+   "nome": "Celadon City (Prédio, 2º andar)",
+   "curto": "Prédio, 2º andar",
    "cena": "celadon_city",
    "x": 54,
    "y": 41,
@@ -23729,8 +23729,8 @@
   },
   {
    "id": "MAP_CELADON_MANSION_3F",
-   "nome": "Celadon City (Mansion 3F)",
-   "curto": "Mansion 3F",
+   "nome": "Celadon City (Prédio, 3º andar)",
+   "curto": "Prédio, 3º andar",
    "cena": "celadon_city",
    "x": 66,
    "y": 41,
@@ -23767,8 +23767,8 @@
   },
   {
    "id": "MAP_CELADON_MANSION_ROOF",
-   "nome": "Celadon City (Mansion Roof)",
-   "curto": "Mansion Roof",
+   "nome": "Celadon City (Prédio, terraço)",
+   "curto": "Prédio, terraço",
    "cena": "celadon_city",
    "x": 0,
    "y": 61,
@@ -23800,8 +23800,8 @@
   },
   {
    "id": "MAP_CELADON_MANSION_ROOF_HOUSE",
-   "nome": "Celadon City (Mansion Roof House)",
-   "curto": "Mansion Roof House",
+   "nome": "Celadon City (Prédio, casa no terraço)",
+   "curto": "Prédio, casa no terraço",
    "cena": "celadon_city",
    "x": 12,
    "y": 61,
@@ -23821,7 +23821,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Celadon City: Mansion 1F → Mansion 2F → Mansion 3F → Mansion Roof → Mansion Roof House. Fica na sala.",
+     "caminho": "Entre por Celadon City: Prédio, 1º andar → Prédio, 2º andar → Prédio, 3º andar → Prédio, terraço → Prédio, casa no terraço. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -23838,8 +23838,8 @@
   },
   {
    "id": "MAP_CELADON_POKECENTER_1F",
-   "nome": "Celadon City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Celadon City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "celadon_city",
    "x": 24,
    "y": 61,
@@ -23861,8 +23861,8 @@
   },
   {
    "id": "MAP_CELADON_GAME_CORNER",
-   "nome": "Celadon City (Game Corner)",
-   "curto": "Game Corner",
+   "nome": "Celadon City (Salão de jogos)",
+   "curto": "Salão de jogos",
    "cena": "celadon_city",
    "x": 8,
    "y": 41,
@@ -23884,8 +23884,8 @@
   },
   {
    "id": "MAP_CELADON_GAME_CORNER_PRIZE_ROOM",
-   "nome": "Celadon City (Game Corner Prize Room)",
-   "curto": "Game Corner Prize Room",
+   "nome": "Celadon City (Salão de jogos, sala dos prêmios)",
+   "curto": "Salão de jogos, sala dos prêmios",
    "cena": "celadon_city",
    "x": 32,
    "y": 41,
@@ -23905,7 +23905,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Celadon City: Game Corner Prize Room. Fica na sala.",
+     "caminho": "Entre por Celadon City: Salão de jogos, sala dos prêmios. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -23919,7 +23919,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Celadon City: Game Corner Prize Room. Fica na sala.",
+     "caminho": "Entre por Celadon City: Salão de jogos, sala dos prêmios. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -23933,7 +23933,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Celadon City: Game Corner Prize Room. Fica na sala.",
+     "caminho": "Entre por Celadon City: Salão de jogos, sala dos prêmios. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -23949,7 +23949,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Celadon City: Game Corner Prize Room. Fica na sala.",
+     "caminho": "Entre por Celadon City: Salão de jogos, sala dos prêmios. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -23965,7 +23965,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Celadon City: Game Corner Prize Room. Fica na sala.",
+     "caminho": "Entre por Celadon City: Salão de jogos, sala dos prêmios. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -23981,7 +23981,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Celadon City: Game Corner Prize Room. Fica na sala.",
+     "caminho": "Entre por Celadon City: Salão de jogos, sala dos prêmios. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -23998,8 +23998,8 @@
   },
   {
    "id": "MAP_CELADON_GYM",
-   "nome": "Celadon City (Gym)",
-   "curto": "Gym",
+   "nome": "Celadon City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "celadon_city",
    "x": 0,
    "y": 3,
@@ -24020,7 +24020,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Celadon City: Gym. Fica na sala.",
+     "caminho": "Entre por Celadon City: Ginásio. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -24037,8 +24037,8 @@
   },
   {
    "id": "MAP_CELADON_CAFE",
-   "nome": "Celadon City (Cafe)",
-   "curto": "Cafe",
+   "nome": "Celadon City (Café)",
+   "curto": "Café",
    "cena": "celadon_city",
    "x": 14,
    "y": 3,
@@ -24058,7 +24058,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Celadon City: Cafe. Fica na sala.",
+     "caminho": "Entre por Celadon City: Café. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -24075,8 +24075,8 @@
   },
   {
    "id": "MAP_ROUTE_16_FUCHSIA_SPEECH_HOUSE",
-   "nome": "Route 16 (Fuchsia Speech House)",
-   "curto": "Fuchsia Speech House",
+   "nome": "Route 16 (Casa de uma moradora)",
+   "curto": "Casa de uma moradora",
    "cena": "route_16",
    "x": 0,
    "y": 3,
@@ -24098,8 +24098,8 @@
   },
   {
    "id": "MAP_ROUTE_16_GATE",
-   "nome": "Route 16 (Gate)",
-   "curto": "Gate",
+   "nome": "Route 16 (Portão)",
+   "curto": "Portão",
    "cena": "route_16",
    "x": 12,
    "y": 3,
@@ -24126,8 +24126,8 @@
   },
   {
    "id": "MAP_ROUTE_7_SAFFRON_GATE",
-   "nome": "Route 7 (Saffron Gate)",
-   "curto": "Saffron Gate",
+   "nome": "Route 7 (Portão de Saffron)",
+   "curto": "Portão de Saffron",
    "cena": "route_7",
    "x": 0,
    "y": 3,
@@ -24154,8 +24154,8 @@
   },
   {
    "id": "MAP_ROUTE_17_ROUTE_18_GATE",
-   "nome": "Route 17 (Route 18 Gate)",
-   "curto": "Route 18 Gate",
+   "nome": "Route 17 (Portão da Route 18)",
+   "curto": "Portão da Route 18",
    "cena": "route_17",
    "x": 0,
    "y": 3,
@@ -24182,8 +24182,8 @@
   },
   {
    "id": "MAP_MANIAS_HOUSE",
-   "nome": "Cianwood City (Mania's House)",
-   "curto": "Mania's House",
+   "nome": "Cianwood City (Casa de Mania)",
+   "curto": "Casa de Mania",
    "cena": "cianwood_city",
    "x": 26,
    "y": 3,
@@ -24205,8 +24205,8 @@
   },
   {
    "id": "MAP_CIANWOOD_GYM",
-   "nome": "Cianwood City (Gym)",
-   "curto": "Gym",
+   "nome": "Cianwood City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "cianwood_city",
    "x": 0,
    "y": 3,
@@ -24227,7 +24227,7 @@
       "Strength"
      ],
      "ou": [],
-     "caminho": "Entre por Cianwood City: Gym. Fica na sala.",
+     "caminho": "Entre por Cianwood City: Ginásio. Fica na sala.",
      "exato": true
     }
    ],
@@ -24243,8 +24243,8 @@
   },
   {
    "id": "MAP_CIANWOOD_POKECENTER_1F",
-   "nome": "Cianwood City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Cianwood City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "cianwood_city",
    "x": 24,
    "y": 27,
@@ -24266,8 +24266,8 @@
   },
   {
    "id": "MAP_CIANWOOD_PHARMACY",
-   "nome": "Cianwood City (Pharmacy)",
-   "curto": "Pharmacy",
+   "nome": "Cianwood City (Farmácia)",
+   "curto": "Farmácia",
    "cena": "cianwood_city",
    "x": 0,
    "y": 27,
@@ -24287,7 +24287,7 @@
       "Surf"
      ],
      "ou": [],
-     "caminho": "Entre por Cianwood City: Pharmacy. Fica na sala.",
+     "caminho": "Entre por Cianwood City: Farmácia. Fica na sala.",
      "exato": true
     }
    ],
@@ -24303,8 +24303,8 @@
   },
   {
    "id": "MAP_CIANWOOD_PHOTO_STUDIO",
-   "nome": "Cianwood City (Photo Studio)",
-   "curto": "Photo Studio",
+   "nome": "Cianwood City (Estúdio de fotos)",
+   "curto": "Estúdio de fotos",
    "cena": "cianwood_city",
    "x": 12,
    "y": 27,
@@ -24326,8 +24326,8 @@
   },
   {
    "id": "MAP_CIANWOOD_LUGIA_SPEECH_HOUSE",
-   "nome": "Cianwood City (Lugia Speech House)",
-   "curto": "Lugia Speech House",
+   "nome": "Cianwood City (Casa da conversa sobre o Lugia)",
+   "curto": "Casa da conversa sobre o Lugia",
    "cena": "cianwood_city",
    "x": 14,
    "y": 3,
@@ -24349,8 +24349,8 @@
   },
   {
    "id": "MAP_VIRIDIAN_GYM",
-   "nome": "Viridian City (Gym)",
-   "curto": "Gym",
+   "nome": "Viridian City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "viridian_city",
    "x": 0,
    "y": 3,
@@ -24372,8 +24372,8 @@
   },
   {
    "id": "MAP_VIRIDIAN_NICKNAME_SPEECH_HOUSE",
-   "nome": "Viridian City (Nickname Speech House)",
-   "curto": "Nickname Speech House",
+   "nome": "Viridian City (Casa dos apelidos)",
+   "curto": "Casa dos apelidos",
    "cena": "viridian_city",
    "x": 30,
    "y": 3,
@@ -24395,8 +24395,8 @@
   },
   {
    "id": "MAP_TRAINER_HOUSE_1F",
-   "nome": "Viridian City (Trainer House 1F)",
-   "curto": "Trainer House 1F",
+   "nome": "Viridian City (Casa dos treinadores, 1º andar)",
+   "curto": "Casa dos treinadores, 1º andar",
    "cena": "viridian_city",
    "x": 14,
    "y": 27,
@@ -24423,8 +24423,8 @@
   },
   {
    "id": "MAP_TRAINER_HOUSE_B1F",
-   "nome": "Viridian City (Trainer House B1F)",
-   "curto": "Trainer House B1F",
+   "nome": "Viridian City (Casa dos treinadores, subsolo 1)",
+   "curto": "Casa dos treinadores, subsolo 1",
    "cena": "viridian_city",
    "x": 28,
    "y": 27,
@@ -24446,8 +24446,8 @@
   },
   {
    "id": "MAP_VIRIDIAN_MART",
-   "nome": "Viridian City (Mart)",
-   "curto": "Mart",
+   "nome": "Viridian City (Loja)",
+   "curto": "Loja",
    "cena": "viridian_city",
    "x": 14,
    "y": 3,
@@ -24469,8 +24469,8 @@
   },
   {
    "id": "MAP_VIRIDIAN_POKECENTER_1F",
-   "nome": "Viridian City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Viridian City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "viridian_city",
    "x": 0,
    "y": 27,
@@ -24492,8 +24492,8 @@
   },
   {
    "id": "MAP_ROUTE_2_NUGGET_HOUSE",
-   "nome": "Route 2 (Nugget House)",
-   "curto": "Nugget House",
+   "nome": "Route 2 (Casa da Nugget)",
+   "curto": "Casa da Nugget",
    "cena": "route_2",
    "x": 14,
    "y": 3,
@@ -24513,7 +24513,7 @@
       "EXPN Card"
      ],
      "ou": [],
-     "caminho": "Entre por Route 2: Nugget House. Fica na sala.",
+     "caminho": "Entre por Route 2: Casa da Nugget. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -24530,8 +24530,8 @@
   },
   {
    "id": "MAP_ROUTE_2_GATE",
-   "nome": "Route 2 (Gate)",
-   "curto": "Gate",
+   "nome": "Route 2 (Portão)",
+   "curto": "Portão",
    "cena": "route_2",
    "x": 0,
    "y": 3,
@@ -24558,8 +24558,8 @@
   },
   {
    "id": "MAP_VICTORY_ROAD_GATE",
-   "nome": "Route 26 (Victory Road Gate)",
-   "curto": "Victory Road Gate",
+   "nome": "Route 26 (Portão da Victory Road)",
+   "curto": "Portão da Victory Road",
    "cena": "route_26",
    "x": 0,
    "y": 17,
@@ -24596,8 +24596,8 @@
   },
   {
    "id": "MAP_ELMS_LAB",
-   "nome": "New Bark Town (Elm's Lab)",
-   "curto": "Elm's Lab",
+   "nome": "New Bark Town (Laboratório do Professor Elm)",
+   "curto": "Laboratório do Professor Elm",
    "cena": "new_bark_town",
    "x": 12,
    "y": 3,
@@ -24617,7 +24617,7 @@
      "nivel": 5,
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por New Bark Town: Elm's Lab. Fica na sala.",
+     "caminho": "Entre por New Bark Town: Laboratório do Professor Elm. Fica na sala.",
      "exato": true
     },
     {
@@ -24630,7 +24630,7 @@
      "nivel": 5,
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por New Bark Town: Elm's Lab. Fica na sala.",
+     "caminho": "Entre por New Bark Town: Laboratório do Professor Elm. Fica na sala.",
      "exato": true
     },
     {
@@ -24643,7 +24643,7 @@
      "nivel": 5,
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por New Bark Town: Elm's Lab. Fica na sala.",
+     "caminho": "Entre por New Bark Town: Laboratório do Professor Elm. Fica na sala.",
      "exato": true
     },
     {
@@ -24654,7 +24654,7 @@
      "item": "ITEM_EVERSTONE",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por New Bark Town: Elm's Lab. Fica na sala.",
+     "caminho": "Entre por New Bark Town: Laboratório do Professor Elm. Fica na sala.",
      "exato": true
     },
     {
@@ -24665,7 +24665,7 @@
      "item": "ITEM_MASTER_BALL",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por New Bark Town: Elm's Lab. Fica na sala.",
+     "caminho": "Entre por New Bark Town: Laboratório do Professor Elm. Fica na sala.",
      "exato": true
     },
     {
@@ -24676,7 +24676,7 @@
      "item": "ITEM_S_S_TICKET",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por New Bark Town: Elm's Lab. Fica na sala.",
+     "caminho": "Entre por New Bark Town: Laboratório do Professor Elm. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     },
@@ -24688,7 +24688,7 @@
      "item": "ITEM_POTION",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por New Bark Town: Elm's Lab. Fica na sala.",
+     "caminho": "Entre por New Bark Town: Laboratório do Professor Elm. Fica na sala.",
      "exato": true
     },
     {
@@ -24699,7 +24699,7 @@
      "item": "ITEM_POKE_BALL",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por New Bark Town: Elm's Lab. Fica na sala.",
+     "caminho": "Entre por New Bark Town: Laboratório do Professor Elm. Fica na sala.",
      "exato": true
     }
    ],
@@ -24715,8 +24715,8 @@
   },
   {
    "id": "MAP_PLAYERS_HOUSE_1F",
-   "nome": "New Bark Town (Player's House 1F)",
-   "curto": "Player's House 1F",
+   "nome": "New Bark Town (Sua casa, 1º andar)",
+   "curto": "Sua casa, 1º andar",
    "cena": "new_bark_town",
    "x": 26,
    "y": 3,
@@ -24743,8 +24743,8 @@
   },
   {
    "id": "MAP_PLAYERS_HOUSE_2F",
-   "nome": "New Bark Town (Player's House 2F)",
-   "curto": "Player's House 2F",
+   "nome": "New Bark Town (Sua casa, 2º andar)",
+   "curto": "Sua casa, 2º andar",
    "cena": "new_bark_town",
    "x": 0,
    "y": 21,
@@ -24766,8 +24766,8 @@
   },
   {
    "id": "MAP_PLAYERS_NEIGHBORS_HOUSE",
-   "nome": "New Bark Town (Player's Neighbor's House)",
-   "curto": "Player's Neighbor's House",
+   "nome": "New Bark Town (Casa do vizinho)",
+   "curto": "Casa do vizinho",
    "cena": "new_bark_town",
    "x": 12,
    "y": 21,
@@ -24789,8 +24789,8 @@
   },
   {
    "id": "MAP_ELMS_HOUSE",
-   "nome": "New Bark Town (Elm's House)",
-   "curto": "Elm's House",
+   "nome": "New Bark Town (Casa de Elm)",
+   "curto": "Casa de Elm",
    "cena": "new_bark_town",
    "x": 0,
    "y": 3,
@@ -24812,8 +24812,8 @@
   },
   {
    "id": "MAP_ROUTE_26_HEAL_HOUSE",
-   "nome": "Route 26 (Heal House)",
-   "curto": "Heal House",
+   "nome": "Route 26 (Casa da cura)",
+   "curto": "Casa da cura",
    "cena": "route_26",
    "x": 12,
    "y": 3,
@@ -24835,8 +24835,8 @@
   },
   {
    "id": "MAP_DAY_OF_WEEK_SIBLINGS_HOUSE",
-   "nome": "Route 26 (Day of Week Siblings House)",
-   "curto": "Day of Week Siblings House",
+   "nome": "Route 26 (Casa dos irmãos da semana)",
+   "curto": "Casa dos irmãos da semana",
    "cena": "route_26",
    "x": 0,
    "y": 3,
@@ -24858,8 +24858,8 @@
   },
   {
    "id": "MAP_ROUTE_27_SANDSTORM_HOUSE",
-   "nome": "Route 27 (Sandstorm House)",
-   "curto": "Sandstorm House",
+   "nome": "Route 27 (Casa do Sandstorm)",
+   "curto": "Casa do Sandstorm",
    "cena": "route_27",
    "x": 0,
    "y": 3,
@@ -24880,7 +24880,7 @@
       "Waterfall"
      ],
      "ou": [],
-     "caminho": "Entre por Route 27: Sandstorm House. Fica na sala.",
+     "caminho": "Entre por Route 27: Casa do Sandstorm. Fica na sala.",
      "exato": true
     }
    ],
@@ -24896,8 +24896,8 @@
   },
   {
    "id": "MAP_ROUTE_29_ROUTE_46_GATE",
-   "nome": "Route 29 (Route 46 Gate)",
-   "curto": "Route 46 Gate",
+   "nome": "Route 29 (Portão da Route 46)",
+   "curto": "Portão da Route 46",
    "cena": "route_29",
    "x": 0,
    "y": 3,
@@ -24924,8 +24924,8 @@
   },
   {
    "id": "MAP_FIGHTING_DOJO",
-   "nome": "Saffron City (Fighting Dojo)",
-   "curto": "Fighting Dojo",
+   "nome": "Saffron City (Dojô de luta)",
+   "curto": "Dojô de luta",
    "cena": "saffron_city",
    "x": 50,
    "y": 3,
@@ -24945,7 +24945,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Saffron City: Fighting Dojo. Fica na sala.",
+     "caminho": "Entre por Saffron City: Dojô de luta. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -24962,8 +24962,8 @@
   },
   {
    "id": "MAP_SAFFRON_GYM",
-   "nome": "Saffron City (Gym)",
-   "curto": "Gym",
+   "nome": "Saffron City (Ginásio)",
+   "curto": "Ginásio",
    "cena": "saffron_city",
    "x": 0,
    "y": 3,
@@ -25135,8 +25135,8 @@
   },
   {
    "id": "MAP_SAFFRON_MART",
-   "nome": "Saffron City (Mart)",
-   "curto": "Mart",
+   "nome": "Saffron City (Loja)",
+   "curto": "Loja",
    "cena": "saffron_city",
    "x": 24,
    "y": 27,
@@ -25158,8 +25158,8 @@
   },
   {
    "id": "MAP_SAFFRON_POKECENTER_1F",
-   "nome": "Saffron City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Saffron City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "saffron_city",
    "x": 52,
    "y": 27,
@@ -25181,8 +25181,8 @@
   },
   {
    "id": "MAP_MR_PSYCHICS_HOUSE",
-   "nome": "Saffron City (Mr. Psychic's House)",
-   "curto": "Mr. Psychic's House",
+   "nome": "Saffron City (Casa de Mr. Psychic)",
+   "curto": "Casa de Mr. Psychic",
    "cena": "saffron_city",
    "x": 40,
    "y": 27,
@@ -25202,7 +25202,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Saffron City: Mr. Psychic's House. Fica na sala.",
+     "caminho": "Entre por Saffron City: Casa de Mr. Psychic. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -25219,8 +25219,8 @@
   },
   {
    "id": "MAP_SAFFRON_MAGNET_TRAIN_STATION",
-   "nome": "Saffron City (Magnet Train Station)",
-   "curto": "Magnet Train Station",
+   "nome": "Saffron City (Estação do Magnet Train)",
+   "curto": "Estação do Magnet Train",
    "cena": "saffron_city",
    "x": 0,
    "y": 27,
@@ -25252,8 +25252,8 @@
   },
   {
    "id": "MAP_SILPH_CO_1F",
-   "nome": "Saffron City (Silph Co 1F)",
-   "curto": "Silph Co 1F",
+   "nome": "Saffron City (Silph Co., 1º andar)",
+   "curto": "Silph Co., 1º andar",
    "cena": "saffron_city",
    "x": 0,
    "y": 51,
@@ -25273,7 +25273,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Saffron City: Silph Co 1F. Fica na sala.",
+     "caminho": "Entre por Saffron City: Silph Co., 1º andar. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -25290,8 +25290,8 @@
   },
   {
    "id": "MAP_COPYCATS_HOUSE_1F",
-   "nome": "Saffron City (Copycat's House 1F)",
-   "curto": "Copycat's House 1F",
+   "nome": "Saffron City (Casa de Copycat, 1º andar)",
+   "curto": "Casa de Copycat, 1º andar",
    "cena": "saffron_city",
    "x": 24,
    "y": 3,
@@ -25318,8 +25318,8 @@
   },
   {
    "id": "MAP_COPYCATS_HOUSE_2F",
-   "nome": "Saffron City (Copycat's House 2F)",
-   "curto": "Copycat's House 2F",
+   "nome": "Saffron City (Casa de Copycat, 2º andar)",
+   "curto": "Casa de Copycat, 2º andar",
    "cena": "saffron_city",
    "x": 36,
    "y": 3,
@@ -25339,7 +25339,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Saffron City: Copycat's House 1F → Copycat's House 2F. Fica na sala.",
+     "caminho": "Entre por Saffron City: Casa de Copycat, 1º andar → Casa de Copycat, 2º andar. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -25356,8 +25356,8 @@
   },
   {
    "id": "MAP_ROUTE_5_UNDERGROUND_PATH_ENTRANCE",
-   "nome": "Route 5 (Underground Path Entrance)",
-   "curto": "Underground Path Entrance",
+   "nome": "Route 5 (Entrada do Underground Path)",
+   "curto": "Entrada do Underground Path",
    "cena": "route_5",
    "x": 0,
    "y": 17,
@@ -25384,8 +25384,8 @@
   },
   {
    "id": "MAP_ROUTE_5_SAFFRON_GATE",
-   "nome": "Route 5 (Saffron Gate)",
-   "curto": "Saffron Gate",
+   "nome": "Route 5 (Portão de Saffron)",
+   "curto": "Portão de Saffron",
    "cena": "route_5",
    "x": 12,
    "y": 3,
@@ -25412,8 +25412,8 @@
   },
   {
    "id": "MAP_ROUTE_5_CLEANSE_TAG_HOUSE",
-   "nome": "Route 5 (Cleanse Tag House)",
-   "curto": "Cleanse Tag House",
+   "nome": "Route 5 (Casa da Cleanse Tag)",
+   "curto": "Casa da Cleanse Tag",
    "cena": "route_5",
    "x": 0,
    "y": 3,
@@ -25433,7 +25433,7 @@
       "S.S. Ticket"
      ],
      "ou": [],
-     "caminho": "Entre por Route 5: Cleanse Tag House. Fica na sala.",
+     "caminho": "Entre por Route 5: Casa da Cleanse Tag. Fica na sala.",
      "exato": true,
      "fase": "posgame"
     }
@@ -25450,8 +25450,8 @@
   },
   {
    "id": "MAP_CHERRYGROVE_MART",
-   "nome": "Cherrygrove City (Mart)",
-   "curto": "Mart",
+   "nome": "Cherrygrove City (Loja)",
+   "curto": "Loja",
    "cena": "cherrygrove_city",
    "x": 0,
    "y": 17,
@@ -25473,8 +25473,8 @@
   },
   {
    "id": "MAP_CHERRYGROVE_POKECENTER_1F",
-   "nome": "Cherrygrove City (Pokémon Center 1F)",
-   "curto": "Pokémon Center 1F",
+   "nome": "Cherrygrove City (Centro Pokémon, 1º andar)",
+   "curto": "Centro Pokémon, 1º andar",
    "cena": "cherrygrove_city",
    "x": 16,
    "y": 17,
@@ -25496,8 +25496,8 @@
   },
   {
    "id": "MAP_CHERRYGROVE_GYM_SPEECH_HOUSE",
-   "nome": "Cherrygrove City (Gym Speech House)",
-   "curto": "Gym Speech House",
+   "nome": "Cherrygrove City (Casa da conversa sobre o ginásio)",
+   "curto": "Casa da conversa sobre o ginásio",
    "cena": "cherrygrove_city",
    "x": 24,
    "y": 3,
@@ -25519,8 +25519,8 @@
   },
   {
    "id": "MAP_GUIDE_GENTS_HOUSE",
-   "nome": "Cherrygrove City (Guide Gent's House)",
-   "curto": "Guide Gent's House",
+   "nome": "Cherrygrove City (Casa do guia)",
+   "curto": "Casa do guia",
    "cena": "cherrygrove_city",
    "x": 12,
    "y": 3,
@@ -25542,8 +25542,8 @@
   },
   {
    "id": "MAP_CHERRYGROVE_EVOLUTION_SPEECH_HOUSE",
-   "nome": "Cherrygrove City (Evolution Speech House)",
-   "curto": "Evolution Speech House",
+   "nome": "Cherrygrove City (Casa da conversa sobre evolução)",
+   "curto": "Casa da conversa sobre evolução",
    "cena": "cherrygrove_city",
    "x": 0,
    "y": 3,
@@ -25565,8 +25565,8 @@
   },
   {
    "id": "MAP_ROUTE_30_BERRY_HOUSE",
-   "nome": "Route 30 (Berry House)",
-   "curto": "Berry House",
+   "nome": "Route 30 (Casa da fruta)",
+   "curto": "Casa da fruta",
    "cena": "route_30",
    "x": 0,
    "y": 3,
@@ -25584,7 +25584,7 @@
      "item": "ITEM_BERRY",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Route 30: Berry House. Fica na sala.",
+     "caminho": "Entre por Route 30: Casa da fruta. Fica na sala.",
      "exato": true
     }
    ],
@@ -25600,8 +25600,8 @@
   },
   {
    "id": "MAP_MR_POKEMONS_HOUSE",
-   "nome": "Route 30 (Mr. Pokémon's House)",
-   "curto": "Mr. Pokémon's House",
+   "nome": "Route 30 (Casa de Mr. Pokémon)",
+   "curto": "Casa de Mr. Pokémon",
    "cena": "route_30",
    "x": 12,
    "y": 3,
@@ -25619,7 +25619,7 @@
      "item": "ITEM_MYSTERY_EGG",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Route 30: Mr. Pokémon's House. Fica na sala.",
+     "caminho": "Entre por Route 30: Casa de Mr. Pokémon. Fica na sala.",
      "exato": true
     },
     {
@@ -25630,7 +25630,7 @@
      "item": "ITEM_EXP_SHARE",
      "precisa": [],
      "ou": [],
-     "caminho": "Entre por Route 30: Mr. Pokémon's House. Fica na sala.",
+     "caminho": "Entre por Route 30: Casa de Mr. Pokémon. Fica na sala.",
      "exato": true
     }
    ],
@@ -25646,8 +25646,8 @@
   },
   {
    "id": "MAP_ROUTE_31_VIOLET_GATE",
-   "nome": "Route 31 (Violet Gate)",
-   "curto": "Violet Gate",
+   "nome": "Route 31 (Portão de Violet)",
+   "curto": "Portão de Violet",
    "cena": "route_31",
    "x": 0,
    "y": 3,

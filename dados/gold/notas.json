@@ -7,13 +7,13 @@
   "NPC_LAKE_OF_RAGE_RED_SCALE": "Fica com você depois da batalha com o Gyarados vermelho, capturando ou não. O Mr. Pokémon, na Route 30, troca por um Exp. Share.",
   "NPC_LAKE_OF_RAGE_BLACKBELT_I": "Wesley só aparece às quartas e dá uma vez só.",
   "NPC_BLACKTHORN_CITY_SPELL_TAG": "Santos só aparece aos sábados e dá uma vez só.",
-  "NPC_ROUTE_29_PINK_BOW": "Tuscany só aparece às terças e dá uma vez só. Só depois da Zephyr Badge.",
+  "NPC_ROUTE_29_PINK_BOW": "Tuscany só aparece às terças e dá uma vez só. Só depois da Insígnia Zephyr.",
   "NPC_ROUTE_32_POISON_BARB": "Frieda só aparece às sextas e dá uma vez só.",
   "NPC_ROUTE_36_HARD_STONE": "Arthur só aparece às quintas e dá uma vez só.",
   "NPC_ROUTE_37_MAGNET": "Sunny só aparece aos domingos e dá uma vez só.",
   "NPC_ROUTE_40_SHARP_BEAK": "Monica só aparece às segundas e dá uma vez só.",
   "NPC_ROUTE_31_TM_NIGHTMARE": "Leve o Spearow com a carta, que o Randy entrega no portão da Route 35, ao homem dorminhoco. Ele fica com o Spearow.",
-  "NPC_ROUTE_32_MIRACLE_SEED": "O treinador entrega depois da Zephyr Badge e de você pegar o ovo com o ajudante do Elm.",
+  "NPC_ROUTE_32_MIRACLE_SEED": "O treinador entrega depois da Insígnia Zephyr e de você pegar o ovo com o ajudante do Elm.",
   "NPC_ROUTE_32_TM_ROAR": "O homem que ruge entrega de graça.",
   "NPC_ROUTE_34_SOFT_SAND": "Vença a Kate, depois da árvore cortável, e fale com ela de novo.",
   "NPC_ROUTE_36_SUDOWOODO": "Use a SquirtBottle na árvore estranha. Se você perder a batalha, ela continua lá; se vencer, capturar ou fugir, some. Salve antes.",
@@ -23,21 +23,21 @@
   "NPC_VERMILION_CITY_SNORLAX": "Sintonize a Poké Flute no rádio, ao lado dele. O rádio de Kanto pede a EXPN Card, da Lavender Radio Tower. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
   "NPC_VERMILION_CITY_HP_UP": "O homem entrega quando você tem as 16 insígnias.",
   "NPC_ROUTE_25_NUGGET": "Vença os treinadores do caminho e depois o Kevin, no fim.",
-  "NPC_SPROUT_TOWER_3F_HM_FLASH": "O Sage Li entrega ao ser derrotado, no topo da torre.",
+  "NPC_SPROUT_TOWER_3F_HM_FLASH": "O Sábio Li entrega ao ser derrotado, no topo da torre.",
   "NPC_NATIONAL_PARK_QUICK_CLAW": "A professora entrega de graça.",
-  "NPC_RADIO_TOWER_1F_MASTER_BALL": "Lucky Number Show: prêmio quando os 5 números do ID de um dos seus Pokémon batem com o sorteado da semana.",
-  "NPC_RADIO_TOWER_1F_EXP_SHARE": "Lucky Number Show: prêmio para 3 ou 4 números finais iguais aos do ID de um Pokémon seu.",
-  "NPC_RADIO_TOWER_1F_PP_UP": "Lucky Number Show: prêmio para 2 números finais iguais aos do ID de um Pokémon seu.",
-  "NPC_RADIO_TOWER_3F_TM_SUNNY_DAY": "A moça entrega depois que você expulsa a Team Rocket da torre.",
-  "NPC_RADIO_TOWER_4F_PINK_BOW": "A DJ Mary entrega depois que você expulsa a Team Rocket da torre.",
+  "NPC_RADIO_TOWER_1F_MASTER_BALL": "Programa do Número da Sorte: prêmio quando os 5 números do ID de um dos seus Pokémon batem com o sorteado da semana.",
+  "NPC_RADIO_TOWER_1F_EXP_SHARE": "Programa do Número da Sorte: prêmio para 3 ou 4 números finais iguais aos do ID de um Pokémon seu.",
+  "NPC_RADIO_TOWER_1F_PP_UP": "Programa do Número da Sorte: prêmio para 2 números finais iguais aos do ID de um Pokémon seu.",
+  "NPC_RADIO_TOWER_3F_TM_SUNNY_DAY": "A moça entrega depois que você expulsa a Equipe Rocket da torre.",
+  "NPC_RADIO_TOWER_4F_PINK_BOW": "A DJ Mary entrega depois que você expulsa a Equipe Rocket da torre.",
   "NPC_RADIO_TOWER_5F_BASEMENT_KEY": "Vença o falso diretor. A chave abre a porta do Goldenrod Underground.",
-  "NPC_RADIO_TOWER_5F_RAINBOW_WING": "O diretor entrega depois que você vence os chefes da Team Rocket. É o que libera o Ho-Oh.",
+  "NPC_RADIO_TOWER_5F_RAINBOW_WING": "O diretor entrega depois que você vence os chefes da Equipe Rocket. É o que libera o Ho-Oh.",
   "NPC_UNION_CAVE_B2F_LAPRAS": "Só aparece às sextas-feiras, no lago do fundo, e volta toda sexta.",
   "NPC_SLOWPOKE_WELL_B2F_KINGS_ROCK": "O homem do fundo entrega de graça.",
   "NPC_TEAM_ROCKET_BASE_B2F_HM_WHIRLPOOL": "Lance entrega depois que você derruba os três Electrodes do gerador.",
   "NPC_ILEX_FOREST_HM_CUT": "O mestre do carvão entrega depois que você leva o Farfetch'd de volta.",
   "NPC_ILEX_FOREST_TM_HEADBUTT": "O homem que bate nas árvores entrega de graça.",
-  "NPC_GOLDENROD_UNDERGROUND_WAREHOUSE_CARD_KEY": "O diretor preso entrega. A chave abre a porta do 3F da Radio Tower.",
+  "NPC_GOLDENROD_UNDERGROUND_WAREHOUSE_CARD_KEY": "O diretor preso entrega. A chave abre a porta do 3º andar da Radio Tower.",
   "NPC_MOUNT_MORTAR_B1F_TYROGUE": "Vença o Kiyo, no fundo da caverna, com um espaço no time. É um só.",
   "NPC_WHIRL_ISLAND_LUGIA_CHAMBER_LUGIA": "Leve a Silver Wing. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
   "NPC_TIN_TOWER_ROOF_HO_OH": "Leve a Rainbow Wing. Encontro único: ele some depois da batalha, mesmo se você fugir ou derrotar. Salve antes.",
@@ -51,7 +51,7 @@
   "NPC_ROUTE_39_FARMHOUSE_MOOMOO_MILK": "O fazendeiro vende depois que você cura a Miltank do celeiro. Só vende outro quando você não tem nenhum na mochila.",
   "NPC_ROUTE_39_FARMHOUSE_TM_SNORE": "Dê 7 Berries à Miltank doente do celeiro ao lado e fale com a fazendeira.",
   "NPC_MAHOGANY_GYM_TM_ICY_WIND": "Pryce entrega ao ser derrotado.",
-  "NPC_DANCE_THEATER_HM_SURF": "Vença as cinco Kimono Girls. O homem da plateia entrega.",
+  "NPC_DANCE_THEATER_HM_SURF": "Vença as cinco garotas de quimono. O homem da plateia entrega.",
   "NPC_ECRUTEAK_GYM_TM_SHADOW_BALL": "Morty entrega ao ser derrotado.",
   "NPC_ECRUTEAK_ITEMFINDER_HOUSE_ITEMFINDER": "Diga sim ao aventureiro. Ele entrega de graça.",
   "NPC_BLACKTHORN_GYM_1F_TM_DRAGONBREATH": "Só se a mochila estava cheia quando a Clair ofereceu a TM no Dragon's Den.",
@@ -63,29 +63,29 @@
   "NPC_BILLS_HOUSE_FIRE_STONE": "Avô do Bill: mostre um Growlithe depois que ele pedir. Os pedidos vêm em ordem (4º de 5).",
   "NPC_BILLS_HOUSE_THUNDERSTONE": "Avô do Bill: mostre um Pichu depois que ele pedir. Os pedidos vêm em ordem (5º de 5).",
   "NPC_CHARCOAL_KILN_CHARCOAL": "O aprendiz entrega depois que você devolve o Farfetch'd e recebe a HM01.",
-  "NPC_KURTS_HOUSE_LURE_BALL": "A primeira é presente por salvar os Slowpokes. Depois, leve um Blue Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
-  "NPC_KURTS_HOUSE_LEVEL_BALL": "Leve um Red Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
-  "NPC_KURTS_HOUSE_MOON_BALL": "Leve um Yellow Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
-  "NPC_KURTS_HOUSE_FRIEND_BALL": "Leve um Green Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
-  "NPC_KURTS_HOUSE_FAST_BALL": "Leve um White Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
-  "NPC_KURTS_HOUSE_HEAVY_BALL": "Leve um Black Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
-  "NPC_KURTS_HOUSE_LOVE_BALL": "Leve um Pink Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Team Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_LURE_BALL": "A primeira é presente por salvar os Slowpokes. Depois, leve um Blue Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Equipe Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_LEVEL_BALL": "Leve um Red Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Equipe Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_MOON_BALL": "Leve um Yellow Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Equipe Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_FRIEND_BALL": "Leve um Green Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Equipe Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_FAST_BALL": "Leve um White Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Equipe Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_HEAVY_BALL": "Leve um Black Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Equipe Rocket do Slowpoke Well.",
+  "NPC_KURTS_HOUSE_LOVE_BALL": "Leve um Pink Apricorn ao Kurt. A bola fica pronta no dia seguinte. Ele atende depois que você tira a Equipe Rocket do Slowpoke Well.",
   "NPC_AZALEA_GYM_TM_FURY_CUTTER": "Bugsy entrega ao ser derrotado.",
   "NPC_LAKE_OF_RAGE_HIDDEN_POWER_HOUSE_TM_HIDDEN_POWER": "O homem que medita entrega de graça.",
   "NPC_LAKE_OF_RAGE_MAGIKARP_HOUSE_ETHER": "Depois do Rocket Hideout, mostre um Magikarp maior que o recorde dele.",
   "NPC_ROUTE_43_GATE_TM_SLUDGE_BOMB": "O guarda entrega depois que você resolve o Rocket Hideout.",
   "NPC_VIOLET_GYM_TM_MUD_SLAP": "Falkner entrega ao ser derrotado.",
-  "NPC_VIOLET_POKECENTER_1F_TOGEPI": "O ajudante do Elm entrega o ovo depois da Zephyr Badge. Leve um espaço no time.",
+  "NPC_VIOLET_POKECENTER_1F_TOGEPI": "O ajudante do Elm entrega o ovo depois da Insígnia Zephyr. Leve um espaço no time.",
   "NPC_ROUTE_35_GOLDENROD_GATE_SPEAROW": "O Randy pede para levar este Spearow, com uma carta, ao amigo da Route 31. Se você entregar, ele não volta para você.",
   "NPC_ROUTE_35_GOLDENROD_GATE_HP_UP": "O Randy entrega depois que a carta chega ao amigo da Route 31.",
-  "NPC_ROUTE_36_NATIONAL_PARK_GATE_SUN_STONE": "Prêmio de 1º lugar do Bug-Catching Contest, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
-  "NPC_ROUTE_36_NATIONAL_PARK_GATE_EVERSTONE": "Prêmio de 2º lugar do Bug-Catching Contest, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
-  "NPC_ROUTE_36_NATIONAL_PARK_GATE_GOLD_BERRY": "Prêmio de 3º lugar do Bug-Catching Contest, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
-  "NPC_ROUTE_36_NATIONAL_PARK_GATE_BERRY": "Prêmio de consolação do Bug-Catching Contest, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
+  "NPC_ROUTE_36_NATIONAL_PARK_GATE_SUN_STONE": "Prêmio de 1º lugar do Concurso de Captura de Insetos, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
+  "NPC_ROUTE_36_NATIONAL_PARK_GATE_EVERSTONE": "Prêmio de 2º lugar do Concurso de Captura de Insetos, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
+  "NPC_ROUTE_36_NATIONAL_PARK_GATE_GOLD_BERRY": "Prêmio de 3º lugar do Concurso de Captura de Insetos, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
+  "NPC_ROUTE_36_NATIONAL_PARK_GATE_BERRY": "Prêmio de consolação do Concurso de Captura de Insetos, terça, quinta e sábado. Só passa por aqui se a mochila estava cheia na hora do prêmio.",
   "NPC_GOLDENROD_GYM_TM_ATTRACT": "Vença a Whitney, fale com a menina que vem até você e volte a falar com a líder.",
   "NPC_GOLDENROD_BIKE_SHOP_BICYCLE": "O dono empresta de graça, para você fazer propaganda.",
-  "NPC_BILLS_FAMILYS_HOUSE_EEVEE": "O Bill entrega depois que você fala com ele no Pokémon Center de Ecruteak City. É um só.",
-  "NPC_GOLDENROD_FLOWER_SHOP_SQUIRTBOTTLE": "A dona entrega depois da Plain Badge.",
+  "NPC_BILLS_FAMILYS_HOUSE_EEVEE": "O Bill entrega depois que você fala com ele no Centro Pokémon de Ecruteak City. É um só.",
+  "NPC_GOLDENROD_FLOWER_SHOP_SQUIRTBOTTLE": "A dona entrega depois da Insígnia Plain.",
   "NPC_GOLDENROD_DEPT_STORE_5F_TM_RETURN": "Só aos domingos, se o primeiro Pokémon do time tem amizade 150 ou mais.",
   "NPC_GOLDENROD_DEPT_STORE_5F_TM_FRUSTRATION": "Só aos domingos, se o primeiro Pokémon do time tem amizade abaixo de 50.",
   "NPC_ROUTE_34_ILEX_FOREST_GATE_TM_SWEET_SCENT": "A mulher entrega de graça.",
@@ -101,8 +101,8 @@
   "NPC_CIANWOOD_PHARMACY_SECRETPOTION": "O farmacêutico entrega depois que a Jasmine, no topo do farol de Olivine, explica a doença do Ampharos.",
   "NPC_ROUTE_2_NUGGET_HOUSE_NUGGET": "O homem entrega de graça.",
   "NPC_ELMS_LAB_EVERSTONE": "O Elm entrega quando você mostra o Togepi (ou Togetic) que nasceu do ovo.",
-  "NPC_ELMS_LAB_MASTER_BALL": "O Elm entrega depois da Rising Badge, de Blackthorn City.",
-  "NPC_ELMS_LAB_S_S_TICKET": "O Elm entrega depois que você vence a Elite Four. É o que abre Kanto.",
+  "NPC_ELMS_LAB_MASTER_BALL": "O Elm entrega depois da Insígnia Rising, de Blackthorn City.",
+  "NPC_ELMS_LAB_S_S_TICKET": "O Elm entrega depois que você vence a Elite dos Quatro. É o que abre Kanto.",
   "NPC_ELMS_LAB_POTION": "O ajudante entrega quando você sai com o seu inicial.",
   "NPC_ELMS_LAB_POKE_BALL": "O ajudante entrega 5 depois que você traz o Mystery Egg.",
   "NPC_ROUTE_27_SANDSTORM_HOUSE_TM_SANDSTORM": "A mulher entrega se o primeiro Pokémon do time tem amizade 150 ou mais.",
@@ -248,7 +248,7 @@
     },
     {
      "tipo": "especial",
-     "texto": "Precisa da Silver Wing, de Surf, de Whirlpool e de Strength. Aqui a asa só sai em Pewter City, no pós-game."
+     "texto": "Precisa da Silver Wing, de Surf, de Whirlpool e de Strength. Aqui a asa só sai em Pewter City, no pós-jogo."
     }
    ],
    "itens": [
@@ -318,11 +318,11 @@
    "avisos": [
     {
      "tipo": "atencao",
-     "texto": "O do Kiyo, em Mt. Mortar, é um só. Para ter mais, use o Day Care com a evolução e um Ditto."
+     "texto": "O do Kiyo, em Mt. Mortar, é um só. Para ter mais, use a creche com a evolução e um Ditto."
     },
     {
      "tipo": "especial",
-     "texto": "Vira Hitmonlee, Hitmonchan ou Hitmontop no nível 20, conforme o Attack é maior, menor ou igual ao Defense."
+     "texto": "Vira Hitmonlee, Hitmonchan ou Hitmontop no nível 20, conforme o Ataque é maior, menor ou igual à Defesa."
     }
    ]
   },
@@ -330,11 +330,11 @@
    "avisos": [
     {
      "tipo": "atencao",
-     "texto": "O do Bill é um só. Dá para comprar outros no Game Corner de Celadon City, no pós-game."
+     "texto": "O do Bill é um só. Dá para comprar outros no salão de jogos de Celadon City, no pós-jogo."
     },
     {
      "tipo": "info",
-     "texto": "São cinco evoluções. Para ter todas, gere ovos no Day Care."
+     "texto": "São cinco evoluções. Para ter todas, gere ovos na creche."
     }
    ]
   },
@@ -406,7 +406,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Só no Bug-Catching Contest do National Park, terça, quinta e sábado. Você fica com um só por concurso."
+     "texto": "Só no Concurso de Captura de Insetos do National Park, terça, quinta e sábado. Você fica com um só por concurso."
     }
    ]
   },
@@ -414,7 +414,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Só no Bug-Catching Contest do National Park, terça, quinta e sábado. Você fica com um só por concurso."
+     "texto": "Só no Concurso de Captura de Insetos do National Park, terça, quinta e sábado. Você fica com um só por concurso."
     }
    ]
   },
@@ -422,7 +422,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Só no Bug-Catching Contest do National Park, terça, quinta e sábado. Você fica com um só por concurso."
+     "texto": "Só no Concurso de Captura de Insetos do National Park, terça, quinta e sábado. Você fica com um só por concurso."
     }
    ]
   },
@@ -502,7 +502,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Só no Bug-Catching Contest do National Park, terça, quinta e sábado. Você fica com um só por concurso."
+     "texto": "Só no Concurso de Captura de Insetos do National Park, terça, quinta e sábado. Você fica com um só por concurso."
     }
    ]
   },
@@ -510,7 +510,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Só no Bug-Catching Contest do National Park, terça, quinta e sábado. Você fica com um só por concurso."
+     "texto": "Só no Concurso de Captura de Insetos do National Park, terça, quinta e sábado. Você fica com um só por concurso."
     }
    ]
   },
@@ -614,7 +614,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -622,7 +622,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -630,7 +630,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -638,7 +638,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -654,7 +654,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -662,7 +662,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -670,7 +670,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -678,7 +678,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -686,7 +686,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -694,7 +694,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -702,7 +702,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -710,7 +710,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -718,7 +718,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -726,7 +726,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -734,7 +734,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -742,7 +742,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   },
@@ -750,7 +750,7 @@
    "avisos": [
     {
      "tipo": "especial",
-     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Time Capsule, no andar de cima dos Pokémon Centers. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
+     "texto": "Não existe em nenhum dos três jogos de Johto. Vem de Red, Blue ou Yellow pela Cápsula do Tempo, no andar de cima dos Centros Pokémon. Ela abre um dia depois de você conhecer o Bill em Ecruteak City e só aceita Pokémon e golpes da primeira geração."
     }
    ]
   }
@@ -767,15 +767,15 @@
    "vazia": "Não existe nenhum. A Pokédex de Johto já inclui os 251 Pokémon que existiam nesta geração."
   },
   "posgame": {
-   "titulo": "Pós-game",
+   "titulo": "Pós-jogo",
    "texto": "",
-   "vazia": "Não existe nenhum. A Pokédex de Johto já inclui os 251 Pokémon que existiam nesta geração. Os que só aparecem depois da Elite Four estão lá com a etiqueta de pós-game."
+   "vazia": "Não existe nenhum. A Pokédex de Johto já inclui os 251 Pokémon que existiam nesta geração. Os que só aparecem depois da Elite dos Quatro estão lá com a etiqueta de pós-jogo."
   }
  },
  "areas": [
   [
    "^MAP_NATIONAL_PARK$",
-   "Terça, quinta e sábado há o Bug-Catching Contest. Fale com o guarda no portão."
+   "Terça, quinta e sábado há o Concurso de Captura de Insetos. Fale com o guarda no portão."
   ],
   [
    "^MAP_UNION_CAVE_B2F",
@@ -795,7 +795,7 @@
   ],
   [
    "^MAP_RADIO_TOWER_[345]F",
-   "A Team Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
+   "A Equipe Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
   ],
   [
    "^MAP_GOLDENROD_UNDERGROUND_(SWITCH|WAREHOUSE)",
@@ -823,27 +823,27 @@
   ]
  ],
  "requisitos": {
-  "Flash": "HM05, com a Zephyr Badge",
-  "Cut": "HM01, com a Hive Badge",
+  "Flash": "HM05, com a Insígnia Zephyr",
+  "Cut": "HM01, com a Insígnia Hive",
   "Rock Smash": "TM08, na Route 36",
-  "Surf": "HM03, com a Fog Badge",
-  "Strength": "HM04, com a Plain Badge",
-  "Fly": "HM02, com a Storm Badge",
-  "Whirlpool": "HM06, com a Glacier Badge",
-  "Waterfall": "HM07, com a Rising Badge",
-  "Zephyr Badge": "com Falkner, em Violet City",
-  "Fog Badge": "com Morty, em Ecruteak City",
-  "SquirtBottle": "na floricultura de Goldenrod City, depois da Plain Badge",
-  "Bicycle": "na Bike Shop de Goldenrod City",
+  "Surf": "HM03, com a Insígnia Fog",
+  "Strength": "HM04, com a Insígnia Plain",
+  "Fly": "HM02, com a Insígnia Storm",
+  "Whirlpool": "HM06, com a Insígnia Glacier",
+  "Waterfall": "HM07, com a Insígnia Rising",
+  "Insígnia Zephyr": "com Falkner, em Violet City",
+  "Insígnia Fog": "com Morty, em Ecruteak City",
+  "SquirtBottle": "na floricultura de Goldenrod City, depois da Insígnia Plain",
+  "Bicycle": "na loja de bicicletas de Goldenrod City",
   "Rocket Hideout resolvido": "derrube os Electrodes na base de Mahogany Town",
-  "7 insígnias": "todas menos a Rising Badge",
-  "Basement Key": "com o falso diretor, no 5F da Radio Tower",
+  "7 insígnias": "todas menos a Insígnia Rising",
+  "Basement Key": "com o falso diretor, no 5º andar da Radio Tower",
   "Card Key": "com o diretor, no Goldenrod Underground Warehouse",
-  "Radio Tower resolvida": "expulse a Team Rocket da torre de Goldenrod City",
+  "Radio Tower resolvida": "expulse a Equipe Rocket da torre de Goldenrod City",
   "Clear Bell": "com o diretor da Radio Tower",
   "Vencer Clair": "no ginásio de Blackthorn City",
   "8 insígnias": "todas as de Johto",
-  "S.S. Ticket": "com o Professor Elm, depois da Elite Four",
+  "S.S. Ticket": "com o Professor Elm, depois da Elite dos Quatro",
   "Machine Part": "escondida no ginásio de Cerulean City; leve à Power Plant",
   "Pass": "com a Copycat, em Saffron City",
   "EXPN Card": "na Lavender Radio Tower, depois da Power Plant",

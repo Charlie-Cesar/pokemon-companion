@@ -17,13 +17,14 @@ export function h(tag, props = {}, ...filhos) {
   return el;
 }
 
-export const FASES = { posgame: "Pós-game", evento: "Só por evento", troca: "Precisa de troca", fora: "Não tem neste jogo" };
+export const FASES = { posgame: "Pós-jogo", evento: "Só por evento", troca: "Precisa de troca", fora: "Não tem neste jogo" };
 export const juntar = (l, ultimo = " e ") => l.join(", ").replace(/, ([^,]*)$/, `${ultimo}$1`);
 export const semAcento = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 export const numero = (n) => `#${String(n).padStart(3, "0")}`;
 export const niveis = (l) => (l.min === l.max ? `Nv. ${l.min}` : `Nv. ${l.min} a ${l.max}`);
 export const pct = (n) => `${String(n).replace(".", ",")}%`;
-export const nomeTipo = (t) => (t === "CURSE" ? "???" : t[0] + t.slice(1).toLowerCase());
+const TIPOS = { normal: "Normal", fighting: "Lutador", flying: "Voador", poison: "Venenoso", ground: "Terrestre", rock: "Pedra", bug: "Inseto", ghost: "Fantasma", steel: "Aço", fire: "Fogo", water: "Água", grass: "Planta", electric: "Elétrico", psychic: "Psíquico", ice: "Gelo", dragon: "Dragão", dark: "Sombrio" };
+export const nomeTipo = (t) => TIPOS[t.toLowerCase()] ?? "???";
 
 export const tipoTag = (t) => h("span", { class: `tipo t-${t.toLowerCase()}` }, nomeTipo(t));
 
