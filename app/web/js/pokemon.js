@@ -3,7 +3,7 @@
 import { encher, surgir } from "./animar.js";
 import { nota, salvarNota } from "./estado.js";
 import { botoesMarca, soOvo, tagFase, tagVersoes, visiveis } from "./pokedex.js";
-import { FASES, h, juntar, niveis, numero, pct, tipoTag, corTipos } from "./util.js";
+import { FASES, h, juntar, niveis, nomeTipo, numero, pct, tipoTag, corTipos } from "./util.js";
 
 const STATS = [["HP", "HP"], ["Attack", "Ataque"], ["Defense", "Defesa"], ["SpAttack", "Ataque Esp."], ["SpDefense", "Defesa Esp."], ["Special", "Especial"], ["Speed", "Velocidade"]];
 const quadro = (titulo, ...c) => h("section", { class: "quadro" }, h("h2", {}, titulo), ...c);
@@ -116,21 +116,19 @@ function atacaCom(jogo, p, tipo) {
   return false;
 }
 
-function ataques(jogo, p) {
-  const linha = (tipo) => {
-    const fortes = Object.entries(jogo.eficacia[tipo]).filter(([, x]) => x === 2).map(([t]) => t);
-    return [h("dt", {}, "Golpe ", tipoTag(tipo)), h("dd", {}, fortes.length ? fortes.map(tipoTag) : "Nenhum tipo",
-      !fortes.length || atacaCom(jogo, p, tipo) ? null : h("small", {}, `${p.nome} não aprende golpe deste tipo que aproveite a vantagem.`))];
-  };
-  return quadro("Forte contra", h("p", {}, "Com golpes do tipo dele, o dano dobra contra:"), h("dl", { class: "defesas ataques" }, p.tipos.map(linha)));
-}
-
-function defesas(p) {
+function vantagens(jogo, p) {
+  const dobra = (tipo) => Object.entries(jogo.eficacia[tipo]).filter(([, x]) => x === 2).map(([t]) => t);
+  const comVantagem = p.tipos.filter((t) => dobra(t).length);
+  const usados = comVantagem.filter((t) => atacaCom(jogo, p, t));
+  const fortes = [...new Set(usados.flatMap(dobra))];
   const grupo = (v) => Object.entries(p.defesas).filter(([, x]) => x === v).map(([t]) => t);
   const linhas = [[4, "Fraqueza 4×"], [2, "Fraqueza 2×"], [0.5, "Resiste ½×"], [0.25, "Resiste ¼×"], [0, "Imune"]].map(([v, n]) => [n, grupo(v)]).filter(([, l]) => l.length);
   const levitar = p.habilidades.some((x) => x.nome === "Levitate");
-  return quadro("Fraquezas e resistências",
-    h("dl", { class: "defesas" }, linhas.map(([n, l]) => [h("dt", {}, n), h("dd", {}, l.map(tipoTag))])),
+  const dica = usados.length ? `Para bater forte, use golpes do tipo ${juntar(usados.map(nomeTipo), " ou ")}.`
+    : comVantagem.length ? `${p.nome} não aprende golpe de ataque do próprio tipo que dê vantagem.` : null;
+  return quadro("Vantagens e fraquezas",
+    h("dl", { class: "defesas" }, h("dt", { class: "forte" }, "Forte contra"), h("dd", { class: "forte" }, fortes.length ? fortes.map(tipoTag) : "Nenhum tipo", dica ? h("small", {}, dica) : null),
+      linhas.map(([n, l]) => [h("dt", {}, n), h("dd", {}, l.map(tipoTag))])),
     levitar ? h("p", {}, "Com Levitate, também é imune ao tipo Terrestre.") : null);
 }
 
@@ -196,7 +194,7 @@ export function telaPokemon(corpo, jogo, p) {
     evolui ? h("section", { class: "quadro evolucao" }, h("h2", {}, "Linha evolutiva"), linhaEvolutiva(jogo, p)) : null,
     h("div", { class: "colunas" },
       h("div", {}, comoObter(jogo, p), golpes(jogo, p)),
-      h("div", {}, evolui ? null : quadro("Linha evolutiva", linhaEvolutiva(jogo, p), h("p", { class: "vazio" }, `${p.nome} não evolui.`)), captura(jogo, p), ataques(jogo, p), defesas(p),
+      h("div", {}, evolui ? null : quadro("Linha evolutiva", linhaEvolutiva(jogo, p), h("p", { class: "vazio" }, `${p.nome} não evolui.`)), captura(jogo, p), vantagens(jogo, p),
         jogo.geracao > 1 ? quadro("Itens que carrega selvagem", p.itensSelvagem.length
           ? h("ul", { class: "carrega" }, p.itensSelvagem.map((x) => h("li", {}, icone(jogo, x.item), jogo.itens[x.item].nome, h("b", {}, pct(x.chance)))))
           : h("p", {}, "Nenhum.")) : null,

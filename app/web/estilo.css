@@ -293,7 +293,9 @@ a.forma:hover { background: var(--sup2); }
 .defesas { display: grid; grid-template-columns: auto 1fr; gap: .6rem 1rem; margin: 0; }
 .defesas dt { color: var(--suave); white-space: nowrap; }
 .defesas dd { margin: 0; display: flex; flex-wrap: wrap; gap: 5px; }
-.ataques dd small { flex-basis: 100%; color: var(--suave); }
+.defesas .forte { padding-bottom: .8rem; border-bottom: 1px solid var(--linha); }
+.defesas dt.forte { color: inherit; font-weight: 700; margin-right: -1rem; }
+.defesas dd small { flex-basis: 100%; color: var(--suave); }
 .carrega li { display: flex; align-items: center; gap: .7rem; }
 .carrega b { margin-left: auto; }
 .quadro textarea { width: 100%; resize: vertical; }
