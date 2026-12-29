@@ -243,7 +243,8 @@ def main():
         D.salvar_icone(i, IMG / "itens" / f"{i[5:].lower()}.png")
     mv = {m for d in dados for m in [x[1] for x in d["golpes"]["nivel"]] + [x[1] for x in d["golpes"]["maquina"]] + d["golpes"]["ovo"] + d["golpes"]["tutor"]}
     gravar(SAIDA / "mapas.json", {"jogo": {"versao": J.VERSAO, "versoes": J.VERSOES, "regiao": J.REGIAO, "geracao": J.GERACAO, "mostrarFora": J.MOSTRAR_FORA, "imagens": J.IMAGENS, "dayCare": J.DAY_CARE}, "cenas": cenas, "mapas": lista_mapas})
-    gravar(SAIDA / "pokemon.json", {"lista": dados, "parentes": [{"id": s, "nome": D.nomes[s], "img": D.imagem(s), "nacional": D.nacional[s[8:]], "evolui": evolui(s, usados_i)} for s in sorted(parentes)]})
+    gravar(SAIDA / "pokemon.json", {"lista": dados, "parentes": [{"id": s, "nome": D.nomes[s], "img": D.imagem(s), "nacional": D.nacional[s[8:]], "evolui": evolui(s, usados_i)} for s in sorted(parentes)],
+                                    "eficacia": {a: {d: D.efic[a, d] for d in D.TIPOS if (a, d) in D.efic} for a in D.TIPOS}})
     gravar(SAIDA / "golpes.json", {m: D.golpes[m] for m in sorted(mv)})
     gravar(SAIDA / "itens.json", {i: {**D.itens[i], "onde": onde[i], "img": i[5:].lower()} for i in sorted(usados_i)})
     print("sem tradução:", traduzir(SAIDA) or "nada")

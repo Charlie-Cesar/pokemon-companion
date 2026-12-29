@@ -556,7 +556,8 @@ def main():
     mv = {m for d in dados for m in [x[1] for x in d["golpes"]["nivel"]] + [x[1] for x in d["golpes"]["maquina"]] + d["golpes"]["ovo"] + d["golpes"]["tutor"]}
     gravar(SAIDA / "mapas.json", {"jogo": {"versao": J.VERSAO, "versoes": J.VERSOES, "regiao": J.REGIAO, "mostrarFora": J.MOSTRAR_FORA, "imagens": J.IMAGENS, "dayCare": J.DAY_CARE}, "cenas": cenas, "mapas": lista_mapas})
     gravar(SAIDA / "pokemon.json", {"lista": dados, "parentes": [{"id": s, "nome": nomes[s], "img": R.imagem(s), "nacional": nacional[s[8:]],
-                                    "evolui": [{"para": p, "como": texto_evolucao(t, v, p), "item": v if v.startswith("ITEM_") and v in usados_i else None} for t, v, p in evolucoes.get(s, [])]} for s in sorted(parentes)]})
+                                    "evolui": [{"para": p, "como": texto_evolucao(t, v, p), "item": v if v.startswith("ITEM_") and v in usados_i else None} for t, v, p in evolucoes.get(s, [])]} for s in sorted(parentes)],
+                                    "eficacia": {a: {d: efic[a, d] for d in TIPOS if (a, d) in efic} for a in TIPOS}})
     gravar(SAIDA / "golpes.json", {m: golpes[m] for m in sorted(mv)})
     gravar(SAIDA / "itens.json", {**{i: {**itens[i], "onde": onde[i], "img": i[5:].lower()} for i in sorted(usados_i)}, "SORTEIO": SORTEIO})
     print("sem tradução:", traduzir(SAIDA) or "nada")

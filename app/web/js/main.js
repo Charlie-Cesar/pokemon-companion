@@ -18,12 +18,12 @@ let anterior = null; // de onde se veio, para o sprite ou a capa viajar de volta
 async function carregarJogo(id) {
   if (!jogosCarregados[id]) {
     const base = `/dados/${id}/`;
-    const [mapas, { lista: pokemon, parentes }, golpes, itens, notas] = await Promise.all(
+    const [mapas, { lista: pokemon, parentes, eficacia }, golpes, itens, notas] = await Promise.all(
       ["mapas", "pokemon", "golpes", "itens", "notas"].map((n) => buscarJson(`${base}${n}.json`)));
     const info = grupos.flatMap((g) => g.jogos).find((j) => j.id === id);
     const indice = (l) => Object.fromEntries(l.map((p) => [p.id, p]));
     jogosCarregados[id] = {
-      geracao: 3, id, info, mapas, pokemon, golpes, itens, notas, ...mapas.jogo,
+      geracao: 3, id, info, mapas, pokemon, eficacia, golpes, itens, notas, ...mapas.jogo,
       img: `/dados/${mapas.jogo.imagens}/img/`, // versões irmãs dividem as imagens
       porId: indice(pokemon),
       arvore: indice([...pokemon, ...parentes]), // inclui evoluções que não entram na lista do jogo

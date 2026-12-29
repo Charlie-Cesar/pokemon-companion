@@ -102,6 +102,29 @@ function captura(jogo, p) {
     h("ul", { class: "cuidados" }, cuidados.map((t) => h("li", {}, t)), h("li", {}, c.status ?? "Dormindo ou congelado, a taxa dobra. Envenenado, queimado ou paralisado, sobe 50%.")));
 }
 
+/** Golpes que ignoram a tabela de tipos na hora do dano: valor fixo, nocaute direto ou dano sem tipo. */
+const SEM_VANTAGEM = new Set(["COUNTER", "MIRROR_COAT", "BIDE", "DRAGON_RAGE", "SONICBOOM", "SONIC_BOOM", "SEISMIC_TOSS", "NIGHT_SHADE", "PSYWAVE", "SUPER_FANG", "ENDEAVOR",
+  "FISSURE", "GUILLOTINE", "HORN_DRILL", "SHEER_COLD", "FUTURE_SIGHT", "DOOM_DESIRE", "BEAT_UP"].map((n) => `MOVE_${n}`));
+
+/** O tipo tem algum golpe de ataque que este Pokémon aprende, contando o que vem das formas anteriores? */
+function atacaCom(jogo, p, tipo) {
+  for (let x = p; x; x = jogo.porId[x.anterior]) {
+    const g = x.golpes;
+    const ids = [...g.nivel.map(([, m]) => m), ...g.maquina.map(([, m]) => m), ...g.ovo, ...g.tutor];
+    if (ids.some((m) => jogo.golpes[m].tipo === tipo && jogo.golpes[m].poder > 0 && !SEM_VANTAGEM.has(m))) return true;
+  }
+  return false;
+}
+
+function ataques(jogo, p) {
+  const linha = (tipo) => {
+    const fortes = Object.entries(jogo.eficacia[tipo]).filter(([, x]) => x === 2).map(([t]) => t);
+    return [h("dt", {}, "Golpe ", tipoTag(tipo)), h("dd", {}, fortes.length ? fortes.map(tipoTag) : "Nenhum tipo",
+      !fortes.length || atacaCom(jogo, p, tipo) ? null : h("small", {}, `${p.nome} não aprende golpe deste tipo que aproveite a vantagem.`))];
+  };
+  return quadro("Forte contra", h("p", {}, "Com golpes do tipo dele, o dano dobra contra:"), h("dl", { class: "defesas ataques" }, p.tipos.map(linha)));
+}
+
 function defesas(p) {
   const grupo = (v) => Object.entries(p.defesas).filter(([, x]) => x === v).map(([t]) => t);
   const linhas = [[4, "Fraqueza 4×"], [2, "Fraqueza 2×"], [0.5, "Resiste ½×"], [0.25, "Resiste ¼×"], [0, "Imune"]].map(([v, n]) => [n, grupo(v)]).filter(([, l]) => l.length);
@@ -173,7 +196,7 @@ export function telaPokemon(corpo, jogo, p) {
     evolui ? h("section", { class: "quadro evolucao" }, h("h2", {}, "Linha evolutiva"), linhaEvolutiva(jogo, p)) : null,
     h("div", { class: "colunas" },
       h("div", {}, comoObter(jogo, p), golpes(jogo, p)),
-      h("div", {}, evolui ? null : quadro("Linha evolutiva", linhaEvolutiva(jogo, p), h("p", { class: "vazio" }, `${p.nome} não evolui.`)), captura(jogo, p), defesas(p),
+      h("div", {}, evolui ? null : quadro("Linha evolutiva", linhaEvolutiva(jogo, p), h("p", { class: "vazio" }, `${p.nome} não evolui.`)), captura(jogo, p), ataques(jogo, p), defesas(p),
         jogo.geracao > 1 ? quadro("Itens que carrega selvagem", p.itensSelvagem.length
           ? h("ul", { class: "carrega" }, p.itensSelvagem.map((x) => h("li", {}, icone(jogo, x.item), jogo.itens[x.item].nome, h("b", {}, pct(x.chance)))))
           : h("p", {}, "Nenhum.")) : null,
