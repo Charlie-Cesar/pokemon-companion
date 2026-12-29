@@ -116,19 +116,21 @@ function atacaCom(jogo, p, tipo) {
   return false;
 }
 
-function vantagens(jogo, p) {
-  const dobra = (tipo) => Object.entries(jogo.eficacia[tipo]).filter(([, x]) => x === 2).map(([t]) => t);
-  const comVantagem = p.tipos.filter((t) => dobra(t).length);
-  const usados = comVantagem.filter((t) => atacaCom(jogo, p, t));
-  const fortes = [...new Set(usados.flatMap(dobra))];
+function tiposFortes(jogo, p) {
+  const linha = (tipo) => {
+    const fortes = Object.entries(jogo.eficacia[tipo]).filter(([, x]) => x === 2).map(([t]) => t);
+    return [h("dt", {}, tipoTag(tipo), h("b", {}, "=")), h("dd", {}, fortes.length ? fortes.map(tipoTag) : "nenhum",
+      !fortes.length || atacaCom(jogo, p, tipo) ? null : h("small", {}, `Mas ${p.nome} não aprende golpe de ataque ${nomeTipo(tipo)} que dê essa vantagem.`))];
+  };
+  return quadro("Tipos fortes", h("dl", { class: "defesas fortes" }, p.tipos.map(linha)));
+}
+
+function defesas(p) {
   const grupo = (v) => Object.entries(p.defesas).filter(([, x]) => x === v).map(([t]) => t);
   const linhas = [[4, "Fraqueza 4×"], [2, "Fraqueza 2×"], [0.5, "Resiste ½×"], [0.25, "Resiste ¼×"], [0, "Imune"]].map(([v, n]) => [n, grupo(v)]).filter(([, l]) => l.length);
   const levitar = p.habilidades.some((x) => x.nome === "Levitate");
-  const dica = usados.length ? `Para bater forte, use golpes do tipo ${juntar(usados.map(nomeTipo), " ou ")}.`
-    : comVantagem.length ? `${p.nome} não aprende golpe de ataque do próprio tipo que dê vantagem.` : null;
-  return quadro("Vantagens e fraquezas",
-    h("dl", { class: "defesas" }, h("dt", { class: "forte" }, "Forte contra"), h("dd", { class: "forte" }, fortes.length ? fortes.map(tipoTag) : "Nenhum tipo", dica ? h("small", {}, dica) : null),
-      linhas.map(([n, l]) => [h("dt", {}, n), h("dd", {}, l.map(tipoTag))])),
+  return quadro("Fraquezas e resistências",
+    h("dl", { class: "defesas" }, linhas.map(([n, l]) => [h("dt", {}, n), h("dd", {}, l.map(tipoTag))])),
     levitar ? h("p", {}, "Com Levitate, também é imune ao tipo Terrestre.") : null);
 }
 
@@ -194,7 +196,7 @@ export function telaPokemon(corpo, jogo, p) {
     evolui ? h("section", { class: "quadro evolucao" }, h("h2", {}, "Linha evolutiva"), linhaEvolutiva(jogo, p)) : null,
     h("div", { class: "colunas" },
       h("div", {}, comoObter(jogo, p), golpes(jogo, p)),
-      h("div", {}, evolui ? null : quadro("Linha evolutiva", linhaEvolutiva(jogo, p), h("p", { class: "vazio" }, `${p.nome} não evolui.`)), captura(jogo, p), vantagens(jogo, p),
+      h("div", {}, evolui ? null : quadro("Linha evolutiva", linhaEvolutiva(jogo, p), h("p", { class: "vazio" }, `${p.nome} não evolui.`)), captura(jogo, p), tiposFortes(jogo, p), defesas(p),
         jogo.geracao > 1 ? quadro("Itens que carrega selvagem", p.itensSelvagem.length
           ? h("ul", { class: "carrega" }, p.itensSelvagem.map((x) => h("li", {}, icone(jogo, x.item), jogo.itens[x.item].nome, h("b", {}, pct(x.chance)))))
           : h("p", {}, "Nenhum.")) : null,
