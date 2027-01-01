@@ -57,6 +57,8 @@ def contagens(mapas, porId, itens, conferir):
             conferir(x["especie"] in porId if x.get("especie") else x["item"] in itens, f"{x['id']}: sem ficha")
         for w in m["passagens"]:
             conferir(w["para"] in ids_mapas, f"{mid}: passagem para fora")
+            a = next(a for a in mapas["mapas"] if a["id"] == w["para"])
+            conferir(w["sai"] is None or 0 <= w["sai"][0] < a["w"] and 0 <= w["sai"][1] < a["h"], f"{mid}: chegada fora do mapa")
         i = constantes.index(mid[4:]) if mid[4:] in constantes else None
         for metodo, lista in zip(("Grama", "Surf"), selvagens.get(rotulos[i], [[], []]) if i is not None and i < len(rotulos) else [[], []]):
             nossos = [r for r in m["encontros"] if (r["metodo"] == "Surf") == (metodo == "Surf") and r["metodo"] in ("Grama", "Andando", "Surf")]

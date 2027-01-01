@@ -157,24 +157,35 @@ def montar():
     return cenas, lugar
 
 
+def chegada(w):
+    """[x, y] de onde a passagem deixa o jogador no outro mapa, ou None."""
+    d = mapas[w["dest_map"]]
+    lista = [(a["x"], a["y"]) for a in d["warp_events"]] if "dest_warp_id" in w else [a[:2] for a in d["_warps"]]
+    n = int(w["dest_warp_id"]) if "dest_warp_id" in w else w["n"] - 1
+    return [*lista[n]] if 0 <= n < len(lista) else None
+
+
 def passagens():
-    """{mapa: [{x, y, para}]}; x nulo quando a ligação não é uma porta."""
+    """{mapa: [{x, y, para, sai}]}; x nulo quando a ligação não é uma porta, sai nulo quando o ponto de chegada não é fixo."""
     saida = defaultdict(list)
     for mid in usados:
-        vistos = []
+        vistos, (larg, alt) = [], tamanho(mid)
         for w in mapas[mid]["warp_events"]:
             d = w["dest_map"]
+            if not (0 <= w["x"] < larg and 0 <= w["y"] < alt):  # sobra de desenvolvimento, ninguém chega nela
+                continue
             if d not in usados or any(p["para"] == d and abs(p["x"] - w["x"]) + abs(p["y"] - w["y"]) <= 1 for p in vistos):
                 continue
-            vistos.append({"x": w["x"], "y": w["y"], "para": d})
+            vistos.append({"x": w["x"], "y": w["y"], "para": d, "sai": chegada(w)})
         saida[mid] = vistos
         for c in mapas[mid]["connections"]:
             if c["direction"] in ("dive", "emerge") and c["map"] in usados:
-                saida[mid].append({"x": None, "y": None, "para": c["map"]})
+                saida[mid].append({"x": None, "y": None, "para": c["map"], "sai": None})
     extras = [(a, b) for a, b, *_ in LIGACOES + LIGACOES_DIVE if not (J.LIGACOES_OCULTAS and J.LIGACOES_OCULTAS.search(a))] + [(a, d[0]) for a, d in mundo.dive_warp.items()] + [(a, b) for a, b in MARE.items()] + [(b, a) for a, b in MARE.items()]
     for a, b in extras:
         if a in usados and b in usados and all(p["para"] != b for p in saida[a]):
-            saida[a].append({"x": None, "y": None, "para": b})
+            pontos = {(x, y) for d, x, y, *_ in [*script_warp.get(a, ()), *([mundo.dive_warp[a]] if a in mundo.dive_warp else [])] if d == b}
+            saida[a].append({"x": None, "y": None, "para": b, "sai": [*pontos.pop()] if len(pontos) == 1 else None})
     return saida
 
 

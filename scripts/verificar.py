@@ -59,6 +59,8 @@ for m in mapas["mapas"]:
         conferir(x["especie"] in porId if x.get("especie") else x["item"] in itens, f"{x['id']}: sem ficha")
     for w in m["passagens"]:
         conferir(w["para"] in ids_mapas, f"{m['id']}: passagem para fora")
+        a = next(a for a in mapas["mapas"] if a["id"] == w["para"])
+        conferir(w["sai"] is None or 0 <= w["sai"][0] < a["w"] and 0 <= w["sai"][1] < a["h"], f"{m['id']}: chegada fora do mapa")
     e = enc.get(m["id"], {})
     normais = [r for r in m["encontros"] if r["metodo"] != "Pesca especial"]
     conferir(sum(r["chance"] for r in normais) == sum(VAGAS[t] for t in VAGAS if t in e) * 100, f"{m['id']}: as chances não somam 100% por método")

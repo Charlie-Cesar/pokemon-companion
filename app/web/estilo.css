@@ -147,6 +147,8 @@ a.capa:hover img, a.capa:focus-visible img { transform: translateY(-5px); box-sh
 .ficha-item ul { display: grid; gap: .2rem; }
 .neste-ponto { margin-bottom: 12px; }
 .neste-ponto .chips { margin-top: 4px; }
+.veio-de { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; padding: .7rem .9rem; border-radius: var(--r2); background: var(--sup2); border-left: 5px solid #d3135f; }
+.veio-de p { flex: 1 0 100%; }
 .painel .alerta { margin: 10px 0; color: var(--tinta); }
 .painel .selo { vertical-align: middle; font-family: "Segoe UI", sans-serif; }
 .ficha-item dt { font-size: .85rem; font-weight: 600; color: var(--acento-texto); }

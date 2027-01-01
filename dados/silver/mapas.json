@@ -627,22 +627,38 @@
     {
      "x": 6,
      "y": 3,
-     "para": "MAP_ELMS_LAB"
+     "para": "MAP_ELMS_LAB",
+     "sai": [
+      4,
+      11
+     ]
     },
     {
      "x": 13,
      "y": 5,
-     "para": "MAP_PLAYERS_HOUSE_1F"
+     "para": "MAP_PLAYERS_HOUSE_1F",
+     "sai": [
+      6,
+      7
+     ]
     },
     {
      "x": 3,
      "y": 11,
-     "para": "MAP_PLAYERS_NEIGHBORS_HOUSE"
+     "para": "MAP_PLAYERS_NEIGHBORS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 11,
      "y": 13,
-     "para": "MAP_ELMS_HOUSE"
+     "para": "MAP_ELMS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -768,27 +784,47 @@
     {
      "x": 23,
      "y": 3,
-     "para": "MAP_CHERRYGROVE_MART"
+     "para": "MAP_CHERRYGROVE_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 29,
      "y": 3,
-     "para": "MAP_CHERRYGROVE_POKECENTER_1F"
+     "para": "MAP_CHERRYGROVE_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 17,
      "y": 7,
-     "para": "MAP_CHERRYGROVE_GYM_SPEECH_HOUSE"
+     "para": "MAP_CHERRYGROVE_GYM_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 25,
      "y": 9,
-     "para": "MAP_GUIDE_GENTS_HOUSE"
+     "para": "MAP_GUIDE_GENTS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 31,
      "y": 11,
-     "para": "MAP_CHERRYGROVE_EVOLUTION_SPEECH_HOUSE"
+     "para": "MAP_CHERRYGROVE_EVOLUTION_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -968,42 +1004,74 @@
     {
      "x": 9,
      "y": 17,
-     "para": "MAP_VIOLET_MART"
+     "para": "MAP_VIOLET_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 18,
      "y": 17,
-     "para": "MAP_VIOLET_GYM"
+     "para": "MAP_VIOLET_GYM",
+     "sai": [
+      4,
+      15
+     ]
     },
     {
      "x": 30,
      "y": 17,
-     "para": "MAP_EARLS_POKEMON_ACADEMY"
+     "para": "MAP_EARLS_POKEMON_ACADEMY",
+     "sai": [
+      3,
+      15
+     ]
     },
     {
      "x": 3,
      "y": 15,
-     "para": "MAP_VIOLET_NICKNAME_SPEECH_HOUSE"
+     "para": "MAP_VIOLET_NICKNAME_SPEECH_HOUSE",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 31,
      "y": 25,
-     "para": "MAP_VIOLET_POKECENTER_1F"
+     "para": "MAP_VIOLET_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 21,
      "y": 29,
-     "para": "MAP_VIOLET_KYLES_HOUSE"
+     "para": "MAP_VIOLET_KYLES_HOUSE",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 23,
      "y": 5,
-     "para": "MAP_SPROUT_TOWER_1F"
+     "para": "MAP_SPROUT_TOWER_1F",
+     "sai": [
+      9,
+      15
+     ]
     },
     {
      "x": 39,
      "y": 24,
-     "para": "MAP_ROUTE_31_VIOLET_GATE"
+     "para": "MAP_ROUTE_31_VIOLET_GATE",
+     "sai": [
+      0,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -1110,37 +1178,65 @@
     {
      "x": 15,
      "y": 9,
-     "para": "MAP_AZALEA_POKECENTER_1F"
+     "para": "MAP_AZALEA_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 21,
      "y": 13,
-     "para": "MAP_CHARCOAL_KILN"
+     "para": "MAP_CHARCOAL_KILN",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 21,
      "y": 5,
-     "para": "MAP_AZALEA_MART"
+     "para": "MAP_AZALEA_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 5,
-     "para": "MAP_KURTS_HOUSE"
+     "para": "MAP_KURTS_HOUSE",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 10,
      "y": 15,
-     "para": "MAP_AZALEA_GYM"
+     "para": "MAP_AZALEA_GYM",
+     "sai": [
+      4,
+      15
+     ]
     },
     {
      "x": 31,
      "y": 7,
-     "para": "MAP_SLOWPOKE_WELL_B1F"
+     "para": "MAP_SLOWPOKE_WELL_B1F",
+     "sai": [
+      17,
+      15
+     ]
     },
     {
      "x": 2,
      "y": 10,
-     "para": "MAP_ILEX_FOREST_AZALEA_GATE"
+     "para": "MAP_ILEX_FOREST_AZALEA_GATE",
+     "sai": [
+      9,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -1306,32 +1402,56 @@
     {
      "x": 17,
      "y": 41,
-     "para": "MAP_MANIAS_HOUSE"
+     "para": "MAP_MANIAS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 8,
      "y": 43,
-     "para": "MAP_CIANWOOD_GYM"
+     "para": "MAP_CIANWOOD_GYM",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 23,
      "y": 43,
-     "para": "MAP_CIANWOOD_POKECENTER_1F"
+     "para": "MAP_CIANWOOD_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 15,
      "y": 47,
-     "para": "MAP_CIANWOOD_PHARMACY"
+     "para": "MAP_CIANWOOD_PHARMACY",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 31,
-     "para": "MAP_CIANWOOD_PHOTO_STUDIO"
+     "para": "MAP_CIANWOOD_PHOTO_STUDIO",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 15,
      "y": 37,
-     "para": "MAP_CIANWOOD_LUGIA_SPEECH_HOUSE"
+     "para": "MAP_CIANWOOD_LUGIA_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -1429,77 +1549,137 @@
     {
      "x": 24,
      "y": 7,
-     "para": "MAP_GOLDENROD_GYM"
+     "para": "MAP_GOLDENROD_GYM",
+     "sai": [
+      2,
+      17
+     ]
     },
     {
      "x": 29,
      "y": 29,
-     "para": "MAP_GOLDENROD_BIKE_SHOP"
+     "para": "MAP_GOLDENROD_BIKE_SHOP",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 31,
      "y": 21,
-     "para": "MAP_GOLDENROD_HAPPINESS_RATER"
+     "para": "MAP_GOLDENROD_HAPPINESS_RATER",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 5,
      "y": 25,
-     "para": "MAP_BILLS_FAMILYS_HOUSE"
+     "para": "MAP_BILLS_FAMILYS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 13,
-     "para": "MAP_GOLDENROD_MAGNET_TRAIN_STATION"
+     "para": "MAP_GOLDENROD_MAGNET_TRAIN_STATION",
+     "sai": [
+      9,
+      17
+     ]
     },
     {
      "x": 33,
      "y": 5,
-     "para": "MAP_GOLDENROD_FLOWER_SHOP"
+     "para": "MAP_GOLDENROD_FLOWER_SHOP",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 15,
      "y": 27,
-     "para": "MAP_GOLDENROD_POKECENTER_1F"
+     "para": "MAP_GOLDENROD_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 33,
      "y": 9,
-     "para": "MAP_GOLDENROD_PP_SPEECH_HOUSE"
+     "para": "MAP_GOLDENROD_PP_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 15,
      "y": 7,
-     "para": "MAP_GOLDENROD_NAME_RATER"
+     "para": "MAP_GOLDENROD_NAME_RATER",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 24,
      "y": 27,
-     "para": "MAP_GOLDENROD_DEPT_STORE_1F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_1F",
+     "sai": [
+      7,
+      7
+     ]
     },
     {
      "x": 14,
      "y": 21,
-     "para": "MAP_GOLDENROD_GAME_CORNER"
+     "para": "MAP_GOLDENROD_GAME_CORNER",
+     "sai": [
+      2,
+      13
+     ]
     },
     {
      "x": 5,
      "y": 15,
-     "para": "MAP_RADIO_TOWER_1F"
+     "para": "MAP_RADIO_TOWER_1F",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 19,
      "y": 1,
-     "para": "MAP_ROUTE_35_GOLDENROD_GATE"
+     "para": "MAP_ROUTE_35_GOLDENROD_GATE",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 5,
-     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES"
+     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES",
+     "sai": [
+      20,
+      29
+     ]
     },
     {
      "x": 11,
      "y": 29,
-     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES"
+     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES",
+     "sai": [
+      4,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -1611,47 +1791,83 @@
     {
      "x": 13,
      "y": 21,
-     "para": "MAP_OLIVINE_POKECENTER_1F"
+     "para": "MAP_OLIVINE_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 10,
      "y": 11,
-     "para": "MAP_OLIVINE_GYM"
+     "para": "MAP_OLIVINE_GYM",
+     "sai": [
+      4,
+      15
+     ]
     },
     {
      "x": 25,
      "y": 11,
-     "para": "MAP_OLIVINE_TIMS_HOUSE"
+     "para": "MAP_OLIVINE_TIMS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 29,
      "y": 11,
-     "para": "MAP_OLIVINE_PUNISHMENT_SPEECH_HOUSE"
+     "para": "MAP_OLIVINE_PUNISHMENT_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 13,
      "y": 15,
-     "para": "MAP_OLIVINE_GOOD_ROD_HOUSE"
+     "para": "MAP_OLIVINE_GOOD_ROD_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 21,
-     "para": "MAP_OLIVINE_CAFE"
+     "para": "MAP_OLIVINE_CAFE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 19,
      "y": 17,
-     "para": "MAP_OLIVINE_MART"
+     "para": "MAP_OLIVINE_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 29,
      "y": 27,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_1F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_1F",
+     "sai": [
+      10,
+      17
+     ]
     },
     {
      "x": 19,
      "y": 27,
-     "para": "MAP_OLIVINE_PORT_PASSAGE"
+     "para": "MAP_OLIVINE_PORT_PASSAGE",
+     "sai": [
+      15,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -1794,62 +2010,110 @@
     {
      "x": 35,
      "y": 26,
-     "para": "MAP_ROUTE_42_ECRUTEAK_GATE"
+     "para": "MAP_ROUTE_42_ECRUTEAK_GATE",
+     "sai": [
+      0,
+      4
+     ]
     },
     {
      "x": 18,
      "y": 11,
-     "para": "MAP_ECRUTEAK_TIN_TOWER_ENTRANCE"
+     "para": "MAP_ECRUTEAK_TIN_TOWER_ENTRANCE",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 20,
      "y": 2,
-     "para": "MAP_ECRUTEAK_TIN_TOWER_BACK_ENTRANCE"
+     "para": "MAP_ECRUTEAK_TIN_TOWER_BACK_ENTRANCE",
+     "sai": [
+      7,
+      4
+     ]
     },
     {
      "x": 23,
      "y": 27,
-     "para": "MAP_ECRUTEAK_POKECENTER_1F"
+     "para": "MAP_ECRUTEAK_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 5,
      "y": 21,
-     "para": "MAP_ECRUTEAK_LUGIA_SPEECH_HOUSE"
+     "para": "MAP_ECRUTEAK_LUGIA_SPEECH_HOUSE",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 23,
      "y": 21,
-     "para": "MAP_DANCE_THEATER"
+     "para": "MAP_DANCE_THEATER",
+     "sai": [
+      5,
+      13
+     ]
     },
     {
      "x": 29,
      "y": 21,
-     "para": "MAP_ECRUTEAK_MART"
+     "para": "MAP_ECRUTEAK_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 6,
      "y": 27,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 13,
      "y": 27,
-     "para": "MAP_ECRUTEAK_ITEMFINDER_HOUSE"
+     "para": "MAP_ECRUTEAK_ITEMFINDER_HOUSE",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 37,
      "y": 7,
-     "para": "MAP_TIN_TOWER_1F"
+     "para": "MAP_TIN_TOWER_1F",
+     "sai": [
+      9,
+      15
+     ]
     },
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_BURNED_TOWER_1F"
+     "para": "MAP_BURNED_TOWER_1F",
+     "sai": [
+      9,
+      15
+     ]
     },
     {
      "x": 0,
      "y": 18,
-     "para": "MAP_ROUTE_38_ECRUTEAK_GATE"
+     "para": "MAP_ROUTE_38_ECRUTEAK_GATE",
+     "sai": [
+      9,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -1936,27 +2200,47 @@
     {
      "x": 11,
      "y": 7,
-     "para": "MAP_MAHOGANY_MART_1F"
+     "para": "MAP_MAHOGANY_MART_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 17,
      "y": 7,
-     "para": "MAP_MAHOGANY_RED_GYARADOS_SPEECH_HOUSE"
+     "para": "MAP_MAHOGANY_RED_GYARADOS_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 6,
      "y": 13,
-     "para": "MAP_MAHOGANY_GYM"
+     "para": "MAP_MAHOGANY_GYM",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 15,
      "y": 13,
-     "para": "MAP_MAHOGANY_POKECENTER_1F"
+     "para": "MAP_MAHOGANY_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 1,
-     "para": "MAP_ROUTE_43_MAHOGANY_GATE"
+     "para": "MAP_ROUTE_43_MAHOGANY_GATE",
+     "sai": [
+      4,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -2196,12 +2480,20 @@
     {
      "x": 7,
      "y": 3,
-     "para": "MAP_LAKE_OF_RAGE_HIDDEN_POWER_HOUSE"
+     "para": "MAP_LAKE_OF_RAGE_HIDDEN_POWER_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 27,
      "y": 31,
-     "para": "MAP_LAKE_OF_RAGE_MAGIKARP_HOUSE"
+     "para": "MAP_LAKE_OF_RAGE_MAGIKARP_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -2288,42 +2580,74 @@
     {
      "x": 18,
      "y": 11,
-     "para": "MAP_BLACKTHORN_GYM_1F"
+     "para": "MAP_BLACKTHORN_GYM_1F",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 13,
      "y": 21,
-     "para": "MAP_BLACKTHORN_DRAGON_SPEECH_HOUSE"
+     "para": "MAP_BLACKTHORN_DRAGON_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 29,
      "y": 23,
-     "para": "MAP_BLACKTHORN_EMYS_HOUSE"
+     "para": "MAP_BLACKTHORN_EMYS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 15,
      "y": 29,
-     "para": "MAP_BLACKTHORN_MART"
+     "para": "MAP_BLACKTHORN_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 21,
      "y": 29,
-     "para": "MAP_BLACKTHORN_POKECENTER_1F"
+     "para": "MAP_BLACKTHORN_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 31,
-     "para": "MAP_MOVE_DELETERS_HOUSE"
+     "para": "MAP_MOVE_DELETERS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 36,
      "y": 9,
-     "para": "MAP_ICE_PATH_1F"
+     "para": "MAP_ICE_PATH_1F",
+     "sai": [
+      36,
+      27
+     ]
     },
     {
      "x": 20,
      "y": 1,
-     "para": "MAP_DRAGONS_DEN_1F"
+     "para": "MAP_DRAGONS_DEN_1F",
+     "sai": [
+      3,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -2471,12 +2795,20 @@
     {
      "x": 23,
      "y": 19,
-     "para": "MAP_SILVER_CAVE_POKECENTER_1F"
+     "para": "MAP_SILVER_CAVE_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 18,
      "y": 11,
-     "para": "MAP_SILVER_CAVE_ROOM_1"
+     "para": "MAP_SILVER_CAVE_ROOM_1",
+     "sai": [
+      9,
+      33
+     ]
     }
    ],
    "aviso": "O monte só abre com as 16 insígnias."
@@ -2705,17 +3037,29 @@
     {
      "x": 7,
      "y": 5,
-     "para": "MAP_VICTORY_ROAD_GATE"
+     "para": "MAP_VICTORY_ROAD_GATE",
+     "sai": [
+      9,
+      17
+     ]
     },
     {
      "x": 15,
      "y": 57,
-     "para": "MAP_ROUTE_26_HEAL_HOUSE"
+     "para": "MAP_ROUTE_26_HEAL_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 5,
      "y": 71,
-     "para": "MAP_DAY_OF_WEEK_SIBLINGS_HOUSE"
+     "para": "MAP_DAY_OF_WEEK_SIBLINGS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -2954,17 +3298,29 @@
     {
      "x": 33,
      "y": 7,
-     "para": "MAP_ROUTE_27_SANDSTORM_HOUSE"
+     "para": "MAP_ROUTE_27_SANDSTORM_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 26,
      "y": 5,
-     "para": "MAP_TOHJO_FALLS"
+     "para": "MAP_TOHJO_FALLS",
+     "sai": [
+      13,
+      15
+     ]
     },
     {
      "x": 36,
      "y": 5,
-     "para": "MAP_TOHJO_FALLS"
+     "para": "MAP_TOHJO_FALLS",
+     "sai": [
+      25,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -3112,12 +3468,20 @@
     {
      "x": 7,
      "y": 3,
-     "para": "MAP_ROUTE_28_STEEL_WING_HOUSE"
+     "para": "MAP_ROUTE_28_STEEL_WING_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 33,
      "y": 5,
-     "para": "MAP_VICTORY_ROAD_GATE"
+     "para": "MAP_VICTORY_ROAD_GATE",
+     "sai": [
+      1,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -3242,7 +3606,11 @@
     {
      "x": 27,
      "y": 1,
-     "para": "MAP_ROUTE_29_ROUTE_46_GATE"
+     "para": "MAP_ROUTE_29_ROUTE_46_GATE",
+     "sai": [
+      4,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -3439,12 +3807,20 @@
     {
      "x": 7,
      "y": 39,
-     "para": "MAP_ROUTE_30_BERRY_HOUSE"
+     "para": "MAP_ROUTE_30_BERRY_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 17,
      "y": 5,
-     "para": "MAP_MR_POKEMONS_HOUSE"
+     "para": "MAP_MR_POKEMONS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -3659,12 +4035,20 @@
     {
      "x": 4,
      "y": 6,
-     "para": "MAP_ROUTE_31_VIOLET_GATE"
+     "para": "MAP_ROUTE_31_VIOLET_GATE",
+     "sai": [
+      9,
+      4
+     ]
     },
     {
      "x": 34,
      "y": 5,
-     "para": "MAP_DARK_CAVE_VIOLET_ENTRANCE"
+     "para": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
+     "sai": [
+      3,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -3959,17 +4343,29 @@
     {
      "x": 11,
      "y": 73,
-     "para": "MAP_ROUTE_32_POKECENTER_1F"
+     "para": "MAP_ROUTE_32_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 4,
      "y": 2,
-     "para": "MAP_ROUTE_32_RUINS_OF_ALPH_GATE"
+     "para": "MAP_ROUTE_32_RUINS_OF_ALPH_GATE",
+     "sai": [
+      9,
+      4
+     ]
     },
     {
      "x": 6,
      "y": 79,
-     "para": "MAP_UNION_CAVE_1F"
+     "para": "MAP_UNION_CAVE_1F",
+     "sai": [
+      17,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -4081,7 +4477,11 @@
     {
      "x": 11,
      "y": 9,
-     "para": "MAP_UNION_CAVE_1F"
+     "para": "MAP_UNION_CAVE_1F",
+     "sai": [
+      17,
+      31
+     ]
     }
    ],
    "aviso": null
@@ -4317,17 +4717,29 @@
     {
      "x": 13,
      "y": 37,
-     "para": "MAP_ROUTE_34_ILEX_FOREST_GATE"
+     "para": "MAP_ROUTE_34_ILEX_FOREST_GATE",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 11,
      "y": 14,
-     "para": "MAP_DAY_CARE"
+     "para": "MAP_DAY_CARE",
+     "sai": [
+      0,
+      5
+     ]
     },
     {
      "x": 13,
      "y": 15,
-     "para": "MAP_DAY_CARE"
+     "para": "MAP_DAY_CARE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -4555,12 +4967,20 @@
     {
      "x": 9,
      "y": 33,
-     "para": "MAP_ROUTE_35_GOLDENROD_GATE"
+     "para": "MAP_ROUTE_35_GOLDENROD_GATE",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 3,
      "y": 5,
-     "para": "MAP_ROUTE_35_NATIONAL_PARK_GATE"
+     "para": "MAP_ROUTE_35_NATIONAL_PARK_GATE",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -4734,12 +5154,20 @@
     {
      "x": 18,
      "y": 8,
-     "para": "MAP_ROUTE_36_NATIONAL_PARK_GATE"
+     "para": "MAP_ROUTE_36_NATIONAL_PARK_GATE",
+     "sai": [
+      9,
+      4
+     ]
     },
     {
      "x": 47,
      "y": 13,
-     "para": "MAP_ROUTE_36_RUINS_OF_ALPH_GATE"
+     "para": "MAP_ROUTE_36_RUINS_OF_ALPH_GATE",
+     "sai": [
+      4,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -5078,7 +5506,11 @@
     {
      "x": 35,
      "y": 8,
-     "para": "MAP_ROUTE_38_ECRUTEAK_GATE"
+     "para": "MAP_ROUTE_38_ECRUTEAK_GATE",
+     "sai": [
+      0,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -5229,12 +5661,20 @@
     {
      "x": 1,
      "y": 3,
-     "para": "MAP_ROUTE_39_BARN"
+     "para": "MAP_ROUTE_39_BARN",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_ROUTE_39_FARMHOUSE"
+     "para": "MAP_ROUTE_39_FARMHOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -5504,22 +5944,38 @@
     {
      "x": 12,
      "y": 17,
-     "para": "MAP_WHIRL_ISLAND_NW"
+     "para": "MAP_WHIRL_ISLAND_NW",
+     "sai": [
+      5,
+      7
+     ]
     },
     {
      "x": 36,
      "y": 19,
-     "para": "MAP_WHIRL_ISLAND_NE"
+     "para": "MAP_WHIRL_ISLAND_NE",
+     "sai": [
+      3,
+      13
+     ]
     },
     {
      "x": 12,
      "y": 37,
-     "para": "MAP_WHIRL_ISLAND_SW"
+     "para": "MAP_WHIRL_ISLAND_SW",
+     "sai": [
+      5,
+      7
+     ]
     },
     {
      "x": 36,
      "y": 45,
-     "para": "MAP_WHIRL_ISLAND_SE"
+     "para": "MAP_WHIRL_ISLAND_SE",
+     "sai": [
+      5,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -5753,22 +6209,38 @@
     {
      "x": 0,
      "y": 8,
-     "para": "MAP_ROUTE_42_ECRUTEAK_GATE"
+     "para": "MAP_ROUTE_42_ECRUTEAK_GATE",
+     "sai": [
+      9,
+      4
+     ]
     },
     {
      "x": 10,
      "y": 5,
-     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+     "sai": [
+      3,
+      33
+     ]
     },
     {
      "x": 28,
      "y": 9,
-     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+     "sai": [
+      17,
+      33
+     ]
     },
     {
      "x": 46,
      "y": 7,
-     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+     "sai": [
+      37,
+      33
+     ]
     }
    ],
    "aviso": null
@@ -5951,17 +6423,29 @@
     {
      "x": 9,
      "y": 51,
-     "para": "MAP_ROUTE_43_MAHOGANY_GATE"
+     "para": "MAP_ROUTE_43_MAHOGANY_GATE",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 17,
      "y": 35,
-     "para": "MAP_ROUTE_43_GATE"
+     "para": "MAP_ROUTE_43_GATE",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 17,
      "y": 31,
-     "para": "MAP_ROUTE_43_GATE"
+     "para": "MAP_ROUTE_43_GATE",
+     "sai": [
+      4,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -6187,7 +6671,11 @@
     {
      "x": 56,
      "y": 7,
-     "para": "MAP_ICE_PATH_1F"
+     "para": "MAP_ICE_PATH_1F",
+     "sai": [
+      4,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -6368,7 +6856,11 @@
     {
      "x": 2,
      "y": 5,
-     "para": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE"
+     "para": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
+     "sai": [
+      23,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -6463,12 +6955,20 @@
     {
      "x": 7,
      "y": 33,
-     "para": "MAP_ROUTE_29_ROUTE_46_GATE"
+     "para": "MAP_ROUTE_29_ROUTE_46_GATE",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 14,
      "y": 5,
-     "para": "MAP_DARK_CAVE_VIOLET_ENTRANCE"
+     "para": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
+     "sai": [
+      35,
+      33
+     ]
     }
    ],
    "aviso": null
@@ -6534,27 +7034,47 @@
     {
      "x": 29,
      "y": 13,
-     "para": "MAP_PEWTER_NIDORAN_SPEECH_HOUSE"
+     "para": "MAP_PEWTER_NIDORAN_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 16,
      "y": 17,
-     "para": "MAP_PEWTER_GYM"
+     "para": "MAP_PEWTER_GYM",
+     "sai": [
+      4,
+      13
+     ]
     },
     {
      "x": 23,
      "y": 17,
-     "para": "MAP_PEWTER_MART"
+     "para": "MAP_PEWTER_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 13,
      "y": 25,
-     "para": "MAP_PEWTER_POKECENTER_1F"
+     "para": "MAP_PEWTER_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 29,
-     "para": "MAP_PEWTER_SNOOZE_SPEECH_HOUSE"
+     "para": "MAP_PEWTER_SNOOZE_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -6785,22 +7305,38 @@
     {
      "x": 15,
      "y": 15,
-     "para": "MAP_ROUTE_2_NUGGET_HOUSE"
+     "para": "MAP_ROUTE_2_NUGGET_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 15,
      "y": 31,
-     "para": "MAP_ROUTE_2_GATE"
+     "para": "MAP_ROUTE_2_GATE",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 16,
      "y": 27,
-     "para": "MAP_ROUTE_2_GATE"
+     "para": "MAP_ROUTE_2_GATE",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 12,
      "y": 7,
-     "para": "MAP_DIGLETTS_CAVE"
+     "para": "MAP_DIGLETTS_CAVE",
+     "sai": [
+      15,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -6895,27 +7431,47 @@
     {
      "x": 32,
      "y": 7,
-     "para": "MAP_VIRIDIAN_GYM"
+     "para": "MAP_VIRIDIAN_GYM",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 21,
      "y": 9,
-     "para": "MAP_VIRIDIAN_NICKNAME_SPEECH_HOUSE"
+     "para": "MAP_VIRIDIAN_NICKNAME_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 23,
      "y": 15,
-     "para": "MAP_TRAINER_HOUSE_1F"
+     "para": "MAP_TRAINER_HOUSE_1F",
+     "sai": [
+      2,
+      13
+     ]
     },
     {
      "x": 29,
      "y": 19,
-     "para": "MAP_VIRIDIAN_MART"
+     "para": "MAP_VIRIDIAN_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 23,
      "y": 25,
-     "para": "MAP_VIRIDIAN_POKECENTER_1F"
+     "para": "MAP_VIRIDIAN_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -7034,7 +7590,11 @@
     {
      "x": 13,
      "y": 5,
-     "para": "MAP_VICTORY_ROAD_GATE"
+     "para": "MAP_VICTORY_ROAD_GATE",
+     "sai": [
+      17,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -7215,17 +7775,29 @@
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_REDS_HOUSE_1F"
+     "para": "MAP_REDS_HOUSE_1F",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 13,
      "y": 5,
-     "para": "MAP_BLUES_HOUSE"
+     "para": "MAP_BLUES_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 12,
      "y": 11,
-     "para": "MAP_OAKS_LAB"
+     "para": "MAP_OAKS_LAB",
+     "sai": [
+      4,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -7467,7 +8039,11 @@
     {
      "x": 11,
      "y": 11,
-     "para": "MAP_CINNABAR_POKECENTER_1F"
+     "para": "MAP_CINNABAR_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -7575,7 +8151,11 @@
     {
      "x": 38,
      "y": 7,
-     "para": "MAP_SEAFOAM_GYM"
+     "para": "MAP_SEAFOAM_GYM",
+     "sai": [
+      5,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -7687,7 +8267,11 @@
     {
      "x": 7,
      "y": 3,
-     "para": "MAP_ROUTE_19_FUCHSIA_GATE"
+     "para": "MAP_ROUTE_19_FUCHSIA_GATE",
+     "sai": [
+      4,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -7769,37 +8353,65 @@
     {
      "x": 5,
      "y": 13,
-     "para": "MAP_FUCHSIA_MART"
+     "para": "MAP_FUCHSIA_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 8,
      "y": 27,
-     "para": "MAP_FUCHSIA_GYM"
+     "para": "MAP_FUCHSIA_GYM",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 11,
      "y": 27,
-     "para": "MAP_BILLS_OLDER_SISTERS_HOUSE"
+     "para": "MAP_BILLS_OLDER_SISTERS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 19,
      "y": 27,
-     "para": "MAP_FUCHSIA_POKECENTER_1F"
+     "para": "MAP_FUCHSIA_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 27,
      "y": 27,
-     "para": "MAP_SAFARI_ZONE_WARDENS_HOME"
+     "para": "MAP_SAFARI_ZONE_WARDENS_HOME",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 37,
      "y": 22,
-     "para": "MAP_ROUTE_15_FUCHSIA_GATE"
+     "para": "MAP_ROUTE_15_FUCHSIA_GATE",
+     "sai": [
+      0,
+      4
+     ]
     },
     {
      "x": 7,
      "y": 35,
-     "para": "MAP_ROUTE_19_FUCHSIA_GATE"
+     "para": "MAP_ROUTE_19_FUCHSIA_GATE",
+     "sai": [
+      4,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -7854,7 +8466,11 @@
     {
      "x": 2,
      "y": 6,
-     "para": "MAP_ROUTE_17_ROUTE_18_GATE"
+     "para": "MAP_ROUTE_17_ROUTE_18_GATE",
+     "sai": [
+      9,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -7941,7 +8557,11 @@
     {
      "x": 17,
      "y": 82,
-     "para": "MAP_ROUTE_17_ROUTE_18_GATE"
+     "para": "MAP_ROUTE_17_ROUTE_18_GATE",
+     "sai": [
+      0,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -8003,17 +8623,29 @@
     {
      "x": 3,
      "y": 1,
-     "para": "MAP_ROUTE_16_FUCHSIA_SPEECH_HOUSE"
+     "para": "MAP_ROUTE_16_FUCHSIA_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 14,
      "y": 6,
-     "para": "MAP_ROUTE_16_GATE"
+     "para": "MAP_ROUTE_16_GATE",
+     "sai": [
+      9,
+      4
+     ]
     },
     {
      "x": 9,
      "y": 6,
-     "para": "MAP_ROUTE_16_GATE"
+     "para": "MAP_ROUTE_16_GATE",
+     "sai": [
+      0,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -8066,42 +8698,74 @@
     {
      "x": 4,
      "y": 9,
-     "para": "MAP_CELADON_DEPT_STORE_1F"
+     "para": "MAP_CELADON_DEPT_STORE_1F",
+     "sai": [
+      7,
+      7
+     ]
     },
     {
      "x": 16,
      "y": 9,
-     "para": "MAP_CELADON_MANSION_1F"
+     "para": "MAP_CELADON_MANSION_1F",
+     "sai": [
+      6,
+      9
+     ]
     },
     {
      "x": 16,
      "y": 3,
-     "para": "MAP_CELADON_MANSION_1F"
+     "para": "MAP_CELADON_MANSION_1F",
+     "sai": [
+      3,
+      0
+     ]
     },
     {
      "x": 29,
      "y": 9,
-     "para": "MAP_CELADON_POKECENTER_1F"
+     "para": "MAP_CELADON_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 18,
      "y": 19,
-     "para": "MAP_CELADON_GAME_CORNER"
+     "para": "MAP_CELADON_GAME_CORNER",
+     "sai": [
+      14,
+      13
+     ]
     },
     {
      "x": 23,
      "y": 19,
-     "para": "MAP_CELADON_GAME_CORNER_PRIZE_ROOM"
+     "para": "MAP_CELADON_GAME_CORNER_PRIZE_ROOM",
+     "sai": [
+      2,
+      5
+     ]
     },
     {
      "x": 10,
      "y": 29,
-     "para": "MAP_CELADON_GYM"
+     "para": "MAP_CELADON_GYM",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 25,
      "y": 29,
-     "para": "MAP_CELADON_CAFE"
+     "para": "MAP_CELADON_CAFE",
+     "sai": [
+      6,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -8186,7 +8850,11 @@
     {
      "x": 15,
      "y": 6,
-     "para": "MAP_ROUTE_7_SAFFRON_GATE"
+     "para": "MAP_ROUTE_7_SAFFRON_GATE",
+     "sai": [
+      0,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -8279,7 +8947,11 @@
     {
      "x": 2,
      "y": 4,
-     "para": "MAP_ROUTE_15_FUCHSIA_GATE"
+     "para": "MAP_ROUTE_15_FUCHSIA_GATE",
+     "sai": [
+      9,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -8747,7 +9419,11 @@
     {
      "x": 11,
      "y": 33,
-     "para": "MAP_ROUTE_12_SUPER_ROD_HOUSE"
+     "para": "MAP_ROUTE_12_SUPER_ROD_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -8845,37 +9521,65 @@
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_LAVENDER_POKECENTER_1F"
+     "para": "MAP_LAVENDER_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 5,
      "y": 9,
-     "para": "MAP_MR_FUJIS_HOUSE"
+     "para": "MAP_MR_FUJIS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 3,
      "y": 13,
-     "para": "MAP_LAVENDER_SPEECH_HOUSE"
+     "para": "MAP_LAVENDER_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 13,
-     "para": "MAP_LAVENDER_NAME_RATER"
+     "para": "MAP_LAVENDER_NAME_RATER",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 1,
      "y": 5,
-     "para": "MAP_LAVENDER_MART"
+     "para": "MAP_LAVENDER_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 13,
      "y": 11,
-     "para": "MAP_SOUL_HOUSE"
+     "para": "MAP_SOUL_HOUSE",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 14,
      "y": 5,
-     "para": "MAP_LAV_RADIO_TOWER_1F"
+     "para": "MAP_LAV_RADIO_TOWER_1F",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -9028,47 +9732,83 @@
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_VERMILION_FISHING_SPEECH_HOUSE"
+     "para": "MAP_VERMILION_FISHING_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 5,
-     "para": "MAP_VERMILION_POKECENTER_1F"
+     "para": "MAP_VERMILION_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 13,
-     "para": "MAP_POKEMON_FAN_CLUB"
+     "para": "MAP_POKEMON_FAN_CLUB",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 13,
      "y": 13,
-     "para": "MAP_VERMILION_MAGNET_TRAIN_SPEECH_HOUSE"
+     "para": "MAP_VERMILION_MAGNET_TRAIN_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 21,
      "y": 13,
-     "para": "MAP_VERMILION_MART"
+     "para": "MAP_VERMILION_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 21,
      "y": 17,
-     "para": "MAP_VERMILION_DIGLETTS_CAVE_SPEECH_HOUSE"
+     "para": "MAP_VERMILION_DIGLETTS_CAVE_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 10,
      "y": 19,
-     "para": "MAP_VERMILION_GYM"
+     "para": "MAP_VERMILION_GYM",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 19,
      "y": 31,
-     "para": "MAP_VERMILION_PORT_PASSAGE"
+     "para": "MAP_VERMILION_PORT_PASSAGE",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 34,
      "y": 7,
-     "para": "MAP_DIGLETTS_CAVE"
+     "para": "MAP_DIGLETTS_CAVE",
+     "sai": [
+      3,
+      33
+     ]
     }
    ],
    "aviso": null
@@ -9194,12 +9934,20 @@
     {
      "x": 17,
      "y": 3,
-     "para": "MAP_ROUTE_6_UNDERGROUND_PATH_ENTRANCE"
+     "para": "MAP_ROUTE_6_UNDERGROUND_PATH_ENTRANCE",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 6,
      "y": 1,
-     "para": "MAP_ROUTE_6_SAFFRON_GATE"
+     "para": "MAP_ROUTE_6_SAFFRON_GATE",
+     "sai": [
+      4,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -9222,62 +9970,110 @@
     {
      "x": 26,
      "y": 3,
-     "para": "MAP_FIGHTING_DOJO"
+     "para": "MAP_FIGHTING_DOJO",
+     "sai": [
+      4,
+      11
+     ]
     },
     {
      "x": 34,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      8,
+      17
+     ]
     },
     {
      "x": 25,
      "y": 11,
-     "para": "MAP_SAFFRON_MART"
+     "para": "MAP_SAFFRON_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 29,
-     "para": "MAP_SAFFRON_POKECENTER_1F"
+     "para": "MAP_SAFFRON_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 27,
      "y": 29,
-     "para": "MAP_MR_PSYCHICS_HOUSE"
+     "para": "MAP_MR_PSYCHICS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 8,
      "y": 3,
-     "para": "MAP_SAFFRON_MAGNET_TRAIN_STATION"
+     "para": "MAP_SAFFRON_MAGNET_TRAIN_STATION",
+     "sai": [
+      9,
+      17
+     ]
     },
     {
      "x": 18,
      "y": 21,
-     "para": "MAP_SILPH_CO_1F"
+     "para": "MAP_SILPH_CO_1F",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 11,
-     "para": "MAP_COPYCATS_HOUSE_1F"
+     "para": "MAP_COPYCATS_HOUSE_1F",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 18,
      "y": 3,
-     "para": "MAP_ROUTE_5_SAFFRON_GATE"
+     "para": "MAP_ROUTE_5_SAFFRON_GATE",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 0,
      "y": 24,
-     "para": "MAP_ROUTE_7_SAFFRON_GATE"
+     "para": "MAP_ROUTE_7_SAFFRON_GATE",
+     "sai": [
+      9,
+      4
+     ]
     },
     {
      "x": 16,
      "y": 33,
-     "para": "MAP_ROUTE_6_SAFFRON_GATE"
+     "para": "MAP_ROUTE_6_SAFFRON_GATE",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 39,
      "y": 22,
-     "para": "MAP_ROUTE_8_SAFFRON_GATE"
+     "para": "MAP_ROUTE_8_SAFFRON_GATE",
+     "sai": [
+      0,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -9348,17 +10144,29 @@
     {
      "x": 17,
      "y": 15,
-     "para": "MAP_ROUTE_5_UNDERGROUND_PATH_ENTRANCE"
+     "para": "MAP_ROUTE_5_UNDERGROUND_PATH_ENTRANCE",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 8,
      "y": 17,
-     "para": "MAP_ROUTE_5_SAFFRON_GATE"
+     "para": "MAP_ROUTE_5_SAFFRON_GATE",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 10,
      "y": 11,
-     "para": "MAP_ROUTE_5_CLEANSE_TAG_HOUSE"
+     "para": "MAP_ROUTE_5_CLEANSE_TAG_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -9461,32 +10269,56 @@
     {
      "x": 7,
      "y": 15,
-     "para": "MAP_CERULEAN_GYM_BADGE_SPEECH_HOUSE"
+     "para": "MAP_CERULEAN_GYM_BADGE_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 28,
      "y": 17,
-     "para": "MAP_CERULEAN_POLICE_STATION"
+     "para": "MAP_CERULEAN_POLICE_STATION",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 13,
      "y": 19,
-     "para": "MAP_CERULEAN_TRADE_SPEECH_HOUSE"
+     "para": "MAP_CERULEAN_TRADE_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 19,
      "y": 21,
-     "para": "MAP_CERULEAN_POKECENTER_1F"
+     "para": "MAP_CERULEAN_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 30,
      "y": 23,
-     "para": "MAP_CERULEAN_GYM"
+     "para": "MAP_CERULEAN_GYM",
+     "sai": [
+      4,
+      15
+     ]
     },
     {
      "x": 25,
      "y": 29,
-     "para": "MAP_CERULEAN_MART"
+     "para": "MAP_CERULEAN_MART",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -9620,7 +10452,11 @@
     {
      "x": 48,
      "y": 15,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      15,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -9949,7 +10785,11 @@
     {
      "x": 47,
      "y": 5,
-     "para": "MAP_BILLS_HOUSE"
+     "para": "MAP_BILLS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -10018,7 +10858,11 @@
     {
      "x": 52,
      "y": 1,
-     "para": "MAP_MOUNT_MOON"
+     "para": "MAP_MOUNT_MOON",
+     "sai": [
+      3,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -10130,7 +10974,11 @@
     {
      "x": 2,
      "y": 5,
-     "para": "MAP_MOUNT_MOON"
+     "para": "MAP_MOUNT_MOON",
+     "sai": [
+      15,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -10222,7 +11070,11 @@
     {
      "x": 4,
      "y": 4,
-     "para": "MAP_ROUTE_8_SAFFRON_GATE"
+     "para": "MAP_ROUTE_8_SAFFRON_GATE",
+     "sai": [
+      9,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -10356,12 +11208,20 @@
     {
      "x": 11,
      "y": 1,
-     "para": "MAP_ROUTE_10_POKECENTER_1F"
+     "para": "MAP_ROUTE_10_POKECENTER_1F",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 3,
      "y": 9,
-     "para": "MAP_POWER_PLANT"
+     "para": "MAP_POWER_PLANT",
+     "sai": [
+      2,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -10384,7 +11244,11 @@
     {
      "x": 6,
      "y": 1,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      11,
+      25
+     ]
     }
    ],
    "aviso": null
@@ -10407,12 +11271,20 @@
     {
      "x": 9,
      "y": 5,
-     "para": "MAP_INDIGO_PLATEAU_POKECENTER_1F"
+     "para": "MAP_INDIGO_PLATEAU_POKECENTER_1F",
+     "sai": [
+      5,
+      13
+     ]
     },
     {
      "x": 9,
      "y": 13,
-     "para": "MAP_VICTORY_ROAD"
+     "para": "MAP_VICTORY_ROAD",
+     "sai": [
+      13,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -10447,22 +11319,38 @@
     {
      "x": 9,
      "y": 15,
-     "para": "MAP_VIOLET_CITY"
+     "para": "MAP_VIOLET_CITY",
+     "sai": [
+      23,
+      5
+     ]
     },
     {
      "x": 6,
      "y": 4,
-     "para": "MAP_SPROUT_TOWER_2F"
+     "para": "MAP_SPROUT_TOWER_2F",
+     "sai": [
+      6,
+      4
+     ]
     },
     {
      "x": 2,
      "y": 6,
-     "para": "MAP_SPROUT_TOWER_2F"
+     "para": "MAP_SPROUT_TOWER_2F",
+     "sai": [
+      2,
+      6
+     ]
     },
     {
      "x": 17,
      "y": 3,
-     "para": "MAP_SPROUT_TOWER_2F"
+     "para": "MAP_SPROUT_TOWER_2F",
+     "sai": [
+      17,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -10514,22 +11402,38 @@
     {
      "x": 6,
      "y": 4,
-     "para": "MAP_SPROUT_TOWER_1F"
+     "para": "MAP_SPROUT_TOWER_1F",
+     "sai": [
+      6,
+      4
+     ]
     },
     {
      "x": 2,
      "y": 6,
-     "para": "MAP_SPROUT_TOWER_1F"
+     "para": "MAP_SPROUT_TOWER_1F",
+     "sai": [
+      2,
+      6
+     ]
     },
     {
      "x": 17,
      "y": 3,
-     "para": "MAP_SPROUT_TOWER_1F"
+     "para": "MAP_SPROUT_TOWER_1F",
+     "sai": [
+      17,
+      3
+     ]
     },
     {
      "x": 10,
      "y": 14,
-     "para": "MAP_SPROUT_TOWER_3F"
+     "para": "MAP_SPROUT_TOWER_3F",
+     "sai": [
+      10,
+      14
+     ]
     }
    ],
    "aviso": null
@@ -10603,7 +11507,11 @@
     {
      "x": 10,
      "y": 14,
-     "para": "MAP_SPROUT_TOWER_2F"
+     "para": "MAP_SPROUT_TOWER_2F",
+     "sai": [
+      10,
+      14
+     ]
     }
    ],
    "aviso": null
@@ -10626,12 +11534,20 @@
     {
      "x": 9,
      "y": 15,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      37,
+      7
+     ]
     },
     {
      "x": 10,
      "y": 2,
-     "para": "MAP_TIN_TOWER_2F"
+     "para": "MAP_TIN_TOWER_2F",
+     "sai": [
+      10,
+      2
+     ]
     }
    ],
    "aviso": null
@@ -10671,12 +11587,20 @@
     {
      "x": 10,
      "y": 14,
-     "para": "MAP_TIN_TOWER_3F"
+     "para": "MAP_TIN_TOWER_3F",
+     "sai": [
+      10,
+      14
+     ]
     },
     {
      "x": 10,
      "y": 2,
-     "para": "MAP_TIN_TOWER_1F"
+     "para": "MAP_TIN_TOWER_1F",
+     "sai": [
+      10,
+      2
+     ]
     }
    ],
    "aviso": "Só sobe quem tem a Rainbow Wing."
@@ -10731,12 +11655,20 @@
     {
      "x": 10,
      "y": 14,
-     "para": "MAP_TIN_TOWER_2F"
+     "para": "MAP_TIN_TOWER_2F",
+     "sai": [
+      10,
+      14
+     ]
     },
     {
      "x": 16,
      "y": 2,
-     "para": "MAP_TIN_TOWER_4F"
+     "para": "MAP_TIN_TOWER_4F",
+     "sai": [
+      16,
+      2
+     ]
     }
    ],
    "aviso": "Só sobe quem tem a Rainbow Wing."
@@ -10833,22 +11765,38 @@
     {
      "x": 2,
      "y": 4,
-     "para": "MAP_TIN_TOWER_5F"
+     "para": "MAP_TIN_TOWER_5F",
+     "sai": [
+      2,
+      4
+     ]
     },
     {
      "x": 16,
      "y": 2,
-     "para": "MAP_TIN_TOWER_3F"
+     "para": "MAP_TIN_TOWER_3F",
+     "sai": [
+      16,
+      2
+     ]
     },
     {
      "x": 2,
      "y": 14,
-     "para": "MAP_TIN_TOWER_5F"
+     "para": "MAP_TIN_TOWER_5F",
+     "sai": [
+      2,
+      14
+     ]
     },
     {
      "x": 17,
      "y": 15,
-     "para": "MAP_TIN_TOWER_5F"
+     "para": "MAP_TIN_TOWER_5F",
+     "sai": [
+      17,
+      15
+     ]
     }
    ],
    "aviso": "Só sobe quem tem a Rainbow Wing."
@@ -10931,22 +11879,38 @@
     {
      "x": 11,
      "y": 15,
-     "para": "MAP_TIN_TOWER_6F"
+     "para": "MAP_TIN_TOWER_6F",
+     "sai": [
+      11,
+      15
+     ]
     },
     {
      "x": 2,
      "y": 4,
-     "para": "MAP_TIN_TOWER_4F"
+     "para": "MAP_TIN_TOWER_4F",
+     "sai": [
+      2,
+      4
+     ]
     },
     {
      "x": 2,
      "y": 14,
-     "para": "MAP_TIN_TOWER_4F"
+     "para": "MAP_TIN_TOWER_4F",
+     "sai": [
+      2,
+      14
+     ]
     },
     {
      "x": 17,
      "y": 15,
-     "para": "MAP_TIN_TOWER_4F"
+     "para": "MAP_TIN_TOWER_4F",
+     "sai": [
+      17,
+      15
+     ]
     }
    ],
    "aviso": "Só sobe quem tem a Rainbow Wing."
@@ -10986,12 +11950,20 @@
     {
      "x": 3,
      "y": 9,
-     "para": "MAP_TIN_TOWER_7F"
+     "para": "MAP_TIN_TOWER_7F",
+     "sai": [
+      3,
+      9
+     ]
     },
     {
      "x": 11,
      "y": 15,
-     "para": "MAP_TIN_TOWER_5F"
+     "para": "MAP_TIN_TOWER_5F",
+     "sai": [
+      11,
+      15
+     ]
     }
    ],
    "aviso": "Só sobe quem tem a Rainbow Wing."
@@ -11046,27 +12018,47 @@
     {
      "x": 3,
      "y": 9,
-     "para": "MAP_TIN_TOWER_6F"
+     "para": "MAP_TIN_TOWER_6F",
+     "sai": [
+      3,
+      9
+     ]
     },
     {
      "x": 10,
      "y": 15,
-     "para": "MAP_TIN_TOWER_8F"
+     "para": "MAP_TIN_TOWER_8F",
+     "sai": [
+      2,
+      5
+     ]
     },
     {
      "x": 12,
      "y": 7,
-     "para": "MAP_TIN_TOWER_7F"
+     "para": "MAP_TIN_TOWER_7F",
+     "sai": [
+      8,
+      3
+     ]
     },
     {
      "x": 8,
      "y": 3,
-     "para": "MAP_TIN_TOWER_7F"
+     "para": "MAP_TIN_TOWER_7F",
+     "sai": [
+      12,
+      7
+     ]
     },
     {
      "x": 6,
      "y": 9,
-     "para": "MAP_TIN_TOWER_9F"
+     "para": "MAP_TIN_TOWER_9F",
+     "sai": [
+      16,
+      7
+     ]
     }
    ],
    "aviso": "Só sobe quem tem a Rainbow Wing."
@@ -11149,32 +12141,56 @@
     {
      "x": 2,
      "y": 5,
-     "para": "MAP_TIN_TOWER_7F"
+     "para": "MAP_TIN_TOWER_7F",
+     "sai": [
+      10,
+      15
+     ]
     },
     {
      "x": 2,
      "y": 11,
-     "para": "MAP_TIN_TOWER_9F"
+     "para": "MAP_TIN_TOWER_9F",
+     "sai": [
+      12,
+      3
+     ]
     },
     {
      "x": 16,
      "y": 7,
-     "para": "MAP_TIN_TOWER_9F"
+     "para": "MAP_TIN_TOWER_9F",
+     "sai": [
+      2,
+      5
+     ]
     },
     {
      "x": 10,
      "y": 3,
-     "para": "MAP_TIN_TOWER_9F"
+     "para": "MAP_TIN_TOWER_9F",
+     "sai": [
+      12,
+      7
+     ]
     },
     {
      "x": 14,
      "y": 15,
-     "para": "MAP_TIN_TOWER_9F"
+     "para": "MAP_TIN_TOWER_9F",
+     "sai": [
+      6,
+      13
+     ]
     },
     {
      "x": 6,
      "y": 9,
-     "para": "MAP_TIN_TOWER_9F"
+     "para": "MAP_TIN_TOWER_9F",
+     "sai": [
+      8,
+      13
+     ]
     }
    ],
    "aviso": "Só sobe quem tem a Rainbow Wing."
@@ -11214,37 +12230,65 @@
     {
      "x": 12,
      "y": 3,
-     "para": "MAP_TIN_TOWER_8F"
+     "para": "MAP_TIN_TOWER_8F",
+     "sai": [
+      2,
+      11
+     ]
     },
     {
      "x": 2,
      "y": 5,
-     "para": "MAP_TIN_TOWER_8F"
+     "para": "MAP_TIN_TOWER_8F",
+     "sai": [
+      16,
+      7
+     ]
     },
     {
      "x": 12,
      "y": 7,
-     "para": "MAP_TIN_TOWER_8F"
+     "para": "MAP_TIN_TOWER_8F",
+     "sai": [
+      10,
+      3
+     ]
     },
     {
      "x": 7,
      "y": 9,
-     "para": "MAP_TIN_TOWER_ROOF"
+     "para": "MAP_TIN_TOWER_ROOF",
+     "sai": [
+      9,
+      13
+     ]
     },
     {
      "x": 16,
      "y": 7,
-     "para": "MAP_TIN_TOWER_7F"
+     "para": "MAP_TIN_TOWER_7F",
+     "sai": [
+      6,
+      9
+     ]
     },
     {
      "x": 6,
      "y": 13,
-     "para": "MAP_TIN_TOWER_8F"
+     "para": "MAP_TIN_TOWER_8F",
+     "sai": [
+      14,
+      15
+     ]
     },
     {
      "x": 8,
      "y": 13,
-     "para": "MAP_TIN_TOWER_8F"
+     "para": "MAP_TIN_TOWER_8F",
+     "sai": [
+      6,
+      9
+     ]
     }
    ],
    "aviso": "Só sobe quem tem a Rainbow Wing."
@@ -11336,42 +12380,74 @@
     {
      "x": 9,
      "y": 15,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      5,
+      5
+     ]
     },
     {
      "x": 5,
      "y": 4,
-     "para": "MAP_BURNED_TOWER_B1F"
+     "para": "MAP_BURNED_TOWER_B1F",
+     "sai": [
+      3,
+      3
+     ]
     },
     {
      "x": 5,
      "y": 6,
-     "para": "MAP_BURNED_TOWER_B1F"
+     "para": "MAP_BURNED_TOWER_B1F",
+     "sai": [
+      3,
+      3
+     ]
     },
     {
      "x": 15,
      "y": 4,
-     "para": "MAP_BURNED_TOWER_B1F"
+     "para": "MAP_BURNED_TOWER_B1F",
+     "sai": [
+      17,
+      7
+     ]
     },
     {
      "x": 10,
      "y": 7,
-     "para": "MAP_BURNED_TOWER_B1F"
+     "para": "MAP_BURNED_TOWER_B1F",
+     "sai": [
+      10,
+      8
+     ]
     },
     {
      "x": 5,
      "y": 14,
-     "para": "MAP_BURNED_TOWER_B1F"
+     "para": "MAP_BURNED_TOWER_B1F",
+     "sai": [
+      3,
+      13
+     ]
     },
     {
      "x": 14,
      "y": 14,
-     "para": "MAP_BURNED_TOWER_B1F"
+     "para": "MAP_BURNED_TOWER_B1F",
+     "sai": [
+      17,
+      14
+     ]
     },
     {
      "x": 7,
      "y": 15,
-     "para": "MAP_BURNED_TOWER_B1F"
+     "para": "MAP_BURNED_TOWER_B1F",
+     "sai": [
+      7,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -11492,7 +12568,11 @@
     {
      "x": 7,
      "y": 15,
-     "para": "MAP_BURNED_TOWER_1F"
+     "para": "MAP_BURNED_TOWER_1F",
+     "sai": [
+      7,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -11679,12 +12759,20 @@
     {
      "x": 33,
      "y": 18,
-     "para": "MAP_ROUTE_36_NATIONAL_PARK_GATE"
+     "para": "MAP_ROUTE_36_NATIONAL_PARK_GATE",
+     "sai": [
+      0,
+      4
+     ]
     },
     {
      "x": 10,
      "y": 47,
-     "para": "MAP_ROUTE_35_NATIONAL_PARK_GATE"
+     "para": "MAP_ROUTE_35_NATIONAL_PARK_GATE",
+     "sai": [
+      3,
+      0
+     ]
     }
    ],
    "aviso": "Terça, quinta e sábado há o Concurso de Captura de Insetos. Fale com o guarda no portão."
@@ -11747,12 +12835,20 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      5,
+      15
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_2F"
+     "para": "MAP_RADIO_TOWER_2F",
+     "sai": [
+      15,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -11775,12 +12871,20 @@
     {
      "x": 0,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_3F"
+     "para": "MAP_RADIO_TOWER_3F",
+     "sai": [
+      0,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_1F"
+     "para": "MAP_RADIO_TOWER_1F",
+     "sai": [
+      15,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -11817,17 +12921,29 @@
     {
      "x": 0,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_2F"
+     "para": "MAP_RADIO_TOWER_2F",
+     "sai": [
+      0,
+      0
+     ]
     },
     {
      "x": 7,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_4F"
+     "para": "MAP_RADIO_TOWER_4F",
+     "sai": [
+      9,
+      0
+     ]
     },
     {
      "x": 17,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_4F"
+     "para": "MAP_RADIO_TOWER_4F",
+     "sai": [
+      17,
+      0
+     ]
     }
    ],
    "aviso": "A Equipe Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
@@ -11864,22 +12980,38 @@
     {
      "x": 0,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_5F"
+     "para": "MAP_RADIO_TOWER_5F",
+     "sai": [
+      0,
+      0
+     ]
     },
     {
      "x": 9,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_3F"
+     "para": "MAP_RADIO_TOWER_3F",
+     "sai": [
+      7,
+      0
+     ]
     },
     {
      "x": 12,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_5F"
+     "para": "MAP_RADIO_TOWER_5F",
+     "sai": [
+      12,
+      0
+     ]
     },
     {
      "x": 17,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_3F"
+     "para": "MAP_RADIO_TOWER_3F",
+     "sai": [
+      17,
+      0
+     ]
     }
    ],
    "aviso": "A Equipe Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
@@ -11929,12 +13061,20 @@
     {
      "x": 0,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_4F"
+     "para": "MAP_RADIO_TOWER_4F",
+     "sai": [
+      0,
+      0
+     ]
     },
     {
      "x": 12,
      "y": 0,
-     "para": "MAP_RADIO_TOWER_4F"
+     "para": "MAP_RADIO_TOWER_4F",
+     "sai": [
+      12,
+      0
+     ]
     }
    ],
    "aviso": "A Equipe Rocket toma a torre depois da 7ª insígnia. Parte dos andares pede a Card Key."
@@ -12028,52 +13168,92 @@
     {
      "x": 2,
      "y": 17,
-     "para": "MAP_RUINS_OF_ALPH_HO_OH_CHAMBER"
+     "para": "MAP_RUINS_OF_ALPH_HO_OH_CHAMBER",
+     "sai": [
+      3,
+      9
+     ]
     },
     {
      "x": 14,
      "y": 7,
-     "para": "MAP_RUINS_OF_ALPH_KABUTO_CHAMBER"
+     "para": "MAP_RUINS_OF_ALPH_KABUTO_CHAMBER",
+     "sai": [
+      3,
+      9
+     ]
     },
     {
      "x": 2,
      "y": 29,
-     "para": "MAP_RUINS_OF_ALPH_OMANYTE_CHAMBER"
+     "para": "MAP_RUINS_OF_ALPH_OMANYTE_CHAMBER",
+     "sai": [
+      3,
+      9
+     ]
     },
     {
      "x": 16,
      "y": 33,
-     "para": "MAP_RUINS_OF_ALPH_AERODACTYL_CHAMBER"
+     "para": "MAP_RUINS_OF_ALPH_AERODACTYL_CHAMBER",
+     "sai": [
+      3,
+      9
+     ]
     },
     {
      "x": 10,
      "y": 13,
-     "para": "MAP_RUINS_OF_ALPH_INNER_CHAMBER"
+     "para": "MAP_RUINS_OF_ALPH_INNER_CHAMBER",
+     "sai": [
+      10,
+      13
+     ]
     },
     {
      "x": 17,
      "y": 11,
-     "para": "MAP_RUINS_OF_ALPH_RESEARCH_CENTER"
+     "para": "MAP_RUINS_OF_ALPH_RESEARCH_CENTER",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 6,
      "y": 19,
-     "para": "MAP_UNION_CAVE_B1F"
+     "para": "MAP_UNION_CAVE_B1F",
+     "sai": [
+      3,
+      3
+     ]
     },
     {
      "x": 6,
      "y": 27,
-     "para": "MAP_UNION_CAVE_B1F"
+     "para": "MAP_UNION_CAVE_B1F",
+     "sai": [
+      3,
+      11
+     ]
     },
     {
      "x": 7,
      "y": 5,
-     "para": "MAP_ROUTE_36_RUINS_OF_ALPH_GATE"
+     "para": "MAP_ROUTE_36_RUINS_OF_ALPH_GATE",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 13,
      "y": 20,
-     "para": "MAP_ROUTE_32_RUINS_OF_ALPH_GATE"
+     "para": "MAP_ROUTE_32_RUINS_OF_ALPH_GATE",
+     "sai": [
+      0,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -12096,12 +13276,20 @@
     {
      "x": 3,
      "y": 9,
-     "para": "MAP_RUINS_OF_ALPH_OUTSIDE"
+     "para": "MAP_RUINS_OF_ALPH_OUTSIDE",
+     "sai": [
+      2,
+      17
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_RUINS_OF_ALPH_INNER_CHAMBER"
+     "para": "MAP_RUINS_OF_ALPH_INNER_CHAMBER",
+     "sai": [
+      3,
+      15
+     ]
     }
    ],
    "aviso": "Monte o quebra-cabeça da parede para liberar um grupo de letras do Unown."
@@ -12124,12 +13312,20 @@
     {
      "x": 3,
      "y": 9,
-     "para": "MAP_RUINS_OF_ALPH_OUTSIDE"
+     "para": "MAP_RUINS_OF_ALPH_OUTSIDE",
+     "sai": [
+      14,
+      7
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_RUINS_OF_ALPH_INNER_CHAMBER"
+     "para": "MAP_RUINS_OF_ALPH_INNER_CHAMBER",
+     "sai": [
+      15,
+      3
+     ]
     }
    ],
    "aviso": "Monte o quebra-cabeça da parede para liberar um grupo de letras do Unown."
@@ -12152,12 +13348,20 @@
     {
      "x": 3,
      "y": 9,
-     "para": "MAP_RUINS_OF_ALPH_OUTSIDE"
+     "para": "MAP_RUINS_OF_ALPH_OUTSIDE",
+     "sai": [
+      2,
+      29
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_RUINS_OF_ALPH_INNER_CHAMBER"
+     "para": "MAP_RUINS_OF_ALPH_INNER_CHAMBER",
+     "sai": [
+      3,
+      21
+     ]
     }
    ],
    "aviso": "Monte o quebra-cabeça da parede para liberar um grupo de letras do Unown."
@@ -12180,12 +13384,20 @@
     {
      "x": 3,
      "y": 9,
-     "para": "MAP_RUINS_OF_ALPH_OUTSIDE"
+     "para": "MAP_RUINS_OF_ALPH_OUTSIDE",
+     "sai": [
+      16,
+      33
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_RUINS_OF_ALPH_INNER_CHAMBER"
+     "para": "MAP_RUINS_OF_ALPH_INNER_CHAMBER",
+     "sai": [
+      15,
+      24
+     ]
     }
    ],
    "aviso": "Monte o quebra-cabeça da parede para liberar um grupo de letras do Unown."
@@ -12216,7 +13428,11 @@
     {
      "x": 10,
      "y": 13,
-     "para": "MAP_RUINS_OF_ALPH_OUTSIDE"
+     "para": "MAP_RUINS_OF_ALPH_OUTSIDE",
+     "sai": [
+      10,
+      13
+     ]
     }
    ],
    "aviso": "Os Unown só aparecem depois que você resolve pelo menos um dos quatro quebra-cabeças de pedra."
@@ -12239,7 +13455,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_RUINS_OF_ALPH_OUTSIDE"
+     "para": "MAP_RUINS_OF_ALPH_OUTSIDE",
+     "sai": [
+      17,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -12407,22 +13627,38 @@
     {
      "x": 5,
      "y": 19,
-     "para": "MAP_UNION_CAVE_B1F"
+     "para": "MAP_UNION_CAVE_B1F",
+     "sai": [
+      7,
+      19
+     ]
     },
     {
      "x": 3,
      "y": 33,
-     "para": "MAP_UNION_CAVE_B1F"
+     "para": "MAP_UNION_CAVE_B1F",
+     "sai": [
+      3,
+      33
+     ]
     },
     {
      "x": 17,
      "y": 31,
-     "para": "MAP_ROUTE_33"
+     "para": "MAP_ROUTE_33",
+     "sai": [
+      11,
+      9
+     ]
     },
     {
      "x": 17,
      "y": 3,
-     "para": "MAP_ROUTE_32"
+     "para": "MAP_ROUTE_32",
+     "sai": [
+      6,
+      79
+     ]
     }
    ],
    "aviso": null
@@ -12564,27 +13800,47 @@
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_RUINS_OF_ALPH_OUTSIDE"
+     "para": "MAP_RUINS_OF_ALPH_OUTSIDE",
+     "sai": [
+      6,
+      19
+     ]
     },
     {
      "x": 3,
      "y": 11,
-     "para": "MAP_RUINS_OF_ALPH_OUTSIDE"
+     "para": "MAP_RUINS_OF_ALPH_OUTSIDE",
+     "sai": [
+      6,
+      27
+     ]
     },
     {
      "x": 7,
      "y": 19,
-     "para": "MAP_UNION_CAVE_1F"
+     "para": "MAP_UNION_CAVE_1F",
+     "sai": [
+      5,
+      19
+     ]
     },
     {
      "x": 3,
      "y": 33,
-     "para": "MAP_UNION_CAVE_1F"
+     "para": "MAP_UNION_CAVE_1F",
+     "sai": [
+      3,
+      33
+     ]
     },
     {
      "x": 17,
      "y": 31,
-     "para": "MAP_UNION_CAVE_B2F"
+     "para": "MAP_UNION_CAVE_B2F",
+     "sai": [
+      5,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -12787,7 +14043,11 @@
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_UNION_CAVE_B1F"
+     "para": "MAP_UNION_CAVE_B1F",
+     "sai": [
+      17,
+      31
+     ]
     }
    ],
    "aviso": "Às sextas-feiras aparece um Lapras no lago."
@@ -12895,12 +14155,20 @@
     {
      "x": 17,
      "y": 15,
-     "para": "MAP_AZALEA_TOWN"
+     "para": "MAP_AZALEA_TOWN",
+     "sai": [
+      31,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 11,
-     "para": "MAP_SLOWPOKE_WELL_B2F"
+     "para": "MAP_SLOWPOKE_WELL_B2F",
+     "sai": [
+      9,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -13037,7 +14305,11 @@
     {
      "x": 9,
      "y": 11,
-     "para": "MAP_SLOWPOKE_WELL_B1F"
+     "para": "MAP_SLOWPOKE_WELL_B1F",
+     "sai": [
+      7,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -13060,12 +14332,20 @@
     {
      "x": 10,
      "y": 17,
-     "para": "MAP_OLIVINE_CITY"
+     "para": "MAP_OLIVINE_CITY",
+     "sai": [
+      29,
+      27
+     ]
     },
     {
      "x": 3,
      "y": 11,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_2F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_2F",
+     "sai": [
+      3,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -13088,17 +14368,29 @@
     {
      "x": 3,
      "y": 11,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_1F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_1F",
+     "sai": [
+      3,
+      11
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_3F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_3F",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 16,
      "y": 13,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_1F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_1F",
+     "sai": [
+      16,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -13135,22 +14427,38 @@
     {
      "x": 13,
      "y": 3,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_4F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_4F",
+     "sai": [
+      13,
+      3
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_2F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_2F",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 9,
      "y": 5,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_4F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_4F",
+     "sai": [
+      9,
+      5
+     ]
     },
     {
      "x": 16,
      "y": 11,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_2F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_2F",
+     "sai": [
+      16,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -13173,32 +14481,56 @@
     {
      "x": 13,
      "y": 3,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_3F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_3F",
+     "sai": [
+      13,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 5,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_5F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_5F",
+     "sai": [
+      3,
+      5
+     ]
     },
     {
      "x": 9,
      "y": 7,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_5F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_5F",
+     "sai": [
+      9,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 5,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_3F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_3F",
+     "sai": [
+      9,
+      5
+     ]
     },
     {
      "x": 16,
      "y": 9,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_3F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_3F",
+     "sai": [
+      16,
+      9
+     ]
     },
     {
      "x": 8,
      "y": 3,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_3F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_3F",
+     "sai": [
+      8,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -13274,22 +14606,38 @@
     {
      "x": 9,
      "y": 15,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_6F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_6F",
+     "sai": [
+      9,
+      15
+     ]
     },
     {
      "x": 3,
      "y": 5,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_4F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_4F",
+     "sai": [
+      3,
+      5
+     ]
     },
     {
      "x": 9,
      "y": 7,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_4F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_4F",
+     "sai": [
+      9,
+      7
+     ]
     },
     {
      "x": 16,
      "y": 7,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_4F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_4F",
+     "sai": [
+      16,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -13326,12 +14674,20 @@
     {
      "x": 9,
      "y": 15,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_5F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_5F",
+     "sai": [
+      9,
+      15
+     ]
     },
     {
      "x": 16,
      "y": 5,
-     "para": "MAP_OLIVINE_LIGHTHOUSE_5F"
+     "para": "MAP_OLIVINE_LIGHTHOUSE_5F",
+     "sai": [
+      16,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -13354,12 +14710,20 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_MAHOGANY_TOWN"
+     "para": "MAP_MAHOGANY_TOWN",
+     "sai": [
+      11,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 3,
-     "para": "MAP_TEAM_ROCKET_BASE_B1F"
+     "para": "MAP_TEAM_ROCKET_BASE_B1F",
+     "sai": [
+      27,
+      2
+     ]
     }
    ],
    "aviso": null
@@ -13765,17 +15129,29 @@
     {
      "x": 27,
      "y": 2,
-     "para": "MAP_MAHOGANY_MART_1F"
+     "para": "MAP_MAHOGANY_MART_1F",
+     "sai": [
+      7,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 14,
-     "para": "MAP_TEAM_ROCKET_BASE_B2F"
+     "para": "MAP_TEAM_ROCKET_BASE_B2F",
+     "sai": [
+      3,
+      14
+     ]
     },
     {
      "x": 5,
      "y": 15,
-     "para": "MAP_TEAM_ROCKET_BASE_B1F"
+     "para": "MAP_TEAM_ROCKET_BASE_B1F",
+     "sai": [
+      25,
+      2
+     ]
     }
    ],
    "aviso": "A entrada fica atrás da estante da loja de Mahogany Town. Abre depois do Gyarados vermelho do Lake of Rage."
@@ -13883,27 +15259,47 @@
     {
      "x": 3,
      "y": 14,
-     "para": "MAP_TEAM_ROCKET_BASE_B1F"
+     "para": "MAP_TEAM_ROCKET_BASE_B1F",
+     "sai": [
+      3,
+      14
+     ]
     },
     {
      "x": 3,
      "y": 2,
-     "para": "MAP_TEAM_ROCKET_BASE_B3F"
+     "para": "MAP_TEAM_ROCKET_BASE_B3F",
+     "sai": [
+      3,
+      2
+     ]
     },
     {
      "x": 27,
      "y": 2,
-     "para": "MAP_TEAM_ROCKET_BASE_B3F"
+     "para": "MAP_TEAM_ROCKET_BASE_B3F",
+     "sai": [
+      27,
+      2
+     ]
     },
     {
      "x": 3,
      "y": 6,
-     "para": "MAP_TEAM_ROCKET_BASE_B3F"
+     "para": "MAP_TEAM_ROCKET_BASE_B3F",
+     "sai": [
+      3,
+      6
+     ]
     },
     {
      "x": 27,
      "y": 14,
-     "para": "MAP_TEAM_ROCKET_BASE_B3F"
+     "para": "MAP_TEAM_ROCKET_BASE_B3F",
+     "sai": [
+      27,
+      14
+     ]
     }
    ],
    "aviso": "A entrada fica atrás da estante da loja de Mahogany Town. Abre depois do Gyarados vermelho do Lake of Rage."
@@ -13979,22 +15375,38 @@
     {
      "x": 3,
      "y": 2,
-     "para": "MAP_TEAM_ROCKET_BASE_B2F"
+     "para": "MAP_TEAM_ROCKET_BASE_B2F",
+     "sai": [
+      3,
+      2
+     ]
     },
     {
      "x": 27,
      "y": 2,
-     "para": "MAP_TEAM_ROCKET_BASE_B2F"
+     "para": "MAP_TEAM_ROCKET_BASE_B2F",
+     "sai": [
+      27,
+      2
+     ]
     },
     {
      "x": 3,
      "y": 6,
-     "para": "MAP_TEAM_ROCKET_BASE_B2F"
+     "para": "MAP_TEAM_ROCKET_BASE_B2F",
+     "sai": [
+      3,
+      6
+     ]
     },
     {
      "x": 27,
      "y": 14,
-     "para": "MAP_TEAM_ROCKET_BASE_B2F"
+     "para": "MAP_TEAM_ROCKET_BASE_B2F",
+     "sai": [
+      27,
+      14
+     ]
     }
    ],
    "aviso": "A entrada fica atrás da estante da loja de Mahogany Town. Abre depois do Gyarados vermelho do Lake of Rage."
@@ -14249,12 +15661,20 @@
     {
      "x": 1,
      "y": 5,
-     "para": "MAP_ROUTE_34_ILEX_FOREST_GATE"
+     "para": "MAP_ROUTE_34_ILEX_FOREST_GATE",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 3,
      "y": 42,
-     "para": "MAP_ILEX_FOREST_AZALEA_GATE"
+     "para": "MAP_ILEX_FOREST_AZALEA_GATE",
+     "sai": [
+      0,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -14330,27 +15750,47 @@
     {
      "x": 3,
      "y": 2,
-     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES"
+     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES",
+     "sai": [
+      21,
+      25
+     ]
     },
     {
      "x": 3,
      "y": 34,
-     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES"
+     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES",
+     "sai": [
+      5,
+      25
+     ]
     },
     {
      "x": 18,
      "y": 6,
-     "para": "MAP_GOLDENROD_UNDERGROUND"
+     "para": "MAP_GOLDENROD_UNDERGROUND",
+     "sai": [
+      21,
+      31
+     ]
     },
     {
      "x": 21,
      "y": 31,
-     "para": "MAP_GOLDENROD_UNDERGROUND"
+     "para": "MAP_GOLDENROD_UNDERGROUND",
+     "sai": [
+      18,
+      6
+     ]
     },
     {
      "x": 22,
      "y": 27,
-     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES"
+     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES",
+     "sai": [
+      23,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -14426,32 +15866,56 @@
     {
      "x": 23,
      "y": 3,
-     "para": "MAP_GOLDENROD_UNDERGROUND"
+     "para": "MAP_GOLDENROD_UNDERGROUND",
+     "sai": [
+      22,
+      27
+     ]
     },
     {
      "x": 22,
      "y": 10,
-     "para": "MAP_GOLDENROD_UNDERGROUND_WAREHOUSE"
+     "para": "MAP_GOLDENROD_UNDERGROUND_WAREHOUSE",
+     "sai": [
+      2,
+      12
+     ]
     },
     {
      "x": 5,
      "y": 25,
-     "para": "MAP_GOLDENROD_UNDERGROUND"
+     "para": "MAP_GOLDENROD_UNDERGROUND",
+     "sai": [
+      3,
+      34
+     ]
     },
     {
      "x": 4,
      "y": 29,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      11,
+      29
+     ]
     },
     {
      "x": 21,
      "y": 25,
-     "para": "MAP_GOLDENROD_UNDERGROUND"
+     "para": "MAP_GOLDENROD_UNDERGROUND",
+     "sai": [
+      3,
+      2
+     ]
     },
     {
      "x": 20,
      "y": 29,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      9,
+      5
+     ]
     }
    ],
    "aviso": "A porta pede a Basement Key, do falso diretor da Radio Tower. Os interruptores abrem e fecham as passagens."
@@ -14527,12 +15991,20 @@
     {
      "x": 17,
      "y": 2,
-     "para": "MAP_GOLDENROD_UNDERGROUND_WAREHOUSE"
+     "para": "MAP_GOLDENROD_UNDERGROUND_WAREHOUSE",
+     "sai": [
+      17,
+      2
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR"
+     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -14595,12 +16067,20 @@
     {
      "x": 2,
      "y": 12,
-     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES"
+     "para": "MAP_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES",
+     "sai": [
+      22,
+      10
+     ]
     },
     {
      "x": 17,
      "y": 2,
-     "para": "MAP_GOLDENROD_DEPT_STORE_B1F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_B1F",
+     "sai": [
+      17,
+      2
+     ]
     }
    ],
    "aviso": "A porta pede a Basement Key, do falso diretor da Radio Tower. Os interruptores abrem e fecham as passagens."
@@ -14776,47 +16256,83 @@
     {
      "x": 3,
      "y": 33,
-     "para": "MAP_ROUTE_42"
+     "para": "MAP_ROUTE_42",
+     "sai": [
+      10,
+      5
+     ]
     },
     {
      "x": 17,
      "y": 33,
-     "para": "MAP_ROUTE_42"
+     "para": "MAP_ROUTE_42",
+     "sai": [
+      28,
+      9
+     ]
     },
     {
      "x": 37,
      "y": 33,
-     "para": "MAP_ROUTE_42"
+     "para": "MAP_ROUTE_42",
+     "sai": [
+      46,
+      7
+     ]
     },
     {
      "x": 17,
      "y": 5,
-     "para": "MAP_MOUNT_MORTAR_2F_INSIDE"
+     "para": "MAP_MOUNT_MORTAR_2F_INSIDE",
+     "sai": [
+      17,
+      33
+     ]
     },
     {
      "x": 11,
      "y": 21,
-     "para": "MAP_MOUNT_MORTAR_1F_INSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_INSIDE",
+     "sai": [
+      11,
+      47
+     ]
     },
     {
      "x": 29,
      "y": 21,
-     "para": "MAP_MOUNT_MORTAR_1F_INSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_INSIDE",
+     "sai": [
+      29,
+      47
+     ]
     },
     {
      "x": 17,
      "y": 29,
-     "para": "MAP_MOUNT_MORTAR_B1F"
+     "para": "MAP_MOUNT_MORTAR_B1F",
+     "sai": [
+      19,
+      29
+     ]
     },
     {
      "x": 7,
      "y": 13,
-     "para": "MAP_MOUNT_MORTAR_1F_INSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_INSIDE",
+     "sai": [
+      5,
+      39
+     ]
     },
     {
      "x": 33,
      "y": 13,
-     "para": "MAP_MOUNT_MORTAR_1F_INSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_INSIDE",
+     "sai": [
+      33,
+      41
+     ]
     }
    ],
    "aviso": null
@@ -14923,32 +16439,56 @@
     {
      "x": 11,
      "y": 47,
-     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+     "sai": [
+      11,
+      21
+     ]
     },
     {
      "x": 29,
      "y": 47,
-     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+     "sai": [
+      29,
+      21
+     ]
     },
     {
      "x": 5,
      "y": 39,
-     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+     "sai": [
+      7,
+      13
+     ]
     },
     {
      "x": 33,
      "y": 41,
-     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+     "sai": [
+      33,
+      13
+     ]
     },
     {
      "x": 3,
      "y": 19,
-     "para": "MAP_MOUNT_MORTAR_B1F"
+     "para": "MAP_MOUNT_MORTAR_B1F",
+     "sai": [
+      3,
+      3
+     ]
     },
     {
      "x": 9,
      "y": 9,
-     "para": "MAP_MOUNT_MORTAR_2F_INSIDE"
+     "para": "MAP_MOUNT_MORTAR_2F_INSIDE",
+     "sai": [
+      3,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -15176,12 +16716,20 @@
     {
      "x": 17,
      "y": 33,
-     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+     "sai": [
+      17,
+      5
+     ]
     },
     {
      "x": 3,
      "y": 5,
-     "para": "MAP_MOUNT_MORTAR_1F_INSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_INSIDE",
+     "sai": [
+      9,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -15360,12 +16908,20 @@
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_MOUNT_MORTAR_1F_INSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_INSIDE",
+     "sai": [
+      3,
+      19
+     ]
     },
     {
      "x": 19,
      "y": 29,
-     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE"
+     "para": "MAP_MOUNT_MORTAR_1F_OUTSIDE",
+     "sai": [
+      17,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -15453,22 +17009,38 @@
     {
      "x": 4,
      "y": 19,
-     "para": "MAP_ROUTE_44"
+     "para": "MAP_ROUTE_44",
+     "sai": [
+      56,
+      7
+     ]
     },
     {
      "x": 36,
      "y": 27,
-     "para": "MAP_BLACKTHORN_CITY"
+     "para": "MAP_BLACKTHORN_CITY",
+     "sai": [
+      36,
+      9
+     ]
     },
     {
      "x": 37,
      "y": 5,
-     "para": "MAP_ICE_PATH_B1F"
+     "para": "MAP_ICE_PATH_B1F",
+     "sai": [
+      3,
+      15
+     ]
     },
     {
      "x": 37,
      "y": 13,
-     "para": "MAP_ICE_PATH_B1F"
+     "para": "MAP_ICE_PATH_B1F",
+     "sai": [
+      5,
+      25
+     ]
     }
    ],
    "aviso": null
@@ -15556,42 +17128,74 @@
     {
      "x": 3,
      "y": 15,
-     "para": "MAP_ICE_PATH_1F"
+     "para": "MAP_ICE_PATH_1F",
+     "sai": [
+      37,
+      5
+     ]
     },
     {
      "x": 17,
      "y": 3,
-     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE"
+     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
+     "sai": [
+      17,
+      1
+     ]
     },
     {
      "x": 11,
      "y": 2,
-     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE"
+     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
+     "sai": [
+      11,
+      4
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE"
+     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
+     "sai": [
+      4,
+      6
+     ]
     },
     {
      "x": 5,
      "y": 12,
-     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE"
+     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
+     "sai": [
+      4,
+      12
+     ]
     },
     {
      "x": 12,
      "y": 13,
-     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE"
+     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
+     "sai": [
+      12,
+      12
+     ]
     },
     {
      "x": 5,
      "y": 25,
-     "para": "MAP_ICE_PATH_1F"
+     "para": "MAP_ICE_PATH_1F",
+     "sai": [
+      37,
+      13
+     ]
     },
     {
      "x": 11,
      "y": 27,
-     "para": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE"
+     "para": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE",
+     "sai": [
+      3,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -15692,12 +17296,20 @@
     {
      "x": 17,
      "y": 1,
-     "para": "MAP_ICE_PATH_B1F"
+     "para": "MAP_ICE_PATH_B1F",
+     "sai": [
+      17,
+      3
+     ]
     },
     {
      "x": 9,
      "y": 11,
-     "para": "MAP_ICE_PATH_B3F"
+     "para": "MAP_ICE_PATH_B3F",
+     "sai": [
+      3,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -15785,12 +17397,20 @@
     {
      "x": 3,
      "y": 15,
-     "para": "MAP_ICE_PATH_B1F"
+     "para": "MAP_ICE_PATH_B1F",
+     "sai": [
+      11,
+      27
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_ICE_PATH_B3F"
+     "para": "MAP_ICE_PATH_B3F",
+     "sai": [
+      15,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -15865,12 +17485,20 @@
     {
      "x": 3,
      "y": 5,
-     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE"
+     "para": "MAP_ICE_PATH_B2F_MAHOGANY_SIDE",
+     "sai": [
+      9,
+      11
+     ]
     },
     {
      "x": 15,
      "y": 5,
-     "para": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE"
+     "para": "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE",
+     "sai": [
+      3,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -15922,22 +17550,38 @@
     {
      "x": 5,
      "y": 7,
-     "para": "MAP_ROUTE_41"
+     "para": "MAP_ROUTE_41",
+     "sai": [
+      12,
+      17
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_WHIRL_ISLAND_B1F"
+     "para": "MAP_WHIRL_ISLAND_B1F",
+     "sai": [
+      5,
+      5
+     ]
     },
     {
      "x": 3,
      "y": 15,
-     "para": "MAP_WHIRL_ISLAND_SW"
+     "para": "MAP_WHIRL_ISLAND_SW",
+     "sai": [
+      3,
+      15
+     ]
     },
     {
      "x": 7,
      "y": 15,
-     "para": "MAP_WHIRL_ISLAND_CAVE"
+     "para": "MAP_WHIRL_ISLAND_CAVE",
+     "sai": [
+      3,
+      13
+     ]
     }
    ],
    "aviso": "Cada entrada leva a uma parte diferente. Para chegar às ilhas, use Whirlpool na Route 41."
@@ -16004,17 +17648,29 @@
     {
      "x": 3,
      "y": 13,
-     "para": "MAP_ROUTE_41"
+     "para": "MAP_ROUTE_41",
+     "sai": [
+      36,
+      19
+     ]
     },
     {
      "x": 17,
      "y": 3,
-     "para": "MAP_WHIRL_ISLAND_B1F"
+     "para": "MAP_WHIRL_ISLAND_B1F",
+     "sai": [
+      35,
+      3
+     ]
     },
     {
      "x": 13,
      "y": 11,
-     "para": "MAP_WHIRL_ISLAND_B1F"
+     "para": "MAP_WHIRL_ISLAND_B1F",
+     "sai": [
+      29,
+      9
+     ]
     }
    ],
    "aviso": "Cada entrada leva a uma parte diferente. Para chegar às ilhas, use Whirlpool na Route 41."
@@ -16165,27 +17821,47 @@
     {
      "x": 5,
      "y": 7,
-     "para": "MAP_ROUTE_41"
+     "para": "MAP_ROUTE_41",
+     "sai": [
+      12,
+      37
+     ]
     },
     {
      "x": 17,
      "y": 3,
-     "para": "MAP_WHIRL_ISLAND_B1F"
+     "para": "MAP_WHIRL_ISLAND_B1F",
+     "sai": [
+      23,
+      31
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_WHIRL_ISLAND_B1F"
+     "para": "MAP_WHIRL_ISLAND_B1F",
+     "sai": [
+      9,
+      31
+     ]
     },
     {
      "x": 3,
      "y": 15,
-     "para": "MAP_WHIRL_ISLAND_NW"
+     "para": "MAP_WHIRL_ISLAND_NW",
+     "sai": [
+      3,
+      15
+     ]
     },
     {
      "x": 17,
      "y": 15,
-     "para": "MAP_WHIRL_ISLAND_B2F"
+     "para": "MAP_WHIRL_ISLAND_B2F",
+     "sai": [
+      13,
+      31
+     ]
     }
    ],
    "aviso": "Cada entrada leva a uma parte diferente. Para chegar às ilhas, use Whirlpool na Route 41."
@@ -16237,12 +17913,20 @@
     {
      "x": 7,
      "y": 5,
-     "para": "MAP_WHIRL_ISLAND_B1F"
+     "para": "MAP_WHIRL_ISLAND_B1F",
+     "sai": [
+      17,
+      21
+     ]
     },
     {
      "x": 3,
      "y": 13,
-     "para": "MAP_WHIRL_ISLAND_NW"
+     "para": "MAP_WHIRL_ISLAND_NW",
+     "sai": [
+      7,
+      15
+     ]
     }
    ],
    "aviso": "Cada entrada leva a uma parte diferente. Para chegar às ilhas, use Whirlpool na Route 41."
@@ -16357,12 +18041,20 @@
     {
      "x": 5,
      "y": 13,
-     "para": "MAP_ROUTE_41"
+     "para": "MAP_ROUTE_41",
+     "sai": [
+      36,
+      45
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_WHIRL_ISLAND_B1F"
+     "para": "MAP_WHIRL_ISLAND_B1F",
+     "sai": [
+      31,
+      29
+     ]
     }
    ],
    "aviso": "Cada entrada leva a uma parte diferente. Para chegar às ilhas, use Whirlpool na Route 41."
@@ -16527,47 +18219,83 @@
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_WHIRL_ISLAND_NW"
+     "para": "MAP_WHIRL_ISLAND_NW",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 35,
      "y": 3,
-     "para": "MAP_WHIRL_ISLAND_NE"
+     "para": "MAP_WHIRL_ISLAND_NE",
+     "sai": [
+      17,
+      3
+     ]
     },
     {
      "x": 29,
      "y": 9,
-     "para": "MAP_WHIRL_ISLAND_NE"
+     "para": "MAP_WHIRL_ISLAND_NE",
+     "sai": [
+      13,
+      11
+     ]
     },
     {
      "x": 9,
      "y": 31,
-     "para": "MAP_WHIRL_ISLAND_SW"
+     "para": "MAP_WHIRL_ISLAND_SW",
+     "sai": [
+      3,
+      3
+     ]
     },
     {
      "x": 23,
      "y": 31,
-     "para": "MAP_WHIRL_ISLAND_SW"
+     "para": "MAP_WHIRL_ISLAND_SW",
+     "sai": [
+      17,
+      3
+     ]
     },
     {
      "x": 31,
      "y": 29,
-     "para": "MAP_WHIRL_ISLAND_SE"
+     "para": "MAP_WHIRL_ISLAND_SE",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 25,
      "y": 21,
-     "para": "MAP_WHIRL_ISLAND_B2F"
+     "para": "MAP_WHIRL_ISLAND_B2F",
+     "sai": [
+      11,
+      5
+     ]
     },
     {
      "x": 13,
      "y": 27,
-     "para": "MAP_WHIRL_ISLAND_B2F"
+     "para": "MAP_WHIRL_ISLAND_B2F",
+     "sai": [
+      7,
+      11
+     ]
     },
     {
      "x": 17,
      "y": 21,
-     "para": "MAP_WHIRL_ISLAND_CAVE"
+     "para": "MAP_WHIRL_ISLAND_CAVE",
+     "sai": [
+      7,
+      5
+     ]
     }
    ],
    "aviso": "Cada entrada leva a uma parte diferente. Para chegar às ilhas, use Whirlpool na Route 41."
@@ -16739,22 +18467,38 @@
     {
      "x": 11,
      "y": 5,
-     "para": "MAP_WHIRL_ISLAND_B1F"
+     "para": "MAP_WHIRL_ISLAND_B1F",
+     "sai": [
+      25,
+      21
+     ]
     },
     {
      "x": 7,
      "y": 11,
-     "para": "MAP_WHIRL_ISLAND_B1F"
+     "para": "MAP_WHIRL_ISLAND_B1F",
+     "sai": [
+      13,
+      27
+     ]
     },
     {
      "x": 7,
      "y": 25,
-     "para": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER"
+     "para": "MAP_WHIRL_ISLAND_LUGIA_CHAMBER",
+     "sai": [
+      9,
+      13
+     ]
     },
     {
      "x": 13,
      "y": 31,
-     "para": "MAP_WHIRL_ISLAND_SW"
+     "para": "MAP_WHIRL_ISLAND_SW",
+     "sai": [
+      17,
+      15
+     ]
     }
    ],
    "aviso": "Cada entrada leva a uma parte diferente. Para chegar às ilhas, use Whirlpool na Route 41."
@@ -16908,7 +18652,11 @@
     {
      "x": 9,
      "y": 13,
-     "para": "MAP_WHIRL_ISLAND_B2F"
+     "para": "MAP_WHIRL_ISLAND_B2F",
+     "sai": [
+      7,
+      25
+     ]
     }
    ],
    "aviso": "Cada entrada leva a uma parte diferente. Para chegar às ilhas, use Whirlpool na Route 41."
@@ -17038,12 +18786,20 @@
     {
      "x": 9,
      "y": 33,
-     "para": "MAP_SILVER_CAVE_OUTSIDE"
+     "para": "MAP_SILVER_CAVE_OUTSIDE",
+     "sai": [
+      18,
+      11
+     ]
     },
     {
      "x": 15,
      "y": 1,
-     "para": "MAP_SILVER_CAVE_ROOM_2"
+     "para": "MAP_SILVER_CAVE_ROOM_2",
+     "sai": [
+      17,
+      31
+     ]
     }
    ],
    "aviso": "O monte só abre com as 16 insígnias."
@@ -17189,22 +18945,38 @@
     {
      "x": 17,
      "y": 31,
-     "para": "MAP_SILVER_CAVE_ROOM_1"
+     "para": "MAP_SILVER_CAVE_ROOM_1",
+     "sai": [
+      15,
+      1
+     ]
     },
     {
      "x": 11,
      "y": 5,
-     "para": "MAP_SILVER_CAVE_ROOM_3"
+     "para": "MAP_SILVER_CAVE_ROOM_3",
+     "sai": [
+      9,
+      33
+     ]
     },
     {
      "x": 13,
      "y": 21,
-     "para": "MAP_SILVER_CAVE_ITEM_ROOMS"
+     "para": "MAP_SILVER_CAVE_ITEM_ROOMS",
+     "sai": [
+      13,
+      3
+     ]
     },
     {
      "x": 23,
      "y": 3,
-     "para": "MAP_SILVER_CAVE_ITEM_ROOMS"
+     "para": "MAP_SILVER_CAVE_ITEM_ROOMS",
+     "sai": [
+      7,
+      15
+     ]
     }
    ],
    "aviso": "O monte só abre com as 16 insígnias."
@@ -17263,7 +19035,11 @@
     {
      "x": 9,
      "y": 33,
-     "para": "MAP_SILVER_CAVE_ROOM_2"
+     "para": "MAP_SILVER_CAVE_ROOM_2",
+     "sai": [
+      11,
+      5
+     ]
     }
    ],
    "aviso": "O monte só abre com as 16 insígnias."
@@ -17364,12 +19140,20 @@
     {
      "x": 13,
      "y": 3,
-     "para": "MAP_SILVER_CAVE_ROOM_2"
+     "para": "MAP_SILVER_CAVE_ROOM_2",
+     "sai": [
+      13,
+      21
+     ]
     },
     {
      "x": 7,
      "y": 15,
-     "para": "MAP_SILVER_CAVE_ROOM_2"
+     "para": "MAP_SILVER_CAVE_ROOM_2",
+     "sai": [
+      23,
+      3
+     ]
     }
    ],
    "aviso": "O monte só abre com as 16 insígnias."
@@ -17542,17 +19326,29 @@
     {
      "x": 3,
      "y": 15,
-     "para": "MAP_ROUTE_31"
+     "para": "MAP_ROUTE_31",
+     "sai": [
+      34,
+      5
+     ]
     },
     {
      "x": 17,
      "y": 1,
-     "para": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE"
+     "para": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE",
+     "sai": [
+      3,
+      25
+     ]
     },
     {
      "x": 35,
      "y": 33,
-     "para": "MAP_ROUTE_46"
+     "para": "MAP_ROUTE_46",
+     "sai": [
+      14,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -17710,12 +19506,20 @@
     {
      "x": 23,
      "y": 3,
-     "para": "MAP_ROUTE_45"
+     "para": "MAP_ROUTE_45",
+     "sai": [
+      2,
+      5
+     ]
     },
     {
      "x": 3,
      "y": 25,
-     "para": "MAP_DARK_CAVE_VIOLET_ENTRANCE"
+     "para": "MAP_DARK_CAVE_VIOLET_ENTRANCE",
+     "sai": [
+      17,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -17738,22 +19542,38 @@
     {
      "x": 3,
      "y": 5,
-     "para": "MAP_BLACKTHORN_CITY"
+     "para": "MAP_BLACKTHORN_CITY",
+     "sai": [
+      20,
+      1
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_DRAGONS_DEN_1F"
+     "para": "MAP_DRAGONS_DEN_1F",
+     "sai": [
+      5,
+      13
+     ]
     },
     {
      "x": 5,
      "y": 15,
-     "para": "MAP_DRAGONS_DEN_B1F"
+     "para": "MAP_DRAGONS_DEN_B1F",
+     "sai": [
+      20,
+      3
+     ]
     },
     {
      "x": 5,
      "y": 13,
-     "para": "MAP_DRAGONS_DEN_1F"
+     "para": "MAP_DRAGONS_DEN_1F",
+     "sai": [
+      3,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -17907,7 +19727,11 @@
     {
      "x": 20,
      "y": 3,
-     "para": "MAP_DRAGONS_DEN_1F"
+     "para": "MAP_DRAGONS_DEN_1F",
+     "sai": [
+      5,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -18050,12 +19874,20 @@
     {
      "x": 13,
      "y": 15,
-     "para": "MAP_ROUTE_27"
+     "para": "MAP_ROUTE_27",
+     "sai": [
+      26,
+      5
+     ]
     },
     {
      "x": 25,
      "y": 15,
-     "para": "MAP_ROUTE_27"
+     "para": "MAP_ROUTE_27",
+     "sai": [
+      36,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -18078,7 +19910,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_OLIVINE_CITY"
+     "para": "MAP_OLIVINE_CITY",
+     "sai": [
+      13,
+      21
+     ]
     }
    ],
    "aviso": null
@@ -18115,7 +19951,11 @@
     {
      "x": 4,
      "y": 15,
-     "para": "MAP_OLIVINE_CITY"
+     "para": "MAP_OLIVINE_CITY",
+     "sai": [
+      10,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -18154,7 +19994,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_OLIVINE_CITY"
+     "para": "MAP_OLIVINE_CITY",
+     "sai": [
+      25,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -18177,7 +20021,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_OLIVINE_CITY"
+     "para": "MAP_OLIVINE_CITY",
+     "sai": [
+      29,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -18214,7 +20062,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_OLIVINE_CITY"
+     "para": "MAP_OLIVINE_CITY",
+     "sai": [
+      13,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -18251,7 +20103,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_OLIVINE_CITY"
+     "para": "MAP_OLIVINE_CITY",
+     "sai": [
+      7,
+      21
+     ]
     }
    ],
    "aviso": null
@@ -18274,7 +20130,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_OLIVINE_CITY"
+     "para": "MAP_OLIVINE_CITY",
+     "sai": [
+      19,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -18297,12 +20157,20 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_ROUTE_38"
+     "para": "MAP_ROUTE_38",
+     "sai": [
+      35,
+      8
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      0,
+      18
+     ]
     }
    ],
    "aviso": null
@@ -18325,7 +20193,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_39"
+     "para": "MAP_ROUTE_39",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -18375,7 +20247,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_39"
+     "para": "MAP_ROUTE_39",
+     "sai": [
+      5,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -18398,7 +20274,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_MAHOGANY_TOWN"
+     "para": "MAP_MAHOGANY_TOWN",
+     "sai": [
+      17,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -18435,7 +20315,11 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_MAHOGANY_TOWN"
+     "para": "MAP_MAHOGANY_TOWN",
+     "sai": [
+      6,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -18458,7 +20342,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_MAHOGANY_TOWN"
+     "para": "MAP_MAHOGANY_TOWN",
+     "sai": [
+      15,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -18481,12 +20369,20 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      35,
+      26
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_ROUTE_42"
+     "para": "MAP_ROUTE_42",
+     "sai": [
+      0,
+      8
+     ]
     }
    ],
    "aviso": null
@@ -18539,32 +20435,56 @@
     {
      "x": 3,
      "y": 33,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      34,
+      7
+     ]
     },
     {
      "x": 5,
      "y": 31,
-     "para": "MAP_DIGLETTS_CAVE"
+     "para": "MAP_DIGLETTS_CAVE",
+     "sai": [
+      17,
+      33
+     ]
     },
     {
      "x": 15,
      "y": 5,
-     "para": "MAP_ROUTE_2"
+     "para": "MAP_ROUTE_2",
+     "sai": [
+      12,
+      7
+     ]
     },
     {
      "x": 17,
      "y": 3,
-     "para": "MAP_DIGLETTS_CAVE"
+     "para": "MAP_DIGLETTS_CAVE",
+     "sai": [
+      3,
+      3
+     ]
     },
     {
      "x": 17,
      "y": 33,
-     "para": "MAP_DIGLETTS_CAVE"
+     "para": "MAP_DIGLETTS_CAVE",
+     "sai": [
+      5,
+      31
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_DIGLETTS_CAVE"
+     "para": "MAP_DIGLETTS_CAVE",
+     "sai": [
+      17,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -18616,42 +20536,74 @@
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_ROUTE_3"
+     "para": "MAP_ROUTE_3",
+     "sai": [
+      52,
+      1
+     ]
     },
     {
      "x": 15,
      "y": 15,
-     "para": "MAP_ROUTE_4"
+     "para": "MAP_ROUTE_4",
+     "sai": [
+      2,
+      5
+     ]
     },
     {
      "x": 13,
      "y": 3,
-     "para": "MAP_MOUNT_MOON"
+     "para": "MAP_MOUNT_MOON",
+     "sai": [
+      25,
+      3
+     ]
     },
     {
      "x": 15,
      "y": 11,
-     "para": "MAP_MOUNT_MOON"
+     "para": "MAP_MOUNT_MOON",
+     "sai": [
+      25,
+      13
+     ]
     },
     {
      "x": 25,
      "y": 5,
-     "para": "MAP_MOUNT_MOON_SQUARE"
+     "para": "MAP_MOUNT_MOON_SQUARE",
+     "sai": [
+      20,
+      5
+     ]
     },
     {
      "x": 25,
      "y": 15,
-     "para": "MAP_MOUNT_MOON_SQUARE"
+     "para": "MAP_MOUNT_MOON_SQUARE",
+     "sai": [
+      22,
+      11
+     ]
     },
     {
      "x": 25,
      "y": 3,
-     "para": "MAP_MOUNT_MOON"
+     "para": "MAP_MOUNT_MOON",
+     "sai": [
+      13,
+      3
+     ]
     },
     {
      "x": 25,
      "y": 13,
-     "para": "MAP_MOUNT_MOON"
+     "para": "MAP_MOUNT_MOON",
+     "sai": [
+      15,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -18703,12 +20655,20 @@
     {
      "x": 3,
      "y": 2,
-     "para": "MAP_ROUTE_5_UNDERGROUND_PATH_ENTRANCE"
+     "para": "MAP_ROUTE_5_UNDERGROUND_PATH_ENTRANCE",
+     "sai": [
+      4,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 24,
-     "para": "MAP_ROUTE_6_UNDERGROUND_PATH_ENTRANCE"
+     "para": "MAP_ROUTE_6_UNDERGROUND_PATH_ENTRANCE",
+     "sai": [
+      4,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -18824,32 +20784,56 @@
     {
      "x": 15,
      "y": 3,
-     "para": "MAP_ROUTE_9"
+     "para": "MAP_ROUTE_9",
+     "sai": [
+      48,
+      15
+     ]
     },
     {
      "x": 11,
      "y": 25,
-     "para": "MAP_ROUTE_10_SOUTH"
+     "para": "MAP_ROUTE_10_SOUTH",
+     "sai": [
+      6,
+      1
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_ROCK_TUNNEL_B1F"
+     "para": "MAP_ROCK_TUNNEL_B1F",
+     "sai": [
+      23,
+      3
+     ]
     },
     {
      "x": 15,
      "y": 9,
-     "para": "MAP_ROCK_TUNNEL_B1F"
+     "para": "MAP_ROCK_TUNNEL_B1F",
+     "sai": [
+      17,
+      9
+     ]
     },
     {
      "x": 27,
      "y": 3,
-     "para": "MAP_ROCK_TUNNEL_B1F"
+     "para": "MAP_ROCK_TUNNEL_B1F",
+     "sai": [
+      25,
+      23
+     ]
     },
     {
      "x": 27,
      "y": 13,
-     "para": "MAP_ROCK_TUNNEL_B1F"
+     "para": "MAP_ROCK_TUNNEL_B1F",
+     "sai": [
+      3,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -18972,22 +20956,38 @@
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      27,
+      13
+     ]
     },
     {
      "x": 17,
      "y": 9,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      15,
+      9
+     ]
     },
     {
      "x": 23,
      "y": 3,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 25,
      "y": 23,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      27,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -19145,47 +21145,83 @@
     {
      "x": 9,
      "y": 67,
-     "para": "MAP_VICTORY_ROAD_GATE"
+     "para": "MAP_VICTORY_ROAD_GATE",
+     "sai": [
+      9,
+      0
+     ]
     },
     {
      "x": 1,
      "y": 49,
-     "para": "MAP_VICTORY_ROAD"
+     "para": "MAP_VICTORY_ROAD",
+     "sai": [
+      1,
+      35
+     ]
     },
     {
      "x": 1,
      "y": 35,
-     "para": "MAP_VICTORY_ROAD"
+     "para": "MAP_VICTORY_ROAD",
+     "sai": [
+      1,
+      49
+     ]
     },
     {
      "x": 13,
      "y": 31,
-     "para": "MAP_VICTORY_ROAD"
+     "para": "MAP_VICTORY_ROAD",
+     "sai": [
+      13,
+      17
+     ]
     },
     {
      "x": 13,
      "y": 17,
-     "para": "MAP_VICTORY_ROAD"
+     "para": "MAP_VICTORY_ROAD",
+     "sai": [
+      13,
+      31
+     ]
     },
     {
      "x": 17,
      "y": 33,
-     "para": "MAP_VICTORY_ROAD"
+     "para": "MAP_VICTORY_ROAD",
+     "sai": [
+      17,
+      19
+     ]
     },
     {
      "x": 17,
      "y": 19,
-     "para": "MAP_VICTORY_ROAD"
+     "para": "MAP_VICTORY_ROAD",
+     "sai": [
+      17,
+      33
+     ]
     },
     {
      "x": 0,
      "y": 11,
-     "para": "MAP_VICTORY_ROAD"
+     "para": "MAP_VICTORY_ROAD",
+     "sai": [
+      0,
+      27
+     ]
     },
     {
      "x": 13,
      "y": 5,
-     "para": "MAP_ROUTE_23"
+     "para": "MAP_ROUTE_23",
+     "sai": [
+      9,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -19208,22 +21244,38 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      18,
+      11
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_ECRUTEAK_TIN_TOWER_ENTRANCE"
+     "para": "MAP_ECRUTEAK_TIN_TOWER_ENTRANCE",
+     "sai": [
+      17,
+      15
+     ]
     },
     {
      "x": 17,
      "y": 15,
-     "para": "MAP_ECRUTEAK_TIN_TOWER_ENTRANCE"
+     "para": "MAP_ECRUTEAK_TIN_TOWER_ENTRANCE",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 17,
      "y": 3,
-     "para": "MAP_ECRUTEAK_TIN_TOWER_BACK_ENTRANCE"
+     "para": "MAP_ECRUTEAK_TIN_TOWER_BACK_ENTRANCE",
+     "sai": [
+      2,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -19246,12 +21298,20 @@
     {
      "x": 7,
      "y": 4,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      20,
+      2
+     ]
     },
     {
      "x": 2,
      "y": 4,
-     "para": "MAP_ECRUTEAK_TIN_TOWER_ENTRANCE"
+     "para": "MAP_ECRUTEAK_TIN_TOWER_ENTRANCE",
+     "sai": [
+      17,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -19274,7 +21334,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      23,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -19297,7 +21361,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      5,
+      21
+     ]
     }
    ],
    "aviso": null
@@ -19334,7 +21402,11 @@
     {
      "x": 5,
      "y": 13,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      23,
+      21
+     ]
     }
    ],
    "aviso": null
@@ -19357,7 +21429,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      29,
+      21
+     ]
     }
    ],
    "aviso": null
@@ -19394,82 +21470,146 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      6,
+      27
+     ]
     },
     {
      "x": 2,
      "y": 4,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 4,
      "y": 4,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 7,
      "y": 4,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 2,
      "y": 6,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 4,
      "y": 6,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 7,
      "y": 6,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 4,
      "y": 8,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 6,
      "y": 8,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 2,
      "y": 8,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 2,
      "y": 10,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 4,
      "y": 10,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 2,
      "y": 12,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 4,
      "y": 12,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 7,
      "y": 10,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     },
     {
      "x": 7,
      "y": 12,
-     "para": "MAP_ECRUTEAK_GYM"
+     "para": "MAP_ECRUTEAK_GYM",
+     "sai": [
+      4,
+      14
+     ]
     }
    ],
    "aviso": null
@@ -19506,7 +21646,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ECRUTEAK_CITY"
+     "para": "MAP_ECRUTEAK_CITY",
+     "sai": [
+      13,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -19543,17 +21687,29 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_BLACKTHORN_CITY"
+     "para": "MAP_BLACKTHORN_CITY",
+     "sai": [
+      18,
+      11
+     ]
     },
     {
      "x": 1,
      "y": 7,
-     "para": "MAP_BLACKTHORN_GYM_2F"
+     "para": "MAP_BLACKTHORN_GYM_2F",
+     "sai": [
+      1,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 9,
-     "para": "MAP_BLACKTHORN_GYM_2F"
+     "para": "MAP_BLACKTHORN_GYM_2F",
+     "sai": [
+      7,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -19576,27 +21732,47 @@
     {
      "x": 1,
      "y": 7,
-     "para": "MAP_BLACKTHORN_GYM_1F"
+     "para": "MAP_BLACKTHORN_GYM_1F",
+     "sai": [
+      1,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 9,
-     "para": "MAP_BLACKTHORN_GYM_1F"
+     "para": "MAP_BLACKTHORN_GYM_1F",
+     "sai": [
+      7,
+      9
+     ]
     },
     {
      "x": 2,
      "y": 5,
-     "para": "MAP_BLACKTHORN_GYM_1F"
+     "para": "MAP_BLACKTHORN_GYM_1F",
+     "sai": [
+      2,
+      6
+     ]
     },
     {
      "x": 8,
      "y": 7,
-     "para": "MAP_BLACKTHORN_GYM_1F"
+     "para": "MAP_BLACKTHORN_GYM_1F",
+     "sai": [
+      7,
+      7
+     ]
     },
     {
      "x": 8,
      "y": 3,
-     "para": "MAP_BLACKTHORN_GYM_1F"
+     "para": "MAP_BLACKTHORN_GYM_1F",
+     "sai": [
+      7,
+      6
+     ]
     }
    ],
    "aviso": null
@@ -19619,7 +21795,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_BLACKTHORN_CITY"
+     "para": "MAP_BLACKTHORN_CITY",
+     "sai": [
+      13,
+      21
+     ]
     }
    ],
    "aviso": null
@@ -19658,7 +21838,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_BLACKTHORN_CITY"
+     "para": "MAP_BLACKTHORN_CITY",
+     "sai": [
+      29,
+      23
+     ]
     }
    ],
    "aviso": null
@@ -19681,7 +21865,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_BLACKTHORN_CITY"
+     "para": "MAP_BLACKTHORN_CITY",
+     "sai": [
+      15,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -19704,7 +21892,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_BLACKTHORN_CITY"
+     "para": "MAP_BLACKTHORN_CITY",
+     "sai": [
+      21,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -19727,7 +21919,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_BLACKTHORN_CITY"
+     "para": "MAP_BLACKTHORN_CITY",
+     "sai": [
+      9,
+      31
+     ]
     }
    ],
    "aviso": null
@@ -19750,7 +21946,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CINNABAR_ISLAND"
+     "para": "MAP_CINNABAR_ISLAND",
+     "sai": [
+      11,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -19773,12 +21973,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      7,
+      35
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_ROUTE_19"
+     "para": "MAP_ROUTE_19",
+     "sai": [
+      7,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -19801,7 +22009,11 @@
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_ROUTE_20"
+     "para": "MAP_ROUTE_20",
+     "sai": [
+      38,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -19824,7 +22036,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      7,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -19847,7 +22063,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      28,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -19870,7 +22090,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      13,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -19893,7 +22117,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      19,
+      21
+     ]
     }
    ],
    "aviso": null
@@ -20006,7 +22234,11 @@
     {
      "x": 4,
      "y": 15,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      30,
+      23
+     ]
     }
    ],
    "aviso": null
@@ -20029,7 +22261,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      25,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -20052,7 +22288,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_10_NORTH"
+     "para": "MAP_ROUTE_10_NORTH",
+     "sai": [
+      11,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -20091,7 +22331,11 @@
     {
      "x": 2,
      "y": 17,
-     "para": "MAP_ROUTE_10_NORTH"
+     "para": "MAP_ROUTE_10_NORTH",
+     "sai": [
+      3,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -20185,7 +22429,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_25"
+     "para": "MAP_ROUTE_25",
+     "sai": [
+      47,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -20208,7 +22456,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_AZALEA_TOWN"
+     "para": "MAP_AZALEA_TOWN",
+     "sai": [
+      15,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -20245,7 +22497,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_AZALEA_TOWN"
+     "para": "MAP_AZALEA_TOWN",
+     "sai": [
+      21,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -20268,7 +22524,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_AZALEA_TOWN"
+     "para": "MAP_AZALEA_TOWN",
+     "sai": [
+      21,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -20383,7 +22643,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_AZALEA_TOWN"
+     "para": "MAP_AZALEA_TOWN",
+     "sai": [
+      9,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -20420,7 +22684,11 @@
     {
      "x": 4,
      "y": 15,
-     "para": "MAP_AZALEA_TOWN"
+     "para": "MAP_AZALEA_TOWN",
+     "sai": [
+      10,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -20458,7 +22726,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_LAKE_OF_RAGE"
+     "para": "MAP_LAKE_OF_RAGE",
+     "sai": [
+      7,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -20495,7 +22767,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_LAKE_OF_RAGE"
+     "para": "MAP_LAKE_OF_RAGE",
+     "sai": [
+      27,
+      31
+     ]
     }
    ],
    "aviso": null
@@ -20518,12 +22794,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_43"
+     "para": "MAP_ROUTE_43",
+     "sai": [
+      9,
+      51
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_MAHOGANY_TOWN"
+     "para": "MAP_MAHOGANY_TOWN",
+     "sai": [
+      9,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -20560,12 +22844,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_43"
+     "para": "MAP_ROUTE_43",
+     "sai": [
+      17,
+      31
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_ROUTE_43"
+     "para": "MAP_ROUTE_43",
+     "sai": [
+      17,
+      35
+     ]
     }
    ],
    "aviso": null
@@ -20588,7 +22880,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VIOLET_CITY"
+     "para": "MAP_VIOLET_CITY",
+     "sai": [
+      9,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -20623,7 +22919,11 @@
     {
      "x": 4,
      "y": 15,
-     "para": "MAP_VIOLET_CITY"
+     "para": "MAP_VIOLET_CITY",
+     "sai": [
+      18,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -20646,7 +22946,11 @@
     {
      "x": 3,
      "y": 15,
-     "para": "MAP_VIOLET_CITY"
+     "para": "MAP_VIOLET_CITY",
+     "sai": [
+      30,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -20669,7 +22973,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_VIOLET_CITY"
+     "para": "MAP_VIOLET_CITY",
+     "sai": [
+      3,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -20706,7 +23014,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_VIOLET_CITY"
+     "para": "MAP_VIOLET_CITY",
+     "sai": [
+      31,
+      25
+     ]
     }
    ],
    "aviso": null
@@ -20743,7 +23055,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_VIOLET_CITY"
+     "para": "MAP_VIOLET_CITY",
+     "sai": [
+      21,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -20766,12 +23082,20 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_RUINS_OF_ALPH_OUTSIDE"
+     "para": "MAP_RUINS_OF_ALPH_OUTSIDE",
+     "sai": [
+      13,
+      20
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_ROUTE_32"
+     "para": "MAP_ROUTE_32",
+     "sai": [
+      4,
+      2
+     ]
     }
    ],
    "aviso": null
@@ -20808,7 +23132,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_32"
+     "para": "MAP_ROUTE_32",
+     "sai": [
+      11,
+      73
+     ]
     }
    ],
    "aviso": null
@@ -20860,12 +23188,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_35"
+     "para": "MAP_ROUTE_35",
+     "sai": [
+      9,
+      33
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      19,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -20888,12 +23224,20 @@
     {
      "x": 3,
      "y": 0,
-     "para": "MAP_NATIONAL_PARK"
+     "para": "MAP_NATIONAL_PARK",
+     "sai": [
+      10,
+      47
+     ]
     },
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_35"
+     "para": "MAP_ROUTE_35",
+     "sai": [
+      3,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -20916,12 +23260,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_36"
+     "para": "MAP_ROUTE_36",
+     "sai": [
+      47,
+      13
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_RUINS_OF_ALPH_OUTSIDE"
+     "para": "MAP_RUINS_OF_ALPH_OUTSIDE",
+     "sai": [
+      7,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -20997,12 +23349,20 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_NATIONAL_PARK"
+     "para": "MAP_NATIONAL_PARK",
+     "sai": [
+      33,
+      18
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_ROUTE_36"
+     "para": "MAP_ROUTE_36",
+     "sai": [
+      18,
+      8
+     ]
     }
    ],
    "aviso": null
@@ -21039,7 +23399,11 @@
     {
      "x": 2,
      "y": 17,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      24,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -21076,7 +23440,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      29,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -21099,7 +23467,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      31,
+      21
+     ]
     }
    ],
    "aviso": null
@@ -21138,7 +23510,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      5,
+      25
+     ]
     }
    ],
    "aviso": null
@@ -21161,17 +23537,29 @@
     {
      "x": 8,
      "y": 17,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      9,
+      13
+     ]
     },
     {
      "x": 6,
      "y": 5,
-     "para": "MAP_SAFFRON_MAGNET_TRAIN_STATION"
+     "para": "MAP_SAFFRON_MAGNET_TRAIN_STATION",
+     "sai": [
+      11,
+      5
+     ]
     },
     {
      "x": 11,
      "y": 5,
-     "para": "MAP_SAFFRON_MAGNET_TRAIN_STATION"
+     "para": "MAP_SAFFRON_MAGNET_TRAIN_STATION",
+     "sai": [
+      6,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -21208,7 +23596,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      33,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -21231,7 +23623,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      15,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -21254,7 +23650,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      33,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -21277,7 +23677,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      15,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -21300,17 +23704,29 @@
     {
      "x": 7,
      "y": 7,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      24,
+      27
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_2F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_2F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR"
+     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -21333,17 +23749,29 @@
     {
      "x": 12,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_3F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_3F",
+     "sai": [
+      12,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_1F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_1F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR"
+     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -21366,17 +23794,29 @@
     {
      "x": 12,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_2F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_2F",
+     "sai": [
+      12,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_4F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_4F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR"
+     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -21399,17 +23839,29 @@
     {
      "x": 12,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_5F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_5F",
+     "sai": [
+      12,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_3F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_3F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR"
+     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -21474,17 +23926,29 @@
     {
      "x": 12,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_4F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_4F",
+     "sai": [
+      12,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_6F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_6F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR"
+     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -21507,12 +23971,20 @@
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_5F"
+     "para": "MAP_GOLDENROD_DEPT_STORE_5F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR"
+     "para": "MAP_GOLDENROD_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -21637,7 +24109,11 @@
     {
      "x": 2,
      "y": 13,
-     "para": "MAP_GOLDENROD_CITY"
+     "para": "MAP_GOLDENROD_CITY",
+     "sai": [
+      14,
+      21
+     ]
     }
    ],
    "aviso": null
@@ -21660,12 +24136,20 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_ILEX_FOREST"
+     "para": "MAP_ILEX_FOREST",
+     "sai": [
+      3,
+      42
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_AZALEA_TOWN"
+     "para": "MAP_AZALEA_TOWN",
+     "sai": [
+      2,
+      10
+     ]
     }
    ],
    "aviso": null
@@ -21702,12 +24186,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_34"
+     "para": "MAP_ROUTE_34",
+     "sai": [
+      13,
+      37
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_ILEX_FOREST"
+     "para": "MAP_ILEX_FOREST",
+     "sai": [
+      1,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -21730,12 +24222,20 @@
     {
      "x": 0,
      "y": 5,
-     "para": "MAP_ROUTE_34"
+     "para": "MAP_ROUTE_34",
+     "sai": [
+      11,
+      14
+     ]
     },
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_34"
+     "para": "MAP_ROUTE_34",
+     "sai": [
+      13,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -21758,7 +24258,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      5,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -21781,7 +24285,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      9,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -21833,7 +24341,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      7,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -21856,7 +24368,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      13,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -21879,7 +24395,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      21,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -21902,7 +24422,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      21,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -21925,7 +24449,11 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      10,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -21948,12 +24476,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      16,
+      33
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_ROUTE_6"
+     "para": "MAP_ROUTE_6",
+     "sai": [
+      6,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -21976,12 +24512,20 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_6"
+     "para": "MAP_ROUTE_6",
+     "sai": [
+      17,
+      3
+     ]
     },
     {
      "x": 4,
      "y": 3,
-     "para": "MAP_UNDERGROUND_PATH"
+     "para": "MAP_UNDERGROUND_PATH",
+     "sai": [
+      3,
+      24
+     ]
     }
    ],
    "aviso": null
@@ -22004,12 +24548,20 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_PALLET_TOWN"
+     "para": "MAP_PALLET_TOWN",
+     "sai": [
+      5,
+      5
+     ]
     },
     {
      "x": 7,
      "y": 0,
-     "para": "MAP_REDS_HOUSE_2F"
+     "para": "MAP_REDS_HOUSE_2F",
+     "sai": [
+      7,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -22032,7 +24584,11 @@
     {
      "x": 7,
      "y": 0,
-     "para": "MAP_REDS_HOUSE_1F"
+     "para": "MAP_REDS_HOUSE_1F",
+     "sai": [
+      7,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -22055,7 +24611,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_PALLET_TOWN"
+     "para": "MAP_PALLET_TOWN",
+     "sai": [
+      13,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -22078,7 +24638,11 @@
     {
      "x": 4,
      "y": 11,
-     "para": "MAP_PALLET_TOWN"
+     "para": "MAP_PALLET_TOWN",
+     "sai": [
+      12,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -22101,7 +24665,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      29,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -22124,7 +24692,11 @@
     {
      "x": 4,
      "y": 13,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      16,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -22147,7 +24719,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      23,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -22187,7 +24763,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      13,
+      25
+     ]
     }
    ],
    "aviso": null
@@ -22210,7 +24790,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      7,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -22332,12 +24916,20 @@
     {
      "x": 11,
      "y": 7,
-     "para": "MAP_OLIVINE_PORT_PASSAGE"
+     "para": "MAP_OLIVINE_PORT_PASSAGE",
+     "sai": [
+      3,
+      14
+     ]
     },
     {
      "x": 7,
      "y": 23,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      25,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -22461,12 +25053,20 @@
     {
      "x": 9,
      "y": 5,
-     "para": "MAP_VERMILION_PORT_PASSAGE"
+     "para": "MAP_VERMILION_PORT_PASSAGE",
+     "sai": [
+      3,
+      14
+     ]
     },
     {
      "x": 7,
      "y": 17,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      25,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -22489,57 +25089,101 @@
     {
      "x": 27,
      "y": 8,
-     "para": "MAP_FAST_SHIP_CABINS_NNW_NNE_NE"
+     "para": "MAP_FAST_SHIP_CABINS_NNW_NNE_NE",
+     "sai": [
+      2,
+      0
+     ]
     },
     {
      "x": 23,
      "y": 8,
-     "para": "MAP_FAST_SHIP_CABINS_NNW_NNE_NE"
+     "para": "MAP_FAST_SHIP_CABINS_NNW_NNE_NE",
+     "sai": [
+      2,
+      12
+     ]
     },
     {
      "x": 19,
      "y": 8,
-     "para": "MAP_FAST_SHIP_CABINS_NNW_NNE_NE"
+     "para": "MAP_FAST_SHIP_CABINS_NNW_NNE_NE",
+     "sai": [
+      2,
+      24
+     ]
     },
     {
      "x": 15,
      "y": 8,
-     "para": "MAP_FAST_SHIP_CABINS_SW_SSW_NW"
+     "para": "MAP_FAST_SHIP_CABINS_SW_SSW_NW",
+     "sai": [
+      2,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 15,
-     "para": "MAP_FAST_SHIP_CABINS_SW_SSW_NW"
+     "para": "MAP_FAST_SHIP_CABINS_SW_SSW_NW",
+     "sai": [
+      2,
+      19
+     ]
     },
     {
      "x": 19,
      "y": 15,
-     "para": "MAP_FAST_SHIP_CABINS_SW_SSW_NW"
+     "para": "MAP_FAST_SHIP_CABINS_SW_SSW_NW",
+     "sai": [
+      2,
+      31
+     ]
     },
     {
      "x": 23,
      "y": 15,
-     "para": "MAP_FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN"
+     "para": "MAP_FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 27,
      "y": 15,
-     "para": "MAP_FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN"
+     "para": "MAP_FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN",
+     "sai": [
+      2,
+      19
+     ]
     },
     {
      "x": 3,
      "y": 13,
-     "para": "MAP_FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN"
+     "para": "MAP_FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN",
+     "sai": [
+      2,
+      33
+     ]
     },
     {
      "x": 6,
      "y": 12,
-     "para": "MAP_FAST_SHIP_B1F"
+     "para": "MAP_FAST_SHIP_B1F",
+     "sai": [
+      5,
+      11
+     ]
     },
     {
      "x": 30,
      "y": 14,
-     "para": "MAP_FAST_SHIP_B1F"
+     "para": "MAP_FAST_SHIP_B1F",
+     "sai": [
+      31,
+      13
+     ]
     }
    ],
    "aviso": "O S.S. Aqua liga Olivine City a Vermilion City. Precisa do S.S. Ticket."
@@ -22562,17 +25206,29 @@
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      27,
+      8
+     ]
     },
     {
      "x": 2,
      "y": 12,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      23,
+      8
+     ]
     },
     {
      "x": 2,
      "y": 24,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      19,
+      8
+     ]
     }
    ],
    "aviso": "O S.S. Aqua liga Olivine City a Vermilion City. Precisa do S.S. Ticket."
@@ -22595,17 +25251,29 @@
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      15,
+      8
+     ]
     },
     {
      "x": 2,
      "y": 19,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      15,
+      15
+     ]
     },
     {
      "x": 2,
      "y": 31,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      19,
+      15
+     ]
     }
    ],
    "aviso": "O S.S. Aqua liga Olivine City a Vermilion City. Precisa do S.S. Ticket."
@@ -22643,17 +25311,29 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      23,
+      15
+     ]
     },
     {
      "x": 2,
      "y": 19,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      27,
+      15
+     ]
     },
     {
      "x": 2,
      "y": 33,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      3,
+      13
+     ]
     }
    ],
    "aviso": "O S.S. Aqua liga Olivine City a Vermilion City. Precisa do S.S. Ticket."
@@ -22676,12 +25356,20 @@
     {
      "x": 5,
      "y": 11,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      6,
+      12
+     ]
     },
     {
      "x": 31,
      "y": 13,
-     "para": "MAP_FAST_SHIP_1F"
+     "para": "MAP_FAST_SHIP_1F",
+     "sai": [
+      30,
+      14
+     ]
     }
    ],
    "aviso": "O S.S. Aqua liga Olivine City a Vermilion City. Precisa do S.S. Ticket."
@@ -22704,22 +25392,38 @@
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_OLIVINE_CITY"
+     "para": "MAP_OLIVINE_CITY",
+     "sai": [
+      19,
+      27
+     ]
     },
     {
      "x": 15,
      "y": 4,
-     "para": "MAP_OLIVINE_PORT_PASSAGE"
+     "para": "MAP_OLIVINE_PORT_PASSAGE",
+     "sai": [
+      3,
+      2
+     ]
     },
     {
      "x": 3,
      "y": 2,
-     "para": "MAP_OLIVINE_PORT_PASSAGE"
+     "para": "MAP_OLIVINE_PORT_PASSAGE",
+     "sai": [
+      15,
+      4
+     ]
     },
     {
      "x": 3,
      "y": 14,
-     "para": "MAP_OLIVINE_PORT"
+     "para": "MAP_OLIVINE_PORT",
+     "sai": [
+      11,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -22742,22 +25446,38 @@
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      19,
+      31
+     ]
     },
     {
      "x": 15,
      "y": 4,
-     "para": "MAP_VERMILION_PORT_PASSAGE"
+     "para": "MAP_VERMILION_PORT_PASSAGE",
+     "sai": [
+      3,
+      2
+     ]
     },
     {
      "x": 3,
      "y": 2,
-     "para": "MAP_VERMILION_PORT_PASSAGE"
+     "para": "MAP_VERMILION_PORT_PASSAGE",
+     "sai": [
+      15,
+      4
+     ]
     },
     {
      "x": 3,
      "y": 14,
-     "para": "MAP_VERMILION_PORT"
+     "para": "MAP_VERMILION_PORT",
+     "sai": [
+      9,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -22795,17 +25515,29 @@
     {
      "x": 20,
      "y": 5,
-     "para": "MAP_MOUNT_MOON"
+     "para": "MAP_MOUNT_MOON",
+     "sai": [
+      25,
+      5
+     ]
     },
     {
      "x": 22,
      "y": 11,
-     "para": "MAP_MOUNT_MOON"
+     "para": "MAP_MOUNT_MOON",
+     "sai": [
+      25,
+      15
+     ]
     },
     {
      "x": 13,
      "y": 7,
-     "para": "MAP_MOUNT_MOON_GIFT_SHOP"
+     "para": "MAP_MOUNT_MOON_GIFT_SHOP",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": "Às segundas-feiras à noite, as Clefairy dançam aqui."
@@ -22828,7 +25560,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_MOUNT_MOON_SQUARE"
+     "para": "MAP_MOUNT_MOON_SQUARE",
+     "sai": [
+      13,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -22868,7 +25604,11 @@
     {
      "x": 9,
      "y": 13,
-     "para": "MAP_TIN_TOWER_9F"
+     "para": "MAP_TIN_TOWER_9F",
+     "sai": [
+      7,
+      9
+     ]
     }
    ],
    "aviso": "Só sobe quem tem a Rainbow Wing."
@@ -22891,12 +25631,20 @@
     {
      "x": 5,
      "y": 13,
-     "para": "MAP_ROUTE_23"
+     "para": "MAP_ROUTE_23",
+     "sai": [
+      9,
+      5
+     ]
     },
     {
      "x": 14,
      "y": 3,
-     "para": "MAP_WILLS_ROOM"
+     "para": "MAP_WILLS_ROOM",
+     "sai": [
+      5,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -22919,12 +25667,20 @@
     {
      "x": 5,
      "y": 17,
-     "para": "MAP_INDIGO_PLATEAU_POKECENTER_1F"
+     "para": "MAP_INDIGO_PLATEAU_POKECENTER_1F",
+     "sai": [
+      14,
+      3
+     ]
     },
     {
      "x": 4,
      "y": 2,
-     "para": "MAP_KOGAS_ROOM"
+     "para": "MAP_KOGAS_ROOM",
+     "sai": [
+      4,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -22947,12 +25703,20 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_WILLS_ROOM"
+     "para": "MAP_WILLS_ROOM",
+     "sai": [
+      4,
+      2
+     ]
     },
     {
      "x": 4,
      "y": 2,
-     "para": "MAP_BRUNOS_ROOM"
+     "para": "MAP_BRUNOS_ROOM",
+     "sai": [
+      4,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -22975,12 +25739,20 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_KOGAS_ROOM"
+     "para": "MAP_KOGAS_ROOM",
+     "sai": [
+      4,
+      2
+     ]
     },
     {
      "x": 4,
      "y": 2,
-     "para": "MAP_KARENS_ROOM"
+     "para": "MAP_KARENS_ROOM",
+     "sai": [
+      4,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -23003,12 +25775,20 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_BRUNOS_ROOM"
+     "para": "MAP_BRUNOS_ROOM",
+     "sai": [
+      4,
+      2
+     ]
     },
     {
      "x": 4,
      "y": 2,
-     "para": "MAP_LANCES_ROOM"
+     "para": "MAP_LANCES_ROOM",
+     "sai": [
+      4,
+      23
+     ]
     }
    ],
    "aviso": null
@@ -23031,12 +25811,20 @@
     {
      "x": 4,
      "y": 23,
-     "para": "MAP_KARENS_ROOM"
+     "para": "MAP_KARENS_ROOM",
+     "sai": [
+      4,
+      2
+     ]
     },
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_HALL_OF_FAME"
+     "para": "MAP_HALL_OF_FAME",
+     "sai": [
+      4,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -23059,7 +25847,11 @@
     {
      "x": 4,
      "y": 13,
-     "para": "MAP_LANCES_ROOM"
+     "para": "MAP_LANCES_ROOM",
+     "sai": [
+      4,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -23082,7 +25874,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      5,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -23120,7 +25916,11 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      8,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -23143,7 +25943,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      11,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -23166,7 +25970,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      19,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -23189,7 +25997,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      27,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -23212,12 +26024,20 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      37,
+      22
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_ROUTE_15"
+     "para": "MAP_ROUTE_15",
+     "sai": [
+      2,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -23240,7 +26060,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      5,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -23263,7 +26087,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      5,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -23286,7 +26114,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      3,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -23309,7 +26141,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      7,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -23332,7 +26168,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      1,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -23355,7 +26195,11 @@
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      13,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -23378,7 +26222,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      14,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -23401,12 +26249,20 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      39,
+      22
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_ROUTE_8"
+     "para": "MAP_ROUTE_8",
+     "sai": [
+      4,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -23444,7 +26300,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_12"
+     "para": "MAP_ROUTE_12",
+     "sai": [
+      11,
+      33
+     ]
     }
    ],
    "aviso": null
@@ -23467,7 +26327,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_SILVER_CAVE_OUTSIDE"
+     "para": "MAP_SILVER_CAVE_OUTSIDE",
+     "sai": [
+      23,
+      19
+     ]
     }
    ],
    "aviso": "O monte só abre com as 16 insígnias."
@@ -23506,7 +26370,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_28"
+     "para": "MAP_ROUTE_28",
+     "sai": [
+      7,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -23529,17 +26397,29 @@
     {
      "x": 7,
      "y": 7,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      4,
+      9
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_2F"
+     "para": "MAP_CELADON_DEPT_STORE_2F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR"
+     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -23562,17 +26442,29 @@
     {
      "x": 12,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_3F"
+     "para": "MAP_CELADON_DEPT_STORE_3F",
+     "sai": [
+      12,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_1F"
+     "para": "MAP_CELADON_DEPT_STORE_1F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR"
+     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -23595,17 +26487,29 @@
     {
      "x": 12,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_2F"
+     "para": "MAP_CELADON_DEPT_STORE_2F",
+     "sai": [
+      12,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_4F"
+     "para": "MAP_CELADON_DEPT_STORE_4F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR"
+     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -23628,17 +26532,29 @@
     {
      "x": 12,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_5F"
+     "para": "MAP_CELADON_DEPT_STORE_5F",
+     "sai": [
+      12,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_3F"
+     "para": "MAP_CELADON_DEPT_STORE_3F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR"
+     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -23661,17 +26577,29 @@
     {
      "x": 12,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_4F"
+     "para": "MAP_CELADON_DEPT_STORE_4F",
+     "sai": [
+      12,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_6F"
+     "para": "MAP_CELADON_DEPT_STORE_6F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR"
+     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -23694,12 +26622,20 @@
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_5F"
+     "para": "MAP_CELADON_DEPT_STORE_5F",
+     "sai": [
+      15,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR"
+     "para": "MAP_CELADON_DEPT_STORE_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -23739,22 +26675,38 @@
     {
      "x": 6,
      "y": 9,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      16,
+      9
+     ]
     },
     {
      "x": 3,
      "y": 0,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      16,
+      3
+     ]
     },
     {
      "x": 0,
      "y": 0,
-     "para": "MAP_CELADON_MANSION_2F"
+     "para": "MAP_CELADON_MANSION_2F",
+     "sai": [
+      0,
+      0
+     ]
     },
     {
      "x": 7,
      "y": 0,
-     "para": "MAP_CELADON_MANSION_2F"
+     "para": "MAP_CELADON_MANSION_2F",
+     "sai": [
+      7,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -23777,22 +26729,38 @@
     {
      "x": 0,
      "y": 0,
-     "para": "MAP_CELADON_MANSION_1F"
+     "para": "MAP_CELADON_MANSION_1F",
+     "sai": [
+      0,
+      0
+     ]
     },
     {
      "x": 1,
      "y": 0,
-     "para": "MAP_CELADON_MANSION_3F"
+     "para": "MAP_CELADON_MANSION_3F",
+     "sai": [
+      1,
+      0
+     ]
     },
     {
      "x": 6,
      "y": 0,
-     "para": "MAP_CELADON_MANSION_3F"
+     "para": "MAP_CELADON_MANSION_3F",
+     "sai": [
+      6,
+      0
+     ]
     },
     {
      "x": 7,
      "y": 0,
-     "para": "MAP_CELADON_MANSION_1F"
+     "para": "MAP_CELADON_MANSION_1F",
+     "sai": [
+      7,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -23815,22 +26783,38 @@
     {
      "x": 0,
      "y": 0,
-     "para": "MAP_CELADON_MANSION_ROOF"
+     "para": "MAP_CELADON_MANSION_ROOF",
+     "sai": [
+      1,
+      1
+     ]
     },
     {
      "x": 1,
      "y": 0,
-     "para": "MAP_CELADON_MANSION_2F"
+     "para": "MAP_CELADON_MANSION_2F",
+     "sai": [
+      1,
+      0
+     ]
     },
     {
      "x": 6,
      "y": 0,
-     "para": "MAP_CELADON_MANSION_2F"
+     "para": "MAP_CELADON_MANSION_2F",
+     "sai": [
+      6,
+      0
+     ]
     },
     {
      "x": 7,
      "y": 0,
-     "para": "MAP_CELADON_MANSION_ROOF"
+     "para": "MAP_CELADON_MANSION_ROOF",
+     "sai": [
+      6,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -23853,17 +26837,29 @@
     {
      "x": 1,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_3F"
+     "para": "MAP_CELADON_MANSION_3F",
+     "sai": [
+      0,
+      0
+     ]
     },
     {
      "x": 6,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_3F"
+     "para": "MAP_CELADON_MANSION_3F",
+     "sai": [
+      7,
+      0
+     ]
     },
     {
      "x": 2,
      "y": 5,
-     "para": "MAP_CELADON_MANSION_ROOF_HOUSE"
+     "para": "MAP_CELADON_MANSION_ROOF_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -23901,7 +26897,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CELADON_MANSION_ROOF"
+     "para": "MAP_CELADON_MANSION_ROOF",
+     "sai": [
+      2,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -23924,7 +26924,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      29,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -23947,7 +26951,11 @@
     {
      "x": 14,
      "y": 13,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      18,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -24061,7 +27069,11 @@
     {
      "x": 2,
      "y": 5,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      23,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -24100,7 +27112,11 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      10,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -24138,7 +27154,11 @@
     {
      "x": 6,
      "y": 7,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      25,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -24161,7 +27181,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_16"
+     "para": "MAP_ROUTE_16",
+     "sai": [
+      3,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -24184,12 +27208,20 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_ROUTE_16"
+     "para": "MAP_ROUTE_16",
+     "sai": [
+      9,
+      6
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_ROUTE_16"
+     "para": "MAP_ROUTE_16",
+     "sai": [
+      14,
+      6
+     ]
     }
    ],
    "aviso": null
@@ -24212,12 +27244,20 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_ROUTE_7"
+     "para": "MAP_ROUTE_7",
+     "sai": [
+      15,
+      6
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      0,
+      24
+     ]
     }
    ],
    "aviso": null
@@ -24240,12 +27280,20 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_ROUTE_17"
+     "para": "MAP_ROUTE_17",
+     "sai": [
+      17,
+      82
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_ROUTE_18"
+     "para": "MAP_ROUTE_18",
+     "sai": [
+      2,
+      6
+     ]
     }
    ],
    "aviso": null
@@ -24268,7 +27316,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CIANWOOD_CITY"
+     "para": "MAP_CIANWOOD_CITY",
+     "sai": [
+      17,
+      41
+     ]
     }
    ],
    "aviso": null
@@ -24306,7 +27358,11 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_CIANWOOD_CITY"
+     "para": "MAP_CIANWOOD_CITY",
+     "sai": [
+      8,
+      43
+     ]
     }
    ],
    "aviso": null
@@ -24329,7 +27385,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CIANWOOD_CITY"
+     "para": "MAP_CIANWOOD_CITY",
+     "sai": [
+      23,
+      43
+     ]
     }
    ],
    "aviso": null
@@ -24366,7 +27426,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CIANWOOD_CITY"
+     "para": "MAP_CIANWOOD_CITY",
+     "sai": [
+      15,
+      47
+     ]
     }
    ],
    "aviso": null
@@ -24389,7 +27453,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CIANWOOD_CITY"
+     "para": "MAP_CIANWOOD_CITY",
+     "sai": [
+      9,
+      31
+     ]
     }
    ],
    "aviso": null
@@ -24412,7 +27480,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CIANWOOD_CITY"
+     "para": "MAP_CIANWOOD_CITY",
+     "sai": [
+      15,
+      37
+     ]
     }
    ],
    "aviso": null
@@ -24435,7 +27507,11 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_VIRIDIAN_CITY"
+     "para": "MAP_VIRIDIAN_CITY",
+     "sai": [
+      32,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -24458,7 +27534,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VIRIDIAN_CITY"
+     "para": "MAP_VIRIDIAN_CITY",
+     "sai": [
+      21,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -24481,12 +27561,20 @@
     {
      "x": 2,
      "y": 13,
-     "para": "MAP_VIRIDIAN_CITY"
+     "para": "MAP_VIRIDIAN_CITY",
+     "sai": [
+      23,
+      15
+     ]
     },
     {
      "x": 8,
      "y": 2,
-     "para": "MAP_TRAINER_HOUSE_B1F"
+     "para": "MAP_TRAINER_HOUSE_B1F",
+     "sai": [
+      9,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -24509,7 +27597,11 @@
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_TRAINER_HOUSE_1F"
+     "para": "MAP_TRAINER_HOUSE_1F",
+     "sai": [
+      8,
+      2
+     ]
     }
    ],
    "aviso": null
@@ -24532,7 +27624,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VIRIDIAN_CITY"
+     "para": "MAP_VIRIDIAN_CITY",
+     "sai": [
+      29,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -24555,7 +27651,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_VIRIDIAN_CITY"
+     "para": "MAP_VIRIDIAN_CITY",
+     "sai": [
+      23,
+      25
+     ]
     }
    ],
    "aviso": null
@@ -24593,7 +27693,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_2"
+     "para": "MAP_ROUTE_2",
+     "sai": [
+      15,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -24616,12 +27720,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_2"
+     "para": "MAP_ROUTE_2",
+     "sai": [
+      16,
+      27
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_ROUTE_2"
+     "para": "MAP_ROUTE_2",
+     "sai": [
+      15,
+      31
+     ]
     }
    ],
    "aviso": null
@@ -24644,22 +27756,38 @@
     {
      "x": 17,
      "y": 7,
-     "para": "MAP_ROUTE_22"
+     "para": "MAP_ROUTE_22",
+     "sai": [
+      13,
+      5
+     ]
     },
     {
      "x": 9,
      "y": 17,
-     "para": "MAP_ROUTE_26"
+     "para": "MAP_ROUTE_26",
+     "sai": [
+      7,
+      5
+     ]
     },
     {
      "x": 9,
      "y": 0,
-     "para": "MAP_VICTORY_ROAD"
+     "para": "MAP_VICTORY_ROAD",
+     "sai": [
+      9,
+      67
+     ]
     },
     {
      "x": 1,
      "y": 7,
-     "para": "MAP_ROUTE_28"
+     "para": "MAP_ROUTE_28",
+     "sai": [
+      33,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -24778,7 +27906,11 @@
     {
      "x": 4,
      "y": 11,
-     "para": "MAP_NEW_BARK_TOWN"
+     "para": "MAP_NEW_BARK_TOWN",
+     "sai": [
+      6,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -24801,12 +27933,20 @@
     {
      "x": 6,
      "y": 7,
-     "para": "MAP_NEW_BARK_TOWN"
+     "para": "MAP_NEW_BARK_TOWN",
+     "sai": [
+      13,
+      5
+     ]
     },
     {
      "x": 9,
      "y": 0,
-     "para": "MAP_PLAYERS_HOUSE_2F"
+     "para": "MAP_PLAYERS_HOUSE_2F",
+     "sai": [
+      7,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -24829,7 +27969,11 @@
     {
      "x": 7,
      "y": 0,
-     "para": "MAP_PLAYERS_HOUSE_1F"
+     "para": "MAP_PLAYERS_HOUSE_1F",
+     "sai": [
+      9,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -24852,7 +27996,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_NEW_BARK_TOWN"
+     "para": "MAP_NEW_BARK_TOWN",
+     "sai": [
+      3,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -24875,7 +28023,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_NEW_BARK_TOWN"
+     "para": "MAP_NEW_BARK_TOWN",
+     "sai": [
+      11,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -24898,7 +28050,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_26"
+     "para": "MAP_ROUTE_26",
+     "sai": [
+      15,
+      57
+     ]
     }
    ],
    "aviso": null
@@ -24921,7 +28077,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_26"
+     "para": "MAP_ROUTE_26",
+     "sai": [
+      5,
+      71
+     ]
     }
    ],
    "aviso": null
@@ -24959,7 +28119,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_27"
+     "para": "MAP_ROUTE_27",
+     "sai": [
+      33,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -24982,12 +28146,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_46"
+     "para": "MAP_ROUTE_46",
+     "sai": [
+      7,
+      33
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_ROUTE_29"
+     "para": "MAP_ROUTE_29",
+     "sai": [
+      27,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -25025,7 +28197,11 @@
     {
      "x": 4,
      "y": 11,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      26,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -25048,157 +28224,281 @@
     {
      "x": 8,
      "y": 17,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      34,
+      3
+     ]
     },
     {
      "x": 11,
      "y": 15,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      17
+     ]
     },
     {
      "x": 19,
      "y": 15,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      9
+     ]
     },
     {
      "x": 19,
      "y": 11,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      9
+     ]
     },
     {
      "x": 1,
      "y": 11,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      5
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      11,
+      3
+     ]
     },
     {
      "x": 11,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      17
+     ]
     },
     {
      "x": 1,
      "y": 15,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      5
+     ]
     },
     {
      "x": 19,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      15
+     ]
     },
     {
      "x": 15,
      "y": 17,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      15
+     ]
     },
     {
      "x": 5,
      "y": 17,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      11
+     ]
     },
     {
      "x": 5,
      "y": 9,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      9,
+      5
+     ]
     },
     {
      "x": 9,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      11
+     ]
     },
     {
      "x": 15,
      "y": 9,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      3
+     ]
     },
     {
      "x": 15,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 1,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      11,
+      9
+     ]
     },
     {
      "x": 19,
      "y": 17,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      11,
+      15
+     ]
     },
     {
      "x": 19,
      "y": 9,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      15
+     ]
     },
     {
      "x": 1,
      "y": 9,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      11
+     ]
     },
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      11
+     ]
     },
     {
      "x": 11,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 1,
      "y": 17,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      11,
+      5
+     ]
     },
     {
      "x": 19,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      15
+     ]
     },
     {
      "x": 15,
      "y": 15,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      3
+     ]
     },
     {
      "x": 5,
      "y": 15,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      17
+     ]
     },
     {
      "x": 5,
      "y": 11,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      17
+     ]
     },
     {
      "x": 9,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      9
+     ]
     },
     {
      "x": 15,
      "y": 11,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      9,
+      3
+     ]
     },
     {
      "x": 15,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      9
+     ]
     },
     {
      "x": 1,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      5
+     ]
     },
     {
      "x": 11,
      "y": 9,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -25221,7 +28521,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      25,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -25244,7 +28548,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      9,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -25282,7 +28590,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      27,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -25305,17 +28617,29 @@
     {
      "x": 8,
      "y": 17,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      8,
+      3
+     ]
     },
     {
      "x": 6,
      "y": 5,
-     "para": "MAP_GOLDENROD_MAGNET_TRAIN_STATION"
+     "para": "MAP_GOLDENROD_MAGNET_TRAIN_STATION",
+     "sai": [
+      11,
+      5
+     ]
     },
     {
      "x": 11,
      "y": 5,
-     "para": "MAP_GOLDENROD_MAGNET_TRAIN_STATION"
+     "para": "MAP_GOLDENROD_MAGNET_TRAIN_STATION",
+     "sai": [
+      6,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -25353,7 +28677,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      18,
+      21
+     ]
     }
    ],
    "aviso": null
@@ -25376,12 +28704,20 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      9,
+      11
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_COPYCATS_HOUSE_2F"
+     "para": "MAP_COPYCATS_HOUSE_2F",
+     "sai": [
+      3,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -25419,7 +28755,11 @@
     {
      "x": 3,
      "y": 0,
-     "para": "MAP_COPYCATS_HOUSE_1F"
+     "para": "MAP_COPYCATS_HOUSE_1F",
+     "sai": [
+      2,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -25442,12 +28782,20 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_5"
+     "para": "MAP_ROUTE_5",
+     "sai": [
+      17,
+      15
+     ]
     },
     {
      "x": 4,
      "y": 3,
-     "para": "MAP_UNDERGROUND_PATH"
+     "para": "MAP_UNDERGROUND_PATH",
+     "sai": [
+      3,
+      2
+     ]
     }
    ],
    "aviso": null
@@ -25470,12 +28818,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_5"
+     "para": "MAP_ROUTE_5",
+     "sai": [
+      8,
+      17
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      18,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -25513,7 +28869,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_5"
+     "para": "MAP_ROUTE_5",
+     "sai": [
+      10,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -25536,7 +28896,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CHERRYGROVE_CITY"
+     "para": "MAP_CHERRYGROVE_CITY",
+     "sai": [
+      23,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -25559,7 +28923,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CHERRYGROVE_CITY"
+     "para": "MAP_CHERRYGROVE_CITY",
+     "sai": [
+      29,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -25582,7 +28950,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CHERRYGROVE_CITY"
+     "para": "MAP_CHERRYGROVE_CITY",
+     "sai": [
+      17,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -25605,7 +28977,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CHERRYGROVE_CITY"
+     "para": "MAP_CHERRYGROVE_CITY",
+     "sai": [
+      25,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -25628,7 +29004,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CHERRYGROVE_CITY"
+     "para": "MAP_CHERRYGROVE_CITY",
+     "sai": [
+      31,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -25663,7 +29043,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_30"
+     "para": "MAP_ROUTE_30",
+     "sai": [
+      7,
+      39
+     ]
     }
    ],
    "aviso": null
@@ -25709,7 +29093,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_30"
+     "para": "MAP_ROUTE_30",
+     "sai": [
+      17,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -25732,12 +29120,20 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_VIOLET_CITY"
+     "para": "MAP_VIOLET_CITY",
+     "sai": [
+      39,
+      24
+     ]
     },
     {
      "x": 9,
      "y": 4,
-     "para": "MAP_ROUTE_31"
+     "para": "MAP_ROUTE_31",
+     "sai": [
+      4,
+      6
+     ]
     }
    ],
    "aviso": null

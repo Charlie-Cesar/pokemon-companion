@@ -27,6 +27,9 @@ const desligados = new Set();
 const imagens = new Map();
 const cameras = {}; // cada cena continua de onde parou
 const cenaAtual = {}; // e cada jogo, da última cena aberta
+const marcas = {}; // onde a última passagem deixou o jogador: { mapa, pontos, texto, volta }
+const entradas = {}; // a porta da rua por onde se entrou no lugar fechado: { mapa, ponto }
+const AQUI = "#d3135f"; // cor que nenhum marcador usa
 
 function imagem(url, aoCarregar) {
   let im = imagens.get(url);
@@ -64,6 +67,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
 
   let voo = 0; // a câmera andando sozinha até um lugar
   let chegada = null;
+  let chegou = -9999; // quando a passagem foi atravessada, para o anel na chegada
   let pulso = 0; // quando o marcador foi escolhido, para o anel em volta dele
 
   function parar() {
@@ -104,7 +108,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
       cena = cenas.find((c) => c.id === id);
       cenaAtual[jogo.id] = id;
       seletor.value = id;
-      voltar.hidden = cena === principal;
+      ajustarVoltar();
       sobre = null;
       dica.hidden = true;
       agrupar();
@@ -152,6 +156,9 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     }
     if (camera.z >= 0.7) for (const m of daCena.get(cena.id)) for (const p of m.passagens) if (p.x !== null) desenharPorta(m, p);
     for (const g of grupos) desenharPino(g);
+    const marca = marcas[jogo.id];
+    const aqui = marca?.mapa.cena === cena.id ? marca : null;
+    for (const p of aqui?.pontos ?? []) desenharAnel(aqui.mapa, p);
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     const usados = [];
@@ -171,6 +178,63 @@ export function telaMapa(corpo, jogo, alvo, foco) {
       ctx.fillStyle = m === area ? cor["sobre-acento"] : cor.tinta;
       ctx.fillText(m.curto, cx, cy + 1);
     }
+    const baloes = [];
+    for (const p of aqui?.pontos ?? []) desenharAviso(aqui.mapa, p, aqui.texto, baloes);
+  }
+
+  const meio = (m, [x, y]) => ({ x: (m.x + x + 0.5) * TILE, y: (m.y + y + 0.5) * TILE });
+  const ladoMarca = () => Math.max(9, Math.min(17, 8.5 * camera.z));
+  function desenharAnel(m, p) {
+    const c = meio(m, p);
+    const [x, y] = paraTela(c.x, c.y);
+    const l = ladoMarca();
+    const idade = (performance.now() - chegou) / 700;
+    if (idade < 3) {
+      const a = idade % 1;
+      ctx.globalAlpha = 1 - a;
+      ctx.beginPath();
+      ctx.arc(x, y, l + 46 * (1 - (1 - a) ** 2), 0, Math.PI * 2);
+      ctx.lineWidth = 6;
+      ctx.strokeStyle = AQUI;
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(redesenhar);
+    }
+    for (const [cor1, larg] of [["#fff", 8], [AQUI, 4]]) {
+      ctx.beginPath();
+      ctx.roundRect(x - l, y - l, l * 2, l * 2, l * 0.4);
+      ctx.lineWidth = larg;
+      ctx.strokeStyle = cor1;
+      ctx.stroke();
+    }
+  }
+  function desenharAviso(m, p, texto, baloes) {
+    const c = meio(m, p);
+    const [x, y] = paraTela(c.x, c.y);
+    if (x < 0 || y < 0 || x > medida.w || y > medida.h) return;
+    ctx.font = '700 14px Bahnschrift, "Segoe UI", sans-serif';
+    const lt = ctx.measureText(texto).width + 22;
+    const l = ladoMarca() + 5;
+    const baixo = y - l - 38 < 0; // sem espaço em cima, o balão vai para baixo
+    const s = baixo ? 1 : -1;
+    const cx = Math.max(lt / 2 + 4, Math.min(medida.w - lt / 2 - 4, x));
+    const cy = y + s * (l + 22);
+    if (baloes.some((b) => Math.abs(b[0] - cx) < lt + 6 && Math.abs(b[1] - cy) < 36)) return; // portas vizinhas: um balão só, e o anel em cada uma
+    baloes.push([cx, cy]);
+    ctx.fillStyle = AQUI;
+    ctx.strokeStyle = "#fff";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.roundRect(cx - lt / 2, cy - 14, lt, 28, 8);
+    ctx.stroke();
+    ctx.fill();
+    ctx.beginPath();
+    ctx.moveTo(x - 7, cy - s * 13);
+    ctx.lineTo(x, y + s * l);
+    ctx.lineTo(x + 7, cy - s * 13);
+    ctx.fill();
+    ctx.fillStyle = "#fff";
+    ctx.fillText(texto, cx, cy + 1);
   }
 
   function desenharPorta(m, p) {
@@ -266,6 +330,49 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     redesenhar();
   }
   const enquadrarPino = (k) => enquadrar(k.mapa, { x: (k.mapa.x + k.x + 0.5) * TILE, y: (k.mapa.y + k.y + 0.5) * TILE, z: Math.max(centro(k.mapa).z, 1.4) });
+
+  // ------------------------------------------------------------ passagens
+  function marcar(mapa, pontos, texto, volta) {
+    marcas[jogo.id] = { mapa, pontos, texto, volta };
+    chegou = calmo() ? -9999 : performance.now();
+    const c = centro(mapa);
+    // sala que cabe na tela aparece inteira; lugar grande abre perto da porta
+    enquadrar(mapa, pontos.length > 1 || c.z >= 1.4 ? c : { ...meio(mapa, pontos[0]), z: 1.8 });
+    escolherArea(mapa);
+  }
+  /** Passa pela porta p do mapa m e mostra onde ela deixa o jogador. */
+  function atravessar(m, p) {
+    const para = jogo.mapaPorId[p.para];
+    const [de, ate] = [m, para].map((a) => cenas.find((c) => c.id === a.cena));
+    if (ate.rua) delete entradas[jogo.id];
+    else if (de.rua) entradas[jogo.id] = p.x === null ? null : { mapa: m, ponto: [p.x, p.y] };
+    if (!p.sai) { delete marcas[jogo.id]; return mostrarArea(para); }
+    marcar(para, [p.sai], "Você chegou aqui", { mapa: m, ponto: p.x === null ? null : [p.x, p.y] });
+  }
+  /** Pela lista do painel não se sabe qual das portas foi usada: com mais de uma, mostra todas. */
+  function irPelaLista(m, para) {
+    const ps = m.passagens.filter((p) => p.para === para.id);
+    if (ps.length === 1) return atravessar(m, ps[0]);
+    const pontos = ps.filter((p) => p.sai).map((p) => p.sai).filter((a, i, l) => l.findIndex((b) => b[0] === a[0] && b[1] === a[1]) === i);
+    if (!pontos.length) return irArea(para);
+    esquecer();
+    marcar(para, pontos, pontos.length > 1 ? `Vem de ${m.curto}` : "Você chegou aqui", { mapa: m, ponto: null });
+  }
+  function voltarPelaPorta({ mapa, ponto }) {
+    const daqui = marcas[jogo.id];
+    if (cenas.find((c) => c.id === mapa.cena).rua) delete entradas[jogo.id];
+    if (!ponto) { delete marcas[jogo.id]; return mostrarArea(mapa); }
+    marcar(mapa, [ponto], "Você entrou por aqui", daqui?.pontos.length === 1 ? { mapa: daqui.mapa, ponto: daqui.pontos[0] } : null);
+  }
+  function esquecer() {
+    delete marcas[jogo.id];
+    delete entradas[jogo.id];
+  }
+  const ajustarVoltar = () => {
+    const e = cena.rua ? null : entradas[jogo.id];
+    voltar.hidden = cena === principal;
+    voltar.textContent = `Voltar a ${e ? cenas.find((c) => c.id === e.mapa.cena).nome : principal.nome}`;
+  };
   const limite = (z) => Math.max(ZOOM[0], Math.min(ZOOM[1], z));
   function zoomSuave(fator) {
     const de = chegada ?? camera;
@@ -346,8 +453,12 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     const metodos = Map.groupBy(area.encontros, (e) => e.metodo);
     const lista = pinos.filter((k) => k.mapa === area);
     const portas = [...new Set(area.passagens.map((p) => p.para))].map((id) => jogo.mapaPorId[id]).filter((m) => m !== area);
+    const marca = marcas[jogo.id]?.mapa === area ? marcas[jogo.id] : null;
     painel.replaceChildren(
       h("h2", {}, area.nome, etiqueta(area.fase)),
+      marca?.volta ? h("div", { class: "veio-de" }, h("p", {}, "Você veio de ", h("b", {}, marca.volta.mapa.nome)),
+        h("button", { type: "button", class: "botao pequeno", onclick: () => voltarPelaPorta(marca.volta) }, "Voltar por onde vim"),
+        h("button", { type: "button", class: "botao pequeno", onclick: () => marcar(marca.mapa, marca.pontos, marca.texto, marca.volta) }, "Mostrar a porta")) : "",
       area.aviso ? h("p", { class: "alerta atencao" }, area.aviso) : "",
       area.escuro ? h("p", { class: "alerta info" }, "É escuro aqui. Flash ilumina o caminho.") : "",
       lista.length ? barra(lista.filter((k) => coletado(jogo.id, k.id)).length, lista.length, "Coletados na área") : "",
@@ -366,7 +477,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
             h("i", { class: "chance" }, h("i", { style: { width: `${e.chance}%` } })), h("b", {}, pct(e.chance))));
         })))),
       ...(portas.length ? [h("h3", {}, "Passagens"), h("ul", { class: "lista-itens" }, portas.map((m) => h("li", {},
-        h("button", { type: "button", onclick: () => irArea(m) }, m.nome, m.marcadores.length ? h("small", {}, `${m.marcadores.filter((k) => coletado(jogo.id, k.id)).length} / ${m.marcadores.length}`) : null))))] : []));
+        h("button", { type: "button", onclick: () => irPelaLista(area, m) }, m.nome, m.marcadores.length ? h("small", {}, `${m.marcadores.filter((k) => coletado(jogo.id, k.id)).length} / ${m.marcadores.length}`) : null))))] : []));
   }
   function escolherArea(m, destaque) {
     area = m;
@@ -377,9 +488,13 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     encher(painel.querySelectorAll(".chance i"));
     redesenhar();
   }
-  function irArea(m, destaque) {
+  function mostrarArea(m, destaque) {
     enquadrar(m);
     escolherArea(m, destaque);
+  }
+  function irArea(m, destaque) { // pela busca ou por um link: não se passou por porta nenhuma
+    esquecer();
+    mostrarArea(m, destaque);
   }
   function escolherPino(k) {
     const outra = area !== k.mapa;
@@ -393,9 +508,9 @@ export function telaMapa(corpo, jogo, alvo, foco) {
   }
 
   // ------------------------------------------------------------ busca e filtros
-  const seletor = h("select", { "aria-label": "Escolher mapa", onchange: () => { area = pino = null; mudarCena(seletor.value); mostrarPainel(); } },
+  const seletor = h("select", { "aria-label": "Escolher mapa", onchange: () => { esquecer(); area = pino = null; mudarCena(seletor.value); mostrarPainel(); } },
     cenas.map((c) => h("option", { value: c.id }, c.nome)));
-  const voltar = h("button", { type: "button", class: "tudo", onclick: () => { area = pino = null; mudarCena(principal.id); mostrarPainel(); } }, `Voltar a ${principal.nome}`);
+  const voltar = h("button", { type: "button", class: "tudo", onclick: () => { const e = cena.rua ? null : entradas[jogo.id]; if (e) return voltarPelaPorta(e); esquecer(); area = pino = null; mudarCena(principal.id); mostrarPainel(); } }, `Voltar a ${principal.nome}`);
   const resultados = h("ul", { class: "resultados", hidden: true });
   const busca = h("input", { type: "search", placeholder: "Item, Pokémon ou local", "aria-label": "Buscar no mapa" });
   const LIMITE = 60;
@@ -404,6 +519,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     const op = (n, det, acao) => h("li", {}, h("button", { type: "button", onclick: () => { acao(); resultados.hidden = true; } }, n, h("small", {}, det)));
     const irPino = (k) => () => {
       if (desligados.delete(k.tipo)) { desenharFiltros(); agrupar(); }
+      esquecer();
       enquadrarPino(k);
       escolherPino(k);
     };
@@ -470,7 +586,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     const g = grupoEm(e.offsetX, e.offsetY);
     if (g) return escolherPino(g.find((k) => !coletado(jogo.id, k.id)) ?? g[0]);
     const porta = portaEm(e.offsetX, e.offsetY);
-    if (porta) return irArea(jogo.mapaPorId[porta.para]);
+    if (porta) return atravessar(mapaEm(e.offsetX, e.offsetY), porta);
     const m = mapaEm(e.offsetX, e.offsetY);
     if (m) escolherArea(m);
   });

@@ -62,6 +62,8 @@ def contagens(mapas, porId, itens, conferir):
             conferir(x["especie"] in porId if x.get("especie") else x["item"] in itens, f"{x['id']}: sem ficha")
         for w in m["passagens"]:
             conferir(w["para"] in ids, f"{mid}: passagem para fora")
+            a = next(a for a in mapas["mapas"] if a["id"] == w["para"])
+            conferir(w["sai"] is None or 0 <= w["sai"][0] < a["w"] and 0 <= w["sai"][1] < a["h"], f"{mid}: chegada fora do mapa")
         for metodos, lista, extra in ((("Grama", "Andando"), selvagens.get(mid, []), 0), (("Surf",), agua.get(mid, []), 4)):
             nossos = [r for r in m["encontros"] if r["metodo"] in metodos]
             niveis = defaultdict(list)

@@ -323,17 +323,29 @@
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_REDS_HOUSE_1F"
+     "para": "MAP_REDS_HOUSE_1F",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 13,
      "y": 5,
-     "para": "MAP_BLUES_HOUSE"
+     "para": "MAP_BLUES_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 12,
      "y": 11,
-     "para": "MAP_OAKS_LAB"
+     "para": "MAP_OAKS_LAB",
+     "sai": [
+      5,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -410,27 +422,47 @@
     {
      "x": 23,
      "y": 25,
-     "para": "MAP_VIRIDIAN_POKECENTER"
+     "para": "MAP_VIRIDIAN_POKECENTER",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 29,
      "y": 19,
-     "para": "MAP_VIRIDIAN_MART"
+     "para": "MAP_VIRIDIAN_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 21,
      "y": 15,
-     "para": "MAP_VIRIDIAN_SCHOOL_HOUSE"
+     "para": "MAP_VIRIDIAN_SCHOOL_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 21,
      "y": 9,
-     "para": "MAP_VIRIDIAN_NICKNAME_HOUSE"
+     "para": "MAP_VIRIDIAN_NICKNAME_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 32,
      "y": 7,
-     "para": "MAP_VIRIDIAN_GYM"
+     "para": "MAP_VIRIDIAN_GYM",
+     "sai": [
+      16,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -453,37 +485,65 @@
     {
      "x": 14,
      "y": 7,
-     "para": "MAP_MUSEUM_1F"
+     "para": "MAP_MUSEUM_1F",
+     "sai": [
+      10,
+      7
+     ]
     },
     {
      "x": 19,
      "y": 5,
-     "para": "MAP_MUSEUM_1F"
+     "para": "MAP_MUSEUM_1F",
+     "sai": [
+      16,
+      7
+     ]
     },
     {
      "x": 16,
      "y": 17,
-     "para": "MAP_PEWTER_GYM"
+     "para": "MAP_PEWTER_GYM",
+     "sai": [
+      4,
+      13
+     ]
     },
     {
      "x": 29,
      "y": 13,
-     "para": "MAP_PEWTER_NIDORAN_HOUSE"
+     "para": "MAP_PEWTER_NIDORAN_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 23,
      "y": 17,
-     "para": "MAP_PEWTER_MART"
+     "para": "MAP_PEWTER_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 29,
-     "para": "MAP_PEWTER_SPEECH_HOUSE"
+     "para": "MAP_PEWTER_SPEECH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 13,
      "y": 25,
-     "para": "MAP_PEWTER_POKECENTER"
+     "para": "MAP_PEWTER_POKECENTER",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -565,52 +625,92 @@
     {
      "x": 27,
      "y": 11,
-     "para": "MAP_CERULEAN_TRASHED_HOUSE"
+     "para": "MAP_CERULEAN_TRASHED_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 13,
      "y": 15,
-     "para": "MAP_CERULEAN_MELANIES_HOUSE"
+     "para": "MAP_CERULEAN_MELANIES_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 19,
      "y": 17,
-     "para": "MAP_CERULEAN_POKECENTER"
+     "para": "MAP_CERULEAN_POKECENTER",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 30,
      "y": 19,
-     "para": "MAP_CERULEAN_GYM"
+     "para": "MAP_CERULEAN_GYM",
+     "sai": [
+      4,
+      13
+     ]
     },
     {
      "x": 13,
      "y": 25,
-     "para": "MAP_BIKE_SHOP"
+     "para": "MAP_BIKE_SHOP",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 25,
      "y": 25,
-     "para": "MAP_CERULEAN_MART"
+     "para": "MAP_CERULEAN_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 4,
      "y": 11,
-     "para": "MAP_CERULEAN_CAVE_1F"
+     "para": "MAP_CERULEAN_CAVE_1F",
+     "sai": [
+      24,
+      17
+     ]
     },
     {
      "x": 27,
      "y": 9,
-     "para": "MAP_CERULEAN_TRASHED_HOUSE"
+     "para": "MAP_CERULEAN_TRASHED_HOUSE",
+     "sai": [
+      3,
+      0
+     ]
     },
     {
      "x": 9,
      "y": 11,
-     "para": "MAP_CERULEAN_BADGE_HOUSE"
+     "para": "MAP_CERULEAN_BADGE_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 9,
-     "para": "MAP_CERULEAN_BADGE_HOUSE"
+     "para": "MAP_CERULEAN_BADGE_HOUSE",
+     "sai": [
+      2,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -633,32 +733,56 @@
     {
      "x": 3,
      "y": 5,
-     "para": "MAP_LAVENDER_POKECENTER"
+     "para": "MAP_LAVENDER_POKECENTER",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 14,
      "y": 5,
-     "para": "MAP_POKEMON_TOWER_1F"
+     "para": "MAP_POKEMON_TOWER_1F",
+     "sai": [
+      10,
+      17
+     ]
     },
     {
      "x": 7,
      "y": 9,
-     "para": "MAP_MR_FUJIS_HOUSE"
+     "para": "MAP_MR_FUJIS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 15,
      "y": 13,
-     "para": "MAP_LAVENDER_MART"
+     "para": "MAP_LAVENDER_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 3,
      "y": 13,
-     "para": "MAP_LAVENDER_CUBONE_HOUSE"
+     "para": "MAP_LAVENDER_CUBONE_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 13,
-     "para": "MAP_NAME_RATERS_HOUSE"
+     "para": "MAP_NAME_RATERS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -744,42 +868,74 @@
     {
      "x": 11,
      "y": 3,
-     "para": "MAP_VERMILION_POKECENTER"
+     "para": "MAP_VERMILION_POKECENTER",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 9,
      "y": 13,
-     "para": "MAP_POKEMON_FAN_CLUB"
+     "para": "MAP_POKEMON_FAN_CLUB",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 23,
      "y": 13,
-     "para": "MAP_VERMILION_MART"
+     "para": "MAP_VERMILION_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 12,
      "y": 19,
-     "para": "MAP_VERMILION_GYM"
+     "para": "MAP_VERMILION_GYM",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 23,
      "y": 19,
-     "para": "MAP_VERMILION_PIDGEY_HOUSE"
+     "para": "MAP_VERMILION_PIDGEY_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 18,
      "y": 31,
-     "para": "MAP_VERMILION_DOCK"
+     "para": "MAP_VERMILION_DOCK",
+     "sai": [
+      14,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 13,
-     "para": "MAP_VERMILION_TRADE_HOUSE"
+     "para": "MAP_VERMILION_TRADE_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 3,
-     "para": "MAP_VERMILION_OLD_ROD_HOUSE"
+     "para": "MAP_VERMILION_OLD_ROD_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -858,62 +1014,110 @@
     {
      "x": 8,
      "y": 13,
-     "para": "MAP_CELADON_MART_1F"
+     "para": "MAP_CELADON_MART_1F",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 10,
      "y": 13,
-     "para": "MAP_CELADON_MART_1F"
+     "para": "MAP_CELADON_MART_1F",
+     "sai": [
+      16,
+      7
+     ]
     },
     {
      "x": 24,
      "y": 9,
-     "para": "MAP_CELADON_MANSION_1F"
+     "para": "MAP_CELADON_MANSION_1F",
+     "sai": [
+      4,
+      11
+     ]
     },
     {
      "x": 24,
      "y": 3,
-     "para": "MAP_CELADON_MANSION_1F"
+     "para": "MAP_CELADON_MANSION_1F",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 41,
      "y": 9,
-     "para": "MAP_CELADON_POKECENTER"
+     "para": "MAP_CELADON_POKECENTER",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 12,
      "y": 27,
-     "para": "MAP_CELADON_GYM"
+     "para": "MAP_CELADON_GYM",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 28,
      "y": 19,
-     "para": "MAP_GAME_CORNER"
+     "para": "MAP_GAME_CORNER",
+     "sai": [
+      15,
+      17
+     ]
     },
     {
      "x": 39,
      "y": 19,
-     "para": "MAP_CELADON_MART_5F"
+     "para": "MAP_CELADON_MART_5F",
+     "sai": [
+      12,
+      1
+     ]
     },
     {
      "x": 33,
      "y": 19,
-     "para": "MAP_GAME_CORNER_PRIZE_ROOM"
+     "para": "MAP_GAME_CORNER_PRIZE_ROOM",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 31,
      "y": 27,
-     "para": "MAP_CELADON_DINER"
+     "para": "MAP_CELADON_DINER",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 35,
      "y": 27,
-     "para": "MAP_CELADON_CHIEF_HOUSE"
+     "para": "MAP_CELADON_CHIEF_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 43,
      "y": 27,
-     "para": "MAP_CELADON_HOTEL"
+     "para": "MAP_CELADON_HOTEL",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -972,47 +1176,83 @@
     {
      "x": 5,
      "y": 13,
-     "para": "MAP_FUCHSIA_MART"
+     "para": "MAP_FUCHSIA_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 11,
      "y": 27,
-     "para": "MAP_FUCHSIA_BILLS_GRANDPAS_HOUSE"
+     "para": "MAP_FUCHSIA_BILLS_GRANDPAS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 19,
      "y": 27,
-     "para": "MAP_FUCHSIA_POKECENTER"
+     "para": "MAP_FUCHSIA_POKECENTER",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 27,
      "y": 27,
-     "para": "MAP_WARDENS_HOUSE"
+     "para": "MAP_WARDENS_HOUSE",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 18,
      "y": 3,
-     "para": "MAP_SAFARI_ZONE_GATE"
+     "para": "MAP_SAFARI_ZONE_GATE",
+     "sai": [
+      3,
+      5
+     ]
     },
     {
      "x": 5,
      "y": 27,
-     "para": "MAP_FUCHSIA_GYM"
+     "para": "MAP_FUCHSIA_GYM",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 22,
      "y": 13,
-     "para": "MAP_FUCHSIA_MEETING_ROOM"
+     "para": "MAP_FUCHSIA_MEETING_ROOM",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 31,
      "y": 27,
-     "para": "MAP_FUCHSIA_GOOD_ROD_HOUSE"
+     "para": "MAP_FUCHSIA_GOOD_ROD_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 31,
      "y": 24,
-     "para": "MAP_FUCHSIA_GOOD_ROD_HOUSE"
+     "para": "MAP_FUCHSIA_GOOD_ROD_HOUSE",
+     "sai": [
+      2,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -1071,27 +1311,47 @@
     {
      "x": 6,
      "y": 3,
-     "para": "MAP_POKEMON_MANSION_1F"
+     "para": "MAP_POKEMON_MANSION_1F",
+     "sai": [
+      5,
+      27
+     ]
     },
     {
      "x": 18,
      "y": 3,
-     "para": "MAP_CINNABAR_GYM"
+     "para": "MAP_CINNABAR_GYM",
+     "sai": [
+      16,
+      17
+     ]
     },
     {
      "x": 6,
      "y": 9,
-     "para": "MAP_CINNABAR_LAB"
+     "para": "MAP_CINNABAR_LAB",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 11,
      "y": 11,
-     "para": "MAP_CINNABAR_POKECENTER"
+     "para": "MAP_CINNABAR_POKECENTER",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 15,
      "y": 11,
-     "para": "MAP_CINNABAR_MART"
+     "para": "MAP_CINNABAR_MART",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -1114,7 +1374,11 @@
     {
      "x": 9,
      "y": 5,
-     "para": "MAP_INDIGO_PLATEAU_LOBBY"
+     "para": "MAP_INDIGO_PLATEAU_LOBBY",
+     "sai": [
+      7,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -1137,42 +1401,74 @@
     {
      "x": 7,
      "y": 5,
-     "para": "MAP_COPYCATS_HOUSE_1F"
+     "para": "MAP_COPYCATS_HOUSE_1F",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 26,
      "y": 3,
-     "para": "MAP_FIGHTING_DOJO"
+     "para": "MAP_FIGHTING_DOJO",
+     "sai": [
+      4,
+      11
+     ]
     },
     {
      "x": 34,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      8,
+      17
+     ]
     },
     {
      "x": 13,
      "y": 11,
-     "para": "MAP_SAFFRON_PIDGEY_HOUSE"
+     "para": "MAP_SAFFRON_PIDGEY_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 25,
      "y": 11,
-     "para": "MAP_SAFFRON_MART"
+     "para": "MAP_SAFFRON_MART",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 18,
      "y": 21,
-     "para": "MAP_SILPH_CO_1F"
+     "para": "MAP_SILPH_CO_1F",
+     "sai": [
+      10,
+      17
+     ]
     },
     {
      "x": 9,
      "y": 29,
-     "para": "MAP_SAFFRON_POKECENTER"
+     "para": "MAP_SAFFRON_POKECENTER",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 29,
      "y": 29,
-     "para": "MAP_MR_PSYCHICS_HOUSE"
+     "para": "MAP_MR_PSYCHICS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -1295,32 +1591,56 @@
     {
      "x": 12,
      "y": 9,
-     "para": "MAP_DIGLETTS_CAVE_ROUTE_2"
+     "para": "MAP_DIGLETTS_CAVE_ROUTE_2",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 3,
      "y": 11,
-     "para": "MAP_VIRIDIAN_FOREST_NORTH_GATE"
+     "para": "MAP_VIRIDIAN_FOREST_NORTH_GATE",
+     "sai": [
+      5,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 19,
-     "para": "MAP_ROUTE_2_TRADE_HOUSE"
+     "para": "MAP_ROUTE_2_TRADE_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 16,
      "y": 35,
-     "para": "MAP_ROUTE_2_GATE"
+     "para": "MAP_ROUTE_2_GATE",
+     "sai": [
+      5,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 39,
-     "para": "MAP_ROUTE_2_GATE"
+     "para": "MAP_ROUTE_2_GATE",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 3,
      "y": 43,
-     "para": "MAP_VIRIDIAN_FOREST_SOUTH_GATE"
+     "para": "MAP_VIRIDIAN_FOREST_SOUTH_GATE",
+     "sai": [
+      4,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -1441,17 +1761,29 @@
     {
      "x": 11,
      "y": 5,
-     "para": "MAP_MT_MOON_POKECENTER"
+     "para": "MAP_MT_MOON_POKECENTER",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 18,
      "y": 5,
-     "para": "MAP_MT_MOON_1F"
+     "para": "MAP_MT_MOON_1F",
+     "sai": [
+      14,
+      35
+     ]
     },
     {
      "x": 24,
      "y": 5,
-     "para": "MAP_MT_MOON_B1F"
+     "para": "MAP_MT_MOON_B1F",
+     "sai": [
+      27,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -1510,22 +1842,38 @@
     {
      "x": 10,
      "y": 29,
-     "para": "MAP_ROUTE_5_GATE"
+     "para": "MAP_ROUTE_5_GATE",
+     "sai": [
+      3,
+      0
+     ]
     },
     {
      "x": 10,
      "y": 33,
-     "para": "MAP_ROUTE_5_GATE"
+     "para": "MAP_ROUTE_5_GATE",
+     "sai": [
+      3,
+      5
+     ]
     },
     {
      "x": 17,
      "y": 27,
-     "para": "MAP_UNDERGROUND_PATH_ROUTE_5"
+     "para": "MAP_UNDERGROUND_PATH_ROUTE_5",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 10,
      "y": 21,
-     "para": "MAP_DAYCARE"
+     "para": "MAP_DAYCARE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -1626,17 +1974,29 @@
     {
      "x": 9,
      "y": 1,
-     "para": "MAP_ROUTE_6_GATE"
+     "para": "MAP_ROUTE_6_GATE",
+     "sai": [
+      3,
+      0
+     ]
     },
     {
      "x": 10,
      "y": 7,
-     "para": "MAP_ROUTE_6_GATE"
+     "para": "MAP_ROUTE_6_GATE",
+     "sai": [
+      3,
+      5
+     ]
     },
     {
      "x": 17,
      "y": 13,
-     "para": "MAP_UNDERGROUND_PATH_ROUTE_6"
+     "para": "MAP_UNDERGROUND_PATH_ROUTE_6",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -1695,17 +2055,29 @@
     {
      "x": 18,
      "y": 9,
-     "para": "MAP_ROUTE_7_GATE"
+     "para": "MAP_ROUTE_7_GATE",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 11,
      "y": 9,
-     "para": "MAP_ROUTE_7_GATE"
+     "para": "MAP_ROUTE_7_GATE",
+     "sai": [
+      0,
+      3
+     ]
     },
     {
      "x": 5,
      "y": 13,
-     "para": "MAP_UNDERGROUND_PATH_ROUTE_7"
+     "para": "MAP_UNDERGROUND_PATH_ROUTE_7",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -1771,17 +2143,29 @@
     {
      "x": 1,
      "y": 9,
-     "para": "MAP_ROUTE_8_GATE"
+     "para": "MAP_ROUTE_8_GATE",
+     "sai": [
+      0,
+      3
+     ]
     },
     {
      "x": 8,
      "y": 9,
-     "para": "MAP_ROUTE_8_GATE"
+     "para": "MAP_ROUTE_8_GATE",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 13,
      "y": 3,
-     "para": "MAP_UNDERGROUND_PATH_ROUTE_8"
+     "para": "MAP_UNDERGROUND_PATH_ROUTE_8",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -2017,22 +2401,38 @@
     {
      "x": 11,
      "y": 19,
-     "para": "MAP_ROCK_TUNNEL_POKECENTER"
+     "para": "MAP_ROCK_TUNNEL_POKECENTER",
+     "sai": [
+      3,
+      7
+     ]
     },
     {
      "x": 8,
      "y": 17,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      15,
+      3
+     ]
     },
     {
      "x": 8,
      "y": 53,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      15,
+      33
+     ]
     },
     {
      "x": 6,
      "y": 39,
-     "para": "MAP_POWER_PLANT"
+     "para": "MAP_POWER_PLANT",
+     "sai": [
+      4,
+      35
+     ]
     }
    ],
    "aviso": null
@@ -2138,17 +2538,29 @@
     {
      "x": 49,
      "y": 8,
-     "para": "MAP_ROUTE_11_GATE_1F"
+     "para": "MAP_ROUTE_11_GATE_1F",
+     "sai": [
+      0,
+      4
+     ]
     },
     {
      "x": 58,
      "y": 8,
-     "para": "MAP_ROUTE_11_GATE_1F"
+     "para": "MAP_ROUTE_11_GATE_1F",
+     "sai": [
+      7,
+      4
+     ]
     },
     {
      "x": 4,
      "y": 5,
-     "para": "MAP_DIGLETTS_CAVE_ROUTE_11"
+     "para": "MAP_DIGLETTS_CAVE_ROUTE_11",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -2324,17 +2736,29 @@
     {
      "x": 10,
      "y": 15,
-     "para": "MAP_ROUTE_12_GATE_1F"
+     "para": "MAP_ROUTE_12_GATE_1F",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 10,
      "y": 21,
-     "para": "MAP_ROUTE_12_GATE_1F"
+     "para": "MAP_ROUTE_12_GATE_1F",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 11,
      "y": 77,
-     "para": "MAP_ROUTE_12_SUPER_ROD_HOUSE"
+     "para": "MAP_ROUTE_12_SUPER_ROD_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -2639,12 +3063,20 @@
     {
      "x": 7,
      "y": 8,
-     "para": "MAP_ROUTE_15_GATE_1F"
+     "para": "MAP_ROUTE_15_GATE_1F",
+     "sai": [
+      0,
+      4
+     ]
     },
     {
      "x": 14,
      "y": 8,
-     "para": "MAP_ROUTE_15_GATE_1F"
+     "para": "MAP_ROUTE_15_GATE_1F",
+     "sai": [
+      7,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -2720,27 +3152,47 @@
     {
      "x": 17,
      "y": 10,
-     "para": "MAP_ROUTE_16_GATE_1F"
+     "para": "MAP_ROUTE_16_GATE_1F",
+     "sai": [
+      0,
+      8
+     ]
     },
     {
      "x": 24,
      "y": 10,
-     "para": "MAP_ROUTE_16_GATE_1F"
+     "para": "MAP_ROUTE_16_GATE_1F",
+     "sai": [
+      7,
+      8
+     ]
     },
     {
      "x": 17,
      "y": 4,
-     "para": "MAP_ROUTE_16_GATE_1F"
+     "para": "MAP_ROUTE_16_GATE_1F",
+     "sai": [
+      0,
+      2
+     ]
     },
     {
      "x": 24,
      "y": 4,
-     "para": "MAP_ROUTE_16_GATE_1F"
+     "para": "MAP_ROUTE_16_GATE_1F",
+     "sai": [
+      7,
+      2
+     ]
     },
     {
      "x": 7,
      "y": 5,
-     "para": "MAP_ROUTE_16_FLY_HOUSE"
+     "para": "MAP_ROUTE_16_FLY_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -2986,12 +3438,20 @@
     {
      "x": 33,
      "y": 8,
-     "para": "MAP_ROUTE_18_GATE_1F"
+     "para": "MAP_ROUTE_18_GATE_1F",
+     "sai": [
+      0,
+      4
+     ]
     },
     {
      "x": 40,
      "y": 8,
-     "para": "MAP_ROUTE_18_GATE_1F"
+     "para": "MAP_ROUTE_18_GATE_1F",
+     "sai": [
+      7,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -3064,7 +3524,11 @@
     {
      "x": 5,
      "y": 9,
-     "para": "MAP_SUMMER_BEACH_HOUSE"
+     "para": "MAP_SUMMER_BEACH_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -3137,12 +3601,20 @@
     {
      "x": 48,
      "y": 5,
-     "para": "MAP_SEAFOAM_ISLANDS_1F"
+     "para": "MAP_SEAFOAM_ISLANDS_1F",
+     "sai": [
+      4,
+      17
+     ]
     },
     {
      "x": 58,
      "y": 9,
-     "para": "MAP_SEAFOAM_ISLANDS_1F"
+     "para": "MAP_SEAFOAM_ISLANDS_1F",
+     "sai": [
+      26,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -3331,7 +3803,11 @@
     {
      "x": 8,
      "y": 5,
-     "para": "MAP_ROUTE_22_GATE"
+     "para": "MAP_ROUTE_22_GATE",
+     "sai": [
+      4,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -3468,17 +3944,29 @@
     {
      "x": 7,
      "y": 139,
-     "para": "MAP_ROUTE_22_GATE"
+     "para": "MAP_ROUTE_22_GATE",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 4,
      "y": 31,
-     "para": "MAP_VICTORY_ROAD_1F"
+     "para": "MAP_VICTORY_ROAD_1F",
+     "sai": [
+      8,
+      17
+     ]
     },
     {
      "x": 14,
      "y": 31,
-     "para": "MAP_VICTORY_ROAD_2F"
+     "para": "MAP_VICTORY_ROAD_2F",
+     "sai": [
+      29,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -3730,7 +4218,11 @@
     {
      "x": 45,
      "y": 3,
-     "para": "MAP_BILLS_HOUSE"
+     "para": "MAP_BILLS_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -3753,12 +4245,20 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_PALLET_TOWN"
+     "para": "MAP_PALLET_TOWN",
+     "sai": [
+      5,
+      5
+     ]
     },
     {
      "x": 7,
      "y": 1,
-     "para": "MAP_REDS_HOUSE_2F"
+     "para": "MAP_REDS_HOUSE_2F",
+     "sai": [
+      7,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -3781,7 +4281,11 @@
     {
      "x": 7,
      "y": 1,
-     "para": "MAP_REDS_HOUSE_1F"
+     "para": "MAP_REDS_HOUSE_1F",
+     "sai": [
+      7,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -3816,7 +4320,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_PALLET_TOWN"
+     "para": "MAP_PALLET_TOWN",
+     "sai": [
+      13,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -3864,7 +4372,11 @@
     {
      "x": 4,
      "y": 11,
-     "para": "MAP_PALLET_TOWN"
+     "para": "MAP_PALLET_TOWN",
+     "sai": [
+      12,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -3887,7 +4399,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_VIRIDIAN_CITY"
+     "para": "MAP_VIRIDIAN_CITY",
+     "sai": [
+      23,
+      25
+     ]
     }
    ],
    "aviso": null
@@ -3922,7 +4438,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_VIRIDIAN_CITY"
+     "para": "MAP_VIRIDIAN_CITY",
+     "sai": [
+      29,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -3945,7 +4465,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VIRIDIAN_CITY"
+     "para": "MAP_VIRIDIAN_CITY",
+     "sai": [
+      21,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -3968,7 +4492,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VIRIDIAN_CITY"
+     "para": "MAP_VIRIDIAN_CITY",
+     "sai": [
+      21,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -4018,7 +4546,11 @@
     {
      "x": 16,
      "y": 17,
-     "para": "MAP_VIRIDIAN_CITY"
+     "para": "MAP_VIRIDIAN_CITY",
+     "sai": [
+      32,
+      7
+     ]
     }
    ],
    "aviso": "Só abre com as outras 7 insígnias."
@@ -4041,12 +4573,20 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_2"
+     "para": "MAP_ROUTE_2",
+     "sai": [
+      12,
+      9
+     ]
     },
     {
      "x": 4,
      "y": 4,
-     "para": "MAP_DIGLETTS_CAVE"
+     "para": "MAP_DIGLETTS_CAVE",
+     "sai": [
+      5,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -4069,12 +4609,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_2"
+     "para": "MAP_ROUTE_2",
+     "sai": [
+      3,
+      11
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_VIRIDIAN_FOREST"
+     "para": "MAP_VIRIDIAN_FOREST",
+     "sai": [
+      1,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -4111,7 +4659,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_2"
+     "para": "MAP_ROUTE_2",
+     "sai": [
+      15,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -4148,12 +4700,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_2"
+     "para": "MAP_ROUTE_2",
+     "sai": [
+      16,
+      35
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_ROUTE_2"
+     "para": "MAP_ROUTE_2",
+     "sai": [
+      15,
+      39
+     ]
     }
    ],
    "aviso": null
@@ -4176,12 +4736,20 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_VIRIDIAN_FOREST"
+     "para": "MAP_VIRIDIAN_FOREST",
+     "sai": [
+      16,
+      47
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_ROUTE_2"
+     "para": "MAP_ROUTE_2",
+     "sai": [
+      3,
+      43
+     ]
     }
    ],
    "aviso": null
@@ -4289,17 +4857,29 @@
     {
      "x": 1,
      "y": 0,
-     "para": "MAP_VIRIDIAN_FOREST_NORTH_GATE"
+     "para": "MAP_VIRIDIAN_FOREST_NORTH_GATE",
+     "sai": [
+      4,
+      7
+     ]
     },
     {
      "x": 15,
      "y": 47,
-     "para": "MAP_VIRIDIAN_FOREST_SOUTH_GATE"
+     "para": "MAP_VIRIDIAN_FOREST_SOUTH_GATE",
+     "sai": [
+      5,
+      0
+     ]
     },
     {
      "x": 17,
      "y": 47,
-     "para": "MAP_VIRIDIAN_FOREST_SOUTH_GATE"
+     "para": "MAP_VIRIDIAN_FOREST_SOUTH_GATE",
+     "sai": [
+      5,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -4336,17 +4916,29 @@
     {
      "x": 10,
      "y": 7,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      14,
+      7
+     ]
     },
     {
      "x": 16,
      "y": 7,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      19,
+      5
+     ]
     },
     {
      "x": 7,
      "y": 7,
-     "para": "MAP_MUSEUM_2F"
+     "para": "MAP_MUSEUM_2F",
+     "sai": [
+      7,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -4369,7 +4961,11 @@
     {
      "x": 7,
      "y": 7,
-     "para": "MAP_MUSEUM_1F"
+     "para": "MAP_MUSEUM_1F",
+     "sai": [
+      7,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -4404,7 +5000,11 @@
     {
      "x": 4,
      "y": 13,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      16,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -4427,7 +5027,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      29,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -4450,7 +5054,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      23,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -4473,7 +5081,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      7,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -4496,7 +5108,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_PEWTER_CITY"
+     "para": "MAP_PEWTER_CITY",
+     "sai": [
+      13,
+      25
+     ]
     }
    ],
    "aviso": null
@@ -4615,22 +5231,38 @@
     {
      "x": 14,
      "y": 35,
-     "para": "MAP_ROUTE_4"
+     "para": "MAP_ROUTE_4",
+     "sai": [
+      18,
+      5
+     ]
     },
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_MT_MOON_B1F"
+     "para": "MAP_MT_MOON_B1F",
+     "sai": [
+      5,
+      5
+     ]
     },
     {
      "x": 17,
      "y": 11,
-     "para": "MAP_MT_MOON_B1F"
+     "para": "MAP_MT_MOON_B1F",
+     "sai": [
+      25,
+      9
+     ]
     },
     {
      "x": 25,
      "y": 15,
-     "para": "MAP_MT_MOON_B1F"
+     "para": "MAP_MT_MOON_B1F",
+     "sai": [
+      25,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -4682,42 +5314,74 @@
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_MT_MOON_1F"
+     "para": "MAP_MT_MOON_1F",
+     "sai": [
+      5,
+      5
+     ]
     },
     {
      "x": 17,
      "y": 11,
-     "para": "MAP_MT_MOON_B2F"
+     "para": "MAP_MT_MOON_B2F",
+     "sai": [
+      25,
+      9
+     ]
     },
     {
      "x": 25,
      "y": 9,
-     "para": "MAP_MT_MOON_1F"
+     "para": "MAP_MT_MOON_1F",
+     "sai": [
+      17,
+      11
+     ]
     },
     {
      "x": 25,
      "y": 15,
-     "para": "MAP_MT_MOON_1F"
+     "para": "MAP_MT_MOON_1F",
+     "sai": [
+      25,
+      15
+     ]
     },
     {
      "x": 21,
      "y": 17,
-     "para": "MAP_MT_MOON_B2F"
+     "para": "MAP_MT_MOON_B2F",
+     "sai": [
+      21,
+      17
+     ]
     },
     {
      "x": 13,
      "y": 27,
-     "para": "MAP_MT_MOON_B2F"
+     "para": "MAP_MT_MOON_B2F",
+     "sai": [
+      15,
+      27
+     ]
     },
     {
      "x": 23,
      "y": 3,
-     "para": "MAP_MT_MOON_B2F"
+     "para": "MAP_MT_MOON_B2F",
+     "sai": [
+      5,
+      7
+     ]
     },
     {
      "x": 27,
      "y": 3,
-     "para": "MAP_ROUTE_4"
+     "para": "MAP_ROUTE_4",
+     "sai": [
+      24,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -4836,22 +5500,38 @@
     {
      "x": 25,
      "y": 9,
-     "para": "MAP_MT_MOON_B1F"
+     "para": "MAP_MT_MOON_B1F",
+     "sai": [
+      17,
+      11
+     ]
     },
     {
      "x": 21,
      "y": 17,
-     "para": "MAP_MT_MOON_B1F"
+     "para": "MAP_MT_MOON_B1F",
+     "sai": [
+      21,
+      17
+     ]
     },
     {
      "x": 15,
      "y": 27,
-     "para": "MAP_MT_MOON_B1F"
+     "para": "MAP_MT_MOON_B1F",
+     "sai": [
+      13,
+      27
+     ]
     },
     {
      "x": 5,
      "y": 7,
-     "para": "MAP_MT_MOON_B1F"
+     "para": "MAP_MT_MOON_B1F",
+     "sai": [
+      23,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -4874,12 +5554,20 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      27,
+      11
+     ]
     },
     {
      "x": 3,
      "y": 0,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      27,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -4916,7 +5604,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      13,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -4939,7 +5631,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      19,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -4996,7 +5692,11 @@
     {
      "x": 4,
      "y": 13,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      30,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -5031,7 +5731,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      13,
+      25
+     ]
     }
    ],
    "aviso": null
@@ -5054,7 +5758,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      25,
+      25
+     ]
     }
    ],
    "aviso": null
@@ -5091,7 +5799,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_4"
+     "para": "MAP_ROUTE_4",
+     "sai": [
+      11,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -5114,12 +5826,20 @@
     {
      "x": 3,
      "y": 5,
-     "para": "MAP_ROUTE_5"
+     "para": "MAP_ROUTE_5",
+     "sai": [
+      10,
+      33
+     ]
     },
     {
      "x": 3,
      "y": 0,
-     "para": "MAP_ROUTE_5"
+     "para": "MAP_ROUTE_5",
+     "sai": [
+      9,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -5156,12 +5876,20 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_5"
+     "para": "MAP_ROUTE_5",
+     "sai": [
+      17,
+      27
+     ]
     },
     {
      "x": 4,
      "y": 4,
-     "para": "MAP_UNDERGROUND_PATH_NORTH_SOUTH"
+     "para": "MAP_UNDERGROUND_PATH_NORTH_SOUTH",
+     "sai": [
+      5,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -5184,7 +5912,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_5"
+     "para": "MAP_ROUTE_5",
+     "sai": [
+      10,
+      21
+     ]
     }
    ],
    "aviso": null
@@ -5207,12 +5939,20 @@
     {
      "x": 3,
      "y": 5,
-     "para": "MAP_ROUTE_6"
+     "para": "MAP_ROUTE_6",
+     "sai": [
+      10,
+      7
+     ]
     },
     {
      "x": 3,
      "y": 0,
-     "para": "MAP_ROUTE_6"
+     "para": "MAP_ROUTE_6",
+     "sai": [
+      10,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -5235,12 +5975,20 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_6"
+     "para": "MAP_ROUTE_6",
+     "sai": [
+      17,
+      13
+     ]
     },
     {
      "x": 4,
      "y": 4,
-     "para": "MAP_UNDERGROUND_PATH_NORTH_SOUTH"
+     "para": "MAP_UNDERGROUND_PATH_NORTH_SOUTH",
+     "sai": [
+      2,
+      41
+     ]
     }
    ],
    "aviso": null
@@ -5263,12 +6011,20 @@
     {
      "x": 0,
      "y": 3,
-     "para": "MAP_ROUTE_7"
+     "para": "MAP_ROUTE_7",
+     "sai": [
+      11,
+      10
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_ROUTE_7"
+     "para": "MAP_ROUTE_7",
+     "sai": [
+      18,
+      10
+     ]
     }
    ],
    "aviso": null
@@ -5291,12 +6047,20 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_7"
+     "para": "MAP_ROUTE_7",
+     "sai": [
+      5,
+      13
+     ]
     },
     {
      "x": 4,
      "y": 4,
-     "para": "MAP_UNDERGROUND_PATH_WEST_EAST"
+     "para": "MAP_UNDERGROUND_PATH_WEST_EAST",
+     "sai": [
+      2,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -5319,12 +6083,20 @@
     {
      "x": 0,
      "y": 3,
-     "para": "MAP_ROUTE_8"
+     "para": "MAP_ROUTE_8",
+     "sai": [
+      1,
+      10
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_ROUTE_8"
+     "para": "MAP_ROUTE_8",
+     "sai": [
+      8,
+      10
+     ]
     }
    ],
    "aviso": null
@@ -5347,12 +6119,20 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_8"
+     "para": "MAP_ROUTE_8",
+     "sai": [
+      13,
+      3
+     ]
     },
     {
      "x": 4,
      "y": 4,
-     "para": "MAP_UNDERGROUND_PATH_WEST_EAST"
+     "para": "MAP_UNDERGROUND_PATH_WEST_EAST",
+     "sai": [
+      47,
+      2
+     ]
     }
    ],
    "aviso": null
@@ -5375,7 +6155,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_ROUTE_10"
+     "para": "MAP_ROUTE_10",
+     "sai": [
+      11,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -5420,42 +6204,74 @@
     {
      "x": 15,
      "y": 3,
-     "para": "MAP_ROUTE_10"
+     "para": "MAP_ROUTE_10",
+     "sai": [
+      8,
+      17
+     ]
     },
     {
      "x": 15,
      "y": 0,
-     "para": "MAP_ROUTE_10"
+     "para": "MAP_ROUTE_10",
+     "sai": [
+      8,
+      17
+     ]
     },
     {
      "x": 15,
      "y": 33,
-     "para": "MAP_ROUTE_10"
+     "para": "MAP_ROUTE_10",
+     "sai": [
+      8,
+      53
+     ]
     },
     {
      "x": 15,
      "y": 35,
-     "para": "MAP_ROUTE_10"
+     "para": "MAP_ROUTE_10",
+     "sai": [
+      8,
+      53
+     ]
     },
     {
      "x": 37,
      "y": 3,
-     "para": "MAP_ROCK_TUNNEL_B1F"
+     "para": "MAP_ROCK_TUNNEL_B1F",
+     "sai": [
+      33,
+      25
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_ROCK_TUNNEL_B1F"
+     "para": "MAP_ROCK_TUNNEL_B1F",
+     "sai": [
+      27,
+      3
+     ]
     },
     {
      "x": 17,
      "y": 11,
-     "para": "MAP_ROCK_TUNNEL_B1F"
+     "para": "MAP_ROCK_TUNNEL_B1F",
+     "sai": [
+      23,
+      11
+     ]
     },
     {
      "x": 37,
      "y": 17,
-     "para": "MAP_ROCK_TUNNEL_B1F"
+     "para": "MAP_ROCK_TUNNEL_B1F",
+     "sai": [
+      3,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -5741,12 +6557,20 @@
     {
      "x": 4,
      "y": 35,
-     "para": "MAP_ROUTE_10"
+     "para": "MAP_ROUTE_10",
+     "sai": [
+      6,
+      39
+     ]
     },
     {
      "x": 0,
      "y": 11,
-     "para": "MAP_ROUTE_10"
+     "para": "MAP_ROUTE_10",
+     "sai": [
+      6,
+      39
+     ]
     }
    ],
    "aviso": null
@@ -5769,17 +6593,29 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_ROUTE_11"
+     "para": "MAP_ROUTE_11",
+     "sai": [
+      49,
+      8
+     ]
     },
     {
      "x": 7,
      "y": 4,
-     "para": "MAP_ROUTE_11"
+     "para": "MAP_ROUTE_11",
+     "sai": [
+      58,
+      8
+     ]
     },
     {
      "x": 6,
      "y": 8,
-     "para": "MAP_ROUTE_11_GATE_2F"
+     "para": "MAP_ROUTE_11_GATE_2F",
+     "sai": [
+      7,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -5802,12 +6638,20 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_11"
+     "para": "MAP_ROUTE_11",
+     "sai": [
+      4,
+      5
+     ]
     },
     {
      "x": 4,
      "y": 4,
-     "para": "MAP_DIGLETTS_CAVE"
+     "para": "MAP_DIGLETTS_CAVE",
+     "sai": [
+      37,
+      31
+     ]
     }
    ],
    "aviso": null
@@ -5855,7 +6699,11 @@
     {
      "x": 7,
      "y": 7,
-     "para": "MAP_ROUTE_11_GATE_1F"
+     "para": "MAP_ROUTE_11_GATE_1F",
+     "sai": [
+      6,
+      8
+     ]
     }
    ],
    "aviso": null
@@ -5878,17 +6726,29 @@
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_12"
+     "para": "MAP_ROUTE_12",
+     "sai": [
+      10,
+      15
+     ]
     },
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_ROUTE_12"
+     "para": "MAP_ROUTE_12",
+     "sai": [
+      10,
+      21
+     ]
     },
     {
      "x": 8,
      "y": 6,
-     "para": "MAP_ROUTE_12_GATE_2F"
+     "para": "MAP_ROUTE_12_GATE_2F",
+     "sai": [
+      7,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -5923,7 +6783,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_25"
+     "para": "MAP_ROUTE_25",
+     "sai": [
+      45,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -5946,7 +6810,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      11,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -5981,7 +6849,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      9,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -6004,7 +6876,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      23,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -6041,7 +6917,11 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      12,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -6064,7 +6944,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      23,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -6130,12 +7014,20 @@
     {
      "x": 14,
      "y": 0,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      18,
+      31
+     ]
     },
     {
      "x": 14,
      "y": 2,
-     "para": "MAP_SS_ANNE_1F"
+     "para": "MAP_SS_ANNE_1F",
+     "sai": [
+      27,
+      0
+     ]
     }
    ],
    "aviso": "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
@@ -6158,52 +7050,92 @@
     {
      "x": 26,
      "y": 0,
-     "para": "MAP_VERMILION_DOCK"
+     "para": "MAP_VERMILION_DOCK",
+     "sai": [
+      14,
+      2
+     ]
     },
     {
      "x": 31,
      "y": 8,
-     "para": "MAP_SS_ANNE_1F_ROOMS"
+     "para": "MAP_SS_ANNE_1F_ROOMS",
+     "sai": [
+      0,
+      0
+     ]
     },
     {
      "x": 23,
      "y": 8,
-     "para": "MAP_SS_ANNE_1F_ROOMS"
+     "para": "MAP_SS_ANNE_1F_ROOMS",
+     "sai": [
+      10,
+      0
+     ]
     },
     {
      "x": 19,
      "y": 8,
-     "para": "MAP_SS_ANNE_1F_ROOMS"
+     "para": "MAP_SS_ANNE_1F_ROOMS",
+     "sai": [
+      20,
+      0
+     ]
     },
     {
      "x": 15,
      "y": 8,
-     "para": "MAP_SS_ANNE_1F_ROOMS"
+     "para": "MAP_SS_ANNE_1F_ROOMS",
+     "sai": [
+      0,
+      10
+     ]
     },
     {
      "x": 11,
      "y": 8,
-     "para": "MAP_SS_ANNE_1F_ROOMS"
+     "para": "MAP_SS_ANNE_1F_ROOMS",
+     "sai": [
+      10,
+      10
+     ]
     },
     {
      "x": 7,
      "y": 8,
-     "para": "MAP_SS_ANNE_1F_ROOMS"
+     "para": "MAP_SS_ANNE_1F_ROOMS",
+     "sai": [
+      20,
+      10
+     ]
     },
     {
      "x": 2,
      "y": 6,
-     "para": "MAP_SS_ANNE_2F"
+     "para": "MAP_SS_ANNE_2F",
+     "sai": [
+      2,
+      4
+     ]
     },
     {
      "x": 37,
      "y": 15,
-     "para": "MAP_SS_ANNE_B1F"
+     "para": "MAP_SS_ANNE_B1F",
+     "sai": [
+      27,
+      5
+     ]
     },
     {
      "x": 3,
      "y": 16,
-     "para": "MAP_SS_ANNE_KITCHEN"
+     "para": "MAP_SS_ANNE_KITCHEN",
+     "sai": [
+      6,
+      0
+     ]
     }
    ],
    "aviso": "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
@@ -6226,47 +7158,83 @@
     {
      "x": 9,
      "y": 11,
-     "para": "MAP_SS_ANNE_2F_ROOMS"
+     "para": "MAP_SS_ANNE_2F_ROOMS",
+     "sai": [
+      2,
+      5
+     ]
     },
     {
      "x": 13,
      "y": 11,
-     "para": "MAP_SS_ANNE_2F_ROOMS"
+     "para": "MAP_SS_ANNE_2F_ROOMS",
+     "sai": [
+      12,
+      5
+     ]
     },
     {
      "x": 17,
      "y": 11,
-     "para": "MAP_SS_ANNE_2F_ROOMS"
+     "para": "MAP_SS_ANNE_2F_ROOMS",
+     "sai": [
+      22,
+      5
+     ]
     },
     {
      "x": 21,
      "y": 11,
-     "para": "MAP_SS_ANNE_2F_ROOMS"
+     "para": "MAP_SS_ANNE_2F_ROOMS",
+     "sai": [
+      2,
+      15
+     ]
     },
     {
      "x": 25,
      "y": 11,
-     "para": "MAP_SS_ANNE_2F_ROOMS"
+     "para": "MAP_SS_ANNE_2F_ROOMS",
+     "sai": [
+      12,
+      15
+     ]
     },
     {
      "x": 29,
      "y": 11,
-     "para": "MAP_SS_ANNE_2F_ROOMS"
+     "para": "MAP_SS_ANNE_2F_ROOMS",
+     "sai": [
+      22,
+      15
+     ]
     },
     {
      "x": 2,
      "y": 4,
-     "para": "MAP_SS_ANNE_1F"
+     "para": "MAP_SS_ANNE_1F",
+     "sai": [
+      2,
+      6
+     ]
     },
     {
      "x": 2,
      "y": 12,
-     "para": "MAP_SS_ANNE_3F"
+     "para": "MAP_SS_ANNE_3F",
+     "sai": [
+      19,
+      3
+     ]
     },
     {
      "x": 36,
      "y": 4,
-     "para": "MAP_SS_ANNE_CAPTAINS_ROOM"
+     "para": "MAP_SS_ANNE_CAPTAINS_ROOM",
+     "sai": [
+      0,
+      7
+     ]
     }
    ],
    "aviso": "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
@@ -6289,12 +7257,20 @@
     {
      "x": 0,
      "y": 3,
-     "para": "MAP_SS_ANNE_BOW"
+     "para": "MAP_SS_ANNE_BOW",
+     "sai": [
+      13,
+      6
+     ]
     },
     {
      "x": 19,
      "y": 3,
-     "para": "MAP_SS_ANNE_2F"
+     "para": "MAP_SS_ANNE_2F",
+     "sai": [
+      2,
+      12
+     ]
     }
    ],
    "aviso": "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
@@ -6317,32 +7293,56 @@
     {
      "x": 23,
      "y": 3,
-     "para": "MAP_SS_ANNE_B1F_ROOMS"
+     "para": "MAP_SS_ANNE_B1F_ROOMS",
+     "sai": [
+      12,
+      15
+     ]
     },
     {
      "x": 19,
      "y": 3,
-     "para": "MAP_SS_ANNE_B1F_ROOMS"
+     "para": "MAP_SS_ANNE_B1F_ROOMS",
+     "sai": [
+      2,
+      15
+     ]
     },
     {
      "x": 15,
      "y": 3,
-     "para": "MAP_SS_ANNE_B1F_ROOMS"
+     "para": "MAP_SS_ANNE_B1F_ROOMS",
+     "sai": [
+      22,
+      5
+     ]
     },
     {
      "x": 11,
      "y": 3,
-     "para": "MAP_SS_ANNE_B1F_ROOMS"
+     "para": "MAP_SS_ANNE_B1F_ROOMS",
+     "sai": [
+      12,
+      5
+     ]
     },
     {
      "x": 7,
      "y": 3,
-     "para": "MAP_SS_ANNE_B1F_ROOMS"
+     "para": "MAP_SS_ANNE_B1F_ROOMS",
+     "sai": [
+      2,
+      5
+     ]
     },
     {
      "x": 27,
      "y": 5,
-     "para": "MAP_SS_ANNE_1F"
+     "para": "MAP_SS_ANNE_1F",
+     "sai": [
+      37,
+      15
+     ]
     }
    ],
    "aviso": "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
@@ -6365,7 +7365,11 @@
     {
      "x": 13,
      "y": 6,
-     "para": "MAP_SS_ANNE_3F"
+     "para": "MAP_SS_ANNE_3F",
+     "sai": [
+      0,
+      3
+     ]
     }
    ],
    "aviso": "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
@@ -6400,7 +7404,11 @@
     {
      "x": 6,
      "y": 0,
-     "para": "MAP_SS_ANNE_1F"
+     "para": "MAP_SS_ANNE_1F",
+     "sai": [
+      3,
+      16
+     ]
     }
    ],
    "aviso": "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
@@ -6435,7 +7443,11 @@
     {
      "x": 0,
      "y": 7,
-     "para": "MAP_SS_ANNE_2F"
+     "para": "MAP_SS_ANNE_2F",
+     "sai": [
+      36,
+      4
+     ]
     }
    ],
    "aviso": "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
@@ -6470,32 +7482,56 @@
     {
      "x": 0,
      "y": 0,
-     "para": "MAP_SS_ANNE_1F"
+     "para": "MAP_SS_ANNE_1F",
+     "sai": [
+      31,
+      8
+     ]
     },
     {
      "x": 10,
      "y": 0,
-     "para": "MAP_SS_ANNE_1F"
+     "para": "MAP_SS_ANNE_1F",
+     "sai": [
+      23,
+      8
+     ]
     },
     {
      "x": 20,
      "y": 0,
-     "para": "MAP_SS_ANNE_1F"
+     "para": "MAP_SS_ANNE_1F",
+     "sai": [
+      19,
+      8
+     ]
     },
     {
      "x": 0,
      "y": 10,
-     "para": "MAP_SS_ANNE_1F"
+     "para": "MAP_SS_ANNE_1F",
+     "sai": [
+      15,
+      8
+     ]
     },
     {
      "x": 10,
      "y": 10,
-     "para": "MAP_SS_ANNE_1F"
+     "para": "MAP_SS_ANNE_1F",
+     "sai": [
+      11,
+      8
+     ]
     },
     {
      "x": 20,
      "y": 10,
-     "para": "MAP_SS_ANNE_1F"
+     "para": "MAP_SS_ANNE_1F",
+     "sai": [
+      7,
+      8
+     ]
     }
    ],
    "aviso": "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
@@ -6541,32 +7577,56 @@
     {
      "x": 2,
      "y": 5,
-     "para": "MAP_SS_ANNE_2F"
+     "para": "MAP_SS_ANNE_2F",
+     "sai": [
+      9,
+      11
+     ]
     },
     {
      "x": 12,
      "y": 5,
-     "para": "MAP_SS_ANNE_2F"
+     "para": "MAP_SS_ANNE_2F",
+     "sai": [
+      13,
+      11
+     ]
     },
     {
      "x": 22,
      "y": 5,
-     "para": "MAP_SS_ANNE_2F"
+     "para": "MAP_SS_ANNE_2F",
+     "sai": [
+      17,
+      11
+     ]
     },
     {
      "x": 2,
      "y": 15,
-     "para": "MAP_SS_ANNE_2F"
+     "para": "MAP_SS_ANNE_2F",
+     "sai": [
+      21,
+      11
+     ]
     },
     {
      "x": 12,
      "y": 15,
-     "para": "MAP_SS_ANNE_2F"
+     "para": "MAP_SS_ANNE_2F",
+     "sai": [
+      25,
+      11
+     ]
     },
     {
      "x": 22,
      "y": 15,
-     "para": "MAP_SS_ANNE_2F"
+     "para": "MAP_SS_ANNE_2F",
+     "sai": [
+      29,
+      11
+     ]
     }
    ],
    "aviso": "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
@@ -6634,27 +7694,47 @@
     {
      "x": 2,
      "y": 5,
-     "para": "MAP_SS_ANNE_B1F"
+     "para": "MAP_SS_ANNE_B1F",
+     "sai": [
+      7,
+      3
+     ]
     },
     {
      "x": 12,
      "y": 5,
-     "para": "MAP_SS_ANNE_B1F"
+     "para": "MAP_SS_ANNE_B1F",
+     "sai": [
+      11,
+      3
+     ]
     },
     {
      "x": 22,
      "y": 5,
-     "para": "MAP_SS_ANNE_B1F"
+     "para": "MAP_SS_ANNE_B1F",
+     "sai": [
+      15,
+      3
+     ]
     },
     {
      "x": 2,
      "y": 15,
-     "para": "MAP_SS_ANNE_B1F"
+     "para": "MAP_SS_ANNE_B1F",
+     "sai": [
+      19,
+      3
+     ]
     },
     {
      "x": 12,
      "y": 15,
-     "para": "MAP_SS_ANNE_B1F"
+     "para": "MAP_SS_ANNE_B1F",
+     "sai": [
+      23,
+      3
+     ]
     }
    ],
    "aviso": "O navio parte depois que você recebe a HM01 e sai, e não volta. Pegue tudo antes."
@@ -6737,12 +7817,20 @@
     {
      "x": 8,
      "y": 17,
-     "para": "MAP_ROUTE_23"
+     "para": "MAP_ROUTE_23",
+     "sai": [
+      4,
+      31
+     ]
     },
     {
      "x": 1,
      "y": 1,
-     "para": "MAP_VICTORY_ROAD_2F"
+     "para": "MAP_VICTORY_ROAD_2F",
+     "sai": [
+      0,
+      8
+     ]
     }
    ],
    "aviso": null
@@ -6765,12 +7853,20 @@
     {
      "x": 24,
      "y": 16,
-     "para": "MAP_AGATHAS_ROOM"
+     "para": "MAP_AGATHAS_ROOM",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 5,
      "y": 0,
-     "para": "MAP_CHAMPIONS_ROOM"
+     "para": "MAP_CHAMPIONS_ROOM",
+     "sai": [
+      3,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -6793,7 +7889,11 @@
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_CHAMPIONS_ROOM"
+     "para": "MAP_CHAMPIONS_ROOM",
+     "sai": [
+      3,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -6839,12 +7939,20 @@
     {
      "x": 5,
      "y": 4,
-     "para": "MAP_UNDERGROUND_PATH_ROUTE_5"
+     "para": "MAP_UNDERGROUND_PATH_ROUTE_5",
+     "sai": [
+      4,
+      4
+     ]
     },
     {
      "x": 2,
      "y": 41,
-     "para": "MAP_UNDERGROUND_PATH_ROUTE_6"
+     "para": "MAP_UNDERGROUND_PATH_ROUTE_6",
+     "sai": [
+      4,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -6867,12 +7975,20 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_LANCES_ROOM"
+     "para": "MAP_LANCES_ROOM",
+     "sai": [
+      5,
+      0
+     ]
     },
     {
      "x": 3,
      "y": 0,
-     "para": "MAP_HALL_OF_FAME"
+     "para": "MAP_HALL_OF_FAME",
+     "sai": [
+      4,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -6922,12 +8038,20 @@
     {
      "x": 2,
      "y": 5,
-     "para": "MAP_UNDERGROUND_PATH_ROUTE_7"
+     "para": "MAP_UNDERGROUND_PATH_ROUTE_7",
+     "sai": [
+      4,
+      4
+     ]
     },
     {
      "x": 47,
      "y": 2,
-     "para": "MAP_UNDERGROUND_PATH_ROUTE_8"
+     "para": "MAP_UNDERGROUND_PATH_ROUTE_8",
+     "sai": [
+      4,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -6950,22 +8074,38 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      8,
+      13
+     ]
     },
     {
      "x": 16,
      "y": 7,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      10,
+      13
+     ]
     },
     {
      "x": 12,
      "y": 1,
-     "para": "MAP_CELADON_MART_2F"
+     "para": "MAP_CELADON_MART_2F",
+     "sai": [
+      12,
+      1
+     ]
     },
     {
      "x": 1,
      "y": 1,
-     "para": "MAP_CELADON_MART_ELEVATOR"
+     "para": "MAP_CELADON_MART_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -6988,17 +8128,29 @@
     {
      "x": 12,
      "y": 1,
-     "para": "MAP_CELADON_MART_1F"
+     "para": "MAP_CELADON_MART_1F",
+     "sai": [
+      12,
+      1
+     ]
     },
     {
      "x": 16,
      "y": 1,
-     "para": "MAP_CELADON_MART_3F"
+     "para": "MAP_CELADON_MART_3F",
+     "sai": [
+      16,
+      1
+     ]
     },
     {
      "x": 1,
      "y": 1,
-     "para": "MAP_CELADON_MART_ELEVATOR"
+     "para": "MAP_CELADON_MART_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -7035,17 +8187,29 @@
     {
      "x": 12,
      "y": 1,
-     "para": "MAP_CELADON_MART_4F"
+     "para": "MAP_CELADON_MART_4F",
+     "sai": [
+      12,
+      1
+     ]
     },
     {
      "x": 16,
      "y": 1,
-     "para": "MAP_CELADON_MART_2F"
+     "para": "MAP_CELADON_MART_2F",
+     "sai": [
+      16,
+      1
+     ]
     },
     {
      "x": 1,
      "y": 1,
-     "para": "MAP_CELADON_MART_ELEVATOR"
+     "para": "MAP_CELADON_MART_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -7068,17 +8232,29 @@
     {
      "x": 12,
      "y": 1,
-     "para": "MAP_CELADON_MART_3F"
+     "para": "MAP_CELADON_MART_3F",
+     "sai": [
+      12,
+      1
+     ]
     },
     {
      "x": 16,
      "y": 1,
-     "para": "MAP_CELADON_MART_5F"
+     "para": "MAP_CELADON_MART_5F",
+     "sai": [
+      16,
+      1
+     ]
     },
     {
      "x": 1,
      "y": 1,
-     "para": "MAP_CELADON_MART_ELEVATOR"
+     "para": "MAP_CELADON_MART_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -7141,7 +8317,11 @@
     {
      "x": 15,
      "y": 2,
-     "para": "MAP_CELADON_MART_5F"
+     "para": "MAP_CELADON_MART_5F",
+     "sai": [
+      12,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -7164,7 +8344,11 @@
     {
      "x": 1,
      "y": 3,
-     "para": "MAP_CELADON_MART_1F"
+     "para": "MAP_CELADON_MART_1F",
+     "sai": [
+      1,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -7187,22 +8371,38 @@
     {
      "x": 4,
      "y": 11,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      24,
+      9
+     ]
     },
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      25,
+      3
+     ]
     },
     {
      "x": 7,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_2F"
+     "para": "MAP_CELADON_MANSION_2F",
+     "sai": [
+      7,
+      1
+     ]
     },
     {
      "x": 2,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_2F"
+     "para": "MAP_CELADON_MANSION_2F",
+     "sai": [
+      2,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -7225,22 +8425,38 @@
     {
      "x": 6,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_3F"
+     "para": "MAP_CELADON_MANSION_3F",
+     "sai": [
+      6,
+      1
+     ]
     },
     {
      "x": 7,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_1F"
+     "para": "MAP_CELADON_MANSION_1F",
+     "sai": [
+      7,
+      1
+     ]
     },
     {
      "x": 2,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_1F"
+     "para": "MAP_CELADON_MANSION_1F",
+     "sai": [
+      2,
+      1
+     ]
     },
     {
      "x": 4,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_3F"
+     "para": "MAP_CELADON_MANSION_3F",
+     "sai": [
+      4,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -7263,22 +8479,38 @@
     {
      "x": 6,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_2F"
+     "para": "MAP_CELADON_MANSION_2F",
+     "sai": [
+      6,
+      1
+     ]
     },
     {
      "x": 7,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_ROOF"
+     "para": "MAP_CELADON_MANSION_ROOF",
+     "sai": [
+      6,
+      1
+     ]
     },
     {
      "x": 2,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_ROOF"
+     "para": "MAP_CELADON_MANSION_ROOF",
+     "sai": [
+      2,
+      1
+     ]
     },
     {
      "x": 4,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_2F"
+     "para": "MAP_CELADON_MANSION_2F",
+     "sai": [
+      4,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -7301,17 +8533,29 @@
     {
      "x": 6,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_3F"
+     "para": "MAP_CELADON_MANSION_3F",
+     "sai": [
+      7,
+      1
+     ]
     },
     {
      "x": 2,
      "y": 1,
-     "para": "MAP_CELADON_MANSION_3F"
+     "para": "MAP_CELADON_MANSION_3F",
+     "sai": [
+      2,
+      1
+     ]
     },
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CELADON_MANSION_ROOF_HOUSE"
+     "para": "MAP_CELADON_MANSION_ROOF_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -7350,7 +8594,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CELADON_MANSION_ROOF"
+     "para": "MAP_CELADON_MANSION_ROOF",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -7373,7 +8621,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      41,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -7410,7 +8662,11 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      12,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -7433,12 +8689,20 @@
     {
      "x": 15,
      "y": 17,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      28,
+      19
+     ]
     },
     {
      "x": 17,
      "y": 4,
-     "para": "MAP_ROCKET_HIDEOUT_B1F"
+     "para": "MAP_ROCKET_HIDEOUT_B1F",
+     "sai": [
+      21,
+      2
+     ]
     }
    ],
    "aviso": null
@@ -7461,17 +8725,29 @@
     {
      "x": 12,
      "y": 1,
-     "para": "MAP_CELADON_MART_ROOF"
+     "para": "MAP_CELADON_MART_ROOF",
+     "sai": [
+      15,
+      2
+     ]
     },
     {
      "x": 16,
      "y": 1,
-     "para": "MAP_CELADON_MART_4F"
+     "para": "MAP_CELADON_MART_4F",
+     "sai": [
+      16,
+      1
+     ]
     },
     {
      "x": 1,
      "y": 1,
-     "para": "MAP_CELADON_MART_ELEVATOR"
+     "para": "MAP_CELADON_MART_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -7624,7 +8900,11 @@
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      33,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -7661,7 +8941,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      31,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -7684,7 +8968,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      35,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -7707,7 +8995,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CELADON_CITY"
+     "para": "MAP_CELADON_CITY",
+     "sai": [
+      43,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -7730,7 +9022,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      3,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -7753,12 +9049,20 @@
     {
      "x": 10,
      "y": 17,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      14,
+      5
+     ]
     },
     {
      "x": 18,
      "y": 9,
-     "para": "MAP_POKEMON_TOWER_2F"
+     "para": "MAP_POKEMON_TOWER_2F",
+     "sai": [
+      18,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -7781,12 +9085,20 @@
     {
      "x": 3,
      "y": 9,
-     "para": "MAP_POKEMON_TOWER_3F"
+     "para": "MAP_POKEMON_TOWER_3F",
+     "sai": [
+      3,
+      9
+     ]
     },
     {
      "x": 18,
      "y": 9,
-     "para": "MAP_POKEMON_TOWER_1F"
+     "para": "MAP_POKEMON_TOWER_1F",
+     "sai": [
+      18,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -7838,12 +9150,20 @@
     {
      "x": 3,
      "y": 9,
-     "para": "MAP_POKEMON_TOWER_2F"
+     "para": "MAP_POKEMON_TOWER_2F",
+     "sai": [
+      3,
+      9
+     ]
     },
     {
      "x": 18,
      "y": 9,
-     "para": "MAP_POKEMON_TOWER_4F"
+     "para": "MAP_POKEMON_TOWER_4F",
+     "sai": [
+      18,
+      9
+     ]
     }
    ],
    "aviso": "Sem o Silph Scope, os Pokémon selvagens aparecem como fantasmas e não dá para capturar. Ele está no Rocket Hideout, em Celadon City."
@@ -7921,12 +9241,20 @@
     {
      "x": 3,
      "y": 9,
-     "para": "MAP_POKEMON_TOWER_5F"
+     "para": "MAP_POKEMON_TOWER_5F",
+     "sai": [
+      3,
+      9
+     ]
     },
     {
      "x": 18,
      "y": 9,
-     "para": "MAP_POKEMON_TOWER_3F"
+     "para": "MAP_POKEMON_TOWER_3F",
+     "sai": [
+      18,
+      9
+     ]
     }
    ],
    "aviso": "Sem o Silph Scope, os Pokémon selvagens aparecem como fantasmas e não dá para capturar. Ele está no Rocket Hideout, em Celadon City."
@@ -7998,12 +9326,20 @@
     {
      "x": 3,
      "y": 9,
-     "para": "MAP_POKEMON_TOWER_4F"
+     "para": "MAP_POKEMON_TOWER_4F",
+     "sai": [
+      3,
+      9
+     ]
     },
     {
      "x": 18,
      "y": 9,
-     "para": "MAP_POKEMON_TOWER_6F"
+     "para": "MAP_POKEMON_TOWER_6F",
+     "sai": [
+      18,
+      9
+     ]
     }
    ],
    "aviso": "Sem o Silph Scope, os Pokémon selvagens aparecem como fantasmas e não dá para capturar. Ele está no Rocket Hideout, em Celadon City."
@@ -8075,12 +9411,20 @@
     {
      "x": 18,
      "y": 9,
-     "para": "MAP_POKEMON_TOWER_5F"
+     "para": "MAP_POKEMON_TOWER_5F",
+     "sai": [
+      18,
+      9
+     ]
     },
     {
      "x": 9,
      "y": 16,
-     "para": "MAP_POKEMON_TOWER_7F"
+     "para": "MAP_POKEMON_TOWER_7F",
+     "sai": [
+      9,
+      16
+     ]
     }
    ],
    "aviso": "Sem o Silph Scope, os Pokémon selvagens aparecem como fantasmas e não dá para capturar. Ele está no Rocket Hideout, em Celadon City."
@@ -8125,7 +9469,11 @@
     {
      "x": 9,
      "y": 16,
-     "para": "MAP_POKEMON_TOWER_6F"
+     "para": "MAP_POKEMON_TOWER_6F",
+     "sai": [
+      9,
+      16
+     ]
     }
    ],
    "aviso": "Sem o Silph Scope, os Pokémon selvagens aparecem como fantasmas e não dá para capturar. Ele está no Rocket Hideout, em Celadon City."
@@ -8162,7 +9510,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      7,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -8185,7 +9537,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      15,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -8208,7 +9564,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      3,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -8231,7 +9591,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      5,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -8254,7 +9618,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      11,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -8277,7 +9645,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      19,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -8328,7 +9700,11 @@
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      27,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -8351,12 +9727,20 @@
     {
      "x": 3,
      "y": 5,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      18,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 0,
-     "para": "MAP_SAFARI_ZONE_CENTER"
+     "para": "MAP_SAFARI_ZONE_CENTER",
+     "sai": [
+      14,
+      25
+     ]
     }
    ],
    "aviso": "A entrada custa 500 e dá 30 Safari Balls e 500 passos. Acabou um dos dois, a visita termina."
@@ -8393,7 +9777,11 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      5,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -8416,7 +9804,11 @@
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      22,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -8482,37 +9874,65 @@
     {
      "x": 4,
      "y": 2,
-     "para": "MAP_SEAFOAM_ISLANDS_B2F"
+     "para": "MAP_SEAFOAM_ISLANDS_B2F",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 7,
      "y": 5,
-     "para": "MAP_SEAFOAM_ISLANDS_1F"
+     "para": "MAP_SEAFOAM_ISLANDS_1F",
+     "sai": [
+      7,
+      5
+     ]
     },
     {
      "x": 13,
      "y": 7,
-     "para": "MAP_SEAFOAM_ISLANDS_B2F"
+     "para": "MAP_SEAFOAM_ISLANDS_B2F",
+     "sai": [
+      13,
+      7
+     ]
     },
     {
      "x": 19,
      "y": 15,
-     "para": "MAP_SEAFOAM_ISLANDS_B2F"
+     "para": "MAP_SEAFOAM_ISLANDS_B2F",
+     "sai": [
+      19,
+      15
+     ]
     },
     {
      "x": 23,
      "y": 15,
-     "para": "MAP_SEAFOAM_ISLANDS_1F"
+     "para": "MAP_SEAFOAM_ISLANDS_1F",
+     "sai": [
+      23,
+      15
+     ]
     },
     {
      "x": 25,
      "y": 11,
-     "para": "MAP_SEAFOAM_ISLANDS_B2F"
+     "para": "MAP_SEAFOAM_ISLANDS_B2F",
+     "sai": [
+      25,
+      11
+     ]
     },
     {
      "x": 25,
      "y": 3,
-     "para": "MAP_SEAFOAM_ISLANDS_1F"
+     "para": "MAP_SEAFOAM_ISLANDS_1F",
+     "sai": [
+      25,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -8599,37 +10019,65 @@
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_SEAFOAM_ISLANDS_B1F"
+     "para": "MAP_SEAFOAM_ISLANDS_B1F",
+     "sai": [
+      4,
+      2
+     ]
     },
     {
      "x": 5,
      "y": 13,
-     "para": "MAP_SEAFOAM_ISLANDS_B3F"
+     "para": "MAP_SEAFOAM_ISLANDS_B3F",
+     "sai": [
+      5,
+      12
+     ]
     },
     {
      "x": 13,
      "y": 7,
-     "para": "MAP_SEAFOAM_ISLANDS_B1F"
+     "para": "MAP_SEAFOAM_ISLANDS_B1F",
+     "sai": [
+      13,
+      7
+     ]
     },
     {
      "x": 19,
      "y": 15,
-     "para": "MAP_SEAFOAM_ISLANDS_B1F"
+     "para": "MAP_SEAFOAM_ISLANDS_B1F",
+     "sai": [
+      19,
+      15
+     ]
     },
     {
      "x": 25,
      "y": 3,
-     "para": "MAP_SEAFOAM_ISLANDS_B3F"
+     "para": "MAP_SEAFOAM_ISLANDS_B3F",
+     "sai": [
+      25,
+      3
+     ]
     },
     {
      "x": 25,
      "y": 11,
-     "para": "MAP_SEAFOAM_ISLANDS_B1F"
+     "para": "MAP_SEAFOAM_ISLANDS_B1F",
+     "sai": [
+      25,
+      11
+     ]
     },
     {
      "x": 25,
      "y": 14,
-     "para": "MAP_SEAFOAM_ISLANDS_B3F"
+     "para": "MAP_SEAFOAM_ISLANDS_B3F",
+     "sai": [
+      25,
+      14
+     ]
     }
    ],
    "aviso": null
@@ -8765,32 +10213,56 @@
     {
      "x": 5,
      "y": 12,
-     "para": "MAP_SEAFOAM_ISLANDS_B2F"
+     "para": "MAP_SEAFOAM_ISLANDS_B2F",
+     "sai": [
+      5,
+      13
+     ]
     },
     {
      "x": 8,
      "y": 6,
-     "para": "MAP_SEAFOAM_ISLANDS_B4F"
+     "para": "MAP_SEAFOAM_ISLANDS_B4F",
+     "sai": [
+      11,
+      7
+     ]
     },
     {
      "x": 25,
      "y": 4,
-     "para": "MAP_SEAFOAM_ISLANDS_B4F"
+     "para": "MAP_SEAFOAM_ISLANDS_B4F",
+     "sai": [
+      25,
+      4
+     ]
     },
     {
      "x": 25,
      "y": 3,
-     "para": "MAP_SEAFOAM_ISLANDS_B2F"
+     "para": "MAP_SEAFOAM_ISLANDS_B2F",
+     "sai": [
+      25,
+      3
+     ]
     },
     {
      "x": 25,
      "y": 14,
-     "para": "MAP_SEAFOAM_ISLANDS_B2F"
+     "para": "MAP_SEAFOAM_ISLANDS_B2F",
+     "sai": [
+      25,
+      14
+     ]
     },
     {
      "x": 20,
      "y": 17,
-     "para": "MAP_SEAFOAM_ISLANDS_B4F"
+     "para": "MAP_SEAFOAM_ISLANDS_B4F",
+     "sai": [
+      20,
+      17
+     ]
     }
    ],
    "aviso": "A correnteza só para quando você empurra as pedras certas pelos buracos dos andares de cima."
@@ -8942,17 +10414,29 @@
     {
      "x": 20,
      "y": 17,
-     "para": "MAP_SEAFOAM_ISLANDS_B3F"
+     "para": "MAP_SEAFOAM_ISLANDS_B3F",
+     "sai": [
+      20,
+      17
+     ]
     },
     {
      "x": 11,
      "y": 7,
-     "para": "MAP_SEAFOAM_ISLANDS_B3F"
+     "para": "MAP_SEAFOAM_ISLANDS_B3F",
+     "sai": [
+      8,
+      6
+     ]
     },
     {
      "x": 25,
      "y": 4,
-     "para": "MAP_SEAFOAM_ISLANDS_B3F"
+     "para": "MAP_SEAFOAM_ISLANDS_B3F",
+     "sai": [
+      25,
+      4
+     ]
     }
    ],
    "aviso": "A correnteza só para quando você empurra as pedras certas pelos buracos dos andares de cima."
@@ -8987,7 +10471,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      7,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -9024,12 +10512,20 @@
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      31,
+      24
+     ]
     },
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_FUCHSIA_CITY"
+     "para": "MAP_FUCHSIA_CITY",
+     "sai": [
+      31,
+      27
+     ]
     }
    ],
    "aviso": null
@@ -9121,27 +10617,47 @@
     {
      "x": 4,
      "y": 27,
-     "para": "MAP_CINNABAR_ISLAND"
+     "para": "MAP_CINNABAR_ISLAND",
+     "sai": [
+      6,
+      3
+     ]
     },
     {
      "x": 6,
      "y": 27,
-     "para": "MAP_CINNABAR_ISLAND"
+     "para": "MAP_CINNABAR_ISLAND",
+     "sai": [
+      6,
+      3
+     ]
     },
     {
      "x": 5,
      "y": 10,
-     "para": "MAP_POKEMON_MANSION_2F"
+     "para": "MAP_POKEMON_MANSION_2F",
+     "sai": [
+      5,
+      10
+     ]
     },
     {
      "x": 21,
      "y": 23,
-     "para": "MAP_POKEMON_MANSION_B1F"
+     "para": "MAP_POKEMON_MANSION_B1F",
+     "sai": [
+      23,
+      22
+     ]
     },
     {
      "x": 26,
      "y": 27,
-     "para": "MAP_CINNABAR_ISLAND"
+     "para": "MAP_CINNABAR_ISLAND",
+     "sai": [
+      6,
+      3
+     ]
     }
    ],
    "aviso": "Os interruptores nas estátuas abrem e fecham as portas."
@@ -9179,7 +10695,11 @@
     {
      "x": 16,
      "y": 17,
-     "para": "MAP_CINNABAR_ISLAND"
+     "para": "MAP_CINNABAR_ISLAND",
+     "sai": [
+      18,
+      3
+     ]
     }
    ],
    "aviso": "A porta pede a Secret Key, do subsolo 1 da Pokémon Mansion. Acerte as perguntas ou vença os treinadores para abrir o caminho."
@@ -9202,22 +10722,38 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CINNABAR_ISLAND"
+     "para": "MAP_CINNABAR_ISLAND",
+     "sai": [
+      6,
+      9
+     ]
     },
     {
      "x": 8,
      "y": 4,
-     "para": "MAP_CINNABAR_LAB_TRADE_ROOM"
+     "para": "MAP_CINNABAR_LAB_TRADE_ROOM",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 12,
      "y": 4,
-     "para": "MAP_CINNABAR_LAB_METRONOME_ROOM"
+     "para": "MAP_CINNABAR_LAB_METRONOME_ROOM",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 16,
      "y": 4,
-     "para": "MAP_CINNABAR_LAB_FOSSIL_ROOM"
+     "para": "MAP_CINNABAR_LAB_FOSSIL_ROOM",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -9271,7 +10807,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CINNABAR_LAB"
+     "para": "MAP_CINNABAR_LAB",
+     "sai": [
+      8,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -9308,7 +10848,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CINNABAR_LAB"
+     "para": "MAP_CINNABAR_LAB",
+     "sai": [
+      12,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -9392,7 +10936,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CINNABAR_LAB"
+     "para": "MAP_CINNABAR_LAB",
+     "sai": [
+      16,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -9415,7 +10963,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CINNABAR_ISLAND"
+     "para": "MAP_CINNABAR_ISLAND",
+     "sai": [
+      11,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -9438,7 +10990,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_CINNABAR_ISLAND"
+     "para": "MAP_CINNABAR_ISLAND",
+     "sai": [
+      15,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -9461,12 +11017,20 @@
     {
      "x": 7,
      "y": 11,
-     "para": "MAP_INDIGO_PLATEAU"
+     "para": "MAP_INDIGO_PLATEAU",
+     "sai": [
+      9,
+      5
+     ]
     },
     {
      "x": 8,
      "y": 0,
-     "para": "MAP_LORELEIS_ROOM"
+     "para": "MAP_LORELEIS_ROOM",
+     "sai": [
+      4,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -9489,12 +11053,20 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      7,
+      5
+     ]
     },
     {
      "x": 7,
      "y": 1,
-     "para": "MAP_COPYCATS_HOUSE_2F"
+     "para": "MAP_COPYCATS_HOUSE_2F",
+     "sai": [
+      7,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -9544,7 +11116,11 @@
     {
      "x": 7,
      "y": 1,
-     "para": "MAP_COPYCATS_HOUSE_1F"
+     "para": "MAP_COPYCATS_HOUSE_1F",
+     "sai": [
+      7,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -9598,7 +11174,11 @@
     {
      "x": 4,
      "y": 11,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      26,
+      3
+     ]
     }
    ],
    "aviso": null
@@ -9635,157 +11215,281 @@
     {
      "x": 8,
      "y": 17,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      34,
+      3
+     ]
     },
     {
      "x": 1,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      5
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      11,
+      3
+     ]
     },
     {
      "x": 1,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      11,
+      11
+     ]
     },
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      11
+     ]
     },
     {
      "x": 1,
      "y": 9,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      11
+     ]
     },
     {
      "x": 5,
      "y": 9,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      9,
+      5
+     ]
     },
     {
      "x": 1,
      "y": 11,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      5
+     ]
     },
     {
      "x": 5,
      "y": 11,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      17
+     ]
     },
     {
      "x": 1,
      "y": 15,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      5
+     ]
     },
     {
      "x": 5,
      "y": 15,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      17
+     ]
     },
     {
      "x": 1,
      "y": 17,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      11,
+      5
+     ]
     },
     {
      "x": 5,
      "y": 17,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      11
+     ]
     },
     {
      "x": 9,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      11
+     ]
     },
     {
      "x": 11,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 9,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      9
+     ]
     },
     {
      "x": 11,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      17
+     ]
     },
     {
      "x": 11,
      "y": 11,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      5
+     ]
     },
     {
      "x": 11,
      "y": 15,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      17
+     ]
     },
     {
      "x": 15,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      9
+     ]
     },
     {
      "x": 19,
      "y": 3,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      15
+     ]
     },
     {
      "x": 15,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 19,
      "y": 5,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      15
+     ]
     },
     {
      "x": 15,
      "y": 9,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      15,
+      3
+     ]
     },
     {
      "x": 19,
      "y": 9,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      15
+     ]
     },
     {
      "x": 15,
      "y": 11,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      9,
+      3
+     ]
     },
     {
      "x": 19,
      "y": 11,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      1,
+      9
+     ]
     },
     {
      "x": 15,
      "y": 15,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      3
+     ]
     },
     {
      "x": 19,
      "y": 15,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      19,
+      9
+     ]
     },
     {
      "x": 15,
      "y": 17,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      5,
+      15
+     ]
     },
     {
      "x": 19,
      "y": 17,
-     "para": "MAP_SAFFRON_GYM"
+     "para": "MAP_SAFFRON_GYM",
+     "sai": [
+      11,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -9808,7 +11512,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      13,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -9831,7 +11539,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      25,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -9854,22 +11566,38 @@
     {
      "x": 10,
      "y": 17,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      18,
+      21
+     ]
     },
     {
      "x": 26,
      "y": 0,
-     "para": "MAP_SILPH_CO_2F"
+     "para": "MAP_SILPH_CO_2F",
+     "sai": [
+      24,
+      0
+     ]
     },
     {
      "x": 20,
      "y": 0,
-     "para": "MAP_SILPH_CO_ELEVATOR"
+     "para": "MAP_SILPH_CO_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 16,
      "y": 10,
-     "para": "MAP_SILPH_CO_3F"
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      27,
+      3
+     ]
     }
    ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
@@ -9892,7 +11620,11 @@
     {
      "x": 3,
      "y": 7,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      9,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -9929,7 +11661,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFFRON_CITY"
+     "para": "MAP_SAFFRON_CITY",
+     "sai": [
+      29,
+      29
+     ]
     }
    ],
    "aviso": null
@@ -9952,17 +11688,29 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_ROUTE_15"
+     "para": "MAP_ROUTE_15",
+     "sai": [
+      7,
+      8
+     ]
     },
     {
      "x": 7,
      "y": 4,
-     "para": "MAP_ROUTE_15"
+     "para": "MAP_ROUTE_15",
+     "sai": [
+      14,
+      8
+     ]
     },
     {
      "x": 6,
      "y": 8,
-     "para": "MAP_ROUTE_15_GATE_2F"
+     "para": "MAP_ROUTE_15_GATE_2F",
+     "sai": [
+      7,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -9999,7 +11747,11 @@
     {
      "x": 7,
      "y": 7,
-     "para": "MAP_ROUTE_15_GATE_1F"
+     "para": "MAP_ROUTE_15_GATE_1F",
+     "sai": [
+      6,
+      8
+     ]
     }
    ],
    "aviso": null
@@ -10022,27 +11774,47 @@
     {
      "x": 0,
      "y": 8,
-     "para": "MAP_ROUTE_16"
+     "para": "MAP_ROUTE_16",
+     "sai": [
+      17,
+      10
+     ]
     },
     {
      "x": 7,
      "y": 8,
-     "para": "MAP_ROUTE_16"
+     "para": "MAP_ROUTE_16",
+     "sai": [
+      24,
+      10
+     ]
     },
     {
      "x": 0,
      "y": 2,
-     "para": "MAP_ROUTE_16"
+     "para": "MAP_ROUTE_16",
+     "sai": [
+      17,
+      4
+     ]
     },
     {
      "x": 7,
      "y": 2,
-     "para": "MAP_ROUTE_16"
+     "para": "MAP_ROUTE_16",
+     "sai": [
+      24,
+      4
+     ]
     },
     {
      "x": 6,
      "y": 12,
-     "para": "MAP_ROUTE_16_GATE_2F"
+     "para": "MAP_ROUTE_16_GATE_2F",
+     "sai": [
+      7,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -10065,7 +11837,11 @@
     {
      "x": 7,
      "y": 7,
-     "para": "MAP_ROUTE_16_GATE_1F"
+     "para": "MAP_ROUTE_16_GATE_1F",
+     "sai": [
+      6,
+      12
+     ]
     }
    ],
    "aviso": null
@@ -10102,7 +11878,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_16"
+     "para": "MAP_ROUTE_16",
+     "sai": [
+      7,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -10139,7 +11919,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_12"
+     "para": "MAP_ROUTE_12",
+     "sai": [
+      11,
+      77
+     ]
     }
    ],
    "aviso": null
@@ -10162,17 +11946,29 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_ROUTE_18"
+     "para": "MAP_ROUTE_18",
+     "sai": [
+      33,
+      8
+     ]
     },
     {
      "x": 7,
      "y": 4,
-     "para": "MAP_ROUTE_18"
+     "para": "MAP_ROUTE_18",
+     "sai": [
+      40,
+      8
+     ]
     },
     {
      "x": 6,
      "y": 8,
-     "para": "MAP_ROUTE_18_GATE_2F"
+     "para": "MAP_ROUTE_18_GATE_2F",
+     "sai": [
+      7,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -10211,7 +12007,11 @@
     {
      "x": 7,
      "y": 7,
-     "para": "MAP_ROUTE_18_GATE_1F"
+     "para": "MAP_ROUTE_18_GATE_1F",
+     "sai": [
+      6,
+      8
+     ]
     }
    ],
    "aviso": null
@@ -10263,27 +12063,47 @@
     {
      "x": 4,
      "y": 17,
-     "para": "MAP_ROUTE_20"
+     "para": "MAP_ROUTE_20",
+     "sai": [
+      48,
+      5
+     ]
     },
     {
      "x": 26,
      "y": 17,
-     "para": "MAP_ROUTE_20"
+     "para": "MAP_ROUTE_20",
+     "sai": [
+      58,
+      9
+     ]
     },
     {
      "x": 7,
      "y": 5,
-     "para": "MAP_SEAFOAM_ISLANDS_B1F"
+     "para": "MAP_SEAFOAM_ISLANDS_B1F",
+     "sai": [
+      7,
+      5
+     ]
     },
     {
      "x": 25,
      "y": 3,
-     "para": "MAP_SEAFOAM_ISLANDS_B1F"
+     "para": "MAP_SEAFOAM_ISLANDS_B1F",
+     "sai": [
+      25,
+      3
+     ]
     },
     {
      "x": 23,
      "y": 15,
-     "para": "MAP_SEAFOAM_ISLANDS_B1F"
+     "para": "MAP_SEAFOAM_ISLANDS_B1F",
+     "sai": [
+      23,
+      15
+     ]
     }
    ],
    "aviso": null
@@ -10306,12 +12126,20 @@
     {
      "x": 4,
      "y": 7,
-     "para": "MAP_ROUTE_22"
+     "para": "MAP_ROUTE_22",
+     "sai": [
+      8,
+      5
+     ]
     },
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_ROUTE_23"
+     "para": "MAP_ROUTE_23",
+     "sai": [
+      7,
+      139
+     ]
     }
    ],
    "aviso": null
@@ -10485,32 +12313,56 @@
     {
      "x": 0,
      "y": 8,
-     "para": "MAP_VICTORY_ROAD_1F"
+     "para": "MAP_VICTORY_ROAD_1F",
+     "sai": [
+      1,
+      1
+     ]
     },
     {
      "x": 29,
      "y": 7,
-     "para": "MAP_ROUTE_23"
+     "para": "MAP_ROUTE_23",
+     "sai": [
+      14,
+      31
+     ]
     },
     {
      "x": 23,
      "y": 7,
-     "para": "MAP_VICTORY_ROAD_3F"
+     "para": "MAP_VICTORY_ROAD_3F",
+     "sai": [
+      23,
+      7
+     ]
     },
     {
      "x": 25,
      "y": 14,
-     "para": "MAP_VICTORY_ROAD_3F"
+     "para": "MAP_VICTORY_ROAD_3F",
+     "sai": [
+      27,
+      15
+     ]
     },
     {
      "x": 27,
      "y": 7,
-     "para": "MAP_VICTORY_ROAD_3F"
+     "para": "MAP_VICTORY_ROAD_3F",
+     "sai": [
+      26,
+      8
+     ]
     },
     {
      "x": 1,
      "y": 1,
-     "para": "MAP_VICTORY_ROAD_3F"
+     "para": "MAP_VICTORY_ROAD_3F",
+     "sai": [
+      2,
+      0
+     ]
     }
    ],
    "aviso": null
@@ -10547,7 +12399,11 @@
     {
      "x": 7,
      "y": 7,
-     "para": "MAP_ROUTE_12_GATE_1F"
+     "para": "MAP_ROUTE_12_GATE_1F",
+     "sai": [
+      8,
+      6
+     ]
     }
    ],
    "aviso": null
@@ -10570,7 +12426,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_VERMILION_CITY"
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      15,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -10608,12 +12468,20 @@
     {
      "x": 5,
      "y": 5,
-     "para": "MAP_DIGLETTS_CAVE_ROUTE_2"
+     "para": "MAP_DIGLETTS_CAVE_ROUTE_2",
+     "sai": [
+      4,
+      4
+     ]
     },
     {
      "x": 37,
      "y": 31,
-     "para": "MAP_DIGLETTS_CAVE_ROUTE_11"
+     "para": "MAP_DIGLETTS_CAVE_ROUTE_11",
+     "sai": [
+      4,
+      4
+     ]
     }
    ],
    "aviso": null
@@ -10703,22 +12571,38 @@
     {
      "x": 23,
      "y": 7,
-     "para": "MAP_VICTORY_ROAD_2F"
+     "para": "MAP_VICTORY_ROAD_2F",
+     "sai": [
+      23,
+      7
+     ]
     },
     {
      "x": 26,
      "y": 8,
-     "para": "MAP_VICTORY_ROAD_2F"
+     "para": "MAP_VICTORY_ROAD_2F",
+     "sai": [
+      27,
+      7
+     ]
     },
     {
      "x": 27,
      "y": 15,
-     "para": "MAP_VICTORY_ROAD_2F"
+     "para": "MAP_VICTORY_ROAD_2F",
+     "sai": [
+      25,
+      14
+     ]
     },
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_VICTORY_ROAD_2F"
+     "para": "MAP_VICTORY_ROAD_2F",
+     "sai": [
+      1,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -10781,22 +12665,38 @@
     {
      "x": 23,
      "y": 2,
-     "para": "MAP_ROCKET_HIDEOUT_B2F"
+     "para": "MAP_ROCKET_HIDEOUT_B2F",
+     "sai": [
+      27,
+      8
+     ]
     },
     {
      "x": 21,
      "y": 2,
-     "para": "MAP_GAME_CORNER"
+     "para": "MAP_GAME_CORNER",
+     "sai": [
+      17,
+      4
+     ]
     },
     {
      "x": 24,
      "y": 19,
-     "para": "MAP_ROCKET_HIDEOUT_ELEVATOR"
+     "para": "MAP_ROCKET_HIDEOUT_ELEVATOR",
+     "sai": [
+      2,
+      1
+     ]
     },
     {
      "x": 21,
      "y": 24,
-     "para": "MAP_ROCKET_HIDEOUT_B2F"
+     "para": "MAP_ROCKET_HIDEOUT_B2F",
+     "sai": [
+      21,
+      22
+     ]
     }
    ],
    "aviso": "A entrada fica atrás do pôster do salão de jogos de Celadon City. O elevador pede a Lift Key."
@@ -10872,22 +12772,38 @@
     {
      "x": 27,
      "y": 8,
-     "para": "MAP_ROCKET_HIDEOUT_B1F"
+     "para": "MAP_ROCKET_HIDEOUT_B1F",
+     "sai": [
+      23,
+      2
+     ]
     },
     {
      "x": 21,
      "y": 8,
-     "para": "MAP_ROCKET_HIDEOUT_B3F"
+     "para": "MAP_ROCKET_HIDEOUT_B3F",
+     "sai": [
+      25,
+      6
+     ]
     },
     {
      "x": 24,
      "y": 19,
-     "para": "MAP_ROCKET_HIDEOUT_ELEVATOR"
+     "para": "MAP_ROCKET_HIDEOUT_ELEVATOR",
+     "sai": [
+      2,
+      1
+     ]
     },
     {
      "x": 21,
      "y": 22,
-     "para": "MAP_ROCKET_HIDEOUT_B1F"
+     "para": "MAP_ROCKET_HIDEOUT_B1F",
+     "sai": [
+      21,
+      24
+     ]
     }
    ],
    "aviso": "A entrada fica atrás do pôster do salão de jogos de Celadon City. O elevador pede a Lift Key."
@@ -10950,12 +12866,20 @@
     {
      "x": 25,
      "y": 6,
-     "para": "MAP_ROCKET_HIDEOUT_B2F"
+     "para": "MAP_ROCKET_HIDEOUT_B2F",
+     "sai": [
+      21,
+      8
+     ]
     },
     {
      "x": 19,
      "y": 18,
-     "para": "MAP_ROCKET_HIDEOUT_B4F"
+     "para": "MAP_ROCKET_HIDEOUT_B4F",
+     "sai": [
+      19,
+      10
+     ]
     }
    ],
    "aviso": "A entrada fica atrás do pôster do salão de jogos de Celadon City. O elevador pede a Lift Key."
@@ -11060,12 +12984,20 @@
     {
      "x": 19,
      "y": 10,
-     "para": "MAP_ROCKET_HIDEOUT_B3F"
+     "para": "MAP_ROCKET_HIDEOUT_B3F",
+     "sai": [
+      19,
+      18
+     ]
     },
     {
      "x": 24,
      "y": 15,
-     "para": "MAP_ROCKET_HIDEOUT_ELEVATOR"
+     "para": "MAP_ROCKET_HIDEOUT_ELEVATOR",
+     "sai": [
+      2,
+      1
+     ]
     }
    ],
    "aviso": "A entrada fica atrás do pôster do salão de jogos de Celadon City. O elevador pede a Lift Key."
@@ -11088,7 +13020,11 @@
     {
      "x": 2,
      "y": 1,
-     "para": "MAP_ROCKET_HIDEOUT_B1F"
+     "para": "MAP_ROCKET_HIDEOUT_B1F",
+     "sai": [
+      24,
+      19
+     ]
     }
    ],
    "aviso": "A entrada fica atrás do pôster do salão de jogos de Celadon City. O elevador pede a Lift Key."
@@ -11126,37 +13062,65 @@
     {
      "x": 24,
      "y": 0,
-     "para": "MAP_SILPH_CO_1F"
+     "para": "MAP_SILPH_CO_1F",
+     "sai": [
+      26,
+      0
+     ]
     },
     {
      "x": 26,
      "y": 0,
-     "para": "MAP_SILPH_CO_3F"
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      26,
+      0
+     ]
     },
     {
      "x": 20,
      "y": 0,
-     "para": "MAP_SILPH_CO_ELEVATOR"
+     "para": "MAP_SILPH_CO_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_SILPH_CO_3F"
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      27,
+      3
+     ]
     },
     {
      "x": 13,
      "y": 3,
-     "para": "MAP_SILPH_CO_8F"
+     "para": "MAP_SILPH_CO_8F",
+     "sai": [
+      3,
+      15
+     ]
     },
     {
      "x": 27,
      "y": 15,
-     "para": "MAP_SILPH_CO_8F"
+     "para": "MAP_SILPH_CO_8F",
+     "sai": [
+      11,
+      5
+     ]
     },
     {
      "x": 9,
      "y": 15,
-     "para": "MAP_SILPH_CO_6F"
+     "para": "MAP_SILPH_CO_6F",
+     "sai": [
+      23,
+      3
+     ]
     }
    ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
@@ -11194,52 +13158,92 @@
     {
      "x": 26,
      "y": 0,
-     "para": "MAP_SILPH_CO_2F"
+     "para": "MAP_SILPH_CO_2F",
+     "sai": [
+      26,
+      0
+     ]
     },
     {
      "x": 24,
      "y": 0,
-     "para": "MAP_SILPH_CO_4F"
+     "para": "MAP_SILPH_CO_4F",
+     "sai": [
+      24,
+      0
+     ]
     },
     {
      "x": 20,
      "y": 0,
-     "para": "MAP_SILPH_CO_ELEVATOR"
+     "para": "MAP_SILPH_CO_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 23,
      "y": 11,
-     "para": "MAP_SILPH_CO_3F"
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      27,
+      15
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_SILPH_CO_5F"
+     "para": "MAP_SILPH_CO_5F",
+     "sai": [
+      11,
+      5
+     ]
     },
     {
      "x": 3,
      "y": 15,
-     "para": "MAP_SILPH_CO_5F"
+     "para": "MAP_SILPH_CO_5F",
+     "sai": [
+      3,
+      15
+     ]
     },
     {
      "x": 27,
      "y": 3,
-     "para": "MAP_SILPH_CO_2F"
+     "para": "MAP_SILPH_CO_2F",
+     "sai": [
+      3,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 11,
-     "para": "MAP_SILPH_CO_9F"
+     "para": "MAP_SILPH_CO_9F",
+     "sai": [
+      9,
+      3
+     ]
     },
     {
      "x": 11,
      "y": 11,
-     "para": "MAP_SILPH_CO_7F"
+     "para": "MAP_SILPH_CO_7F",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 27,
      "y": 15,
-     "para": "MAP_SILPH_CO_3F"
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      23,
+      11
+     ]
     }
    ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
@@ -11305,37 +13309,65 @@
     {
      "x": 24,
      "y": 0,
-     "para": "MAP_SILPH_CO_3F"
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      24,
+      0
+     ]
     },
     {
      "x": 26,
      "y": 0,
-     "para": "MAP_SILPH_CO_5F"
+     "para": "MAP_SILPH_CO_5F",
+     "sai": [
+      26,
+      0
+     ]
     },
     {
      "x": 20,
      "y": 0,
-     "para": "MAP_SILPH_CO_ELEVATOR"
+     "para": "MAP_SILPH_CO_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 11,
      "y": 7,
-     "para": "MAP_SILPH_CO_10F"
+     "para": "MAP_SILPH_CO_10F",
+     "sai": [
+      9,
+      11
+     ]
     },
     {
      "x": 17,
      "y": 3,
-     "para": "MAP_SILPH_CO_6F"
+     "para": "MAP_SILPH_CO_6F",
+     "sai": [
+      3,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 15,
-     "para": "MAP_SILPH_CO_10F"
+     "para": "MAP_SILPH_CO_10F",
+     "sai": [
+      13,
+      15
+     ]
     },
     {
      "x": 17,
      "y": 11,
-     "para": "MAP_SILPH_CO_10F"
+     "para": "MAP_SILPH_CO_10F",
+     "sai": [
+      13,
+      7
+     ]
     }
    ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
@@ -11415,37 +13447,65 @@
     {
      "x": 24,
      "y": 0,
-     "para": "MAP_SILPH_CO_6F"
+     "para": "MAP_SILPH_CO_6F",
+     "sai": [
+      14,
+      0
+     ]
     },
     {
      "x": 26,
      "y": 0,
-     "para": "MAP_SILPH_CO_4F"
+     "para": "MAP_SILPH_CO_4F",
+     "sai": [
+      26,
+      0
+     ]
     },
     {
      "x": 20,
      "y": 0,
-     "para": "MAP_SILPH_CO_ELEVATOR"
+     "para": "MAP_SILPH_CO_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 27,
      "y": 3,
-     "para": "MAP_SILPH_CO_7F"
+     "para": "MAP_SILPH_CO_7F",
+     "sai": [
+      21,
+      15
+     ]
     },
     {
      "x": 9,
      "y": 15,
-     "para": "MAP_SILPH_CO_9F"
+     "para": "MAP_SILPH_CO_9F",
+     "sai": [
+      17,
+      15
+     ]
     },
     {
      "x": 11,
      "y": 5,
-     "para": "MAP_SILPH_CO_3F"
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      3,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 15,
-     "para": "MAP_SILPH_CO_3F"
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      3,
+      15
+     ]
     }
    ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
@@ -11497,27 +13557,47 @@
     {
      "x": 16,
      "y": 0,
-     "para": "MAP_SILPH_CO_7F"
+     "para": "MAP_SILPH_CO_7F",
+     "sai": [
+      22,
+      0
+     ]
     },
     {
      "x": 14,
      "y": 0,
-     "para": "MAP_SILPH_CO_5F"
+     "para": "MAP_SILPH_CO_5F",
+     "sai": [
+      24,
+      0
+     ]
     },
     {
      "x": 18,
      "y": 0,
-     "para": "MAP_SILPH_CO_ELEVATOR"
+     "para": "MAP_SILPH_CO_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_SILPH_CO_4F"
+     "para": "MAP_SILPH_CO_4F",
+     "sai": [
+      17,
+      3
+     ]
     },
     {
      "x": 23,
      "y": 3,
-     "para": "MAP_SILPH_CO_2F"
+     "para": "MAP_SILPH_CO_2F",
+     "sai": [
+      9,
+      15
+     ]
     }
    ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
@@ -11585,32 +13665,56 @@
     {
      "x": 16,
      "y": 0,
-     "para": "MAP_SILPH_CO_8F"
+     "para": "MAP_SILPH_CO_8F",
+     "sai": [
+      14,
+      0
+     ]
     },
     {
      "x": 22,
      "y": 0,
-     "para": "MAP_SILPH_CO_6F"
+     "para": "MAP_SILPH_CO_6F",
+     "sai": [
+      16,
+      0
+     ]
     },
     {
      "x": 18,
      "y": 0,
-     "para": "MAP_SILPH_CO_ELEVATOR"
+     "para": "MAP_SILPH_CO_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 5,
      "y": 7,
-     "para": "MAP_SILPH_CO_11F"
+     "para": "MAP_SILPH_CO_11F",
+     "sai": [
+      3,
+      2
+     ]
     },
     {
      "x": 5,
      "y": 3,
-     "para": "MAP_SILPH_CO_3F"
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      11,
+      11
+     ]
     },
     {
      "x": 21,
      "y": 15,
-     "para": "MAP_SILPH_CO_5F"
+     "para": "MAP_SILPH_CO_5F",
+     "sai": [
+      27,
+      3
+     ]
     }
    ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
@@ -11633,37 +13737,65 @@
     {
      "x": 16,
      "y": 0,
-     "para": "MAP_SILPH_CO_9F"
+     "para": "MAP_SILPH_CO_9F",
+     "sai": [
+      16,
+      0
+     ]
     },
     {
      "x": 14,
      "y": 0,
-     "para": "MAP_SILPH_CO_7F"
+     "para": "MAP_SILPH_CO_7F",
+     "sai": [
+      16,
+      0
+     ]
     },
     {
      "x": 18,
      "y": 0,
-     "para": "MAP_SILPH_CO_ELEVATOR"
+     "para": "MAP_SILPH_CO_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 11,
-     "para": "MAP_SILPH_CO_8F"
+     "para": "MAP_SILPH_CO_8F",
+     "sai": [
+      11,
+      9
+     ]
     },
     {
      "x": 3,
      "y": 15,
-     "para": "MAP_SILPH_CO_2F"
+     "para": "MAP_SILPH_CO_2F",
+     "sai": [
+      13,
+      3
+     ]
     },
     {
      "x": 11,
      "y": 5,
-     "para": "MAP_SILPH_CO_2F"
+     "para": "MAP_SILPH_CO_2F",
+     "sai": [
+      27,
+      15
+     ]
     },
     {
      "x": 11,
      "y": 9,
-     "para": "MAP_SILPH_CO_8F"
+     "para": "MAP_SILPH_CO_8F",
+     "sai": [
+      3,
+      11
+     ]
     }
    ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
@@ -11729,22 +13861,38 @@
     {
      "x": 5,
      "y": 10,
-     "para": "MAP_POKEMON_MANSION_1F"
+     "para": "MAP_POKEMON_MANSION_1F",
+     "sai": [
+      5,
+      10
+     ]
     },
     {
      "x": 7,
      "y": 10,
-     "para": "MAP_POKEMON_MANSION_3F"
+     "para": "MAP_POKEMON_MANSION_3F",
+     "sai": [
+      7,
+      10
+     ]
     },
     {
      "x": 25,
      "y": 14,
-     "para": "MAP_POKEMON_MANSION_3F"
+     "para": "MAP_POKEMON_MANSION_3F",
+     "sai": [
+      25,
+      14
+     ]
     },
     {
      "x": 6,
      "y": 1,
-     "para": "MAP_POKEMON_MANSION_3F"
+     "para": "MAP_POKEMON_MANSION_3F",
+     "sai": [
+      6,
+      1
+     ]
     }
    ],
    "aviso": "Os interruptores nas estátuas abrem e fecham as portas."
@@ -11836,17 +13984,29 @@
     {
      "x": 7,
      "y": 10,
-     "para": "MAP_POKEMON_MANSION_2F"
+     "para": "MAP_POKEMON_MANSION_2F",
+     "sai": [
+      7,
+      10
+     ]
     },
     {
      "x": 6,
      "y": 1,
-     "para": "MAP_POKEMON_MANSION_2F"
+     "para": "MAP_POKEMON_MANSION_2F",
+     "sai": [
+      6,
+      1
+     ]
     },
     {
      "x": 25,
      "y": 14,
-     "para": "MAP_POKEMON_MANSION_2F"
+     "para": "MAP_POKEMON_MANSION_2F",
+     "sai": [
+      25,
+      14
+     ]
     }
    ],
    "aviso": "Os interruptores nas estátuas abrem e fecham as portas."
@@ -11977,7 +14137,11 @@
     {
      "x": 23,
      "y": 22,
-     "para": "MAP_POKEMON_MANSION_1F"
+     "para": "MAP_POKEMON_MANSION_1F",
+     "sai": [
+      21,
+      23
+     ]
     }
    ],
    "aviso": "Os interruptores nas estátuas abrem e fecham as portas."
@@ -12152,17 +14316,29 @@
     {
      "x": 0,
      "y": 4,
-     "para": "MAP_SAFARI_ZONE_NORTH"
+     "para": "MAP_SAFARI_ZONE_NORTH",
+     "sai": [
+      39,
+      30
+     ]
     },
     {
      "x": 0,
      "y": 22,
-     "para": "MAP_SAFARI_ZONE_CENTER"
+     "para": "MAP_SAFARI_ZONE_CENTER",
+     "sai": [
+      29,
+      10
+     ]
     },
     {
      "x": 25,
      "y": 9,
-     "para": "MAP_SAFARI_ZONE_EAST_REST_HOUSE"
+     "para": "MAP_SAFARI_ZONE_EAST_REST_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": "A entrada custa 500 e dá 30 Safari Balls e 500 passos. Acabou um dos dois, a visita termina."
@@ -12311,27 +14487,47 @@
     {
      "x": 2,
      "y": 35,
-     "para": "MAP_SAFARI_ZONE_WEST"
+     "para": "MAP_SAFARI_ZONE_WEST",
+     "sai": [
+      20,
+      0
+     ]
     },
     {
      "x": 8,
      "y": 35,
-     "para": "MAP_SAFARI_ZONE_WEST"
+     "para": "MAP_SAFARI_ZONE_WEST",
+     "sai": [
+      26,
+      0
+     ]
     },
     {
      "x": 20,
      "y": 35,
-     "para": "MAP_SAFARI_ZONE_CENTER"
+     "para": "MAP_SAFARI_ZONE_CENTER",
+     "sai": [
+      14,
+      0
+     ]
     },
     {
      "x": 39,
      "y": 30,
-     "para": "MAP_SAFARI_ZONE_EAST"
+     "para": "MAP_SAFARI_ZONE_EAST",
+     "sai": [
+      0,
+      4
+     ]
     },
     {
      "x": 35,
      "y": 3,
-     "para": "MAP_SAFARI_ZONE_NORTH_REST_HOUSE"
+     "para": "MAP_SAFARI_ZONE_NORTH_REST_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": "A entrada custa 500 e dá 30 Safari Balls e 500 passos. Acabou um dos dois, a visita termina."
@@ -12519,27 +14715,47 @@
     {
      "x": 20,
      "y": 0,
-     "para": "MAP_SAFARI_ZONE_NORTH"
+     "para": "MAP_SAFARI_ZONE_NORTH",
+     "sai": [
+      2,
+      35
+     ]
     },
     {
      "x": 26,
      "y": 0,
-     "para": "MAP_SAFARI_ZONE_NORTH"
+     "para": "MAP_SAFARI_ZONE_NORTH",
+     "sai": [
+      8,
+      35
+     ]
     },
     {
      "x": 29,
      "y": 22,
-     "para": "MAP_SAFARI_ZONE_CENTER"
+     "para": "MAP_SAFARI_ZONE_CENTER",
+     "sai": [
+      0,
+      10
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_SAFARI_ZONE_SECRET_HOUSE"
+     "para": "MAP_SAFARI_ZONE_SECRET_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     },
     {
      "x": 11,
      "y": 11,
-     "para": "MAP_SAFARI_ZONE_WEST_REST_HOUSE"
+     "para": "MAP_SAFARI_ZONE_WEST_REST_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": "A entrada custa 500 e dá 30 Safari Balls e 500 passos. Acabou um dos dois, a visita termina."
@@ -12682,27 +14898,47 @@
     {
      "x": 14,
      "y": 25,
-     "para": "MAP_SAFARI_ZONE_GATE"
+     "para": "MAP_SAFARI_ZONE_GATE",
+     "sai": [
+      3,
+      0
+     ]
     },
     {
      "x": 0,
      "y": 10,
-     "para": "MAP_SAFARI_ZONE_WEST"
+     "para": "MAP_SAFARI_ZONE_WEST",
+     "sai": [
+      29,
+      22
+     ]
     },
     {
      "x": 14,
      "y": 0,
-     "para": "MAP_SAFARI_ZONE_NORTH"
+     "para": "MAP_SAFARI_ZONE_NORTH",
+     "sai": [
+      20,
+      35
+     ]
     },
     {
      "x": 29,
      "y": 10,
-     "para": "MAP_SAFARI_ZONE_EAST"
+     "para": "MAP_SAFARI_ZONE_EAST",
+     "sai": [
+      0,
+      22
+     ]
     },
     {
      "x": 17,
      "y": 19,
-     "para": "MAP_SAFARI_ZONE_CENTER_REST_HOUSE"
+     "para": "MAP_SAFARI_ZONE_CENTER_REST_HOUSE",
+     "sai": [
+      2,
+      7
+     ]
     }
    ],
    "aviso": "A entrada custa 500 e dá 30 Safari Balls e 500 passos. Acabou um dos dois, a visita termina."
@@ -12725,7 +14961,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFARI_ZONE_CENTER"
+     "para": "MAP_SAFARI_ZONE_CENTER",
+     "sai": [
+      17,
+      19
+     ]
     }
    ],
    "aviso": "A entrada custa 500 e dá 30 Safari Balls e 500 passos. Acabou um dos dois, a visita termina."
@@ -12762,7 +15002,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFARI_ZONE_WEST"
+     "para": "MAP_SAFARI_ZONE_WEST",
+     "sai": [
+      3,
+      3
+     ]
     }
    ],
    "aviso": "A entrada custa 500 e dá 30 Safari Balls e 500 passos. Acabou um dos dois, a visita termina."
@@ -12785,7 +15029,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFARI_ZONE_WEST"
+     "para": "MAP_SAFARI_ZONE_WEST",
+     "sai": [
+      11,
+      11
+     ]
     }
    ],
    "aviso": "A entrada custa 500 e dá 30 Safari Balls e 500 passos. Acabou um dos dois, a visita termina."
@@ -12808,7 +15056,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFARI_ZONE_EAST"
+     "para": "MAP_SAFARI_ZONE_EAST",
+     "sai": [
+      25,
+      9
+     ]
     }
    ],
    "aviso": "A entrada custa 500 e dá 30 Safari Balls e 500 passos. Acabou um dos dois, a visita termina."
@@ -12831,7 +15083,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_SAFARI_ZONE_NORTH"
+     "para": "MAP_SAFARI_ZONE_NORTH",
+     "sai": [
+      35,
+      3
+     ]
     }
    ],
    "aviso": "A entrada custa 500 e dá 30 Safari Balls e 500 passos. Acabou um dos dois, a visita termina."
@@ -12977,32 +15233,56 @@
     {
      "x": 29,
      "y": 1,
-     "para": "MAP_CERULEAN_CAVE_1F"
+     "para": "MAP_CERULEAN_CAVE_1F",
+     "sai": [
+      27,
+      1
+     ]
     },
     {
      "x": 22,
      "y": 6,
-     "para": "MAP_CERULEAN_CAVE_1F"
+     "para": "MAP_CERULEAN_CAVE_1F",
+     "sai": [
+      23,
+      7
+     ]
     },
     {
      "x": 19,
      "y": 7,
-     "para": "MAP_CERULEAN_CAVE_1F"
+     "para": "MAP_CERULEAN_CAVE_1F",
+     "sai": [
+      18,
+      9
+     ]
     },
     {
      "x": 9,
      "y": 1,
-     "para": "MAP_CERULEAN_CAVE_1F"
+     "para": "MAP_CERULEAN_CAVE_1F",
+     "sai": [
+      7,
+      1
+     ]
     },
     {
      "x": 1,
      "y": 3,
-     "para": "MAP_CERULEAN_CAVE_1F"
+     "para": "MAP_CERULEAN_CAVE_1F",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 11,
-     "para": "MAP_CERULEAN_CAVE_1F"
+     "para": "MAP_CERULEAN_CAVE_1F",
+     "sai": [
+      3,
+      11
+     ]
     }
    ],
    "aviso": "Só no pós-jogo: o guarda sai depois que você vence a Elite dos Quatro."
@@ -13191,7 +15471,11 @@
     {
      "x": 3,
      "y": 6,
-     "para": "MAP_CERULEAN_CAVE_1F"
+     "para": "MAP_CERULEAN_CAVE_1F",
+     "sai": [
+      0,
+      6
+     ]
     }
    ],
    "aviso": "Só no pós-jogo: o guarda sai depois que você vence a Elite dos Quatro."
@@ -13372,42 +15656,74 @@
     {
      "x": 24,
      "y": 17,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      4,
+      11
+     ]
     },
     {
      "x": 27,
      "y": 1,
-     "para": "MAP_CERULEAN_CAVE_2F"
+     "para": "MAP_CERULEAN_CAVE_2F",
+     "sai": [
+      29,
+      1
+     ]
     },
     {
      "x": 23,
      "y": 7,
-     "para": "MAP_CERULEAN_CAVE_2F"
+     "para": "MAP_CERULEAN_CAVE_2F",
+     "sai": [
+      22,
+      6
+     ]
     },
     {
      "x": 18,
      "y": 9,
-     "para": "MAP_CERULEAN_CAVE_2F"
+     "para": "MAP_CERULEAN_CAVE_2F",
+     "sai": [
+      19,
+      7
+     ]
     },
     {
      "x": 7,
      "y": 1,
-     "para": "MAP_CERULEAN_CAVE_2F"
+     "para": "MAP_CERULEAN_CAVE_2F",
+     "sai": [
+      9,
+      1
+     ]
     },
     {
      "x": 1,
      "y": 3,
-     "para": "MAP_CERULEAN_CAVE_2F"
+     "para": "MAP_CERULEAN_CAVE_2F",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 11,
-     "para": "MAP_CERULEAN_CAVE_2F"
+     "para": "MAP_CERULEAN_CAVE_2F",
+     "sai": [
+      3,
+      11
+     ]
     },
     {
      "x": 0,
      "y": 6,
-     "para": "MAP_CERULEAN_CAVE_B1F"
+     "para": "MAP_CERULEAN_CAVE_B1F",
+     "sai": [
+      3,
+      6
+     ]
     }
    ],
    "aviso": "Só no pós-jogo: o guarda sai depois que você vence a Elite dos Quatro."
@@ -13430,7 +15746,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_LAVENDER_TOWN"
+     "para": "MAP_LAVENDER_TOWN",
+     "sai": [
+      7,
+      13
+     ]
     }
    ],
    "aviso": null
@@ -13453,12 +15773,20 @@
     {
      "x": 2,
      "y": 0,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      9,
+      9
+     ]
     },
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_CERULEAN_CITY"
+     "para": "MAP_CERULEAN_CITY",
+     "sai": [
+      9,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -13510,22 +15838,38 @@
     {
      "x": 33,
      "y": 25,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      37,
+      3
+     ]
     },
     {
      "x": 27,
      "y": 3,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      5,
+      3
+     ]
     },
     {
      "x": 23,
      "y": 11,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      17,
+      11
+     ]
     },
     {
      "x": 3,
      "y": 3,
-     "para": "MAP_ROCK_TUNNEL_1F"
+     "para": "MAP_ROCK_TUNNEL_1F",
+     "sai": [
+      37,
+      17
+     ]
     }
    ],
    "aviso": null
@@ -13563,27 +15907,47 @@
     {
      "x": 14,
      "y": 0,
-     "para": "MAP_SILPH_CO_10F"
+     "para": "MAP_SILPH_CO_10F",
+     "sai": [
+      8,
+      0
+     ]
     },
     {
      "x": 16,
      "y": 0,
-     "para": "MAP_SILPH_CO_8F"
+     "para": "MAP_SILPH_CO_8F",
+     "sai": [
+      16,
+      0
+     ]
     },
     {
      "x": 18,
      "y": 0,
-     "para": "MAP_SILPH_CO_ELEVATOR"
+     "para": "MAP_SILPH_CO_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 9,
      "y": 3,
-     "para": "MAP_SILPH_CO_3F"
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      3,
+      11
+     ]
     },
     {
      "x": 17,
      "y": 15,
-     "para": "MAP_SILPH_CO_5F"
+     "para": "MAP_SILPH_CO_5F",
+     "sai": [
+      9,
+      15
+     ]
     }
    ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
@@ -13649,32 +16013,56 @@
     {
      "x": 8,
      "y": 0,
-     "para": "MAP_SILPH_CO_9F"
+     "para": "MAP_SILPH_CO_9F",
+     "sai": [
+      14,
+      0
+     ]
     },
     {
      "x": 10,
      "y": 0,
-     "para": "MAP_SILPH_CO_11F"
+     "para": "MAP_SILPH_CO_11F",
+     "sai": [
+      9,
+      0
+     ]
     },
     {
      "x": 12,
      "y": 0,
-     "para": "MAP_SILPH_CO_ELEVATOR"
+     "para": "MAP_SILPH_CO_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 9,
      "y": 11,
-     "para": "MAP_SILPH_CO_4F"
+     "para": "MAP_SILPH_CO_4F",
+     "sai": [
+      11,
+      7
+     ]
     },
     {
      "x": 13,
      "y": 15,
-     "para": "MAP_SILPH_CO_4F"
+     "para": "MAP_SILPH_CO_4F",
+     "sai": [
+      3,
+      15
+     ]
     },
     {
      "x": 13,
      "y": 7,
-     "para": "MAP_SILPH_CO_4F"
+     "para": "MAP_SILPH_CO_4F",
+     "sai": [
+      17,
+      11
+     ]
     }
    ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
@@ -13712,17 +16100,29 @@
     {
      "x": 9,
      "y": 0,
-     "para": "MAP_SILPH_CO_10F"
+     "para": "MAP_SILPH_CO_10F",
+     "sai": [
+      10,
+      0
+     ]
     },
     {
      "x": 13,
      "y": 0,
-     "para": "MAP_SILPH_CO_ELEVATOR"
+     "para": "MAP_SILPH_CO_ELEVATOR",
+     "sai": [
+      1,
+      3
+     ]
     },
     {
      "x": 3,
      "y": 2,
-     "para": "MAP_SILPH_CO_7F"
+     "para": "MAP_SILPH_CO_7F",
+     "sai": [
+      5,
+      7
+     ]
     }
    ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
@@ -13762,12 +16162,20 @@
     {
      "x": 4,
      "y": 11,
-     "para": "MAP_INDIGO_PLATEAU_LOBBY"
+     "para": "MAP_INDIGO_PLATEAU_LOBBY",
+     "sai": [
+      8,
+      0
+     ]
     },
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_BRUNOS_ROOM"
+     "para": "MAP_BRUNOS_ROOM",
+     "sai": [
+      4,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -13790,12 +16198,20 @@
     {
      "x": 4,
      "y": 11,
-     "para": "MAP_LORELEIS_ROOM"
+     "para": "MAP_LORELEIS_ROOM",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_AGATHAS_ROOM"
+     "para": "MAP_AGATHAS_ROOM",
+     "sai": [
+      4,
+      11
+     ]
     }
    ],
    "aviso": null
@@ -13818,12 +16234,20 @@
     {
      "x": 4,
      "y": 11,
-     "para": "MAP_BRUNOS_ROOM"
+     "para": "MAP_BRUNOS_ROOM",
+     "sai": [
+      4,
+      0
+     ]
     },
     {
      "x": 4,
      "y": 0,
-     "para": "MAP_LANCES_ROOM"
+     "para": "MAP_LANCES_ROOM",
+     "sai": [
+      24,
+      16
+     ]
     }
    ],
    "aviso": null
@@ -13846,7 +16270,11 @@
     {
      "x": 2,
      "y": 7,
-     "para": "MAP_ROUTE_19"
+     "para": "MAP_ROUTE_19",
+     "sai": [
+      5,
+      9
+     ]
     }
    ],
    "aviso": null
