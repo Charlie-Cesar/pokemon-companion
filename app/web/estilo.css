@@ -160,6 +160,11 @@ a.capa:hover img, a.capa:focus-visible img { transform: translateY(-5px); box-sh
 .metodo img { padding: 5px; width: 58px; height: 58px; }
 .metodo span small { display: block; color: var(--suave); font-size: .82rem; }
 .metodo b { text-align: right; }
+.metodo a.pego { position: relative; --pego: var(--tenho); }
+.metodo a.pego.evolui { --pego: var(--evolui); }
+.metodo a.pego img { box-shadow: 0 0 0 3px var(--pego); }
+.metodo a.pego::after { content: "✓"; position: absolute; left: 48px; top: 2px; width: 22px; height: 22px; border-radius: 50%; background: var(--pego); color: #06240f; font-size: .9rem; font-weight: 800; line-height: 22px; text-align: center; }
+.metodo small.ja { color: var(--pego); font-weight: 700; }
 .chance { height: 6px; border-radius: 3px; background: var(--linha); overflow: hidden; }
 .chance i { display: block; height: 100%; border-radius: 3px; background: var(--acento); }
 

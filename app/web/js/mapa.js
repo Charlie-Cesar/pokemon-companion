@@ -1,7 +1,7 @@
 // app/web/js/mapa.js
 
 import { calmo, encher, surgir } from "./animar.js";
-import { coletado, coletar } from "./estado.js";
+import { coletado, coletar, marca as marcado, obtido } from "./estado.js";
 import { barra, FASES, h, niveis, pct, semAcento } from "./util.js";
 
 const TILE = 16;
@@ -452,6 +452,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     }
     const metodos = Map.groupBy(area.encontros, (e) => e.metodo);
     const lista = pinos.filter((k) => k.mapa === area);
+    const especies = [...new Set(area.encontros.map((e) => e.especie))];
     const portas = [...new Set(area.passagens.map((p) => p.para))].map((id) => jogo.mapaPorId[id]).filter((m) => m !== area);
     const marca = marcas[jogo.id]?.mapa === area ? marcas[jogo.id] : null;
     painel.replaceChildren(
@@ -468,12 +469,13 @@ export function telaMapa(corpo, jogo, alvo, foco) {
           h("button", { type: "button", class: coletado(jogo.id, k.id) ? "feito" : null, "aria-pressed": String(k === pino), onclick: () => escolherPino(k) },
             h("img", { src: figura(k), alt: "", width: 24, height: 24 }), nome(k),
             h("small", {}, coletado(jogo.id, k.id) ? "feito" : k.tipo === "fixo" ? k.forma : SINGULAR[k.tipo])))))] : []),
-      ...(metodos.size ? [h("h3", {}, "Pokémon selvagens")] : lista.length ? [] : [h("p", {}, "Aqui não há itens nem Pokémon selvagens.")]),
+      ...(metodos.size ? [h("h3", {}, "Pokémon selvagens"), barra(especies.filter((id) => obtido(jogo.id, id)).length, especies.length, "Pokémon da área já pegos")] : lista.length ? [] : [h("p", {}, "Aqui não há itens nem Pokémon selvagens.")]),
       ...[...metodos].map(([met, l]) => h("section", { class: "metodo" }, h("h4", {}, met), explicar(met, l),
         h("ul", {}, l.toSorted((a, b) => b.chance - a.chance).map((e) => {
           const p = jogo.porId[e.especie];
-          return h("li", {}, h("a", { href: `#/${jogo.id}/pokemon/${p.id}`, class: p.id === destaque ? "destaque" : null },
-            h("img", { src: url(`icones/${p.img}.png`), alt: "", width: 32, height: 32 }), h("span", {}, p.nome, h("small", {}, niveis(e), e.quando ? `, ${e.quando}` : null)),
+          const como = marcado(jogo.id, p.id, "capturei") ? "capturei" : marcado(jogo.id, p.id, "evolui") ? "evolui" : null;
+          return h("li", {}, h("a", { href: `#/${jogo.id}/pokemon/${p.id}`, class: [p.id === destaque && "destaque", como && `pego ${como}`].filter(Boolean).join(" ") || null },
+            h("img", { src: url(`icones/${p.img}.png`), alt: "", width: 32, height: 32 }), h("span", {}, p.nome, h("small", {}, niveis(e), e.quando ? `, ${e.quando}` : null), como ? h("small", { class: "ja" }, como === "capturei" ? "Já capturei" : "Já evoluí") : null),
             h("i", { class: "chance" }, h("i", { style: { width: `${e.chance}%` } })), h("b", {}, pct(e.chance))));
         })))),
       ...(portas.length ? [h("h3", {}, "Passagens"), h("ul", { class: "lista-itens" }, portas.map((m) => h("li", {},
