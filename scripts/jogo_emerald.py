@@ -47,6 +47,8 @@ SERVE = re.compile(r"SS_TIDAL_CORRIDOR|BATTLE_FRONTIER_OUTSIDE_WEST|SOUTHERN_ISL
 
 # ---------------------------------------------------------------- cenas
 CENA, ILHAS = "hoenn", None
+# a Route 103 tem duas linhas a mais embaixo do que os vizinhos contam (em Ruby ela tem 20)
+POR_FORA = {"MAP_ROUTE103": (0, 0, 80, 20)}
 SECOES = {"MAPSEC_DYNAMIC": "S.S. Tidal"}
 EVENTO = re.compile(r"SOUTHERN_ISLAND|BIRTH_ISLAND|FARAWAY_ISLAND|NAVEL_ROCK")
 POS_GAME = re.compile(r"SAFARI_ZONE_(NORTHEAST|SOUTHEAST)|ALTERING_CAVE|DESERT_UNDERPASS|ARTISAN_CAVE|BATTLE_FRONTIER|SS_TIDAL|TRAINER_HILL|"

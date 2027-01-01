@@ -58,6 +58,8 @@ SERVE = re.compile(r"SAFARI_ZONE_CENTER$|HALL_OF_FAME|HOUSE_ROOM2")
 
 # ---------------------------------------------------------------- cenas
 CENA = "kanto"
+# as rotas encostam em SaffronCity_Connection, que é este recorte da cidade de verdade
+POR_FORA = {"MAP_SAFFRON_CITY": (10, 7, 48, 40)}
 ILHAS = ("sevii", "Sevii Islands", ["MAP_ONE_ISLAND", "MAP_TWO_ISLAND", "MAP_THREE_ISLAND", "MAP_FOUR_ISLAND", "MAP_FIVE_ISLAND", "MAP_SIX_ISLAND", "MAP_SEVEN_ISLAND"])
 SECOES = {"MAPSEC_SPECIAL_AREA": "Celadon Dept. Store"}
 EVENTO = re.compile(r"BIRTH_ISLAND|NAVEL_ROCK")

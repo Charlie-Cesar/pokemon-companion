@@ -23934,7 +23934,71 @@
    "escuro": false,
    "marcadores": [],
    "encontros": [],
-   "passagens": [],
+   "passagens": [
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_GOLDENROD_DEPT_STORE_B1F",
+     "sai": [
+      9,
+      4
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_GOLDENROD_DEPT_STORE_1F",
+     "sai": [
+      2,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_GOLDENROD_DEPT_STORE_2F",
+     "sai": [
+      2,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_GOLDENROD_DEPT_STORE_3F",
+     "sai": [
+      2,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_GOLDENROD_DEPT_STORE_4F",
+     "sai": [
+      2,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_GOLDENROD_DEPT_STORE_5F",
+     "sai": [
+      2,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_GOLDENROD_DEPT_STORE_6F",
+     "sai": [
+      2,
+      0
+     ]
+    }
+   ],
    "aviso": null
   },
   {
@@ -25114,6 +25178,24 @@
      "sai": [
       31,
       13
+     ]
+    },
+    {
+     "x": 25,
+     "y": 1,
+     "para": "MAP_VERMILION_PORT",
+     "sai": [
+      7,
+      17
+     ]
+    },
+    {
+     "x": 25,
+     "y": 1,
+     "para": "MAP_OLIVINE_PORT",
+     "sai": [
+      7,
+      23
      ]
     }
    ],
@@ -26584,7 +26666,62 @@
    "escuro": false,
    "marcadores": [],
    "encontros": [],
-   "passagens": [],
+   "passagens": [
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_CELADON_DEPT_STORE_1F",
+     "sai": [
+      2,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_CELADON_DEPT_STORE_2F",
+     "sai": [
+      2,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_CELADON_DEPT_STORE_3F",
+     "sai": [
+      2,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_CELADON_DEPT_STORE_4F",
+     "sai": [
+      2,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_CELADON_DEPT_STORE_5F",
+     "sai": [
+      2,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_CELADON_DEPT_STORE_6F",
+     "sai": [
+      2,
+      0
+     ]
+    }
+   ],
    "aviso": null
   },
   {

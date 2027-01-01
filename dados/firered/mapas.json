@@ -545,6 +545,15 @@
       15,
       24
      ]
+    },
+    {
+     "x": 8,
+     "y": 6,
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      23,
+      32
+     ]
     }
    ],
    "aviso": "Só com o AuroraTicket, item de evento."
@@ -1338,7 +1347,53 @@
    "escuro": false,
    "marcadores": [],
    "encontros": [],
-   "passagens": [],
+   "passagens": [
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_CELADON_CITY_DEPARTMENT_STORE_1F",
+     "sai": [
+      6,
+      1
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_CELADON_CITY_DEPARTMENT_STORE_2F",
+     "sai": [
+      6,
+      1
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_CELADON_CITY_DEPARTMENT_STORE_3F",
+     "sai": [
+      6,
+      1
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_CELADON_CITY_DEPARTMENT_STORE_4F",
+     "sai": [
+      6,
+      1
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_CELADON_CITY_DEPARTMENT_STORE_5F",
+     "sai": [
+      6,
+      1
+     ]
+    }
+   ],
    "aviso": null
   },
   {
@@ -3924,8 +3979,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_ONE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -3933,8 +3988,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_TWO_ISLAND_HARBOR",
      "sai": [
       8,
@@ -3942,8 +3997,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_THREE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -3951,8 +4006,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FOUR_ISLAND_HARBOR",
      "sai": [
       8,
@@ -3960,8 +4015,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SIX_ISLAND_HARBOR",
      "sai": [
       8,
@@ -3969,12 +4024,21 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SEVEN_ISLAND_HARBOR",
      "sai": [
       8,
       5
+     ]
+    },
+    {
+     "x": 8,
+     "y": 6,
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      23,
+      32
      ]
     }
    ],
@@ -6402,8 +6466,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_ONE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -6411,8 +6475,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_TWO_ISLAND_HARBOR",
      "sai": [
       8,
@@ -6420,8 +6484,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_THREE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -6429,8 +6493,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FIVE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -6438,8 +6502,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SIX_ISLAND_HARBOR",
      "sai": [
       8,
@@ -6447,12 +6511,21 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SEVEN_ISLAND_HARBOR",
      "sai": [
       8,
       5
+     ]
+    },
+    {
+     "x": 8,
+     "y": 6,
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      23,
+      32
      ]
     }
    ],
@@ -6646,6 +6719,60 @@
      "sai": [
       12,
       23
+     ]
+    },
+    {
+     "x": 8,
+     "y": 9,
+     "para": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
+     "sai": [
+      8,
+      9
+     ]
+    },
+    {
+     "x": 15,
+     "y": 5,
+     "para": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
+     "sai": [
+      15,
+      5
+     ]
+    },
+    {
+     "x": 10,
+     "y": 5,
+     "para": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
+     "sai": [
+      10,
+      5
+     ]
+    },
+    {
+     "x": 8,
+     "y": 14,
+     "para": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
+     "sai": [
+      8,
+      14
+     ]
+    },
+    {
+     "x": 16,
+     "y": 9,
+     "para": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
+     "sai": [
+      16,
+      9
+     ]
+    },
+    {
+     "x": 8,
+     "y": 3,
+     "para": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
+     "sai": [
+      8,
+      3
      ]
     }
    ],
@@ -10118,6 +10245,15 @@
       9,
       16
      ]
+    },
+    {
+     "x": 8,
+     "y": 6,
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      23,
+      32
+     ]
     }
    ],
    "aviso": "Só com o MysticTicket, item de evento."
@@ -10472,8 +10608,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_TWO_ISLAND_HARBOR",
      "sai": [
       8,
@@ -10481,8 +10617,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_THREE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -10490,8 +10626,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FOUR_ISLAND_HARBOR",
      "sai": [
       8,
@@ -10499,8 +10635,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FIVE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -10508,8 +10644,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SIX_ISLAND_HARBOR",
      "sai": [
       8,
@@ -10517,12 +10653,21 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SEVEN_ISLAND_HARBOR",
      "sai": [
       8,
       5
+     ]
+    },
+    {
+     "x": 8,
+     "y": 6,
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      23,
+      32
      ]
     }
    ],
@@ -13857,7 +14002,35 @@
    "escuro": false,
    "marcadores": [],
    "encontros": [],
-   "passagens": [],
+   "passagens": [
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_ROCKET_HIDEOUT_B4F",
+     "sai": [
+      20,
+      23
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_ROCKET_HIDEOUT_B2F",
+     "sai": [
+      28,
+      16
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_ROCKET_HIDEOUT_B1F",
+     "sai": [
+      24,
+      25
+     ]
+    }
+   ],
    "aviso": "A entrada fica atrás do pôster do salão de jogos de Celadon City. O elevador pede a Lift Key."
   },
   {
@@ -18010,7 +18183,7 @@
    "curto": "Route 6",
    "cena": "kanto",
    "x": 276,
-   "y": 175,
+   "y": 160,
    "w": 24,
    "h": 40,
    "img": "route6.png",
@@ -18304,7 +18477,7 @@
    "nome": "Route 8",
    "curto": "Route 8",
    "cena": "kanto",
-   "x": 330,
+   "x": 312,
    "y": 130,
    "w": 72,
    "h": 20,
@@ -19817,8 +19990,8 @@
    "nome": "Saffron City",
    "curto": "Saffron City",
    "cena": "kanto",
-   "x": 264,
-   "y": 120,
+   "x": 254,
+   "y": 113,
    "w": 66,
    "h": 55,
    "img": "saffroncity.png",
@@ -19945,6 +20118,7 @@
      ]
     }
    ],
+   "sob": true,
    "aviso": null
   },
   {
@@ -21587,8 +21761,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_ONE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -21596,8 +21770,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_TWO_ISLAND_HARBOR",
      "sai": [
       8,
@@ -21605,8 +21779,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_THREE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -21614,8 +21788,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FOUR_ISLAND_HARBOR",
      "sai": [
       8,
@@ -21623,8 +21797,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FIVE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -21632,12 +21806,21 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SIX_ISLAND_HARBOR",
      "sai": [
       8,
       5
+     ]
+    },
+    {
+     "x": 8,
+     "y": 6,
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      23,
+      32
      ]
     }
    ],
@@ -23931,7 +24114,107 @@
    "escuro": false,
    "marcadores": [],
    "encontros": [],
-   "passagens": [],
+   "passagens": [
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_SILPH_CO_1F",
+     "sai": [
+      22,
+      3
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_SILPH_CO_2F",
+     "sai": [
+      22,
+      3
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      22,
+      3
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_SILPH_CO_4F",
+     "sai": [
+      22,
+      3
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_SILPH_CO_5F",
+     "sai": [
+      22,
+      3
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_SILPH_CO_6F",
+     "sai": [
+      20,
+      3
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_SILPH_CO_7F",
+     "sai": [
+      23,
+      3
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_SILPH_CO_8F",
+     "sai": [
+      22,
+      3
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_SILPH_CO_9F",
+     "sai": [
+      24,
+      3
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_SILPH_CO_10F",
+     "sai": [
+      13,
+      3
+     ]
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_SILPH_CO_11F",
+     "sai": [
+      13,
+      3
+     ]
+    }
+   ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
   },
   {
@@ -24529,8 +24812,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_ONE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -24538,8 +24821,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_TWO_ISLAND_HARBOR",
      "sai": [
       8,
@@ -24547,8 +24830,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_THREE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -24556,8 +24839,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FOUR_ISLAND_HARBOR",
      "sai": [
       8,
@@ -24565,8 +24848,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FIVE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -24574,12 +24857,21 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SEVEN_ISLAND_HARBOR",
      "sai": [
       8,
       5
+     ]
+    },
+    {
+     "x": 8,
+     "y": 6,
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      23,
+      32
      ]
     }
    ],
@@ -27449,8 +27741,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_ONE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -27458,8 +27750,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_TWO_ISLAND_HARBOR",
      "sai": [
       8,
@@ -27467,8 +27759,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FOUR_ISLAND_HARBOR",
      "sai": [
       8,
@@ -27476,8 +27768,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FIVE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -27485,8 +27777,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SIX_ISLAND_HARBOR",
      "sai": [
       8,
@@ -27494,12 +27786,21 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SEVEN_ISLAND_HARBOR",
      "sai": [
       8,
       5
+     ]
+    },
+    {
+     "x": 8,
+     "y": 6,
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      23,
+      32
      ]
     }
    ],
@@ -28112,7 +28413,17 @@
    "escuro": false,
    "marcadores": [],
    "encontros": [],
-   "passagens": [],
+   "passagens": [
+    {
+     "x": 0,
+     "y": 2,
+     "para": "MAP_TRAINER_TOWER_LOBBY",
+     "sai": [
+      17,
+      8
+     ]
+    }
+   ],
    "aviso": "Só no pós-jogo, com o Rainbow Pass, que o Celio dá em troca do Ruby."
   },
   {
@@ -28501,8 +28812,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_ONE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -28510,8 +28821,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_THREE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -28519,8 +28830,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FOUR_ISLAND_HARBOR",
      "sai": [
       8,
@@ -28528,8 +28839,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_FIVE_ISLAND_HARBOR",
      "sai": [
       8,
@@ -28537,8 +28848,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SIX_ISLAND_HARBOR",
      "sai": [
       8,
@@ -28546,12 +28857,21 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_SEVEN_ISLAND_HARBOR",
      "sai": [
       8,
       5
+     ]
+    },
+    {
+     "x": 8,
+     "y": 6,
+     "para": "MAP_VERMILION_CITY",
+     "sai": [
+      23,
+      32
      ]
     }
    ],
@@ -29095,7 +29415,7 @@
    "curto": "Vermilion City",
    "cena": "kanto",
    "x": 264,
-   "y": 215,
+   "y": 200,
    "w": 48,
    "h": 40,
    "img": "vermilioncity.png",
@@ -29262,8 +29582,71 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 24,
+     "y": 33,
+     "para": "MAP_ONE_ISLAND_HARBOR",
+     "sai": [
+      8,
+      5
+     ]
+    },
+    {
+     "x": 24,
+     "y": 33,
+     "para": "MAP_TWO_ISLAND_HARBOR",
+     "sai": [
+      8,
+      5
+     ]
+    },
+    {
+     "x": 24,
+     "y": 33,
+     "para": "MAP_THREE_ISLAND_HARBOR",
+     "sai": [
+      8,
+      5
+     ]
+    },
+    {
+     "x": 24,
+     "y": 33,
+     "para": "MAP_FOUR_ISLAND_HARBOR",
+     "sai": [
+      8,
+      5
+     ]
+    },
+    {
+     "x": 24,
+     "y": 33,
+     "para": "MAP_FIVE_ISLAND_HARBOR",
+     "sai": [
+      8,
+      5
+     ]
+    },
+    {
+     "x": 24,
+     "y": 33,
+     "para": "MAP_SIX_ISLAND_HARBOR",
+     "sai": [
+      8,
+      5
+     ]
+    },
+    {
+     "x": 24,
+     "y": 33,
+     "para": "MAP_SEVEN_ISLAND_HARBOR",
+     "sai": [
+      8,
+      5
+     ]
+    },
+    {
+     "x": 24,
+     "y": 33,
      "para": "MAP_NAVEL_ROCK_HARBOR",
      "sai": [
       8,
@@ -29271,8 +29654,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 24,
+     "y": 33,
      "para": "MAP_BIRTH_ISLAND_HARBOR",
      "sai": [
       8,

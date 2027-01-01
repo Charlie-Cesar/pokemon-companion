@@ -6,6 +6,7 @@ from math import sqrt
 
 from alcance import antes
 from comum import J, ler_json, titulo
+from setas import setas
 
 mundo = importlib.import_module(getattr(J, "MUNDO", "mundo"))  # o motor de Game Boy tem mapas em outro formato
 Alcance, andar, layouts, mapas, script_warp, usados = mundo.Alcance, mundo.andar, mundo.layouts, mundo.mapas, mundo.script_warp, mundo.usados
@@ -72,8 +73,15 @@ def nome_curto(mid):
     return f"{m.group(2)}, maré {'baixa' if m.group(1) == 'Low' else 'alta'}" if m else s
 
 
+# mapas que os vizinhos enxergam com outro tamanho: {mapa: (dx, dy, largura, altura)} do pedaço que encaixa nas bordas
+POR_FORA = getattr(J, "POR_FORA", {})
+
+
 def ligar(inicio, permitidos):
     """Posição relativa de mapas unidos pelas bordas."""
+    def tamanho(m):
+        return POR_FORA[m][2:] if m in POR_FORA else globals()["tamanho"](m)
+
     pos, fila = {inicio: (0, 0)}, deque([inicio])
     while fila:
         a = fila.popleft()
@@ -85,6 +93,7 @@ def ligar(inicio, permitidos):
             bw, bh = tamanho(b)
             pos[b] = {"up": (x + o, y - bh), "down": (x + o, y + h), "left": (x - bw, y + o), "right": (x + w, y + o)}[c["direction"]]
             fila.append(b)
+    pos |= {m: (pos[m][0] - dx, pos[m][1] - dy) for m, (dx, dy, *_) in POR_FORA.items() if m in pos}
     x0, y0 = min(p[0] for p in pos.values()), min(p[1] for p in pos.values())
     return {k: (x - x0, y - y0) for k, (x, y) in pos.items()}
 
@@ -181,11 +190,14 @@ def passagens():
         for c in mapas[mid]["connections"]:
             if c["direction"] in ("dive", "emerge") and c["map"] in usados:
                 saida[mid].append({"x": None, "y": None, "para": c["map"], "sai": None})
+    for a, x, y, b, sai in setas(mundo):
+        if a in usados and b in usados and {"x": x, "y": y, "para": b, "sai": sai} not in saida[a]:
+            saida[a] = [p for p in saida[a] if p["x"] is not None or p["para"] != b] + [{"x": x, "y": y, "para": b, "sai": sai}]
     extras = [(a, b) for a, b, *_ in LIGACOES + LIGACOES_DIVE if not (J.LIGACOES_OCULTAS and J.LIGACOES_OCULTAS.search(a))] + [(a, d[0]) for a, d in mundo.dive_warp.items()] + [(a, b) for a, b in MARE.items()] + [(b, a) for a, b in MARE.items()]
     for a, b in extras:
         if a in usados and b in usados and all(p["para"] != b for p in saida[a]):
             pontos = {(x, y) for d, x, y, *_ in [*script_warp.get(a, ()), *([mundo.dive_warp[a]] if a in mundo.dive_warp else [])] if d == b}
-            saida[a].append({"x": None, "y": None, "para": b, "sai": [*pontos.pop()] if len(pontos) == 1 else None})
+            saida[a].append({"x": None, "y": None, "para": b, "sai": [*pontos.pop()] if len(pontos) == 1 and b not in MARE.values() else None})
     return saida
 
 

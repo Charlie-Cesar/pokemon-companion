@@ -46,7 +46,8 @@ export function telaMapa(corpo, jogo, alvo, foco) {
   const { cenas, mapas } = jogo.mapas;
   const principal = cenas[0];
   const pinos = mapas.flatMap((m) => m.marcadores.map((k) => ({ ...k, mapa: m })));
-  const daCena = Map.groupBy(mapas, (m) => m.cena);
+  // primeiro os que sobram por baixo dos vizinhos: desenhados antes, e o clique procura de trás para a frente
+  const daCena = Map.groupBy(mapas.toSorted((a, b) => Boolean(b.sob) - Boolean(a.sob)), (m) => m.cena);
   const pinosDaCena = Map.groupBy(pinos, (k) => k.mapa.cena);
   const tela = h("canvas", { tabIndex: 0, "aria-label": "Mapa. Arraste para mover e use a roda do mouse para o zoom." });
   const ctx = tela.getContext("2d");
@@ -340,6 +341,12 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     enquadrar(mapa, pontos.length > 1 || c.z >= 1.4 ? c : { ...meio(mapa, pontos[0]), z: 1.8 });
     escolherArea(mapa);
   }
+  /** Onde marcar a chegada: na seta de volta, quando ela está colada no ponto em que se chega. */
+  function pontoDeChegada(m, p) {
+    const volta = jogo.mapaPorId[p.para].passagens.find((q) => q.para === m.id && q.x !== null && Math.abs(q.x - p.sai[0]) + Math.abs(q.y - p.sai[1]) === 1);
+    const exata = jogo.mapaPorId[p.para].passagens.some((q) => q.x === p.sai[0] && q.y === p.sai[1]);
+    return volta && !exata ? [volta.x, volta.y] : p.sai;
+  }
   /** Passa pela porta p do mapa m e mostra onde ela deixa o jogador. */
   function atravessar(m, p) {
     const para = jogo.mapaPorId[p.para];
@@ -347,13 +354,21 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     if (ate.rua) delete entradas[jogo.id];
     else if (de.rua) entradas[jogo.id] = p.x === null ? null : { mapa: m, ponto: [p.x, p.y] };
     if (!p.sai) { delete marcas[jogo.id]; return mostrarArea(para); }
-    marcar(para, [p.sai], "Você chegou aqui", { mapa: m, ponto: p.x === null ? null : [p.x, p.y] });
+    marcar(para, [pontoDeChegada(m, p)], "Você chegou aqui", { mapa: m, ponto: p.x === null ? null : [p.x, p.y] });
+  }
+  function escolherDestino({ m, ps }) {
+    escolherArea(m);
+    const quadro = h("section", { class: "destinos" }, h("h3", {}, "Para onde?"), h("ul", { class: "lista-itens" },
+      ps.map((p) => h("li", {}, h("button", { type: "button", onclick: () => atravessar(m, p) }, jogo.mapaPorId[p.para].nome, etiqueta(jogo.mapaPorId[p.para].fase))))));
+    painel.querySelector("h2").after(quadro);
+    surgir([quadro], { x: 22, y: 0 });
+    quadro.querySelector("button").focus({ preventScroll: true });
   }
   /** Pela lista do painel não se sabe qual das portas foi usada: com mais de uma, mostra todas. */
   function irPelaLista(m, para) {
     const ps = m.passagens.filter((p) => p.para === para.id);
     if (ps.length === 1) return atravessar(m, ps[0]);
-    const pontos = ps.filter((p) => p.sai).map((p) => p.sai).filter((a, i, l) => l.findIndex((b) => b[0] === a[0] && b[1] === a[1]) === i);
+    const pontos = ps.filter((p) => p.sai).map((p) => pontoDeChegada(m, p)).filter((a, i, l) => l.findIndex((b) => b[0] === a[0] && b[1] === a[1]) === i);
     if (!pontos.length) return irArea(para);
     esquecer();
     marcar(para, pontos, pontos.length > 1 ? `Vem de ${m.curto}` : "Você chegou aqui", { mapa: m, ponto: null });
@@ -401,13 +416,19 @@ export function telaMapa(corpo, jogo, alvo, foco) {
   };
   const mapaEm = (x, y) => {
     const [mx, my] = paraMundo(x, y).map((v) => v / TILE);
-    return daCena.get(cena.id).find((m) => mx >= m.x && my >= m.y && mx < m.x + m.w && my < m.y + m.h);
+    return daCena.get(cena.id).findLast((m) => mx >= m.x && my >= m.y && mx < m.x + m.w && my < m.y + m.h);
   };
   const portaEm = (x, y) => {
     if (camera.z < 0.7) return null;
     const [mx, my] = paraMundo(x, y).map((v) => v / TILE);
-    const m = mapaEm(x, y);
-    return m?.passagens.find((p) => p.x !== null && Math.abs(m.x + p.x + 0.5 - mx) < 0.8 && Math.abs(m.y + p.y + 0.5 - my) < 0.8) ?? null;
+    let melhor = null;
+    let dist = 1;
+    for (const m of daCena.get(cena.id)) for (const p of m.passagens) {
+      const d = p.x === null ? 9 : Math.max(Math.abs(m.x + p.x + 0.5 - mx), Math.abs(m.y + p.y + 0.5 - my)) / 0.8;
+      if (d < dist) [melhor, dist] = [{ m, p }, d];
+    }
+    // barco e elevador levam do mesmo ponto a vários lugares
+    return melhor && { m: melhor.m, ps: melhor.m.passagens.filter((p) => p.x === melhor.p.x && p.y === melhor.p.y) };
   };
 
   // ------------------------------------------------------------ painel
@@ -576,7 +597,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     tela.style.cursor = g || porta || mapaEm(e.offsetX, e.offsetY) ? "pointer" : "grab";
     dica.hidden = !g && !porta;
     if (g || porta) {
-      dica.textContent = g ? [...new Set(g.map(nome))].join(", ") : `Ir para ${jogo.mapaPorId[porta.para].nome}`;
+      dica.textContent = g ? [...new Set(g.map(nome))].join(", ") : porta.ps.length > 1 ? `Escolher entre ${porta.ps.length} destinos` : `Ir para ${jogo.mapaPorId[porta.ps[0].para].nome}`;
       dica.style.transform = `translate(${Math.min(e.offsetX + 14, medida.w - dica.offsetWidth - 8)}px, ${e.offsetY + 14}px)`;
     }
   });
@@ -588,7 +609,7 @@ export function telaMapa(corpo, jogo, alvo, foco) {
     const g = grupoEm(e.offsetX, e.offsetY);
     if (g) return escolherPino(g.find((k) => !coletado(jogo.id, k.id)) ?? g[0]);
     const porta = portaEm(e.offsetX, e.offsetY);
-    if (porta) return atravessar(mapaEm(e.offsetX, e.offsetY), porta);
+    if (porta) return porta.ps.length > 1 ? escolherDestino(porta) : atravessar(porta.m, porta.ps[0]);
     const m = mapaEm(e.offsetX, e.offsetY);
     if (m) escolherArea(m);
   });

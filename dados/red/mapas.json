@@ -8305,6 +8305,51 @@
       1,
       1
      ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_CELADON_MART_1F",
+     "sai": [
+      1,
+      1
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_CELADON_MART_2F",
+     "sai": [
+      1,
+      1
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_CELADON_MART_3F",
+     "sai": [
+      1,
+      1
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_CELADON_MART_4F",
+     "sai": [
+      1,
+      1
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_CELADON_MART_5F",
+     "sai": [
+      1,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -9910,6 +9955,24 @@
       25,
       3
      ]
+    },
+    {
+     "x": 18,
+     "y": 6,
+     "para": "MAP_SEAFOAM_ISLANDS_B2F",
+     "sai": [
+      19,
+      7
+     ]
+    },
+    {
+     "x": 23,
+     "y": 6,
+     "para": "MAP_SEAFOAM_ISLANDS_B2F",
+     "sai": [
+      22,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -10054,6 +10117,24 @@
      "sai": [
       25,
       14
+     ]
+    },
+    {
+     "x": 19,
+     "y": 6,
+     "para": "MAP_SEAFOAM_ISLANDS_B3F",
+     "sai": [
+      18,
+      7
+     ]
+    },
+    {
+     "x": 22,
+     "y": 6,
+     "para": "MAP_SEAFOAM_ISLANDS_B3F",
+     "sai": [
+      19,
+      7
      ]
     }
    ],
@@ -10232,6 +10313,24 @@
      "sai": [
       20,
       17
+     ]
+    },
+    {
+     "x": 3,
+     "y": 16,
+     "para": "MAP_SEAFOAM_ISLANDS_B4F",
+     "sai": [
+      4,
+      14
+     ]
+    },
+    {
+     "x": 6,
+     "y": 16,
+     "para": "MAP_SEAFOAM_ISLANDS_B4F",
+     "sai": [
+      5,
+      14
      ]
     }
    ],
@@ -12109,6 +12208,24 @@
       23,
       15
      ]
+    },
+    {
+     "x": 17,
+     "y": 6,
+     "para": "MAP_SEAFOAM_ISLANDS_B1F",
+     "sai": [
+      18,
+      7
+     ]
+    },
+    {
+     "x": 24,
+     "y": 6,
+     "para": "MAP_SEAFOAM_ISLANDS_B1F",
+     "sai": [
+      23,
+      7
+     ]
     }
    ],
    "aviso": null
@@ -12657,6 +12774,15 @@
       1,
       1
      ]
+    },
+    {
+     "x": 23,
+     "y": 15,
+     "para": "MAP_VICTORY_ROAD_2F",
+     "sai": [
+      22,
+      16
+     ]
     }
    ],
    "aviso": null
@@ -13077,6 +13203,33 @@
      "para": "MAP_ROCKET_HIDEOUT_B1F",
      "sai": [
       24,
+      19
+     ]
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "para": "MAP_ROCKET_HIDEOUT_B4F",
+     "sai": [
+      25,
+      15
+     ]
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "para": "MAP_ROCKET_HIDEOUT_B2F",
+     "sai": [
+      25,
+      19
+     ]
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "para": "MAP_ROCKET_HIDEOUT_B1F",
+     "sai": [
+      25,
       19
      ]
     }
@@ -14087,6 +14240,24 @@
      "para": "MAP_POKEMON_MANSION_2F",
      "sai": [
       25,
+      14
+     ]
+    },
+    {
+     "x": 16,
+     "y": 14,
+     "para": "MAP_POKEMON_MANSION_1F",
+     "sai": [
+      16,
+      14
+     ]
+    },
+    {
+     "x": 19,
+     "y": 14,
+     "para": "MAP_POKEMON_MANSION_2F",
+     "sai": [
+      18,
       14
      ]
     }
@@ -16277,7 +16448,107 @@
    "escuro": false,
    "marcadores": [],
    "encontros": [],
-   "passagens": [],
+   "passagens": [
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_SILPH_CO_1F",
+     "sai": [
+      20,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_SILPH_CO_2F",
+     "sai": [
+      20,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_SILPH_CO_3F",
+     "sai": [
+      20,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_SILPH_CO_4F",
+     "sai": [
+      20,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_SILPH_CO_5F",
+     "sai": [
+      20,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_SILPH_CO_6F",
+     "sai": [
+      18,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_SILPH_CO_7F",
+     "sai": [
+      18,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_SILPH_CO_8F",
+     "sai": [
+      18,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_SILPH_CO_9F",
+     "sai": [
+      18,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_SILPH_CO_10F",
+     "sai": [
+      12,
+      0
+     ]
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "para": "MAP_SILPH_CO_11F",
+     "sai": [
+      13,
+      0
+     ]
+    }
+   ],
    "aviso": "As portas pedem a Card Key, que fica no 5º andar. O prédio só abre depois que você salva Mr. Fuji na Pokémon Tower."
   },
   {

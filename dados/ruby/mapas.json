@@ -782,8 +782,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 0,
+     "y": 10,
      "para": "MAP_ABANDONED_SHIP_UNDERWATER1",
      "sai": [
       5,
@@ -1301,8 +1301,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 13,
+     "y": 7,
      "para": "MAP_ABANDONED_SHIP_UNDERWATER2",
      "sai": [
       17,
@@ -1337,8 +1337,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 5,
+     "y": 4,
      "para": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS",
      "sai": [
       0,
@@ -1373,8 +1373,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 17,
+     "y": 4,
      "para": "MAP_ABANDONED_SHIP_ROOMS_B1F",
      "sai": [
       13,
@@ -1506,6 +1506,24 @@
      "sai": [
       6,
       8
+     ]
+    },
+    {
+     "x": 19,
+     "y": 24,
+     "para": "MAP_SLATEPORT_CITY_HARBOR",
+     "sai": [
+      8,
+      11
+     ]
+    },
+    {
+     "x": 19,
+     "y": 24,
+     "para": "MAP_LILYCOVE_CITY_HARBOR",
+     "sai": [
+      8,
+      11
      ]
     }
    ],
@@ -2058,12 +2076,21 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 12,
+     "y": 9,
+     "para": "MAP_ROUTE104_MR_BRINEYS_HOUSE",
+     "sai": [
+      5,
+      4
+     ]
+    },
+    {
+     "x": 12,
+     "y": 9,
      "para": "MAP_ROUTE109",
      "sai": [
-      12,
-      5
+      21,
+      24
      ]
     }
    ],
@@ -3847,6 +3874,33 @@
       29,
       2
      ]
+    },
+    {
+     "x": 20,
+     "y": 3,
+     "para": "MAP_GRANITE_CAVE_B2F",
+     "sai": [
+      20,
+      3
+     ]
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "para": "MAP_GRANITE_CAVE_B2F",
+     "sai": [
+      4,
+      1
+     ]
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "para": "MAP_GRANITE_CAVE_B2F",
+     "sai": [
+      4,
+      5
+     ]
     }
    ],
    "aviso": null
@@ -5389,6 +5443,42 @@
       16,
       1
      ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_5F",
+     "sai": [
+      2,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -5423,6 +5513,42 @@
      "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
      "sai": [
       13,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_5F",
+     "sai": [
+      2,
       1
      ]
     }
@@ -5461,6 +5587,42 @@
       16,
       1
      ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_5F",
+     "sai": [
+      2,
+      1
+     ]
     }
    ],
    "aviso": null
@@ -5495,6 +5657,42 @@
      "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_5F",
      "sai": [
       13,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_5F",
+     "sai": [
+      2,
       1
      ]
     }
@@ -5532,6 +5730,42 @@
      "sai": [
       13,
       3
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+     "sai": [
+      2,
+      1
+     ]
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "para": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+     "sai": [
+      2,
+      1
      ]
     }
    ],
@@ -5586,6 +5820,33 @@
      "sai": [
       12,
       32
+     ]
+    },
+    {
+     "x": 8,
+     "y": 10,
+     "para": "MAP_SS_TIDAL_CORRIDOR",
+     "sai": [
+      1,
+      10
+     ]
+    },
+    {
+     "x": 8,
+     "y": 10,
+     "para": "MAP_SOUTHERN_ISLAND_EXTERIOR",
+     "sai": [
+      13,
+      22
+     ]
+    },
+    {
+     "x": 8,
+     "y": 10,
+     "para": "MAP_BATTLE_TOWER_OUTSIDE",
+     "sai": [
+      19,
+      23
      ]
     }
    ],
@@ -8301,8 +8562,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 6,
+     "y": 6,
      "para": "MAP_ROUTE112_CABLE_CAR_STATION",
      "sai": [
       6,
@@ -11324,12 +11585,12 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 5,
+     "y": 3,
      "para": "MAP_DEWFORD_TOWN",
      "sai": [
-      3,
-      3
+      12,
+      9
      ]
     }
    ],
@@ -12007,6 +12268,15 @@
       6,
       9
      ]
+    },
+    {
+     "x": 21,
+     "y": 24,
+     "para": "MAP_DEWFORD_TOWN",
+     "sai": [
+      12,
+      9
+     ]
     }
    ],
    "aviso": null
@@ -12609,6 +12879,69 @@
      "x": 5,
      "y": 2,
      "para": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE1",
+     "sai": [
+      0,
+      21
+     ]
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "para": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE2",
+     "sai": [
+      0,
+      21
+     ]
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "para": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE3",
+     "sai": [
+      0,
+      21
+     ]
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "para": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE4",
+     "sai": [
+      0,
+      21
+     ]
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "para": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE5",
+     "sai": [
+      0,
+      21
+     ]
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "para": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE6",
+     "sai": [
+      0,
+      21
+     ]
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "para": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE7",
+     "sai": [
+      0,
+      21
+     ]
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "para": "MAP_ROUTE110_TRICK_HOUSE_PUZZLE8",
      "sai": [
       0,
       21
@@ -13666,8 +13999,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 6,
+     "y": 6,
      "para": "MAP_MT_CHIMNEY_CABLE_CAR_STATION",
      "sai": [
       6,
@@ -17444,10 +17777,148 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 10,
+     "y": 4,
      "para": "MAP_UNDERWATER_ROUTE124",
-     "sai": null
+     "sai": [
+      10,
+      4
+     ]
+    },
+    {
+     "x": 44,
+     "y": 36,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      44,
+      36
+     ]
+    },
+    {
+     "x": 55,
+     "y": 58,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      55,
+      58
+     ]
+    },
+    {
+     "x": 13,
+     "y": 33,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      13,
+      33
+     ]
+    },
+    {
+     "x": 52,
+     "y": 48,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      52,
+      48
+     ]
+    },
+    {
+     "x": 70,
+     "y": 64,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      70,
+      64
+     ]
+    },
+    {
+     "x": 69,
+     "y": 38,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      69,
+      38
+     ]
+    },
+    {
+     "x": 63,
+     "y": 53,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      63,
+      53
+     ]
+    },
+    {
+     "x": 30,
+     "y": 31,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      30,
+      31
+     ]
+    },
+    {
+     "x": 10,
+     "y": 61,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      10,
+      61
+     ]
+    },
+    {
+     "x": 30,
+     "y": 65,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      30,
+      65
+     ]
+    },
+    {
+     "x": 65,
+     "y": 33,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      65,
+      33
+     ]
+    },
+    {
+     "x": 68,
+     "y": 10,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      68,
+      10
+     ]
+    },
+    {
+     "x": 52,
+     "y": 72,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      52,
+      72
+     ]
+    },
+    {
+     "x": 42,
+     "y": 5,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      42,
+      5
+     ]
+    },
+    {
+     "x": 65,
+     "y": 20,
+     "para": "MAP_UNDERWATER_ROUTE124",
+     "sai": [
+      65,
+      20
+     ]
     }
    ],
    "aviso": null
@@ -17732,10 +18203,58 @@
    ],
    "passagens": [
     {
-     "x": null,
-     "y": null,
+     "x": 46,
+     "y": 32,
      "para": "MAP_UNDERWATER_ROUTE126",
-     "sai": null
+     "sai": [
+      46,
+      32
+     ]
+    },
+    {
+     "x": 24,
+     "y": 16,
+     "para": "MAP_UNDERWATER_ROUTE126",
+     "sai": [
+      24,
+      16
+     ]
+    },
+    {
+     "x": 9,
+     "y": 68,
+     "para": "MAP_UNDERWATER_ROUTE126",
+     "sai": [
+      9,
+      68
+     ]
+    },
+    {
+     "x": 11,
+     "y": 37,
+     "para": "MAP_UNDERWATER_ROUTE126",
+     "sai": [
+      11,
+      37
+     ]
+    },
+    {
+     "x": 10,
+     "y": 3,
+     "para": "MAP_UNDERWATER_ROUTE126",
+     "sai": [
+      10,
+      3
+     ]
+    },
+    {
+     "x": 26,
+     "y": 2,
+     "para": "MAP_UNDERWATER_ROUTE126",
+     "sai": [
+      26,
+      2
+     ]
     }
    ],
    "aviso": null
@@ -17855,10 +18374,58 @@
    ],
    "passagens": [
     {
-     "x": null,
-     "y": null,
+     "x": 31,
+     "y": 50,
      "para": "MAP_UNDERWATER_ROUTE127",
-     "sai": null
+     "sai": [
+      31,
+      50
+     ]
+    },
+    {
+     "x": 72,
+     "y": 17,
+     "para": "MAP_UNDERWATER_ROUTE127",
+     "sai": [
+      72,
+      17
+     ]
+    },
+    {
+     "x": 48,
+     "y": 44,
+     "para": "MAP_UNDERWATER_ROUTE127",
+     "sai": [
+      48,
+      44
+     ]
+    },
+    {
+     "x": 68,
+     "y": 55,
+     "para": "MAP_UNDERWATER_ROUTE127",
+     "sai": [
+      68,
+      55
+     ]
+    },
+    {
+     "x": 15,
+     "y": 51,
+     "para": "MAP_UNDERWATER_ROUTE127",
+     "sai": [
+      15,
+      51
+     ]
+    },
+    {
+     "x": 72,
+     "y": 49,
+     "para": "MAP_UNDERWATER_ROUTE127",
+     "sai": [
+      72,
+      49
+     ]
     }
    ],
    "aviso": null
@@ -17997,10 +18564,31 @@
    ],
    "passagens": [
     {
-     "x": null,
-     "y": null,
+     "x": 47,
+     "y": 20,
      "para": "MAP_UNDERWATER_ROUTE128",
-     "sai": null
+     "sai": [
+      47,
+      20
+     ]
+    },
+    {
+     "x": 73,
+     "y": 20,
+     "para": "MAP_UNDERWATER_ROUTE128",
+     "sai": [
+      73,
+      20
+     ]
+    },
+    {
+     "x": 38,
+     "y": 19,
+     "para": "MAP_UNDERWATER_ROUTE128",
+     "sai": [
+      38,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -18632,8 +19220,8 @@
    ],
    "passagens": [
     {
-     "x": null,
-     "y": null,
+     "x": 60,
+     "y": 31,
      "para": "MAP_UNDERWATER_ROUTE134",
      "sai": [
       8,
@@ -20067,8 +20655,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 10,
+     "y": 17,
      "para": "MAP_UNDERWATER_SEAFLOOR_CAVERN",
      "sai": [
       6,
@@ -20779,8 +21367,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 10,
+     "y": 19,
      "para": "MAP_UNDERWATER_SEALED_CHAMBER",
      "sai": [
       12,
@@ -21115,10 +21703,7 @@
      "x": null,
      "y": null,
      "para": "MAP_SHOAL_CAVE_HIGH_TIDE_ENTRANCE_ROOM",
-     "sai": [
-      20,
-      30
-     ]
+     "sai": null
     }
    ],
    "aviso": "A maré muda pelo relógio do jogo. Baixa das 3h às 8h59 e das 15h às 20h59; alta no resto do dia. O sal e as conchas voltam todo dia."
@@ -21779,6 +22364,42 @@
       3,
       1
      ]
+    },
+    {
+     "x": 1,
+     "y": 9,
+     "para": "MAP_SKY_PILLAR_1F",
+     "sai": [
+      1,
+      9
+     ]
+    },
+    {
+     "x": 4,
+     "y": 12,
+     "para": "MAP_SKY_PILLAR_1F",
+     "sai": [
+      4,
+      12
+     ]
+    },
+    {
+     "x": 11,
+     "y": 5,
+     "para": "MAP_SKY_PILLAR_1F",
+     "sai": [
+      11,
+      5
+     ]
+    },
+    {
+     "x": 11,
+     "y": 11,
+     "para": "MAP_SKY_PILLAR_1F",
+     "sai": [
+      11,
+      11
+     ]
     }
    ],
    "aviso": "Só no pós-jogo: o caminho na Route 131 aparece depois da Elite dos Quatro."
@@ -21897,6 +22518,141 @@
      "sai": [
       3,
       1
+     ]
+    },
+    {
+     "x": 6,
+     "y": 12,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      6,
+      12
+     ]
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      3,
+      8
+     ]
+    },
+    {
+     "x": 4,
+     "y": 12,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      4,
+      12
+     ]
+    },
+    {
+     "x": 5,
+     "y": 13,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      5,
+      13
+     ]
+    },
+    {
+     "x": 3,
+     "y": 13,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      3,
+      13
+     ]
+    },
+    {
+     "x": 12,
+     "y": 6,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      12,
+      6
+     ]
+    },
+    {
+     "x": 8,
+     "y": 12,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      8,
+      12
+     ]
+    },
+    {
+     "x": 0,
+     "y": 3,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      0,
+      3
+     ]
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      1,
+      8
+     ]
+    },
+    {
+     "x": 10,
+     "y": 12,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      10,
+      12
+     ]
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      6,
+      4
+     ]
+    },
+    {
+     "x": 9,
+     "y": 4,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      9,
+      4
+     ]
+    },
+    {
+     "x": 3,
+     "y": 11,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      3,
+      11
+     ]
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      4,
+      4
+     ]
+    },
+    {
+     "x": 7,
+     "y": 11,
+     "para": "MAP_SKY_PILLAR_3F",
+     "sai": [
+      7,
+      11
      ]
     }
    ],
@@ -22407,6 +23163,24 @@
      "sai": [
       28,
       12
+     ]
+    },
+    {
+     "x": 8,
+     "y": 10,
+     "para": "MAP_SS_TIDAL_CORRIDOR",
+     "sai": [
+      1,
+      10
+     ]
+    },
+    {
+     "x": 8,
+     "y": 10,
+     "para": "MAP_BATTLE_TOWER_OUTSIDE",
+     "sai": [
+      19,
+      23
      ]
     }
    ],
@@ -22927,8 +23701,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 29,
+     "y": 53,
      "para": "MAP_UNDERWATER_SOOTOPOLIS_CITY",
      "sai": [
       9,
@@ -22984,6 +23758,33 @@
      "sai": [
       11,
       22
+     ]
+    },
+    {
+     "x": 8,
+     "y": 13,
+     "para": "MAP_SOOTOPOLIS_CITY_GYM_B1F",
+     "sai": [
+      8,
+      13
+     ]
+    },
+    {
+     "x": 8,
+     "y": 18,
+     "para": "MAP_SOOTOPOLIS_CITY_GYM_B1F",
+     "sai": [
+      8,
+      18
+     ]
+    },
+    {
+     "x": 8,
+     "y": 8,
+     "para": "MAP_SOOTOPOLIS_CITY_GYM_B1F",
+     "sai": [
+      8,
+      8
      ]
     }
    ],
@@ -23353,6 +24154,15 @@
       13,
       18
      ]
+    },
+    {
+     "x": 13,
+     "y": 23,
+     "para": "MAP_LILYCOVE_CITY_HARBOR",
+     "sai": [
+      8,
+      11
+     ]
     }
    ],
    "aviso": "Só com o Eon Ticket, item de evento."
@@ -23494,6 +24304,24 @@
      "sai": [
       15,
       2
+     ]
+    },
+    {
+     "x": 1,
+     "y": 11,
+     "para": "MAP_LILYCOVE_CITY_HARBOR",
+     "sai": [
+      8,
+      11
+     ]
+    },
+    {
+     "x": 1,
+     "y": 11,
+     "para": "MAP_SLATEPORT_CITY_HARBOR",
+     "sai": [
+      8,
+      11
      ]
     }
    ],
@@ -23777,10 +24605,148 @@
    ],
    "passagens": [
     {
-     "x": null,
-     "y": null,
+     "x": 10,
+     "y": 4,
      "para": "MAP_ROUTE124",
-     "sai": null
+     "sai": [
+      10,
+      4
+     ]
+    },
+    {
+     "x": 44,
+     "y": 36,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      44,
+      36
+     ]
+    },
+    {
+     "x": 55,
+     "y": 58,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      55,
+      58
+     ]
+    },
+    {
+     "x": 13,
+     "y": 33,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      13,
+      33
+     ]
+    },
+    {
+     "x": 52,
+     "y": 48,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      52,
+      48
+     ]
+    },
+    {
+     "x": 70,
+     "y": 64,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      70,
+      64
+     ]
+    },
+    {
+     "x": 69,
+     "y": 38,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      69,
+      38
+     ]
+    },
+    {
+     "x": 63,
+     "y": 53,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      63,
+      53
+     ]
+    },
+    {
+     "x": 30,
+     "y": 31,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      30,
+      31
+     ]
+    },
+    {
+     "x": 10,
+     "y": 61,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      10,
+      61
+     ]
+    },
+    {
+     "x": 30,
+     "y": 65,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      30,
+      65
+     ]
+    },
+    {
+     "x": 65,
+     "y": 33,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      65,
+      33
+     ]
+    },
+    {
+     "x": 68,
+     "y": 10,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      68,
+      10
+     ]
+    },
+    {
+     "x": 52,
+     "y": 72,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      52,
+      72
+     ]
+    },
+    {
+     "x": 42,
+     "y": 5,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      42,
+      5
+     ]
+    },
+    {
+     "x": 65,
+     "y": 20,
+     "para": "MAP_ROUTE124",
+     "sai": [
+      65,
+      20
+     ]
     }
    ],
    "aviso": null
@@ -23945,10 +24911,58 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 46,
+     "y": 32,
      "para": "MAP_ROUTE126",
-     "sai": null
+     "sai": [
+      46,
+      32
+     ]
+    },
+    {
+     "x": 24,
+     "y": 16,
+     "para": "MAP_ROUTE126",
+     "sai": [
+      24,
+      16
+     ]
+    },
+    {
+     "x": 9,
+     "y": 68,
+     "para": "MAP_ROUTE126",
+     "sai": [
+      9,
+      68
+     ]
+    },
+    {
+     "x": 11,
+     "y": 37,
+     "para": "MAP_ROUTE126",
+     "sai": [
+      11,
+      37
+     ]
+    },
+    {
+     "x": 10,
+     "y": 3,
+     "para": "MAP_ROUTE126",
+     "sai": [
+      10,
+      3
+     ]
+    },
+    {
+     "x": 26,
+     "y": 2,
+     "para": "MAP_ROUTE126",
+     "sai": [
+      26,
+      2
+     ]
     }
    ],
    "aviso": null
@@ -24026,10 +25040,58 @@
    "encontros": [],
    "passagens": [
     {
-     "x": null,
-     "y": null,
+     "x": 31,
+     "y": 50,
      "para": "MAP_ROUTE127",
-     "sai": null
+     "sai": [
+      31,
+      50
+     ]
+    },
+    {
+     "x": 72,
+     "y": 17,
+     "para": "MAP_ROUTE127",
+     "sai": [
+      72,
+      17
+     ]
+    },
+    {
+     "x": 48,
+     "y": 44,
+     "para": "MAP_ROUTE127",
+     "sai": [
+      48,
+      44
+     ]
+    },
+    {
+     "x": 68,
+     "y": 55,
+     "para": "MAP_ROUTE127",
+     "sai": [
+      68,
+      55
+     ]
+    },
+    {
+     "x": 15,
+     "y": 51,
+     "para": "MAP_ROUTE127",
+     "sai": [
+      15,
+      51
+     ]
+    },
+    {
+     "x": 72,
+     "y": 49,
+     "para": "MAP_ROUTE127",
+     "sai": [
+      72,
+      49
+     ]
     }
    ],
    "aviso": null
@@ -24088,10 +25150,31 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 47,
+     "y": 20,
      "para": "MAP_ROUTE128",
-     "sai": null
+     "sai": [
+      47,
+      20
+     ]
+    },
+    {
+     "x": 73,
+     "y": 20,
+     "para": "MAP_ROUTE128",
+     "sai": [
+      73,
+      20
+     ]
+    },
+    {
+     "x": 38,
+     "y": 19,
+     "para": "MAP_ROUTE128",
+     "sai": [
+      38,
+      19
+     ]
     }
    ],
    "aviso": null
@@ -24121,8 +25204,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 8,
+     "y": 6,
      "para": "MAP_ROUTE134",
      "sai": [
       60,
@@ -24157,8 +25240,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 6,
+     "y": 5,
      "para": "MAP_SEAFLOOR_CAVERN_ENTRANCE",
      "sai": [
       10,
@@ -24193,8 +25276,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 12,
+     "y": 44,
      "para": "MAP_SEALED_CHAMBER_OUTER_ROOM",
      "sai": [
       10,
@@ -24229,8 +25312,8 @@
      ]
     },
     {
-     "x": null,
-     "y": null,
+     "x": 9,
+     "y": 6,
      "para": "MAP_SOOTOPOLIS_CITY",
      "sai": [
       29,

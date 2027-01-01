@@ -14,7 +14,7 @@ from math import isqrt
 
 from PIL import Image
 
-from cenas import Caminhos, externos, ilhas, fase_mapa, montar, nome_curto, nome_mapa, passagens, tamanho
+from cenas import POR_FORA, Caminhos, fase_mapa, montar, nome_curto, nome_mapa, passagens, tamanho
 from traduzir import traduzir
 from comum import BASE, DADOS, JOGO, J, blocos, campo, gravar, ler, ler_json, strings_c, textos, titulo
 from mundo import layouts, mapas, pasta_tileset, usados
@@ -450,9 +450,7 @@ def desenhar_e_salvar(tarefa):
     """Roda em outro processo: desenhar todos os mapas em sequência levaria minutos."""
     mid, arq = tarefa
     im = desenhar(layouts[mapas[mid]["layout"]])
-    w, h = tamanho(mid)
     im.quantize(256, dither=Image.Dither.NONE).save(IMG / "mapas" / arq, optimize=True)
-    return mid, im.resize((w * 4, h * 4), Image.Resampling.BOX) if mid in externos or mid in ilhas else None
 
 
 def sprites(sp):
@@ -492,22 +490,21 @@ def main():
     proprios = getattr(J, "IMAGEM_PROPRIA", ())  # mapas desenhados à parte quando as versões dividem a pasta
     arquivos = {m: f"{mapas[m]['name'].lower()}{'_' + JOGO if m in proprios else ''}.png" for m in usados}
     desenhar_ja = {m: a for m, a in arquivos.items() if JOGO == J.IMAGENS and not SO_DADOS or not (IMG / "mapas" / a).exists()}
-    visoes = {c["id"]: Image.new("RGBA", (c["largura"] * 4, c["altura"] * 4)) for c in cenas if "visao" in c}
     with ProcessPoolExecutor(4) as ex:
-        for mid, mini in ex.map(desenhar_e_salvar, desenhar_ja.items(), chunksize=8):
-            if mini:
-                cena, x, y = lugar[mid]
-                visoes[cena].paste(mini, (x * 4, y * 4))
-    if desenhar_ja:
-        for c in cenas:
-            if "visao" in c:
-                visoes[c["id"]].save(IMG / "mapas" / c["visao"], optimize=True)
+        list(ex.map(desenhar_e_salvar, desenhar_ja.items(), chunksize=8))
+    for c in cenas:  # a região inteira, reduzida; apague o arquivo para refazer só ele
+        if "visao" in c and (desenhar_ja or not (IMG / "mapas" / c["visao"]).exists()):
+            visao = Image.new("RGBA", (c["largura"] * 4, c["altura"] * 4))
+            for mid in sorted((m for m in usados if lugar[m][0] == c["id"]), key=lambda m: m not in POR_FORA):
+                (_, x, y), (w, h) = lugar[mid], tamanho(mid)
+                visao.paste(Image.open(IMG / "mapas" / arquivos[mid]).convert("RGBA").resize((w * 4, h * 4), Image.Resampling.BOX), (x * 4, y * 4))
+            visao.save(IMG / "mapas" / c["visao"], optimize=True)
     lista_mapas, ruas = [], {c["id"] for c in cenas if c.get("rua")}
     for mid in usados:
         (cena, x, y), (w, h) = lugar[mid], tamanho(mid)
         lista_mapas.append({"id": mid, "nome": nome_mapa(mid), "curto": (nome_curto(mid) or nome_mapa(mid)) if cena not in ruas else nome_mapa(mid).replace(" (debaixo d'água)", ""),
                             "cena": cena, "x": x, "y": y, "w": w, "h": h, "img": arquivos[mid], "fase": fase_mapa(mid), "escuro": bool(mapas[mid].get("requires_flash")),
-                            "marcadores": marcas.get(mid, []), "encontros": por_mapa.get(mid, []), "passagens": portas[mid]})
+                            "marcadores": marcas.get(mid, []), "encontros": por_mapa.get(mid, []), "passagens": portas[mid], **({"sob": True} if mid in POR_FORA else {})})  # sob: sobra por baixo dos vizinhos
 
     notas = json.loads((SAIDA / "notas.json").read_text(encoding="utf8"))
     for m in lista_mapas:
